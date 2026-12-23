@@ -342,8 +342,10 @@ COMPS = [
    note="Mapped, not built. Egypt's qualifiers go into the stage they fall in."),
 
  dict(id="afcon-qualifying", name="AFCON 2002 qualifying", short="AFCON qualifying", region="International",
-   group="International", format="Groups through 2000 and 2001", status="mapped", facts=[],
-   intro="Qualification for the 2002 Africa Cup of Nations ran through the season.", note="Mapped, not built."),
+   group="International", format="Groups through 2000 and 2001", status="open",
+   facts=[("Egypt","Won Group 7 with 13 points"),("Groups","Seven, plus a preliminary round")],
+   intro="Qualification for the 2002 Africa Cup of Nations ran through the season.",
+   note="Built: every qualifying match and all seven group tables."),
 
  dict(id="olympics-2000", name="Olympic football · Sydney 2000", short="Sydney 2000", region="International",
    group="International", format="Under-23 tournament · September 2000", status="open",
@@ -2978,6 +2980,81 @@ def build_intertoto():
     print("intertoto built:", len(clubs), "clubs,", total, "ties")
 
 
+def build_afcon_qual():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "afconq2002.json")))
+    def gtbl(g):
+        rows = ""
+        for t in g["table"]:
+            gd = t["gf"] - t["ga"]
+            nm = t["team"].title().replace("Ivory Coast", "Ivory Coast")
+            rows += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cn3">{crest(nm, root="../")}'
+                     f'<span>{esc(nm)}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                     f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Team</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>' + rows + '</tbody></table>')
+    def mrows(ms, start=1):
+        out = ""
+        for i, m in enumerate(ms, start):
+            gh, ga = es_scorers(m["sc"], str(m["hg"]), str(m["ag"]))
+            label = m["date"] + (" &#183; " + esc(m["venue"]) if m.get("venue") else "")
+            out += cl_row(i, label, m["h"].title(), m["a"].title(), str(m["hg"]), str(m["ag"]), "", "", gh, ga)
+        return out
+    ties = {}
+    for m in d["prelim"]:
+        ties.setdefault(frozenset([m["h"], m["a"]]), []).append(m)
+    prelim_html = ""
+    for i, (k, legs) in enumerate(sorted(ties.items(), key=lambda kv: sorted(kv[0])), 1):
+        names = sorted(k)
+        agg = {}
+        for m in legs:
+            agg[m["h"]] = agg.get(m["h"], 0) + m["hg"]
+            agg[m["a"]] = agg.get(m["a"], 0) + m["ag"]
+        prelim_html += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                        f'<div class="ko-t">{esc(names[0].title())} v {esc(names[1].title())}</div>'
+                        f'<div class="ko-agg">{agg.get(names[0],0)}&#8211;{agg.get(names[1],0)} on aggregate</div></div>'
+                        + "".join(_legrow("leg", m["h"].title(), m["a"].title(), m["hg"], m["ag"]) for m in legs)
+                        + '</div>')
+    parts = ""
+    no = 2
+    for g in d["groups"]:
+        parts += (f'<div class="sec-head" id="g{g["name"][-1]}"><div class="no">{no:02d}</div>'
+                  f'<h2>{g["name"]}</h2><div class="fill"></div><div class="meta">{len(g["matches"])} matches</div></div>'
+                  f'<div class="tbl-wrap">{gtbl(g)}</div><div class="ko-div">Matches</div>{mrows(g["matches"])}')
+        no += 1
+    facts = [("Entrants", "47"), ("Groups", "Seven, plus a preliminary round"),
+             ("Qualified", "Egypt, Ivory Coast and 13 others with Mali and Cameroon"),
+             ("Egypt", "Won Group 7 with 13 points"), ("Played", "July 2000 &#8212; June 2001")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Africa</span></div>
+  <h1>Africa Cup of<br>Nations 2002<br>qualifying</h1>
+  <div class="comp-sub">A preliminary round and seven groups &#183; July 2000 &#8212; June 2001 &#183; the finals were in Mali</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="prelim"><div class="no">01</div><h2>Preliminary round</h2><div class="fill"></div>
+    <div class="meta">{len(d["prelim"])} matches &#183; June &#8212; September 2000</div></div>
+  <p class="lede">The preliminary round was played over two legs in the summer of 2000; the matches are listed here in date order rather than paired, because the source spells some of the smaller nations differently from leg to leg. Egypt, as a quarter-finalist in 2000, went straight into the groups.</p>
+  {mrows(d["prelim"])}
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every qualifying match with dates, venues and scorers, and all seven group tables. Not carried: lineups, attendances and video. The finals tournament itself belongs to the 2001/02 season page and is not on this one.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, venue and scorer from the RSSSF archive of the 2002 African Nations Cup. Single source.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("AFCON 2002 qualifying — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "afcon-qualifying.html"), "w").write(doc)
+    print("afcon qualifying built:", len(ties), "ties")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual()
     print("built:", sorted(os.listdir(OUT)))
