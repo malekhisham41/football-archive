@@ -2,11 +2,17 @@
 """Anno Zero — static site builder.
 season selector -> season page -> competition pages
 """
-import os, html
+import os, html, hashlib
 
 OUT = "/workspace/site"
 
 def esc(t): return html.escape(t, quote=False)
+
+def _v(fn):
+    try:
+        return hashlib.md5(open(os.path.join(OUT, fn), "rb").read()).hexdigest()[:8]
+    except OSError:
+        return "0"
 
 # ---------------------------------------------------------------- shared shell
 HEAD = """<!DOCTYPE html>
@@ -17,7 +23,7 @@ HEAD = """<!DOCTYPE html>
 <title>{title}</title>
 <link rel="stylesheet" href="{root}fonts.css">
 <link rel="stylesheet" href="{root}fonts2.css">
-<link rel="stylesheet" href="{root}styles.css">
+<link rel="stylesheet" href="{root}styles.css?v={cssv}">
 </head>
 <body>
 <header>
@@ -57,7 +63,7 @@ FOOT = """
 """
 
 def page(title, body, root="", active=""):
-    head = HEAD.format(title=esc(title), root=root,
+    head = HEAD.format(title=esc(title), root=root, cssv=_v("styles.css"),
                        n_home="on" if active == "home" else "",
                        n_season="on" if active == "season" else "")
     return head + body + FOOT
