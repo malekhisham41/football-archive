@@ -331,8 +331,10 @@ COMPS = [
    note="Built: the match in Cairo, with scorers and attendance."),
 
  dict(id="arab-cup", name="Arab Cup", short="Arab Cup", region="Arab world", group="Local · Egypt and Africa",
-   format="Preliminary rounds · August 2000", status="mapped", facts=[],
-   intro="The Arab club competition Zamalek entered in the summer of 2000, with qualifiers against Al Merreikh and Al Nasr at the end of August.", note="Mapped, not built."),
+   format="Zonal mini-leagues, then a final tournament", status="mapped",
+   facts=[("Edition","17th &#183; 2001"),("Winner","Al-Sadd (Doha)")],
+   intro="The 17th Arab Club Champions Cup, the edition that ran through this season and the last before the competition was merged. Zamalek were Egypt's entrant and played their qualifying ties in August 2000.",
+   note="Not built yet: the source lays this edition out as zonal mini-leagues with withdrawals and unplayed matches, so it needs its own pass rather than a rushed page."),
 
  dict(id="wc-qualifying", name="World Cup 2002 qualifying", short="World Cup qualifying",
    region="International", group="International", format="Confederation groups · Apr 2000 — Jul 2001",
