@@ -255,9 +255,10 @@ COMPS = [
    matches=[m for m in MATCHES if "Cup Winners" in m[1]]),
 
  dict(id="fa-cup", name="FA Cup", short="FA Cup", region="England", group="Domestic · England",
-   format="Knockout · 32 clubs from the third round", status="mapped",
-   facts=[("Third round","January 2001")],
-   intro="The 2000/01 FA Cup ran from the winter into the spring.", note="Mapped, not built."),
+   format="Knockout with replays, first round to the final", status="open",
+   facts=[("Winner","Liverpool"),("Final","2&#8211;1 v Arsenal")],
+   intro="The 2000/01 FA Cup ran from November to May; Liverpool won it in Cardiff.",
+   note="Built: all 159 matches including replays, first round to the final."),
 
  dict(id="league-cup", name="League Cup", short="League Cup", region="England", group="Domestic · England",
    format="Knockout", status="mapped",
@@ -2353,6 +2354,89 @@ def build_uefa_cup():
     print("uefa cup built:", len(clubs), "clubs")
 
 
+def build_fa_cup():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "facup2001.json")))
+    order = ["First Round", "Second Round", "Third Round", "Fourth Round", "Fifth Round",
+             "Quarter-finals", "Semi-finals", "Final"]
+    by, reps = {}, {}
+    for r in d:
+        nm = r["name"].replace(" (replays)", "")
+        if r["name"].endswith("(replays)"):
+            reps.setdefault(nm, []).extend(r["matches"])
+        else:
+            by.setdefault(nm, []).extend(r["matches"])
+    parts = ""
+    no = 2
+    total = 0
+    for name in order[:-1]:
+        ms = by.get(name, [])
+        if not ms: continue
+        total += len(ms)
+        out = ""
+        for i, m in enumerate(ms, 1):
+            hs, as_ = m["score"].split("-")
+            gh, ga = es_scorers(m["sc"], hs, as_)
+            label = m["date"] or ""
+            if m.get("note"): label += (" &#183; " + esc(m["note"]) if label else esc(m["note"]))
+            out += cl_row(i, label, m["h"], m["a"], hs, as_, "", "", gh, ga)
+        rp = reps.get(name, [])
+        if rp:
+            total += len(rp)
+            out += '<div class="ko-div">Replays</div>'
+            for i, m in enumerate(rp, 1):
+                hs, as_ = m["score"].split("-")
+                gh, ga = es_scorers(m["sc"], hs, as_)
+                out += cl_row(i, m["date"] or "", m["h"], m["a"], hs, as_, "", "", gh, ga)
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{name}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(ms) + len(rp)} matches</div></div>{out}')
+        no += 1
+    fin = by["Final"][0]
+    fh, fa = fin["score"].split("-")
+    fgh, fga = es_scorers(fin["sc"], fh, fa)
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Millennium Stadium, Cardiff &#183; 12 May 2001 &#183; att. 72,500</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Arsenal</span>{crest("Arsenal", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">1&#8211;2</div>
+        <div class="fc-t">{crest("Liverpool", root="../", cls="fc-cr")}<span>Liverpool</span></div>
+      </div>
+      <div class="fc-sub">Liverpool won with two goals in the last ten minutes</div>
+      <div class="fc-goals"><span>Ljungberg 72&#8242;</span><span>Owen 83&#8242;, 88&#8242;</span></div>
+    </div>"""
+    clubs = sorted({m["h"] for r in d for m in r["matches"]} | {m["a"] for r in d for m in r["matches"]})
+    facts = [("Clubs", str(len(clubs))), ("Matches", str(total + 1)), ("Rounds", "Eight, from the first round"),
+             ("Winner", "Liverpool"), ("Final", "1&#8211;2 v Arsenal")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>England</span></div>
+  <h1>FA<br>Cup</h1>
+  <div class="comp-sub">159 matches &#183; first round to the final &#183; November 2000 &#8212; May 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Cardiff &#183; 12 May 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Arsenal led through Ljungberg with eighteen minutes left. Michael Owen came on and turned it in seven minutes, scoring on 83 and again on 88, and Liverpool took the cup in the last final played at the Millennium Stadium before it returned to Wembley.</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every match of the competition, replays included, with dates, venues for the semi-finals and the final, and scorers where the source gives them. Not carried: lineups except the final's, attendances except the final's, and video &#8212; no checked footage yet, so no row carries a watch slot. Where a tie needed a replay or was settled in extra time or on penalties, the source's note is shown beside the date.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date and scorer from the RSSSF archive of the 2000/01 FA Cup. Single source &#8212; not yet cross-checked against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("FA Cup 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "fa-cup.html"), "w").write(doc)
+    print("fa cup built:", len(clubs), "clubs,", total + 1, "matches")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup()
     print("built:", sorted(os.listdir(OUT)))
