@@ -817,3 +817,8 @@ details.pm.nowatch{padding-bottom:4px}
 .pm-cr.mono{width:20px;height:20px;font-size:8px}
 .fc-cr.mono{width:26px;height:26px;font-size:9px}
 @media(max-width:640px){.pm-more .pm-ga{text-align:left}.pm-more .pm-ga .gt{text-align:left}}
+
+/* ---------- watch buttons under each match row ---------- */
+.pm-wrap{display:block}
+.pm-watch{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 18px 46px}
+@media(max-width:640px){.pm-watch{padding-left:0}}

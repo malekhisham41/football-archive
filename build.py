@@ -1058,6 +1058,41 @@ def cl_goals(players, side):
         rows += f'<span class="g">{nm}<i>{mins}</i></span>'
     return rows
 
+WATCH = {
+ # ---- Egyptian Premier League 2000/01 ----
+ ("Zamalek","Al Ahly"): [("Highlights","6:54","i_AuSkGL5qs","hi"),("Highlights","11:53","y_vtdgzMfSo","hi"),
+                         ("Highlights","31:02","_lAdlecgjbI","hi"),("Highlights","18:11","UZMqzNOrwQ4","hi"),
+                         ("Full match · leg not stated","1:35:01","vkzbLrfDOHM","full"),
+                         ("Full match · leg not stated","2:37:08","yujKSwLxpls","full"),
+                         ("Full match · leg not stated","1:36:38","3kS-xrSVnQg","full")],
+ ("Al Ahly","Zamalek"): [("Highlights","13:07","rAjyTDTOwJA","hi")],
+ ("Zamalek","Al Tersana"): [("Highlights","8:24","0eUEi6ElrCg","hi")],
+ ("Zamalek","Qanat"): [("Highlights","6:38","Lq5i7CHnpQM","hi")],
+ ("Qanat","Zamalek"): [("Highlights","6:44","BozJsC0fX0w","hi")],
+ ("Zamalek","Dina Farms"): [("Highlights","19:22","6kB1Io9YHSw","hi")],
+ ("Zamalek","Koroum"): [("Highlights","8:37","keIItzHSYBY","hi")],
+ ("Zamalek","Al Masry"): [("Highlights","12:41","pls4QrvAok0","hi")],
+ ("Al Masry","Zamalek"): [("Highlights","9:27","KvPyJSWurVk","hi")],
+ ("Al Mehalla","Al Ahly"): [("Highlights","10:22","rOHC56POjkk","hi")],
+ ("Qanat","Al Ahly"): [("Highlights","6:42","avPyqvRrgA0","hi")],
+ ("Al Ahly","Ismaily"): [("Highlights","8:22","kgxgCgoFi3w","hi")],
+ ("Ismaily","Zamalek"): [("Full match","1:34:17","MgmikkOqezE","full"),("Full match","1:35:22","5UElXbAp4GA","full"),
+                         ("Full match","1:37:13","sClkmcMD644","full")],
+ ("Zamalek","Ismaily"): [("Highlights","11:29","eTnRF-YHqLs","hi"),("Highlights","4:38","MfClp0Xymxc","hi")],
+ ("Sohag Railways","Zamalek"): [("Goals","1:22","ePLPs5_uYUI","clip")],
+ ("Ittihad Alexandria","Zamalek"): [("Full match","1:30:44","U5ZRcrK_ZPA","full")],
+ # ---- Champions League 2000/01 ----
+ ("Manchester United","Bayern Munich"): [("Extended highlights","9:28","psTZZKdzkP0","hi")],
+ ("Bayern Munich","Manchester United"): [("Clip","2:09","aVUa9CdYYyg","clip")],
+ ("Real Madrid","Bayern Munich"): [("Clip","0:31","6j7ZVWEgw78","clip")],
+ ("Bayern Munich","Real Madrid"): [("Clip","0:39","fzLIDPO5frg","clip")],
+ ("Valencia","Leeds United"): [("Full match","1:41:45","x2pJYAXO1Jo","full")],
+ # ---- La Liga 2000/01 ----
+ ("Barcelona","Real Madrid"): [("Highlights","5:39","UfkYjE84-LQ","hi"),("Full match","1:43:16","lVnXC5GRz4c","full")],
+ ("Real Madrid","Barcelona"): [("Goals &amp; highlights","15:56","OrS8hfkFPmY","hi")],
+ ("Deportivo La Coru\u00f1a","Real Madrid"): [("Goals &amp; highlights","25:28","Wevzag7neo8","hi")],
+}
+
 def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
     ht = ""
     if hht != "" and aht != "":
@@ -1069,7 +1104,13 @@ def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
             <div class="pm-ht">{ht}</div>
             <div class="pm-ga"><span class="gt">{a}</span>{ga_html}</div>
           </div>"""
-    return f"""<details class="pm nowatch">
+    links = WATCH.get((h, a))
+    if links:
+        btns = "".join(wbtn((f"https://youtu.be/{vid}", label, dur, kind), "") for label, dur, vid, kind in links)
+        wrap_open, wrap_close = '<div class="pm-wrap">', f'<div class="pm-watch">{btns}</div></div>'
+    else:
+        wrap_open, wrap_close = "", ""
+    return f"""{wrap_open}<details class="pm nowatch">
           <summary>
             <div class="pm-n">{n}</div>
             <div class="pm-h"><span class="pm-tn">{h}</span>{crest(h, cls='pm-cr')}</div>
@@ -1078,7 +1119,7 @@ def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
             <div class="pm-caret">&#9656;</div>
           </summary>
           {detail}
-        </details>"""
+        </details>{wrap_close}"""
 
 def cl_table(rows):
     out = '<table class="pl-tbl"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>'
@@ -1185,7 +1226,8 @@ def build_champions_league():
       </div>
       <div class="fc-sub">Bayern Munich won 5&#8211;4 on penalties after extra time</div>
       <div class="fc-goals"><span>Mendieta 3&#8242; pen</span><span>Effenberg 51&#8242; pen</span></div>
-    </div>"""
+    </div>
+    <div class="pm-watch" style="padding-left:0">{"".join(wbtn((f"https://youtu.be/{v}", l, d, k), "") for l, d, v, k in [("Full match","1:35:29","0P4Nev-JjBs","full"),("Highlights","1:58","imGy71tsgtQ","hi"),("Penalty shoot-out","11:24","U2zTwY64ZpM","clip")])}</div>"""
 
     facts = [("Clubs","32 in the group stage"),("Format","Two group stages, then knockout"),
              ("Opened","12 September 2000"),("Final","23 May 2001 · San Siro"),
@@ -1225,9 +1267,6 @@ def build_champions_league():
     <div class="meta">Quarter-finals · semi-finals</div></div>
   {two_legged(qf, 'Quarter-finals')}
   {two_legged(sf, 'Semi-finals')}
-
-  {watch_section("06", "Watch", "Verified video", CL_WATCH_ROWS,
-     "Six matches of the competition have video that plays and matches the fixture. Each is labelled for what it is: two are full matches, one is extended highlights, one is UEFA's own two-minute highlights of the final, and three are short clips of the goals. Nothing else has been found yet.")}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
     <p>This page carries the two group stages and the knockout rounds: all 96 first-stage matches, all 48 second-stage matches, both legs of every quarter-final and semi-final, and the final. Not carried: the three qualifying rounds from July and August 2000 (96 clubs, 48 ties), lineups, attendance and minutes played. The competition had no single league table — the group tables above are the real standings — so the "final table" on this page is the final itself.</p></div>
@@ -1507,7 +1546,7 @@ def build_la_liga():
         rhtml += f"""<details class="rnd" id="r{r['n']}">
         <summary><span class="rn">Round {r['n']}</span><span class="rd">{span}</span><span class="rc">10 matches</span></summary>
           <div class="gw-body">{rows_html}
-            <div class="nowatch-note">No verified video for these ten matches yet.</div>
+            {"" if any(WATCH.get((m["h"], m["a"])) for m in r["matches"]) else '<div class="nowatch-note">No verified video for these ten matches yet.</div>'}
             <div class="tbl-after"><div class="k">The table after round {r['n']}</div>{es_table(es_standings(played))}</div>
           </div>
         </details>"""
@@ -1540,9 +1579,6 @@ def build_la_liga():
     <div class="meta">Every match · the table after each round</div></div>
   <p class="lede">Open a round for its ten fixtures, the scorers behind each score, and the table as it stood when that round finished.</p>
   {rhtml}
-
-  {watch_section("04", "Watch", "Verified video", ES_WATCH_ROWS,
-     "Three La Liga matches have video that plays and matches the fixture: both cl&#225;sicos of the season and Deportivo's 2-2 with Real Madrid. Nothing else has been found yet, and the round pages say so where they are empty.")}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
     <p>All 380 matches of the 2000/01 Primera División are on this page with their dates, scores and goalscorers, and every round carries the table as it stood afterwards. Not carried: lineups, attendance, minutes played, and video — no verified match video for this season's La Liga has been found yet. Espanyol v Real Sociedad in round 4 was abandoned at half-time (1-2) in torrential rain and completed on 18 October, only the second half played; the page shows the completed result.</p></div>
@@ -1609,7 +1645,7 @@ def build_egypt_pl():
         rhtml += f"""<details class="rnd" id="r{r['n']}">
         <summary><span class="rn">Round {r['n']}</span><span class="rd">{span}</span><span class="rc">7 matches</span></summary>
           <div class="gw-body">{rows_html}
-            {"" if r['n'] in (8,10,21) else '<div class="nowatch-note">No verified video for these matches yet.</div>'}
+            {"" if any(WATCH.get((m["h"], m["a"])) for m in r["matches"]) else '<div class="nowatch-note">No verified video for these matches yet.</div>'}
             <div class="tbl-after"><div class="k">The table after round {r['n']}</div>{es_table(es_standings(played))}</div>
           </div>
         </details>"""
@@ -1642,9 +1678,6 @@ def build_egypt_pl():
     <div class="meta">Every match · the table after each round</div></div>
   <p class="lede">Open a round for its seven fixtures, the scorers behind each score, and the table as it stood when that round finished.</p>
   {rhtml}
-
-  {watch_section("04", "Watch", "Verified video", EG_WATCH_ROWS,
-     "The Egyptian league of 2000/01 is thin on video, but not empty: the two Cairo derbies and Zamalek's 2-1 with Ismaily survive as highlights, and three full-match uploads of the derby are on YouTube. Each is labelled for what it is. Where an upload does not say which of the two derbies it is, the row says so rather than guessing.")}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
     <p>All 182 matches of the 2000/01 Egyptian Premier League are on this page with their dates, scores and goalscorers, and every round carries the table as it stood afterwards. Not carried: lineups, attendance, minutes played, and video — no verified match video for this season has been found yet. Some clubs have no crest on the page because no usable badge file exists for them; their names stand alone rather than carrying a guessed badge.</p></div>
