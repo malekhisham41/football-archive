@@ -1,0 +1,582 @@
+{
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "Sep 13",
+     "venue": "Adelaide",
+     "time": "18:30",
+     "h": "Nigeria",
+     "a": "Honduras",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Bright Igbinadolor 51, Victor Agali 78, Yakubu Ayegbeni 90;",
+     "note": ""
+    },
+    {
+     "date": "Sep 13",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "Australia",
+     "a": "Italy",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Andrea Pirlo 81",
+     "note": ""
+    },
+    {
+     "date": "Sep 16",
+     "venue": "Adelaide",
+     "time": "18:30",
+     "h": "Italy",
+     "a": "Honduras",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Gianni Comandini 12, 22, Massimo Ambrosini 18;",
+     "note": ""
+    },
+    {
+     "date": "Sep 16",
+     "venue": "Sydney FS",
+     "time": "20:00",
+     "h": "Australia",
+     "a": "Nigeria",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Hayden Foxe 41, Kasey Wehrman 44; Pius Ikedia 16,",
+     "note": ""
+    },
+    {
+     "date": "Sep 19",
+     "venue": "Adelaide",
+     "time": "18:30",
+     "h": "Italy",
+     "a": "Nigeria",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Gbenga Okunowo 65og; Garba Lawal 40pen",
+     "note": ""
+    },
+    {
+     "date": "Sep 19",
+     "venue": "Sydney FS",
+     "time": "20:00",
+     "h": "Australia",
+     "a": "Honduras",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Jaime Rosales 51og; David Suazo 3, 60",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "ITALY",
+     "p": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "gf": 5,
+     "ga": 2,
+     "pts": 7
+    },
+    {
+     "pos": 2,
+     "team": "NIGERIA",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 7,
+     "ga": 6,
+     "pts": 5
+    },
+    {
+     "pos": 3,
+     "team": "Honduras",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 6,
+     "ga": 7,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Australia",
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 3,
+     "ga": 6,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "Sep 14",
+     "venue": "Adelaide",
+     "time": "18:30",
+     "h": "South Korea",
+     "a": "Spain",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Toni Velamazan 10, Jose Mari 26, Xavi 37",
+     "note": ""
+    },
+    {
+     "date": "Sep 14",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "Morocco",
+     "a": "Chile",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Houssaine El Ouchla 80; Ivan Zamorano 37, 45pen, 55,",
+     "note": ""
+    },
+    {
+     "date": "Sep 17",
+     "venue": "Adelaide",
+     "time": "18:30",
+     "h": "South Korea",
+     "a": "Morocco",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Chun-Soo Lee 53",
+     "note": ""
+    },
+    {
+     "date": "Sep 17",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "Spain",
+     "a": "Chile",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Lacruz 54; Rafael Olarra 24, Reinaldo Navia 41, 90",
+     "note": ""
+    },
+    {
+     "date": "Sep 20",
+     "venue": "Adelaide",
+     "time": "18:30",
+     "h": "South Korea",
+     "a": "Chile",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Lee Dong-Gook 28",
+     "note": ""
+    },
+    {
+     "date": "Sep 20",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "Spain",
+     "a": "Morocco",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Jose Mari 33, Gabri 90",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "CHILE",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 2,
+     "team": "SPAIN",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "South Korea",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 2,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "team": "Morocco",
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 1,
+     "ga": 7,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "matches": [
+    {
+     "date": "Sep 13",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Cameroon",
+     "a": "Kuwait",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Nicolas Alnoudji 37, Patrick Mboma 76, Jamal Abdulrahman 86og;",
+     "note": ""
+    },
+    {
+     "date": "Sep 13",
+     "venue": "Canberra",
+     "time": "20:00",
+     "h": "USA",
+     "a": "Czech Republic",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Chris Albright 21, Josh Wolff 44; Marek Jankulovski 28,",
+     "note": ""
+    },
+    {
+     "date": "Sep 16",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Czech Republic",
+     "a": "Kuwait",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Marek Heinz 2, Roman Lengyel 91; Khalaf Almutairi 56,",
+     "note": ""
+    },
+    {
+     "date": "Sep 16",
+     "venue": "Canberra",
+     "time": "20:00",
+     "h": "USA",
+     "a": "Cameroon",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Pete Vagenas 64 pen; Patrick Mboma 16 pen",
+     "note": ""
+    },
+    {
+     "date": "Sep 19",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Czech Republic",
+     "a": "Cameroon",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Lukas Dosek 74; Lauren Etame Mayer 24",
+     "note": ""
+    },
+    {
+     "date": "Sep 19",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "USA",
+     "a": "Kuwait",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Danny Califf 40, Chris Albright 63, Landon Donovan 88;",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "USA",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 6,
+     "ga": 4,
+     "pts": 5
+    },
+    {
+     "pos": 2,
+     "team": "CAMEROON",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 5,
+     "ga": 4,
+     "pts": 5
+    },
+    {
+     "pos": 3,
+     "team": "Kuwait",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 8,
+     "pts": 3
+    },
+    {
+     "pos": 4,
+     "team": "Czech Republic",
+     "p": 3,
+     "w": 0,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 6,
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "matches": [
+    {
+     "date": "Sep 14",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Brazil",
+     "a": "Slovakia",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Edu 30, Marian Cisovsky 68og, Alex 90; Andrej Porazik 26",
+     "note": ""
+    },
+    {
+     "date": "Sep 14",
+     "venue": "Canberra",
+     "time": "20:00",
+     "h": "South Africa",
+     "a": "Japan",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Siyabonga Nomvethe 31; Naohiro Takahara 45, 79",
+     "note": ""
+    },
+    {
+     "date": "Sep 17",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Brazil",
+     "a": "South Africa",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Edu 11; Quinton Fortune 10, Siyabonga Nomvethe 74,",
+     "note": ""
+    },
+    {
+     "date": "Sep 17",
+     "venue": "Canberra",
+     "time": "20:00",
+     "h": "Slovakia",
+     "a": "Japan",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Andrej Porazik 83; Hidetoshi Nakata 67, Junichi Inamoto 74",
+     "note": ""
+    },
+    {
+     "date": "Sep 20",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Brazil",
+     "a": "Japan",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Alex 5",
+     "note": ""
+    },
+    {
+     "date": "Sep 20",
+     "venue": "Canberra",
+     "time": "20:00",
+     "h": "Slovakia",
+     "a": "South Africa",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Juraj Czinege 47, Jan Slahor 72; Benedict McCarthy 75",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "BRAZIL",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
+     "pts": 6
+    },
+    {
+     "pos": 2,
+     "team": "JAPAN",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 4,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "South Africa",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 5,
+     "ga": 5,
+     "pts": 3
+    },
+    {
+     "pos": 4,
+     "team": "Slovakia",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 6,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "knock": [
+  {
+   "name": "QUARTERFINALS",
+   "matches": [
+    {
+     "date": "Sep 23",
+     "venue": "Canberra",
+     "time": "18:30",
+     "h": "USA",
+     "a": "Japan",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Josh Wolff 68, Pete Vagenas 90pen; Atsushi Yanagisawa 30,",
+     "note": "asdet, 5-4 pen"
+    },
+    {
+     "date": "Sep 23",
+     "venue": "Brisbane",
+     "time": "19:00",
+     "h": "Brazil",
+     "a": "Cameroon",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Ronaldinho Assis 90+; Patrick Mboma 17, Modeste Mbami 113",
+     "note": "asdet"
+    },
+    {
+     "date": "Sep 23",
+     "venue": "Sydney FS",
+     "time": "20:00",
+     "h": "Italy",
+     "a": "Spain",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Gabri 86",
+     "note": ""
+    },
+    {
+     "date": "Sep 23",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "Chile",
+     "a": "Nigeria",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Pablo Contreras 17, Ivan Zamorano 18, Reinaldo Navia 42,",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "SEMIFINALS",
+   "matches": [
+    {
+     "date": "Sep 26",
+     "venue": "Sydney FS",
+     "time": "20:00",
+     "h": "Spain",
+     "a": "USA",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Tamudo 16, Angulo 25, Jose Mari 87; Pete Vagenas 42pen",
+     "note": ""
+    },
+    {
+     "date": "Sep 26",
+     "venue": "Melbourne",
+     "time": "20:00",
+     "h": "Chile",
+     "a": "Cameroon",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Patrice Abanda 78og; Patrick Mboma 84,",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "FINAL",
+   "matches": [
+    {
+     "date": "Sep 30",
+     "venue": "Sydney OS",
+     "time": "12:00",
+     "h": "Cameroon",
+     "a": "Spain",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Amaya 53og, Samuel Eto'o 58; Xavi 2, Gabri 45 ref: Felipe Ramos Rizo (Mexico); att: 98,212 Cameroon: 18-Carlos Idriss Kameni; 3-Pierre Wome, 5-Patrice",
+     "note": "asdet, 5-3 pen"
+    }
+   ]
+  },
+  {
+   "name": "BRONZE MEDAL",
+   "matches": [
+    {
+     "date": "Sep 29",
+     "venue": "Sydney FS",
+     "time": "20:00",
+     "h": "Chile",
+     "a": "USA",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ivan Zamorano 69pen, 84 Chile: Tapia, Maldonado, Contreras, Reyes, Álvarez, Pizarro,",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

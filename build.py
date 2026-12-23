@@ -344,10 +344,10 @@ COMPS = [
    intro="Qualification for the 2002 Africa Cup of Nations ran through the season.", note="Mapped, not built."),
 
  dict(id="olympics-2000", name="Olympic football · Sydney 2000", short="Sydney 2000", region="International",
-   group="International", format="Under-23 tournament · September 2000", status="mapped",
-   facts=[("Dates","September 2000")],
-   intro="The men's Olympic tournament in Sydney was the first international event inside the season.",
-   note="Mapped, not built."),
+   group="International", format="Under-23 tournament · September 2000", status="open",
+   facts=[("Gold","Cameroon"),("Final","2&#8211;2, 5&#8211;3 on penalties v Spain")],
+   intro="The men's Olympic tournament in Sydney was the first international event inside the season; Cameroon won it.",
+   note="Built: all 32 matches, four group tables and the knockout rounds."),
 
  dict(id="confederations-2001", name="FIFA Confederations Cup 2001", short="Confederations Cup",
    region="International", group="International", format="Korea and Japan · 30 May — 10 June 2001",
@@ -2831,6 +2831,81 @@ def build_supercopa():
     print("supercopa built")
 
 
+def build_olympics():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "olympics2000.json")))
+    def gtbl(g):
+        rows = ""
+        for t in g["table"]:
+            gd = t["gf"] - t["ga"]
+            rows += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cn3">{crest(t["team"].title(), root="../")}'
+                     f'<span>{esc(t["team"].title())}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                     f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Team</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>' + rows + '</tbody></table>')
+    def mrows(ms, start=1):
+        out = ""
+        for i, m in enumerate(ms, start):
+            gh, ga = es_scorers(m["sc"], str(m["hg"]), str(m["ag"]))
+            label = m["date"] + (" &#183; " + esc(m["venue"]) if m.get("venue") else "")
+            if m.get("note"): label += " &#183; " + esc(m["note"])
+            out += cl_row(i, label, m["h"].title(), m["a"].title(), str(m["hg"]), str(m["ag"]), "", "", gh, ga)
+        return out
+    parts = ""
+    no = 2
+    for g in d["groups"]:
+        parts += (f'<div class="sec-head" id="g{g["name"].lower()}"><div class="no">{no:02d}</div>'
+                  f'<h2>Group {g["name"]}</h2><div class="fill"></div><div class="meta">6 matches</div></div>'
+                  f'<div class="tbl-wrap">{gtbl(g)}</div><div class="ko-div">Matches</div>{mrows(g["matches"])}')
+        no += 1
+    labels = {"QUARTERFINALS": "Quarter-finals", "SEMIFINALS": "Semi-finals", "BRONZE MEDAL": "Bronze medal", "FINAL": "The final"}
+    for k in d["knock"]:
+        parts += (f'<div class="sec-head" id="k{no}"><div class="no">{no:02d}</div>'
+                  f'<h2>{labels.get(k["name"], k["name"])}</h2><div class="fill"></div>'
+                  f'<div class="meta">{len(k["matches"])} {"matches" if len(k["matches"])>1 else "match"}</div></div>'
+                  f'{mrows(k["matches"])}')
+        no += 1
+    teams = sorted({t["team"].title() for g in d["groups"] for t in g["table"]})
+    facts = [("Teams", "16"), ("Matches", "32"), ("Gold", "Cameroon"), ("Final", "2&#8211;2, 5&#8211;3 on penalties v Spain"),
+             ("Host", "Sydney, Australia")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>International</span></div>
+  <h1>Sydney<br>2000</h1>
+  <div class="comp-sub">Olympic football tournament &#183; under-23 with three over-age players &#183; 13&#8211;30 September 2000</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Stadium Australia, Sydney &#183; 30 September 2000</div></div>
+  <div class="final-card">
+    <div class="fc-k">Olympic final &#183; Stadium Australia, Sydney &#183; 30 September 2000</div>
+    <div class="fc-line">
+      <div class="fc-t"><span>Cameroon</span>{crest("Cameroon", root="../", cls="fc-cr")}</div>
+      <div class="fc-sc">2&#8211;2</div>
+      <div class="fc-t">{crest("Spain", root="../", cls="fc-cr")}<span>Spain</span></div>
+    </div>
+    <div class="fc-sub">Cameroon won 5&#8211;3 on penalties</div>
+  </div>
+  <p class="lede" style="margin-top:26px">Cameroon won the Olympic gold medal on penalties after a 2&#8211;2 final with Spain, having knocked out Brazil in the quarter-final in extra time. It was Africa's second Olympic football title.</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 32 matches with dates, venues and scorers, and the four group tables. Not carried: lineups, attendances except where the source gives them, and video &#8212; nothing has been checked. Where a match went to extra time or penalties the source's note is shown beside the date.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, venue and scorer from the RSSSF archive of the Sydney 2000 Olympic football tournament. Single source.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Sydney 2000 Olympic football — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "olympics-2000.html"), "w").write(doc)
+    print("olympics built:", len(teams), "teams")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics()
     print("built:", sorted(os.listdir(OUT)))
