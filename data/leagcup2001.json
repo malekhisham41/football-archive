@@ -1,0 +1,868 @@
+[
+ {
+  "name": "First Round",
+  "leg": "First Round",
+  "matches": [],
+  "ties": [
+   {
+    "h": "Barnet",
+    "a": "Wycombe",
+    "l1": "2-1",
+    "l2": "1-3",
+    "note": "aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Macclesfield",
+    "l1": "1-0",
+    "l2": "1-3",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Brighton",
+    "a": "Millwall",
+    "l1": "1-2",
+    "l2": "1-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Bristol City",
+    "a": "Brentford",
+    "l1": "2-2",
+    "l2": "1-2",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Burnley",
+    "a": "Hartlepool",
+    "l1": "4-1",
+    "l2": "2-3",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Cambridge",
+    "a": "Portsmouth",
+    "l1": "0-0",
+    "l2": "0-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Colchester",
+    "a": "Queens Park Rangers",
+    "l1": "0-1",
+    "l2": "4-1",
+    "note": "1st leg Aug 23, 2nd leg Sep 6",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Crewe",
+    "a": "Bury",
+    "l1": "2-2",
+    "l2": "2-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Crystal Palace",
+    "a": "Cardiff",
+    "l1": "2-1",
+    "l2": "0-0",
+    "note": "1st leg Aug 23",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Darlington",
+    "a": "Nottingham Forest",
+    "l1": "2-2",
+    "l2": "2-1",
+    "note": "2nd leg Sep 6",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Gillingham",
+    "a": "Torquay",
+    "l1": "2-0",
+    "l2": "2-3",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Grimsby",
+    "a": "Carlisle",
+    "l1": "2-0",
+    "l2": "1-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Hull",
+    "a": "Notts County",
+    "l1": "1-0",
+    "l2": "0-2",
+    "note": "aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Leyton Orient",
+    "a": "Reading",
+    "l1": "1-1",
+    "l2": "2-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Luton",
+    "a": "Peterborough",
+    "l1": "0-0",
+    "l2": "2-2",
+    "note": "aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Mansfield",
+    "a": "Wrexham",
+    "l1": "0-1",
+    "l2": "3-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Northampton",
+    "a": "Fulham",
+    "l1": "1-0",
+    "l2": "1-4",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Norwich",
+    "a": "Bournemouth",
+    "l1": "0-0",
+    "l2": "2-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Oldham",
+    "a": "Huddersfield",
+    "l1": "1-0",
+    "l2": "2-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Plymouth",
+    "a": "Bristol Rovers",
+    "l1": "1-2",
+    "l2": "1-1",
+    "note": "1st leg Aug 23",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Port Vale",
+    "a": "Chesterfield",
+    "l1": "1-2",
+    "l2": "2-2",
+    "note": "aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Rochdale",
+    "a": "Blackburn",
+    "l1": "1-1",
+    "l2": "1-6",
+    "note": "2nd leg Sep 6",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Rotherham",
+    "a": "Barnsley",
+    "l1": "0-1",
+    "l2": "2-3",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Sheffield United",
+    "a": "Lincoln",
+    "l1": "6-1",
+    "l2": "0-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Shrewsbury",
+    "a": "Preston",
+    "l1": "1-0",
+    "l2": "1-4",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Southend",
+    "a": "Birmingham",
+    "l1": "0-5",
+    "l2": "0-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Stockport",
+    "a": "Blackpool",
+    "l1": "0-1",
+    "l2": "2-3",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Swansea",
+    "a": "West Bromwich",
+    "l1": "0-0",
+    "l2": "1-2",
+    "note": "2nd leg Sep 6",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Swindon",
+    "a": "Exeter",
+    "l1": "1-1",
+    "l2": "2-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Tranmere",
+    "a": "Halifax",
+    "l1": "3-0",
+    "l2": "2-1",
+    "note": "2nd leg Sep 6",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Walsall",
+    "a": "Kidderminster",
+    "l1": "1-1",
+    "l2": "1-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Cheltenham",
+    "l1": "0-0",
+    "l2": "3-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Wigan",
+    "a": "Scunthorpe",
+    "l1": "1-0",
+    "l2": "4-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Wolverhampton",
+    "a": "Oxford",
+    "l1": "0-1",
+    "l2": "3-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "York",
+    "a": "Stoke",
+    "l1": "1-5",
+    "l2": "0-0",
+    "note": "2nd leg Sep 6",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Second Round",
+  "leg": "Round 2",
+  "matches": [],
+  "ties": [
+   {
+    "h": "Preston",
+    "a": "Coventry City",
+    "l1": "1-3",
+    "l2": "1-4",
+    "note": "2nd leg Sep 27",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Barnsley",
+    "a": "Crewe",
+    "l1": "4-0",
+    "l2": "3-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Manchester City",
+    "a": "Gillingham",
+    "l1": "1-1",
+    "l2": "4-2",
+    "note": "1st leg Sep 20; aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Stoke",
+    "a": "Charlton Athletic",
+    "l1": "2-1",
+    "l2": "3-4",
+    "note": "1st leg Sep 20; aet, Stoke on away goals",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Portsmouth",
+    "l1": "4-0",
+    "l2": "1-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Wycombe",
+    "a": "Birmingham",
+    "l1": "3-4",
+    "l2": "0-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Tranmere",
+    "a": "Swindon",
+    "l1": "1-1",
+    "l2": "1-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Bristol Rovers",
+    "l1": "1-1",
+    "l2": "1-1",
+    "note": "Sep 20, 27; aet, 2-4 pen",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Notts County",
+    "a": "Watford",
+    "l1": "1-3",
+    "l2": "2-0",
+    "note": "aet, Watford on away goals",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Brentford",
+    "a": "Tottenham",
+    "l1": "0-0",
+    "l2": "0-2",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Macclesfield",
+    "l1": "2-1",
+    "l2": "3-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Darlington",
+    "a": "Bradford City",
+    "l1": "0-1",
+    "l2": "2-7",
+    "note": "2nd leg Sep 25",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Walsall",
+    "a": "West Ham",
+    "l1": "0-1",
+    "l2": "1-1",
+    "note": "2nd leg Sep 27",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Luton",
+    "l1": "3-0",
+    "l2": "2-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Chesterfield",
+    "a": "Fulham",
+    "l1": "1-0",
+    "l2": "0-4",
+    "note": "2nd leg Sep 27",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Wimbledon",
+    "a": "Wigan",
+    "l1": "0-0",
+    "l2": "2-1",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Derby",
+    "a": "West Bromwich",
+    "l1": "1-2",
+    "l2": "4-2",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Oldham",
+    "a": "Sheffield Wednesday",
+    "l1": "1-3",
+    "l2": "1-5",
+    "note": "2nd leg Sep 27",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Millwall",
+    "a": "Ipswich",
+    "l1": "2-0",
+    "l2": "0-5",
+    "note": "aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Sheffield United",
+    "a": "Colchester",
+    "l1": "3-0",
+    "l2": "1-0",
+    "note": "2nd leg Sep 27",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Grimsby",
+    "a": "Wolverhampton",
+    "l1": "3-2",
+    "l2": "0-2",
+    "note": "1st leg Sep 26, 2nd leg Oct 2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Mansfield",
+    "l1": "2-0",
+    "l2": "3-1",
+    "note": "1st leg Sep 20",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Burnley",
+    "a": "Crystal Palace",
+    "l1": "2-2",
+    "l2": "1-1",
+    "note": "aet, Palace on away goals",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Newcastle United",
+    "a": "Leyton Orient",
+    "l1": "2-0",
+    "l2": "1-1",
+    "note": "1st leg Sep 20",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Norwich",
+    "a": "Blackpool            [2nd leg Oct 2; Sep 26 abandoned due",
+    "l1": "3-3",
+    "l2": "5-0",
+    "note": "",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Third Round",
+  "leg": "Round 3",
+  "matches": [
+   {
+    "date": "Oct 31",
+    "h": "Wimbledon",
+    "a": "Middlesbrough",
+    "score": "1-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Oct 31",
+    "h": "Tottenham Hotspur",
+    "a": "Birmingham City",
+    "score": "1-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Oct 31",
+    "h": "West Ham United",
+    "a": "Blackburn Rovers",
+    "score": "3-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Oct 31",
+    "h": "Tranmere Rovers",
+    "a": "Leeds United",
+    "score": "3-2",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Oct 31",
+    "h": "Bristol Rovers",
+    "a": "Sunderland",
+    "score": "1-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Oct 31",
+    "h": "Watford",
+    "a": "Manchester United",
+    "score": "0-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Southampton",
+    "a": "Coventry City",
+    "score": "0-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Arsenal",
+    "a": "Ipswich Town",
+    "score": "1-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Aston Villa",
+    "a": "Manchester City",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Newcastle United",
+    "a": "Bradford City",
+    "score": "4-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Sheffield Wednesday",
+    "a": "Sheffield United",
+    "score": "2-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Stoke City",
+    "a": "Barnsley",
+    "score": "3-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Liverpool",
+    "a": "Chelsea",
+    "score": "2-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Derby County",
+    "a": "Norwich",
+    "score": "3-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Fulham",
+    "a": "Wolverhampton",
+    "score": "3-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Nov 1",
+    "h": "Leicester City",
+    "a": "Crystal Palace",
+    "score": "0-3",
+    "note": "",
+    "sc": ""
+   }
+  ],
+  "ties": []
+ },
+ {
+  "name": "Fourth Round",
+  "leg": "Round 4",
+  "matches": [
+   {
+    "date": "Nov 28",
+    "h": "Crystal Palace",
+    "a": "Tranmere Rovers",
+    "score": "0-0",
+    "note": "aet, 6-5 pen",
+    "sc": ""
+   },
+   {
+    "date": "Nov 28",
+    "h": "Ipswich Town",
+    "a": "Coventry City",
+    "score": "2-1",
+    "note": "",
+    "sc": "Bramble 5, Johnson 65; Bellamy 54pen"
+   },
+   {
+    "date": "Nov 28",
+    "h": "Sunderland",
+    "a": "Manchester United",
+    "score": "2-1",
+    "note": "aet",
+    "sc": "Arca 75, Phillips 101pen; Yorke 31"
+   },
+   {
+    "date": "Nov 29",
+    "h": "Birmingham City",
+    "a": "Newcastle United",
+    "score": "2-1",
+    "note": "",
+    "sc": "Adebola 31, M Johnson 90; Dyer 14"
+   },
+   {
+    "date": "Nov 29",
+    "h": "Fulham",
+    "a": "Derby County",
+    "score": "3-2",
+    "note": "",
+    "sc": "Saha 28, 90, Lewis 39; Christie 13, Powell 45"
+   },
+   {
+    "date": "Nov 29",
+    "h": "Manchester City",
+    "a": "Wimbledon",
+    "score": "2-1",
+    "note": "",
+    "sc": "Wanchope 26, Goater 81; Roberts 11"
+   },
+   {
+    "date": "Nov 29",
+    "h": "Stoke City",
+    "a": "Liverpool",
+    "score": "0-8",
+    "note": "",
+    "sc": "Ziege 6, Smicer 26, Babbel 28, Fowler 39, 82, 85pen, Hyypia 59, Murphy 65"
+   },
+   {
+    "date": "Nov 29",
+    "h": "West Ham United",
+    "a": "Sheffield Wednesday",
+    "score": "1-2",
+    "note": "",
+    "sc": "Lampard 72; Morrison 30, Crane 49"
+   }
+  ],
+  "ties": []
+ },
+ {
+  "name": "Quarter-finals",
+  "leg": "Quarterfinals",
+  "matches": [
+   {
+    "date": "Dec 12",
+    "h": "Birmingham City",
+    "a": "Sheffield Wednesday",
+    "score": "2-0",
+    "note": "",
+    "sc": "Sonner 28, Adebola 57"
+   },
+   {
+    "date": "Dec 13",
+    "h": "Liverpool",
+    "a": "Fulham",
+    "score": "3-0",
+    "note": "aet",
+    "sc": "Owen 105, Smicer 114, Barmby 120"
+   },
+   {
+    "date": "Dec 19",
+    "h": "Crystal Palace",
+    "a": "Sunderland",
+    "score": "2-1",
+    "note": "",
+    "sc": "Forssell 48, Morrison 82; Rea 49"
+   },
+   {
+    "date": "Dec 19",
+    "h": "Manchester City",
+    "a": "Ipswich Town",
+    "score": "1-2",
+    "note": "aet",
+    "sc": "Goater 10; Holland 60, Venus 109"
+   }
+  ],
+  "ties": []
+ },
+ {
+  "name": "Semi-finals",
+  "leg": "Semifinals",
+  "matches": [],
+  "ties": []
+ },
+ {
+  "name": "Semi-finals, first legs",
+  "leg": "First Legs",
+  "matches": [
+   {
+    "date": "Jan 9",
+    "h": "Ipswich Town",
+    "a": "Birmingham City",
+    "score": "1-0",
+    "note": "",
+    "sc": "Stewart 45pen"
+   },
+   {
+    "date": "Jan 10",
+    "h": "Crystal Palace",
+    "a": "Liverpool",
+    "score": "2-1",
+    "note": "",
+    "sc": "Rubins 56, Morrison 77; Smicer 78"
+   }
+  ],
+  "ties": []
+ },
+ {
+  "name": "Semi-finals, second legs",
+  "leg": "Second Legs",
+  "matches": [
+   {
+    "date": "Jan 24",
+    "h": "Liverpool",
+    "a": "Crystal Palace",
+    "score": "5-0",
+    "note": "",
+    "sc": "Smicer 13, Murphy 15, 51, Biscan 18, Fowler 89"
+   },
+   {
+    "date": "Jan 31",
+    "h": "Birmingham City",
+    "a": "Ipswich Town",
+    "score": "4-1",
+    "note": "aet",
+    "sc": "Grainger 43, Horsfield 56, 103, A Johnson 117; Scowcroft 57"
+   }
+  ],
+  "ties": []
+ },
+ {
+  "name": "Final",
+  "leg": "Final",
+  "matches": [
+   {
+    "date": "Feb 25",
+    "h": "Liverpool",
+    "a": "Birmingham City",
+    "score": "1-1",
+    "note": "aet, 5-4pen",
+    "sc": "Robbie Fowler 30; Darren Purse 90pen"
+   }
+  ],
+  "ties": []
+ }
+]

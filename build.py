@@ -261,9 +261,10 @@ COMPS = [
    note="Built: every match including replays, first round to the final."),
 
  dict(id="league-cup", name="League Cup", short="League Cup", region="England", group="Domestic · England",
-   format="Knockout", status="mapped",
-   facts=[("Also called","Worthington Cup")],
-   intro="The English League Cup ran alongside the league through the autumn and winter.", note="Mapped, not built."),
+   format="Two-legged early rounds, then one match", status="open",
+   facts=[("Winner","Liverpool"),("Final","1&#8211;1, 5&#8211;4 on penalties v Birmingham City")],
+   intro="The English League Cup ran alongside the league through the autumn and winter; Liverpool won it in Cardiff.",
+   note="Built: every tie and match from the first round to the final."),
 
  dict(id="copa-del-rey", name="Copa del Rey", short="Copa del Rey", region="Spain", group="Domestic · Spain",
    format="Knockout", status="mapped", facts=[],
@@ -2437,6 +2438,110 @@ def build_fa_cup():
     print("fa cup built:", len(clubs), "clubs,", total + 1, "matches")
 
 
+def build_league_cup():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "leagcup2001.json")))
+    by = {}
+    for r in d:
+        by.setdefault(r["name"], []).append(r)
+
+    def legs(t):
+        out = ""
+        for i, tie in enumerate(t, 1):
+            agg = {}
+            h, a = tie["h"], tie["a"]
+            l1h, l1a = tie["l1"].split("-"); l2h, l2a = tie["l2"].split("-")
+            hg = int(l1h) + int(l2a); ag = int(l1a) + int(l2h)
+            note = f' &#183; {esc(tie["note"])}' if tie["note"] else ""
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(h)} v {esc(a)}</div>'
+                    f'<div class="ko-agg">{hg}&#8211;{ag} on aggregate{note}</div></div>'
+                    + cl_row(1, "first leg", h, a, l1h, l1a, "", "", [], [])
+                    + cl_row(2, "second leg", a, h, l2h, l2a, "", "", [], [])
+                    + '</div>')
+        return out
+
+    def matches(ms):
+        out = ""
+        for i, m in enumerate(ms, 1):
+            hs, as_ = m["score"].split("-")
+            gh, ga = es_scorers(m["sc"], hs, as_)
+            label = m["date"] or ""
+            if m["note"]:
+                label = (label + " &#183; " if label else "") + esc(m["note"])
+            out += cl_row(i, label, m["h"], m["a"], hs, as_, "", "", gh, ga)
+        return out
+
+    parts = ""
+    no = 2
+    total = 0
+    for name in ["First Round", "Second Round", "Third Round", "Fourth Round", "Quarter-finals"]:
+        rs = by.get(name, [])
+        if not rs: continue
+        ties = [t for r in rs for t in r["ties"]]
+        ms = [m for r in rs for m in r["matches"]]
+        total += len(ties) * 2 + len(ms)
+        n = len(ties) + len(ms)
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{name}</h2>'
+                  f'<div class="fill"></div><div class="meta">{n} {"ties" if ties else "matches"}</div></div>'
+                  + (legs(ties) if ties else matches(ms)))
+        no += 1
+    sf1 = by.get("Semi-finals, first legs", [{}])[0].get("matches", [])
+    sf2 = by.get("Semi-finals, second legs", [{}])[0].get("matches", [])
+    total += len(sf1) + len(sf2)
+    parts += ('<div class="sec-head" id="rsf"><div class="no">06</div><h2>Semi-finals</h2>'
+              '<div class="fill"></div><div class="meta">2 ties</div></div>'
+              '<div class="ko-div">First legs</div>' + matches(sf1) +
+              '<div class="ko-div">Second legs</div>' + matches(sf2))
+    fin = by["Final"][0]["matches"][0]
+    fgh, fga = es_scorers(fin["sc"], "1", "1")
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Millennium Stadium, Cardiff &#183; 25 February 2001 &#183; att. 73,500</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Liverpool</span>{crest("Liverpool", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">1&#8211;1</div>
+        <div class="fc-t">{crest("Birmingham City", root="../", cls="fc-cr")}<span>Birmingham City</span></div>
+      </div>
+      <div class="fc-sub">Liverpool won 5&#8211;4 on penalties after extra time</div>
+      <div class="fc-goals"><span>Fowler 30&#8242;</span><span>Purse 90&#8242; pen</span></div>
+    </div>"""
+    clubs = set()
+    for r in d:
+        for t in r["ties"]: clubs.add(t["h"]); clubs.add(t["a"])
+        for m in r["matches"]: clubs.add(m["h"]); clubs.add(m["a"])
+    clubs = sorted(clubs)
+    facts = [("Clubs", str(len(clubs))), ("Matches", str(total + 1)), ("Rounds", "Seven, from the first round"),
+             ("Winner", "Liverpool"), ("Final", "1&#8211;1, 5&#8211;4 on penalties")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>England</span></div>
+  <h1>League<br>Cup</h1>
+  <div class="comp-sub">The Worthington Cup &#183; {total + 1} matches &#183; August 2000 &#8212; February 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Cardiff &#183; 25 February 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Birmingham held Liverpool to 1&#8211;1 and took the final to penalties, where Liverpool won 5&#8211;4. It was the first English cup final played at the Millennium Stadium while Wembley was being rebuilt.</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie and match from the first round to the final, with dates, aggregates and the source's notes on extra time and penalties. Scorers are carried where the source gives them: the first three rounds list scores only, and those rows say so. Not carried: lineups except the final's, attendances except the final's, and video, since nothing has been checked yet.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date and scorer from the RSSSF archive of the 2000/01 League Cup. Single source &#8212; not yet cross-checked against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("League Cup 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "league-cup.html"), "w").write(doc)
+    print("league cup built:", len(clubs), "clubs,", total + 1, "matches")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup()
     print("built:", sorted(os.listdir(OUT)))
