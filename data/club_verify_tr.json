@@ -1,0 +1,931 @@
+{
+ "Arsenal": {
+  "in": {
+   "wiki": 8,
+   "tm": 23,
+   "matched": 7,
+   "only_wiki": [
+    "Edu"
+   ],
+   "only_tm": [
+    "Francis Jeffers",
+    "Stuart Taylor",
+    "Liam Chilvers",
+    "John Halls",
+    "Graham Stack",
+    "Matthew Upson",
+    "Matthew Upson",
+    "Stuart Taylor",
+    "David Grondin",
+    "Liam Chilvers",
+    "Lee Canoville",
+    "Stuart Taylor"
+   ]
+  },
+  "out": {
+   "wiki": 12,
+   "tm": 19,
+   "matched": 8,
+   "only_wiki": [
+    "Jay Bothroyd",
+    "Julian Gray",
+    "Brian McGovern",
+    "James Harper"
+   ],
+   "only_tm": [
+    "Brian McGovern Defender",
+    "Narada Bernard Defender",
+    "Matthew Upson",
+    "Matthew Upson",
+    "David Grondin",
+    "Stuart Taylor",
+    "Stuart Taylor",
+    "Liam Chilvers",
+    "Lee Canoville",
+    "Tomas Danilevičius",
+    "Graham Barrett"
+   ]
+  }
+ },
+ "Aston Villa": {
+  "in": {
+   "wiki": 7,
+   "tm": 17,
+   "matched": 7,
+   "only_wiki": [],
+   "only_tm": [
+    "Hassan Kachloul",
+    "Gustavo Bartelt",
+    "Jay Smith",
+    "Jonathan Bewers",
+    "Mark DeBolla",
+    "Stephen Cooke",
+    "Mark Draper",
+    "Neil Cutler",
+    "Richard Walker",
+    "Neil Tarrant"
+   ]
+  },
+  "out": {
+   "wiki": 14,
+   "tm": 15,
+   "matched": 12,
+   "only_wiki": [
+    "Mark Draper",
+    "Mark DeBolla"
+   ],
+   "only_tm": [
+    "Jamie Kearns",
+    "Gustavo Bartelt",
+    "Gilles De Bilde"
+   ]
+  }
+ },
+ "Bradford City": {
+  "in": {
+   "wiki": 10,
+   "tm": 21,
+   "matched": 10,
+   "only_wiki": [],
+   "only_tm": [
+    "Andy Tod",
+    "Eoin Jess",
+    "Mark Bower",
+    "Peter Beagrie",
+    "Gary Walsh",
+    "Peter Atherton",
+    "Lee Sharpe",
+    "Matt Clarke",
+    "Ashley Westwood",
+    "Robbie Blake",
+    "Isaiah Rankin"
+   ]
+  },
+  "out": {
+   "wiki": 11,
+   "tm": 24,
+   "matched": 11,
+   "only_wiki": [],
+   "only_tm": [
+    "Jorge Cadete",
+    "Mark Bower",
+    "Peter Beagrie",
+    "Gary Walsh",
+    "Peter Atherton",
+    "Lee Sharpe",
+    "Matt Clarke",
+    "Robbie Blake",
+    "Ashley Westwood",
+    "Isaiah Rankin",
+    "Neville Southall",
+    "Andy Tod"
+   ]
+  }
+ },
+ "Charlton Athletic": {
+  "in": {
+   "wiki": 8,
+   "tm": 15,
+   "matched": 7,
+   "only_wiki": [
+    "Mark DeBolla"
+   ],
+   "only_tm": [
+    "Mathias Svensson",
+    "Shaun Bartlett",
+    "Jonathan Fortune",
+    "Scott Parker",
+    "Danny Shittu",
+    "Carl Tiler",
+    "Kevin Lisbie",
+    "Charlie MacDonald"
+   ]
+  },
+  "out": {
+   "wiki": 9,
+   "tm": 16,
+   "matched": 7,
+   "only_wiki": [
+    "Sam Turner",
+    "Jason Brown"
+   ],
+   "only_tm": [
+    "Matty Holmes",
+    "Steve Barbé",
+    "Jonathan Fortune",
+    "Danny Shittu",
+    "Scott Parker",
+    "Carl Tiler",
+    "Kevin Lisbie",
+    "Charlie MacDonald",
+    "Shaun Bartlett"
+   ]
+  }
+ },
+ "Chelsea": {
+  "in": {
+   "wiki": 8,
+   "tm": 24,
+   "matched": 8,
+   "only_wiki": [],
+   "only_tm": [
+    "Jon Harley",
+    "Sebastian Kneißl",
+    "Christian Panucci",
+    "Pierre Issa",
+    "Sam Parkin",
+    "Warren Cummings",
+    "Neil Barrett",
+    "Warren Cummings",
+    "Sam Parkin",
+    "Mikael Forssell",
+    "Sam Parkin",
+    "Sam Parkin"
+   ]
+  },
+  "out": {
+   "wiki": 30,
+   "tm": 21,
+   "matched": 6,
+   "only_wiki": [
+    "Goals",
+    "Ed de Goey",
+    "Celestine Babayaro",
+    "Frank Leboeuf",
+    "Marcel Desailly",
+    "Winston Bogarde",
+    "Gus Poyet",
+    "Jimmy Floyd Hasselbaink",
+    "Slaviša Jokanović",
+    "Dennis Wise",
+    "Mario Stanić",
+    "Graeme Le Saux",
+    "Mario Melchiot",
+    "Roberto Di Matteo",
+    "Albert Ferrer",
+    "Tore André Flo",
+    "Jody Morris",
+    "Eiður Guðjohnsen",
+    "Carlo Cudicini",
+    "Samuele Dalla Bona",
+    "Gianfranco Zola",
+    "John Terry",
+    "Rati Aleksidze",
+    "Jesper Grønkjær"
+   ],
+   "only_tm": [
+    "Émerson Thome",
+    "Dan Petrescu",
+    "Neil Clement",
+    "Stuart Reddington",
+    "Nick Crittenden",
+    "Warren Cummings",
+    "Sam Parkin",
+    "Sam Parkin",
+    "Sam Parkin",
+    "Gabriele Ambrosetti",
+    "Mark Nicholls",
+    "Leon Knight"
+   ]
+  }
+ },
+ "Coventry City": {
+  "in": {
+   "wiki": 8,
+   "tm": 17,
+   "matched": 7,
+   "only_wiki": [
+    "Andreas Dahl"
+   ],
+   "only_tm": [
+    "Roland Nilsson",
+    "Alan Miller",
+    "Stephen McPhee",
+    "Calum Davenport",
+    "Carlton Palmer",
+    "Colin Hendry",
+    "Carlton Palmer",
+    "Barry Ferguson",
+    "Barry Ferguson",
+    "Stephen McPhee"
+   ]
+  },
+  "out": {
+   "wiki": 40,
+   "tm": 17,
+   "matched": 11,
+   "only_wiki": [
+    "Mark Burrows",
+    "Daire Doyle",
+    "Goals",
+    "Magnus Hedman",
+    "Chris Kirkland",
+    "Marc Edworthy",
+    "Paul Williams",
+    "Richard Shaw",
+    "Paul Telfer",
+    "Gary Breen",
+    "Iván Guerrero",
+    "Barry Quinn",
+    "Marcus Hall",
+    "Muhamed Konjić",
+    "Calum Davenport",
+    "David Thompson",
+    "Youssef Chippo",
+    "Mustapha Hadji",
+    "John Eustace",
+    "Gavin Strachan",
+    "Lee Carsley",
+    "Craig Strachan",
+    "Robert Betts",
+    "John Hartson",
+    "Ysrael Zúñiga",
+    "John Aloisi",
+    "Craig Bellamy",
+    "Jay Bothroyd",
+    "Cédric Roussel"
+   ],
+   "only_tm": [
+    "Gary McPhee",
+    "Carlton Palmer",
+    "Barry Ferguson",
+    "Barry Ferguson",
+    "Stephen McPhee",
+    "Steve Ogrizovic"
+   ]
+  }
+ },
+ "Derby County": {
+  "in": {
+   "wiki": 9,
+   "tm": 16,
+   "matched": 8,
+   "only_wiki": [
+    "Simo Valakari"
+   ],
+   "only_tm": [
+    "Giorgi Kinkladze",
+    "Adam Bolder",
+    "Matt O'Halloran",
+    "Gary Twigg",
+    "Tonton Zola Moukoko",
+    "Lee Morris",
+    "Esteban Fuertes",
+    "Mikkel Beck"
+   ]
+  },
+  "out": {
+   "wiki": 10,
+   "tm": 12,
+   "matched": 9,
+   "only_wiki": [
+    "Sinclair Le Geyt"
+   ],
+   "only_tm": [
+    "Lee Morris",
+    "Con Blatsis",
+    "Giorgi Kinkladze"
+   ]
+  }
+ },
+ "Everton": {
+  "in": {
+   "wiki": 10,
+   "tm": 16,
+   "matched": 10,
+   "only_wiki": [],
+   "only_tm": [
+    "Gareth Seddon",
+    "Kevin McLeod",
+    "Tony Hibbert",
+    "Ryan Valentine",
+    "Thomas Myhre",
+    "Peter Degn"
+   ]
+  },
+  "out": {
+   "wiki": 9,
+   "tm": 16,
+   "matched": 9,
+   "only_wiki": [],
+   "only_tm": [
+    "Francis Jeffers",
+    "Adam Farley",
+    "Gary Dempsey",
+    "Thomas Myhre",
+    "Thomas Myhre",
+    "Peter Degn",
+    "Danny Williamson"
+   ]
+  }
+ },
+ "Ipswich Town": {
+  "in": {
+   "wiki": 14,
+   "tm": 15,
+   "matched": 12,
+   "only_wiki": [
+    "Martijn Reuser",
+    "Steven Moffat"
+   ],
+   "only_tm": [
+    "Justin Miller",
+    "Adam Miller",
+    "Jean-Manuel Thétis"
+   ]
+  },
+  "out": {
+   "wiki": 71,
+   "tm": 15,
+   "matched": 12,
+   "only_wiki": [
+    "Stuart Niven",
+    "Goals",
+    "Richard Wright",
+    "Fabian Wilnis",
+    "John McGreal",
+    "Titus Bramble",
+    "Hermann Hreiðarsson",
+    "Jamie Clapham",
+    "Jim Magilton",
+    "Matt Holland",
+    "Jermaine Wright",
+    "Marcus Stewart",
+    "James Scowcroft",
+    "Keith Branagan",
+    "Mark Venus",
+    "Alun Armstrong",
+    "Martijn Reuser",
+    "Chris Makin",
+    "Gary Croft",
+    "Richard Naylor",
+    "Nabil Abidallah",
+    "David Johnson",
+    "Marcus Stewart",
+    "Alun Armstrong",
+    "James Scowcroft",
+    "Martijn Reuser",
+    "Matt Holland",
+    "Mark Venus",
+    "Jamie Clapham",
+    "David Johnson",
+    "Jermaine Wright",
+    "Titus Bramble",
+    "Fabian Wilnis",
+    "Jim Magilton",
+    "Richard Naylor",
+    "John McGreal",
+    "Hermann Hreiðarsson",
+    "Mark Burchill",
+    "0",
+    "13",
+    "Richard Wright",
+    "Keith Branagan",
+    "1",
+    "Fabian Wilnis",
+    "Jamie Clapham",
+    "John McGreal",
+    "Mark Venus",
+    "Jim Magilton",
+    "Marcus Stewart",
+    "Richard Naylor",
+    "Jermaine Wright",
+    "John Scales",
+    "Gary Croft",
+    "Titus Bramble",
+    "Martijn Reuser",
+    "Hermann Hreiðarsson",
+    "Amir Karić",
+    "Chris Makin",
+    "2"
+   ],
+   "only_tm": [
+    "Jean-Manuel Thétis",
+    "Tony Mowbray",
+    "Patrice Maurel"
+   ]
+  }
+ },
+ "Leeds United": {
+  "in": {
+   "wiki": 10,
+   "tm": 13,
+   "matched": 8,
+   "only_wiki": [
+    "Lee Matthews",
+    "Warren Feeney"
+   ],
+   "only_tm": [
+    "Chad Harpur",
+    "Jamie McMaster",
+    "Shane Cansdell-Sherriff",
+    "Harpal Singh",
+    "Simon Johnson"
+   ]
+  },
+  "out": {
+   "wiki": 8,
+   "tm": 10,
+   "matched": 5,
+   "only_wiki": [
+    "Alf-Inge Haaland",
+    "Kevin Evans",
+    "Matt Jones"
+   ],
+   "only_tm": [
+    "Warren Feeney",
+    "Tommy Knarvik",
+    "Alan Cawley",
+    "Alan Maybury",
+    "Robbie Keane"
+   ]
+  }
+ },
+ "Leicester City": {
+  "in": {
+   "wiki": 20,
+   "tm": 20,
+   "matched": 16,
+   "only_wiki": [
+    "Matt Jones",
+    "Ashley Lyth",
+    "Junior Lewis",
+    "Stuart Campbell"
+   ],
+   "only_tm": [
+    "Fernando Pasquinelli",
+    "Matt Heath",
+    "Matt Piper",
+    "Jon Ashton"
+   ]
+  },
+  "out": {
+   "wiki": 41,
+   "tm": 18,
+   "matched": 12,
+   "only_wiki": [
+    "Graham Fenton",
+    "Apps",
+    "Tim Flowers",
+    "Gary Rowett",
+    "Frank Sinclair",
+    "Gerry Taggart",
+    "Steve Walsh",
+    "Muzzy Izzet",
+    "Matt Jones",
+    "Neil Lennon",
+    "Robbie Savage",
+    "Darren Eadie",
+    "Stan Collymore",
+    "Steve Guppy",
+    "Simon Royce",
+    "Arnar Gunnlaugsson",
+    "Callum Davidson",
+    "Phil Gilchrist",
+    "Stefan Oakes",
+    "Matt Elliott",
+    "Trevor Benjamin",
+    "Dean Sturridge",
+    "Ade Akinbiyi",
+    "Andrew Impey",
+    "Junior Lewis",
+    "Lee Marshall",
+    "Tony Cottee",
+    "Damien Delaney",
+    "Kevin Ellison"
+   ],
+   "only_tm": [
+    "Stuart Campbell",
+    "Lawrie Dudfield",
+    "Lawrie Dudfield",
+    "Robert Ullathorne",
+    "John Hodges",
+    "Carl Bacon"
+   ]
+  }
+ },
+ "Liverpool": {
+  "in": {
+   "wiki": 10,
+   "tm": 19,
+   "matched": 10,
+   "only_wiki": [],
+   "only_tm": [
+    "Stephen Warnock",
+    "Stephen Wright",
+    "Alan Navarro",
+    "Steve Staunton",
+    "Erik Meijer",
+    "Frode Kippe",
+    "Haukur Ingi Guðnason",
+    "Jon Newby",
+    "Alan Navarro"
+   ]
+  },
+  "out": {
+   "wiki": 11,
+   "tm": 17,
+   "matched": 11,
+   "only_wiki": [],
+   "only_tm": [
+    "Erik Meijer",
+    "Steve Staunton",
+    "Frode Kippe",
+    "Jon Newby",
+    "Layton Maxwell",
+    "Alan Navarro"
+   ]
+  }
+ },
+ "Manchester City": {
+  "in": {
+   "wiki": 0,
+   "tm": 31,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Paulo Wanchope",
+    "Darren Huckerby",
+    "Richard Dunne",
+    "Laurent Charvet",
+    "Andrey Kanchelskis",
+    "Carlo Nash",
+    "Dino Toppmöller",
+    "George Weah",
+    "Egil Østenstad",
+    "Terry Dunfield",
+    "Chris Shuker",
+    "Chris Killen"
+   ]
+  },
+  "out": {
+   "wiki": 0,
+   "tm": 36,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Jamie Pollock",
+    "Lee Peacock",
+    "Danny Allsopp",
+    "Lee Crooks",
+    "Nick Fenton",
+    "Gary Mason",
+    "Richard Jobson",
+    "Tommy Wright",
+    "George Weah",
+    "Murtaz Shelia",
+    "Gareth Taylor",
+    "Craig Russell"
+   ]
+  }
+ },
+ "Manchester United": {
+  "in": {
+   "wiki": 1,
+   "tm": 15,
+   "matched": 1,
+   "only_wiki": [],
+   "only_tm": [
+    "Fabien Barthez",
+    "Jimmy Davis",
+    "David Fox",
+    "Alan Tate",
+    "Danny Pugh",
+    "Colin Heath",
+    "Paul Tierney",
+    "Lee Roche",
+    "Michael Stewart",
+    "Henning Berg",
+    "Massimo Taibi",
+    "Nick Culkin"
+   ]
+  },
+  "out": {
+   "wiki": 8,
+   "tm": 15,
+   "matched": 6,
+   "only_wiki": [
+    "Alex Notman",
+    "Teddy Sheringham"
+   ],
+   "only_tm": [
+    "John Curtis",
+    "Jimmy Davis",
+    "Michael Twiss",
+    "Michael Stewart",
+    "Henning Berg",
+    "David Healy",
+    "Nick Culkin",
+    "George Clegg",
+    "Lee Roche"
+   ]
+  }
+ },
+ "Middlesbrough": {
+  "in": {
+   "wiki": 8,
+   "tm": 23,
+   "matched": 7,
+   "only_wiki": [
+    "Paul Okon"
+   ],
+   "only_tm": [
+    "Arthuro",
+    "Paul Okon-Engstler",
+    "Gary Walsh",
+    "Stuart Parnaby",
+    "Christian Hanson Defender",
+    "Brad Jones",
+    "Sam Russell",
+    "Craig Harrison",
+    "Christian Hanson Defender",
+    "Neil Maddison",
+    "Neil Maddison",
+    "Marlon Beresford"
+   ]
+  },
+  "out": {
+   "wiki": 21,
+   "tm": 18,
+   "matched": 5,
+   "only_wiki": [
+    "Richard Kell",
+    "Bokšić",
+    "Ricard",
+    "Karembeu",
+    "Job",
+    "Ehiogu",
+    "Deane",
+    "Gordon",
+    "Ince",
+    "Cooper",
+    "Windass",
+    "Summerbell",
+    "Festa",
+    "Stamp",
+    "Whelan",
+    "Own Goals"
+   ],
+   "only_tm": [
+    "Sean Prunty Defender",
+    "Christian Hanson Defender",
+    "Neil Maddison",
+    "Neil Maddison",
+    "Marlon Beresford",
+    "Craig Harrison",
+    "Steve Baker",
+    "Andy Campbell",
+    "Robbie Stockdale",
+    "Stuart Parnaby",
+    "Ger Robinson",
+    "Gary Walsh"
+   ]
+  }
+ },
+ "Newcastle United": {
+  "in": {
+   "wiki": 0,
+   "tm": 21,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Carl Cort",
+    "Christian Bassedas",
+    "Lomana LuaLua",
+    "Andrew O'Brien",
+    "Clarence Acuña",
+    "Wayne Quinn",
+    "Carlos Daniel Cordone",
+    "Olivier Bernard",
+    "Colin McMenamin",
+    "Pablo Bonvín",
+    "Mark Boyd",
+    "David McMahon"
+   ]
+  },
+  "out": {
+   "wiki": 0,
+   "tm": 21,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Alain Goma",
+    "Duncan Ferguson",
+    "Didier Domi",
+    "Alessandro Pistone",
+    "Paul Robinson",
+    "Laurent Charvet",
+    "Temur Ketsbaia",
+    "Garry Brady",
+    "Lionel Perez",
+    "Kevin Gall",
+    "Paul Knight",
+    "Stuart Elliott"
+   ]
+  }
+ },
+ "Southampton": {
+  "in": {
+   "wiki": 0,
+   "tm": 13,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Dan Petrescu",
+    "Uwe Rösler",
+    "Richard Dryden",
+    "Richard Dryden",
+    "Adrián Cáceres",
+    "Daniel Webb",
+    "Garry Monk",
+    "Trond Soltvedt",
+    "Stuart Ripley",
+    "Stuart Ripley",
+    "Francis Benali",
+    "Luís Boa Morte"
+   ]
+  },
+  "out": {
+   "wiki": 0,
+   "tm": 19,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Shayne Bradley",
+    "Daniel Webb",
+    "Hassan Kachloul",
+    "Trond Soltvedt",
+    "Richard Dryden",
+    "Richard Dryden",
+    "Richard Dryden",
+    "David Hughes",
+    "Garry Monk",
+    "Stuart Ripley",
+    "Trond Soltvedt",
+    "Stuart Ripley"
+   ]
+  }
+ },
+ "Sunderland": {
+  "in": {
+   "wiki": 0,
+   "tm": 22,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Émerson Thome",
+    "Julio Arca",
+    "Don Hutchison",
+    "Stanislav Varga",
+    "Tom Peeters",
+    "Dene Shields",
+    "Jürgen Macho",
+    "Jason Bent",
+    "Patrice Carteron",
+    "Kevin Kyle",
+    "Chris Lumsdon",
+    "Thomas Butler"
+   ]
+  },
+  "out": {
+   "wiki": 0,
+   "tm": 26,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Chris Makin",
+    "Darren Holloway",
+    "Paul Butler",
+    "Carsten Fredgaard",
+    "Éric Roy",
+    "Nicky Summerbee",
+    "Esteban Lopez",
+    "Gerry Harrison",
+    "Allan Johnston",
+    "Jason Bent",
+    "David Duke",
+    "Chris Lumsdon"
+   ]
+  }
+ },
+ "Tottenham Hotspur": {
+  "in": {
+   "wiki": 0,
+   "tm": 8,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Sergiy Rebrov",
+    "Ben Thatcher",
+    "Goran Bunjevcevic",
+    "Steven Ferguson",
+    "Andy Booth",
+    "Johnnie Jackson",
+    "Ciaran Toner",
+    "Alton Thelwell"
+   ]
+  },
+  "out": {
+   "wiki": 0,
+   "tm": 12,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Espen Baardsen",
+    "José Dominguez",
+    "Peter Crouch",
+    "Mark Gower",
+    "John Scales",
+    "David Lee",
+    "Ramon Vega",
+    "Allan Nielsen",
+    "Ruel Fox",
+    "David Ginola",
+    "Alton Thelwell",
+    "Andy Booth"
+   ]
+  }
+ },
+ "West Ham United": {
+  "in": {
+   "wiki": 0,
+   "tm": 25,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Frédéric Kanouté",
+    "Rigobert Song",
+    "Titi Camara",
+    "Christian Dailly",
+    "Ragnvald Soma",
+    "Svetoslav Todorov",
+    "Sébastien Schemmel",
+    "Nigel Winterburn",
+    "Tom Williams",
+    "Davor Suker",
+    "Christian Bassila",
+    "Vanni Chiarotto"
+   ]
+  },
+  "out": {
+   "wiki": 0,
+   "tm": 29,
+   "matched": 0,
+   "only_wiki": [],
+   "only_tm": [
+    "Rio Ferdinand",
+    "Marc-Vivien Foé",
+    "Paulo Wanchope",
+    "Daniel Sjölund",
+    "Gary Alexander",
+    "Stephen Purches",
+    "Marc Keller",
+    "Neil Ruddock",
+    "Ian Feuer",
+    "Samassi Abou",
+    "Christian Bassila",
+    "Alex O'Reilly"
+   ]
+  }
+ }
+}

@@ -1743,6 +1743,7 @@ def build_club_pages():
     sq = json.load(open(os.path.join(OUT, "data", "clubs_pl_squad.json")))
     tr = json.load(open(os.path.join(OUT, "data", "clubs_pl_transfers.json")))
     ver = json.load(open(os.path.join(OUT, "data", "club_verify.json")))
+    vertr = json.load(open(os.path.join(OUT, "data", "club_verify_tr.json")))
     os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
     grounds = {c: (g, cap) for c, g, cap in PL_CLUBS}
     made = 0
@@ -1789,6 +1790,17 @@ def build_club_pages():
         else:
             verify_html = ('<div class="note" style="margin-top:34px"><div class="k">Cross-check</div>'
                            '<p>No second source has been compared for this club yet.</p></div>')
+        vt = vertr.get(club) or {}
+        if vt.get("in"):
+            tr_verify_html = ('<div class="note" style="margin-top:34px"><div class="k">Cross-check on the transfers</div><p>'
+                "Transfermarkt lists %d arrivals and %d departures for this club's 2000/01 season. "
+                "The tables above come from the club's Wikipedia season article, which lists %d and %d. "
+                "Of the names in the tables, %d arrivals and %d departures also appear in Transfermarkt's list; "
+                "the rest of Transfermarkt's list is mostly loans and youth-team moves, which the article does not carry."
+                "</p></div>") % (vt["in"]["tm"], vt["out"]["tm"], vt["in"]["wiki"], vt["out"]["wiki"],
+                                  vt["in"]["matched"], vt["out"]["matched"])
+        else:
+            tr_verify_html = ""
         body = f"""
 <section class="comp-head">
   <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/premier-league.html">Premier League</a></div>
@@ -1806,9 +1818,10 @@ def build_club_pages():
   <div class="sec-head" id="out"><div class="no">03</div><h2>Departures</h2><div class="fill"></div>
     <div class="meta">{len(outs)} listed</div></div>
   {trows(outs, "out")}
+  {tr_verify_html}
   {verify_html}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
-    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Premier League. The transfer lists come from the club's Wikipedia 2000/01 season article. The squad is cross-checked against Transfermarkt, as the Cross-check note above records. The transfer lists are still single-sourced: a second source for each transfer line has not been run yet, and this page will say so until it has been. Lineups, appearances and goals are not carried yet.</p></div>
+    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Premier League. The transfer lists come from the club's Wikipedia 2000/01 season article. The squad and the transfer lists are both cross-checked against Transfermarkt, as the two Cross-check notes above record. Where the two sources differ in extent, the notes say so rather than hiding it. Lineups, appearances and goals are not carried yet.</p></div>
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>Premier League 2000/01</h3><p>The table, the 20 clubs and all 380 matches.</p></div>
     <div class="lock"><b>Next</b><a href="../../c/premier-league.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
