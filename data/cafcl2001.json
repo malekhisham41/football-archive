@@ -72,6 +72,15 @@
    "name": "First Round",
    "ties": [
     {
+     "h": "AS Marsouins",
+     "hc": "Reu",
+     "a": "Saint Michel United",
+     "ac": "Sey",
+     "l1": "3-2w",
+     "l2": "1-2b",
+     "agg": "4-4*"
+    },
+    {
      "h": "ASC Diaraf",
      "hc": "Sen",
      "a": "Real Banjul",
@@ -90,75 +99,12 @@
      "agg": "2-2"
     },
     {
-     "h": "Julius Berger",
-     "hc": "Nga",
-     "a": "Sony Ela Nguema",
-     "ac": "EqG",
-     "l1": "5-0x",
-     "l2": "3-0",
-     "agg": "8-0"
-    },
-    {
-     "h": "SC Villa",
-     "hc": "Uga",
-     "a": "Vital'O",
-     "ac": "Bur",
-     "l1": "2-2x",
-     "l2": "2-1",
-     "agg": "4-3"
-    },
-    {
-     "h": "AS Marsouins",
-     "hc": "Reu",
-     "a": "Saint Michel United",
-     "ac": "Sey",
-     "l1": "3-2w",
-     "l2": "1-2b",
-     "agg": "4-4*"
-    },
-    {
      "h": "Al Ahly",
      "hc": "Egy",
      "a": "Red Sea (Asmara)",
      "ac": "Eri",
      "l1": "3-0w",
      "l2": "0-1",
-     "agg": "3-1"
-    },
-    {
-     "h": "Espérance (Tunis)",
-     "hc": "Tun",
-     "a": "JS Ténéré",
-     "ac": "Nig",
-     "l1": "1-0x",
-     "l2": "3-1b",
-     "agg": "4-1"
-    },
-    {
-     "h": "Saint George",
-     "hc": "Eth",
-     "a": "Tusker",
-     "ac": "Ken",
-     "l1": "1-1y",
-     "l2": "0-0b",
-     "agg": "1-1*"
-    },
-    {
-     "h": "Mamelodi Sundowns",
-     "hc": "SAf",
-     "a": "Costa do Sol",
-     "ac": "Moz",
-     "l1": "0-0",
-     "l2": "2-0",
-     "agg": "2-0"
-    },
-    {
-     "h": "CR Belouizdad",
-     "hc": "Alg",
-     "a": "Al Ahly (Tripoli)",
-     "ac": "Lby",
-     "l1": "2-0",
-     "l2": "1-1a",
      "agg": "3-1"
     },
     {
@@ -171,22 +117,31 @@
      "agg": "4-1"
     },
     {
-     "h": "Raja Casablanca",
-     "hc": "Mor",
-     "a": "USFA (Ouagadougou)",
-     "ac": "BuF",
+     "h": "CR Belouizdad",
+     "hc": "Alg",
+     "a": "Al Ahly (Tripoli)",
+     "ac": "Lby",
      "l1": "2-0",
-     "l2": "1-3b",
-     "agg": ""
+     "l2": "1-1a",
+     "agg": "3-1"
     },
     {
-     "h": "TP Mazembe",
-     "hc": "CoK",
-     "a": "Anges de Fatima",
-     "ac": "CAf",
-     "l1": "1-0z",
-     "l2": "1-0",
-     "agg": "2-0"
+     "h": "Espérance (Tunis)",
+     "hc": "Tun",
+     "a": "JS Ténéré",
+     "ac": "Nig",
+     "l1": "1-0x",
+     "l2": "3-1b",
+     "agg": "4-1"
+    },
+    {
+     "h": "Fovu de Baham",
+     "hc": "Cam",
+     "a": "Petro Atlético (Luanda)",
+     "ac": "Ang",
+     "l1": "2-2",
+     "l2": "2-3",
+     "agg": "4-5"
     },
     {
      "h": "Hearts of Oak",
@@ -198,13 +153,67 @@
      "agg": "4-6v"
     },
     {
-     "h": "Fovu de Baham",
-     "hc": "Cam",
-     "a": "Petro Atlético (Luanda)",
-     "ac": "Ang",
+     "h": "Julius Berger",
+     "hc": "Nga",
+     "a": "Sony Ela Nguema",
+     "ac": "EqG",
+     "l1": "5-0x",
+     "l2": "3-0",
+     "agg": "8-0"
+    },
+    {
+     "h": "Mamelodi Sundowns",
+     "hc": "SAf",
+     "a": "Costa do Sol",
+     "ac": "Moz",
+     "l1": "0-0",
+     "l2": "2-0",
+     "agg": "2-0"
+    },
+    {
+     "h": "Raja Casablanca",
+     "hc": "Mor",
+     "a": "USFA (Ouagadougou)",
+     "ac": "BuF",
+     "l1": "2-0",
+     "l2": "1-3b",
+     "agg": ""
+    },
+    {
+     "h": "SC Villa",
+     "hc": "Uga",
+     "a": "Vital'O",
+     "ac": "Bur",
+     "l1": "2-2x",
+     "l2": "2-1",
+     "agg": "4-3"
+    },
+    {
+     "h": "Saint George",
+     "hc": "Eth",
+     "a": "Tusker",
+     "ac": "Ken",
+     "l1": "1-1y",
+     "l2": "0-0b",
+     "agg": "1-1*"
+    },
+    {
+     "h": "TP Mazembe",
+     "hc": "CoK",
+     "a": "Anges de Fatima",
+     "ac": "CAf",
+     "l1": "1-0z",
+     "l2": "1-0",
+     "agg": "2-0"
+    },
+    {
+     "h": "Young Africans",
+     "hc": "Tan",
+     "a": "Highlanders",
+     "ac": "Zim",
      "l1": "2-2",
-     "l2": "2-3",
-     "agg": "4-5"
+     "l2": "abd",
+     "agg": "abandoned"
     }
    ]
   },
@@ -572,7 +581,7 @@
     },
     {
      "pos": 2,
-     "team": "Al Ahly (Cairo)",
+     "team": "Al Ahly",
      "p": 6,
      "w": 4,
      "d": 0,

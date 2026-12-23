@@ -2205,7 +2205,7 @@ def build_caf():
 
     facts = [("Clubs", str(len(clubs))), ("Format", "Two-legged rounds, then two groups of four"),
              ("Champion", "Al Ahly"), ("Final", "1&#8211;1 and 0&#8211;3 &#183; December 2001"),
-             ("Egyptian clubs", "Al Ahly, Zamalek")]
+             ("Egypt", "Al Ahly")]
     facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
 
     body = f"""
@@ -2226,7 +2226,7 @@ def build_caf():
   {groups_html}
   <div class="sec-head" id="semis"><div class="no">04</div><h2>Semi-finals</h2><div class="fill"></div><div class="meta">2 ties</div></div>
   {semis_html}
-  <div class="sec-head" id="qual"><div class="no">05</div><h2>Qualifying rounds</h2><div class="fill"></div><div class="meta">29 ties</div></div>
+  <div class="sec-head" id="qual"><div class="no">05</div><h2>Qualifying rounds</h2><div class="fill"></div><div class="meta">30 ties</div></div>
   {qual_html}
 
   <div class="sec-head" id="clubs"><div class="no">06</div><h2>The clubs</h2><div class="fill"></div>
@@ -2234,7 +2234,7 @@ def build_caf():
   <div class="clubgrid">{clubgrid}</div>
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
-    <p>Every tie of the competition is on this page with both legs, the aggregate and the dates. The group stage carries all 24 matches with dates and scorers, and both tables. Not carried: lineups, and video &#8212; no verified footage of the 2001 CAF Champions League final exists that I could find, so the match rows carry no watch slot. Some aggregate markers in the source note that a tie was settled on penalties or by a walkover; those are marked where the source states them. Attendances are known only for the two final legs.</p></div>
+    <p>Every tie of the competition is on this page with both legs, the aggregate and the dates. The group stage carries all 24 matches with dates and scorers, and both tables. Not carried: lineups, and video &#8212; no verified footage of the 2001 CAF Champions League final exists that I could find, so the match rows carry no watch slot. A few ties in the source carry notes for a postponed, abandoned or walkover leg (Young Africans&#8211;Highlanders was abandoned); those are shown as the source gives them rather than resolved. Attendances are known only for the two final legs.</p></div>
   <div class="note"><div class="k">Sources</div>
     <p>Every result, date, scorer, table and the final's attendances and referees from the RSSSF archive of the 2001 African club competitions. Single source &#8212; not yet cross-checked against a second archive.</p></div>
   <div class="next" style="margin-top:44px">
