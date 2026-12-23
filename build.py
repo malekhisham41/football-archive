@@ -293,6 +293,10 @@ COMPS = [
    intro="The African season opener between the Champions League and Cup Winners' Cup holders.",
    note="Mapped, not built."),
 
+ dict(id="arab-cup", name="Arab Cup", short="Arab Cup", region="Arab world", group="Local · Egypt and Africa",
+   format="Preliminary rounds · August 2000", status="mapped", facts=[],
+   intro="The Arab club competition Zamalek entered in the summer of 2000, with qualifiers against Al Merreikh and Al Nasr at the end of August.", note="Mapped, not built."),
+
  dict(id="wc-qualifying", name="World Cup 2002 qualifying", short="World Cup qualifying",
    region="International", group="International", format="Confederation groups · Apr 2000 — Jul 2001",
    status="mapped",
@@ -455,15 +459,39 @@ def comp_row(c):
         <div class="st {st}">{label}</div>
       </{tag}>"""
 
+COMP_ORDER = [
+  ("The first three", ["premier-league","la-liga","champions-league"]),
+  ("Local \u00b7 Egypt and Africa", ["egyptian-premier-league","egypt-cup","caf-champions-league","cup-winners-cup","caf-cup","caf-super-cup","arab-cup"]),
+  ("England and Spain, the rest", ["fa-cup","league-cup","charity-shield","copa-del-rey","supercopa"]),
+  ("Europe", ["uefa-cup","uefa-super-cup","intertoto"]),
+  ("International", ["wc-qualifying","afcon-qualifying","olympics-2000","confederations-2001"]),
+]
+
 def competitions_section():
-    groups = ["Domestic · Spain","Domestic · England","Domestic · Egypt","European","African","International"]
+    byid = {c["id"]: c for c in COMPS}
+    seen = set()
     out = ""
-    for g in groups:
-        rows = "".join(comp_row(c) for c in COMPS if c["group"] == g)
-        out += f'<div class="comp-group"><h3>{g}</h3>{rows}</div>'
+    order = list(COMP_ORDER)
+    # his rule: a World Cup outranks everything in any season that has one
+    wc = [c["id"] for c in COMPS if c.get("world_cup")]
+    if wc:
+        order = [("The World Cup", wc)] + order
+    for title, ids in order:
+        rows = ""
+        for i in ids:
+            c = byid.get(i)
+            if not c:
+                continue
+            seen.add(i)
+            rows += comp_row(c)
+        if rows:
+            out += f'<div class="comp-group"><h3>{title}</h3>{rows}</div>'
+    rest = [c for c in COMPS if c["id"] not in seen]
+    if rest:
+        out += '<div class="comp-group"><h3>Also in this season</h3>' + "".join(comp_row(c) for c in rest) + '</div>'
     notheld = "".join(
         f'<div class="comp"><div class="cn" style="color:rgba(242,236,225,.55)">{n}</div>'
-        f'<div class="cr">—</div><div class="cf">{d}</div><div class="st out">Not held</div></div>'
+        f'<div class="cr">\u2014</div><div class="cf">{d}</div><div class="st out">Not held</div></div>'
         for n, d in NOT_HELD)
     out += f'<div class="comp-group"><h3>Not in this season</h3>{notheld}</div>'
     return out
