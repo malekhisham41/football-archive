@@ -1106,7 +1106,7 @@ def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
     ga_html = cl_goals(ag, 'a') or '<span class="g">No goals</span>'
     detail = f"""<div class="pm-more">
             <div class="pm-gh"><span class="gt">{h}</span>{gh_html}</div>
-            <div class="pm-ht">{ht}</div>
+            <div class="pm-ht">{d}{(" &#183; " if d and ht else "")}{ht}</div>
             <div class="pm-ga"><span class="gt">{a}</span>{ga_html}</div>
           </div>"""
     links = WATCH.get((h, a))
