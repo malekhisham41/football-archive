@@ -399,7 +399,7 @@ def stages_row():
       </a>"""
     return f"""
 <div class="sec-head" style="padding-left:56px;padding-right:56px">
-  <div class="no">03</div><h2>Inside a season</h2><div class="fill"></div>
+  <div class="no">02</div><h2>Inside a season</h2><div class="fill"></div>
   <div class="meta">Stages 01 — 05</div>
 </div>
 <div class="stages">{out}</div>
@@ -438,7 +438,7 @@ HOME_JS = """
 """
 
 def build_home():
-    body = hero_home() + clubs_row() + stages_row() + HOME_JS
+    body = hero_home() + stages_row() + HOME_JS
     html_doc = page("Anno Zero — choose a season", body, root="", active="home")
     open(os.path.join(OUT, "index.html"), "w").write(html_doc)
 
@@ -727,6 +727,187 @@ REVEAL_JS = """
 </script>
 """
 
+# ---------------------------------------------------------------- premier league, full season
+PL_TABLE = [
+ (1,"Manchester United","C",24,8,6,79,31,80),
+ (2,"Arsenal","",20,10,8,63,38,70),
+ (3,"Liverpool","",20,9,9,71,39,69),
+ (4,"Leeds United","",20,8,10,64,43,68),
+ (5,"Ipswich Town","",20,6,12,57,42,66),
+ (6,"Chelsea","",17,10,11,68,45,61),
+ (7,"Sunderland","",15,12,11,46,41,57),
+ (8,"Aston Villa","",13,15,10,46,43,54),
+ (9,"Charlton Athletic","",14,10,14,50,57,52),
+ (10,"Southampton","",14,10,14,40,48,52),
+ (11,"Newcastle United","",14,9,15,44,50,51),
+ (12,"Tottenham Hotspur","",13,10,15,47,54,49),
+ (13,"Leicester City","",14,6,18,39,51,48),
+ (14,"Middlesbrough","",9,15,14,44,44,42),
+ (15,"West Ham United","",10,12,16,45,50,42),
+ (16,"Everton","",11,9,18,45,59,42),
+ (17,"Derby County","",10,12,16,37,59,42),
+ (18,"Manchester City","R",8,10,20,41,65,34),
+ (19,"Coventry City","R",8,10,20,36,63,34),
+ (20,"Bradford City","R",5,11,22,30,70,26),
+]
+
+PL_SCORERS = [
+ (1,"Jimmy Floyd Hasselbaink","Chelsea",23),
+ (2,"Marcus Stewart","Ipswich Town",19),
+ (3,"Thierry Henry","Arsenal",17),
+ (3,"Mark Viduka","Leeds United",17),
+ (5,"Michael Owen","Liverpool",16),
+ (6,"Teddy Sheringham","Manchester United",15),
+ (7,"Emile Heskey","Liverpool",14),
+ (7,"Kevin Phillips","Sunderland",14),
+ (9,"Alen Bokšić","Middlesbrough",12),
+ (10,"Jonatan Johansson","Charlton Athletic",11),
+]
+
+PL_STORY = [
+ "Manchester United won the title with <b>80 points</b>, ten clear of Arsenal, and it was their third in a row. They lost six matches doing it and still finished eight points better than anyone else could manage.",
+ "The story of the season was <b>Ipswich Town</b>. Promoted the summer before, they finished fifth on 66 points, above Chelsea and Sunderland, and their striker Marcus Stewart scored 19 — second only to Hasselbaink.",
+ "None of the top six clubs had an English manager. The highest-placed English manager was Peter Reid, whose Sunderland side spent most of the year around the European places and finished seventh.",
+ "At the bottom, <b>Manchester City, Coventry City and Bradford City</b> went down. Bradford won five matches all season and scored 30 goals. Derby County stayed up on 42 points in a four-way tie with Everton, West Ham and Middlesbrough, separated only by goal difference.",
+ "Liverpool finished third and, away from the league, won the FA Cup, the League Cup and the UEFA Cup — a treble of the cups in the same season.",
+]
+
+PL_JS = """
+<script>
+document.addEventListener('click', e => {
+  const btn = e.target.closest('.score');
+  if (btn) {
+    const on = btn.classList.toggle('on');
+    const v = btn.dataset.score || '';
+    btn.querySelector('.v').textContent = on ? (v || '—') : '—';
+    btn.querySelector('.k').textContent = on ? (v ? 'Result' : 'not verified') : 'Result';
+    const pm = btn.closest('.pm'); if (pm) pm.classList.toggle('on', on);
+    return;
+  }
+  const all = e.target.closest('.reveal-all');
+  if (all) {
+    const on = all.classList.toggle('on');
+    all.textContent = on ? 'Hide all results' : 'Show all results';
+    document.querySelectorAll('.pm').forEach(pm => {
+      pm.classList.toggle('on', on);
+      const s = pm.querySelector('.score'); if (!s) return;
+      s.classList.toggle('on', on);
+      const v = s.dataset.score || '';
+      s.querySelector('.v').textContent = on ? (v || '—') : '—';
+      s.querySelector('.k').textContent = on ? (v ? 'Result' : 'not verified') : 'Result';
+    });
+    return;
+  }
+  const tb = e.target.closest('.reveal-tbl');
+  if (tb) {
+    const g = tb.closest('.covgroup');
+    const on = g.classList.toggle('revealed');
+    tb.textContent = on ? 'Cover it again' : tb.dataset.label;
+  }
+});
+</script>
+"""
+
+def _fd(d):
+    if not d: return ""
+    p = d.split()
+    return f"{p[1]} {p[0]}" if len(p) == 2 else d
+
+def build_premier_league():
+    import json
+    rounds = json.load(open(os.path.join(OUT, "data", "pl2000.json")))
+    # rounds
+    rout = ""
+    for r in rounds:
+        ds = " — ".join(_fd(d) for d in r["dates"]) if r["dates"] else ""
+        ms = ""
+        for m in r["matches"]:
+            sc = m["scorers"].replace("&", "&amp;")
+            ms += f"""<div class="pm">
+          <div class="h">{m['h']}</div>
+          <button class="score" type="button" data-score="{m['hs']}–{m['as']}"><span class="v">—</span><span class="k">Result</span></button>
+          <div class="a">{m['a']}</div>
+          <div class="sc">{sc if sc else 'No scorers recorded'}</div>
+        </div>"""
+        op = " open" if r["round"] == 1 else ""
+        rout += f"""<details class="rnd"{op}><summary><span class="rn">Round {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
+        {ms}
+      </details>"""
+    # table
+    trows = ""
+    for pos, club, flag, w, d, l, gf, ga, pts in PL_TABLE:
+        cls = "rel" if flag == "R" else ""
+        gd = gf - ga
+        trows += f"""<tr class="{cls}"><td class="pos">{pos}</td><td class="l">{club}</td>
+          <td class="cov">38</td><td class="cov">{w}</td><td class="cov">{d}</td><td class="cov">{l}</td>
+          <td class="cov">{gf}</td><td class="cov">{ga}</td><td class="cov">{gd:+d}</td><td class="cov pts">{pts}</td></tr>"""
+    # scorers
+    srows = ""
+    for rank, name, club, goals in PL_SCORERS:
+        srows += f"""<div class="scorer-row"><div class="n">{rank}</div>
+          <div><div class="p">{name}</div><div class="c">{club}</div></div>
+          <div class="g cov">{goals}</div></div>"""
+    story = "".join(f"<p>{p}</p>" for p in PL_STORY)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic · England</span></div>
+  <h1>Premier League</h1>
+  <div class="comp-sub">20 clubs · 38 rounds · 380 matches · 19 August 2000 — 19 May 2001</div>
+  <div class="facts-row">
+    <div class="fact"><div class="k">Clubs</div><div class="v">20</div></div>
+    <div class="fact"><div class="k">Matches</div><div class="v">380, all present</div></div>
+    <div class="fact"><div class="k">Opened</div><div class="v">19 August 2000</div></div>
+    <div class="fact"><div class="k">Final day</div><div class="v">19 May 2001</div></div>
+    <div class="fact"><div class="k">Champions</div><div class="v">Covered — see the table</div></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="sec-head"><div class="no">01</div><h2>The 38 rounds</h2><div class="fill"></div>
+    <div class="meta">380 matches · scores covered</div></div>
+  <p class="lede">Every match of the season, in the order it was played. The score is covered until you tap it, and the scorers come with it — so a season read from August forward does not spoil itself.</p>
+  <div class="rounds">{rout}</div>
+  <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
+    <span class="reveal-note">380 scores and their scorers at once. Nothing here is hidden permanently — it is an archive, the cover is only the default.</span></div>
+
+  <div class="sec-head"><div class="no">02</div><h2>The final table</h2><div class="fill"></div>
+    <div class="meta">38 games each · goal difference</div></div>
+  <div class="covgroup">
+    <table class="pl-tbl">
+      <thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead>
+      <tbody>{trows}</tbody>
+    </table>
+    <button class="reveal-tbl" type="button" data-label="Reveal the table">Reveal the table</button>
+  </div>
+
+  <div class="sec-head"><div class="no">03</div><h2>The scorers</h2><div class="fill"></div>
+    <div class="meta">League goals only</div></div>
+  <div class="covgroup">
+    <div class="scorers">{srows}</div>
+    <button class="reveal-tbl" type="button" data-label="Reveal the scorers">Reveal the scorers</button>
+  </div>
+
+  <div class="sec-head"><div class="no">04</div><h2>What the season was</h2><div class="fill"></div>
+    <div class="meta">Spoils the ending</div></div>
+  <details class="story">
+    <summary>Read the season</summary>
+    <div class="story-body">{story}</div>
+  </details>
+
+  <div class="note" style="margin-top:34px"><div class="k">Sources</div>
+    <p>All 380 results, dates and goalscorers from the RSSSF archive of the 2000/01 English season; the final table and the top-scorer list cross-checked against Wikipedia's 2000–01 FA Premier League. Goal totals in the table reconcile exactly with the 380 match results.</p></div>
+
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Premier League 2000/01 — Anno Zero", body + PL_JS, root="../", active="season")
+    open(os.path.join(OUT, "c", "premier-league.html"), "w").write(doc)
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps()
+    build_home(); build_season(); build_comps(); build_premier_league()
     print("built:", sorted(os.listdir(OUT)))
