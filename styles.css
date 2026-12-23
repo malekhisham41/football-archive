@@ -364,3 +364,116 @@ footer{border-top:1px solid var(--hair);margin-top:0}
 .comp .st{position:relative}
 a.comp .st.open:after{content:"  \2192";letter-spacing:0}
 a.comp:hover .cn{color:var(--brass)}
+
+/* ============================================================
+   MOBILE  (max-width: 760px)
+   ============================================================ */
+@media (max-width:760px){
+  header{height:auto;min-height:62px;padding:12px 18px;flex-wrap:wrap;gap:10px}
+  nav{display:none}
+  .nav-right{gap:14px}
+  .season-tag{font-size:8px;letter-spacing:.14em}
+  .btn{padding:9px 14px 8px;font-size:8px}
+  .wordmark{font-size:10px;letter-spacing:.26em}
+  .wrap{padding:0 18px}
+  .sec-head{padding:34px 0 18px;gap:12px;flex-wrap:wrap}
+  .sec-head h2{font-size:20px}
+  .sec-head .meta{display:none}
+
+  /* hero */
+  .hero{height:auto;min-height:600px}
+  .hero-inner{padding:26px 18px 34px;gap:24px}
+  .rail{display:none}
+  h1.season{font-size:21.5vw;letter-spacing:-.05em;margin-left:-2px;line-height:.9}
+  .standfirst{font-size:19px;line-height:1.38;margin-top:16px;max-width:100%}
+  .hero-meta{flex-direction:column;align-items:flex-start;gap:18px;margin-top:22px}
+  .hero-note{border-left:none;border-top:1px solid var(--hair);padding:16px 0 0;font-size:8px}
+
+  /* season selector */
+  .selector{flex-direction:column;align-items:stretch;height:auto;padding:22px 18px 26px;gap:16px}
+  .sel-label{width:auto}
+  .sel-label .v{font-size:18px;margin-top:6px}
+  .sel-grid{grid-template-columns:repeat(27,30px);overflow-x:auto;-webkit-overflow-scrolling:touch;
+    border-left:none;border-top:1px solid var(--hair)}
+  .year{height:92px;padding:10px 0 8px}
+  .year span{font-size:8px}
+  .sel-note{width:auto;text-align:left}
+
+  /* clubs + stages + picture */
+  .clubs{grid-template-columns:1fr 1fr}
+  .club{height:auto;min-height:128px;padding:16px 14px 14px;border-top:1px solid var(--hair)}
+  .club:nth-child(odd){border-left:none}
+  .club .ghost{font-size:52px;bottom:34px}
+  .club .name .n{font-size:14px}
+  .stages{grid-template-columns:1fr}
+  .stage{height:auto;padding:22px 18px}
+  .stage h3{font-size:21px}
+  .picture{grid-template-columns:1fr}
+  .pic{padding:20px 18px}
+
+  /* season page head */
+  .season-head{grid-template-columns:1fr;gap:26px;padding:26px 18px 0}
+  .season-head h1{font-size:22vw;margin-top:14px}
+  .season-head .standfirst{font-size:18px;margin-top:16px}
+  .stage-index{border-left:none;border-top:1px solid var(--hair);padding:18px 0 0;margin-top:0}
+  .dateline{margin:24px 18px 0;font-size:8px;letter-spacing:.12em;flex-wrap:wrap;gap:8px 16px}
+
+  /* competitions list */
+  .comp{grid-template-columns:1fr auto;grid-template-areas:"cn st" "cr cr" "cf cf";gap:6px 14px;padding:15px 0}
+  .comp .cn{grid-area:cn;font-size:15.5px}
+  .comp .st{grid-area:st;justify-self:end;align-self:start}
+  .comp .cr{grid-area:cr;font-size:8px}
+  .comp .cf{grid-area:cf;font-size:12px;max-width:100%}
+  .comp-group{margin-top:26px}
+
+  /* club blocks */
+  .club-block{padding:26px 0 30px}
+  .club-top{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:20px}
+  .club-top .left{gap:12px}
+  .club-top h3{font-size:30px}
+  .club-top .facts{justify-content:flex-start;gap:18px;flex-wrap:wrap;text-align:left}
+  .club-top .facts>div{max-width:none}
+  .club-body{grid-template-columns:1fr;gap:24px}
+
+  /* market table: keep player / to / fee only */
+  .mkt{width:100%;table-layout:auto}
+  .mkt th:nth-child(2),.mkt td:nth-child(2),
+  .mkt th:nth-child(5),.mkt td:nth-child(5){display:none}
+  .mkt th{font-size:6.5px;letter-spacing:.14em;padding-bottom:8px}
+  .mkt td{padding:10px 0;font-size:11.5px}
+  .mkt td.p{font-size:12px}
+  .mkt td.m{font-size:7.5px;letter-spacing:.06em;white-space:nowrap}
+  .mkt td.f{font-size:8.5px;padding-left:10px}
+  .reveal-all{line-height:1.2;padding:12px 18px 11px}
+
+  /* matches */
+  .match{grid-template-columns:auto 1fr;grid-template-areas:"d score" "t t" "c c" "b go";
+    gap:9px 12px;padding:16px 0}
+  .match .d{grid-area:d;align-self:center}
+  .match .score{grid-area:score;justify-self:end;align-self:center;min-width:0}
+  .match .t{grid-area:t;font-size:15px;max-width:100%}
+  .match .c{grid-area:c;font-size:8px}
+  .match .b{grid-area:b;justify-self:start}
+  .match .go{grid-area:go;justify-self:end}
+  .reveal-row{flex-direction:column;align-items:flex-start;gap:12px}
+
+  /* calendar + next stage + notes */
+  .cal{grid-template-columns:1fr 1fr}
+  .next{grid-template-columns:1fr;gap:20px;padding:24px 20px;margin-top:32px}
+  .next h3{font-size:23px}
+  .next .lock{text-align:left}
+  .note{flex-direction:column;gap:8px;padding:16px 18px}
+
+  /* competition page */
+  .comp-head{padding:26px 18px 0}
+  .crumb{font-size:8px;margin-bottom:22px}
+  .comp-head h1{font-size:13.5vw;margin-top:14px}
+  .comp-sub{font-size:17px;margin-top:12px}
+  .facts-row{display:grid;grid-template-columns:1fr 1fr;margin-top:26px}
+  .fact{padding:14px 14px 16px}
+  .lede{font-size:14px;line-height:1.75}
+
+  /* footer */
+  .foot-row{flex-direction:column;align-items:flex-start;gap:16px;padding:26px 18px}
+  .foot-src{padding:18px 18px 26px;font-size:7.5px;line-height:2}
+}
