@@ -3263,7 +3263,7 @@ SEASON2_COMPS = [
   ("Champions League", "Europe", "Not built yet", "mapped", ""),
   ("La Liga", "Spain", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/la-liga-2001-02.html"),
   ("Egyptian Premier League", "Egypt", "14 clubs &#183; 26 rounds &#183; every result", "open", "c/egyptian-premier-league-2001-02.html"),
-  ("Egypt Cup", "Egypt", "Not built yet", "mapped", ""),
+  ("Egypt Cup", "Egypt", "61 matches &#183; first round to the final", "open", "c/egypt-cup-2001-02.html"),
   ("CAF Champions League 2002", "Africa", "Not built yet", "mapped", ""),
   ("FA Cup", "England", "Not built yet", "mapped", ""),
   ("League Cup", "England", "Not built yet", "mapped", ""),
@@ -3463,6 +3463,82 @@ def build_league_season(title_html, kicker, rounds_file, out_name, season_page, 
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
 
+def build_cup_season(rounds_file, out_name, season_page, season_label, title_html, kicker,
+                     final_line, final_meta, final_scorers, intro, note, source_note):
+    import json
+    d = json.load(open(os.path.join(OUT, "data", rounds_file)))
+    labels = {"Round 1": "First round", "Round 2": "Second round", "Quarterfinals": "Quarter-finals",
+              "Semifinals": "Semi-finals"}
+    parts = ""
+    total = 0
+    no = 2
+    for r in d:
+        if r["name"] == "Final":
+            continue
+        out = ""
+        for i, t in enumerate(r["ties"], 1):
+            h, a = t["h"], t["a"]
+            l1h, l1a = _sc2(t["l1"]); l2h, l2a = _sc2(t["l2"])
+            try:
+                hg = int(l1h) + int(l2a); ag = int(l1a) + int(l2h)
+                agg = f'{hg}&#8211;{ag}'
+            except Exception:
+                agg = esc(t["l1"])
+            note = f' &#183; {esc(t["note"])}' if t.get("note") else ""
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(h)} v {esc(a)}</div>'
+                    f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
+                    + _legrow("first leg", h, a, l1h, l1a)
+                    + _legrow("second leg", a, h, l2h, l2a)
+                    + '</div>')
+        total += len(r["ties"]) * 2
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{labels.get(r["name"], r["name"])}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(r["ties"])} ties</div></div>{out}')
+        no += 1
+    fin = [r for r in d if r["name"] == "Final"][0]["single"][0]
+    fh, fa = fin["score"].split("-")
+    fgh, fga = es_scorers(fin["sc"], fh, fa)
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; {final_meta}</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>{esc(fin['h'])}</span>{crest(fin['h'], root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">{fh}&#8211;{fa}</div>
+        <div class="fc-t">{crest(fin['a'], root="../", cls="fc-cr")}<span>{esc(fin['a'])}</span></div>
+      </div>
+      <div class="fc-sub">{final_line}</div>
+      <div class="fc-goals"><span>{final_scorers}</span></div>
+    </div>"""
+    clubs = sorted({t["h"] for r in d for t in r["ties"]} | {t["a"] for r in d for t in r["ties"]})
+    facts = [("Clubs", str(len(clubs))), ("Matches", str(total + 1)), ("Winner", fin["h"]),
+             ("Final", f"{fh}&#8211;{fa} v {fin['a']}"), ("Venue", final_meta)]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../{season_page}">Season {season_label}</a> <span>/</span> <a href="../{season_page}#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>{kicker}</span></div>
+  <h1>{title_html}</h1>
+  <div class="comp-sub">{total + 1} matches &#183; five rounds &#183; two legs until the final</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">{final_meta}</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">{intro}</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div><p>{note}</p></div>
+  <div class="note"><div class="k">Sources</div><p>{source_note}</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season {season_label}</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../{season_page}" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season")
+    open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
+    print(out_name, "built:", total + 1, "matches")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
