@@ -3061,15 +3061,14 @@ function plRenderStand(host) {
   if (host.dataset.done) return;
   const n = +host.dataset.r;
   const rows = plTableAfter(n);
-  const alpha = rows.slice().sort((x,y) => x.t.localeCompare(y.t));
-  let h = '<div class="covgroup"><table class="pl-tbl gw"><thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead><tbody data-sortable="1">';
-  alpha.forEach(r => {
+  let h = '<table class="pl-tbl gw"><thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead><tbody>';
+  rows.forEach(r => {
     const gd = r.gd > 0 ? '+' + r.gd : r.gd;
-    h += '<tr data-pos="' + r.pos + '" data-name="' + r.t + '"><td class="pos cov">' + r.pos + '</td><td class="l">' + r.t + '</td>'
-      + '<td class="cov">' + r.p + '</td><td class="cov">' + r.w + '</td><td class="cov">' + r.d + '</td><td class="cov">' + r.l + '</td>'
-      + '<td class="cov">' + r.gf + '</td><td class="cov">' + r.ga + '</td><td class="cov">' + gd + '</td><td class="cov pts">' + r.pts + '</td></tr>';
+    h += '<tr><td class="pos">' + r.pos + '</td><td class="l">' + r.t + '</td>'
+      + '<td>' + r.p + '</td><td>' + r.w + '</td><td>' + r.d + '</td><td>' + r.l + '</td>'
+      + '<td>' + r.gf + '</td><td>' + r.ga + '</td><td>' + gd + '</td><td class="pts">' + r.pts + '</td></tr>';
   });
-  h += '</tbody></table><button class="reveal-tbl" type="button" data-label="Reveal the table">Reveal the table</button></div>';
+  h += '</tbody></table>';
   host.innerHTML = h;
   host.dataset.done = '1';
 }
