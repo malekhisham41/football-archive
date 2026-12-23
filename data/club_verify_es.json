@@ -1,0 +1,256 @@
+{
+ "Alavés": {
+  "fs": 28,
+  "tm": 27,
+  "match": 23,
+  "fs_only": [
+   "Pablo",
+   "Mario",
+   "Kike",
+   "José Javier Etxarri",
+   "Josete"
+  ]
+ },
+ "Athletic Bilbao": {
+  "fs": 30,
+  "tm": 27,
+  "match": 27,
+  "fs_only": [
+   "Igor Cuesta",
+   "David Karanka",
+   "Unai Expósito"
+  ]
+ },
+ "Barcelona": {
+  "fs": 35,
+  "tm": 31,
+  "match": 26,
+  "fs_only": [
+   "Abelardo Fernández",
+   "Alfonso Peréz",
+   "Gerard",
+   "Marcelo",
+   "Dani",
+   "Simão Sabrosa",
+   "Roberto Trashorras",
+   "Dani Tortolero",
+   "Mikel Arteta"
+  ]
+ },
+ "Celta Vigo": {
+  "fs": 32,
+  "tm": 35,
+  "match": 24,
+  "fs_only": [
+   "Tomás",
+   "Yago",
+   "Roberto",
+   "Jonathan",
+   "Jorge",
+   "Óscar",
+   "Pablo Cavallero",
+   "Manolo"
+  ]
+ },
+ "Deportivo La Coruña": {
+  "fs": 28,
+  "tm": 30,
+  "match": 27,
+  "fs_only": [
+   "Hélder"
+  ]
+ },
+ "Espanyol": {
+  "fs": 35,
+  "tm": 32,
+  "match": 30,
+  "fs_only": [
+   "Cristóbal",
+   "Gerard",
+   "Javi López",
+   "Arnal",
+   "Manolo Pérez"
+  ]
+ },
+ "Las Palmas": {
+  "fs": 31,
+  "tm": 30,
+  "match": 25,
+  "fs_only": [
+   "Ramón",
+   "José Eloy",
+   "Orlando Suarez",
+   "Ángel",
+   "Andrés Alberto",
+   "Jaime Ramón Molina"
+  ]
+ },
+ "Málaga": {
+  "fs": 31,
+  "tm": 28,
+  "match": 23,
+  "fs_only": [
+   "Rafa",
+   "Francisco Bravo",
+   "Basti",
+   "Edgar",
+   "Ismael",
+   "Juanito",
+   "Juanma",
+   "Juan Catalayud"
+  ]
+ },
+ "Mallorca": {
+  "fs": 30,
+  "tm": 42,
+  "match": 26,
+  "fs_only": [
+   "Carlos Domínguez",
+   "Miki",
+   "Ardijan Djokaj",
+   "Josemi"
+  ]
+ },
+ "Numancia": {
+  "fs": 28,
+  "tm": 27,
+  "match": 22,
+  "fs_only": [
+   "Gustavo",
+   "Iñaki",
+   "Manel",
+   "Bachi",
+   "Alfonso",
+   "Tito"
+  ]
+ },
+ "Osasuna": {
+  "fs": 31,
+  "tm": 30,
+  "match": 26,
+  "fs_only": [
+   "Gerardo",
+   "Sabino",
+   "Alfonso",
+   "Nuno",
+   "Juan Elía"
+  ]
+ },
+ "Oviedo": {
+  "fs": 37,
+  "tm": 32,
+  "match": 26,
+  "fs_only": [
+   "Esteban Andrés",
+   "Juan Antonio González",
+   "Jaime",
+   "Rubén",
+   "Ivo",
+   "Oliver",
+   "Raúl García Lozano",
+   "Helio",
+   "José Jorge Saavedra",
+   "Fábio Pinto",
+   "Iván Pinel"
+  ]
+ },
+ "Racing Santander": {
+  "fs": 37,
+  "tm": 33,
+  "match": 30,
+  "fs_only": [
+   "Txema",
+   "Jaime",
+   "Juanma",
+   "Mora",
+   "Nacho Rodríguez",
+   "Pablo Casar",
+   "Dani Cobo"
+  ]
+ },
+ "Rayo Vallecano": {
+  "fs": 28,
+  "tm": 26,
+  "match": 22,
+  "fs_only": [
+   "Urbano",
+   "Míchel",
+   "Mauro",
+   "Helder",
+   "Iván Romero",
+   "Dupi"
+  ]
+ },
+ "Real Madrid": {
+  "fs": 37,
+  "tm": 34,
+  "match": 30,
+  "fs_only": [
+   "Alvaro",
+   "Carlos Sánchez",
+   "Sergio Sestelo",
+   "José Manuel Meca",
+   "Manu",
+   "Conrado Zafra",
+   "Miguel Angel Corona"
+  ]
+ },
+ "Real Sociedad": {
+  "fs": 34,
+  "tm": 32,
+  "match": 30,
+  "fs_only": [
+   "Loren",
+   "Luiz Alberto",
+   "Míkel Antía",
+   "Joseba Llorente"
+  ]
+ },
+ "Valencia": {
+  "fs": 33,
+  "tm": 28,
+  "match": 27,
+  "fs_only": [
+   "Jonathan",
+   "Manuel Cabezas",
+   "Alex Pascual",
+   "José Braulio",
+   "Curro Montoya",
+   "Gerardo"
+  ]
+ },
+ "Valladolid": {
+  "fs": 32,
+  "tm": 27,
+  "match": 21,
+  "fs_only": [
+   "Pablo Javier Richetti",
+   "Chema",
+   "Antonio López",
+   "Alberto",
+   "Fernando Fernández",
+   "Javi Baraja",
+   "Matías",
+   "Pablo",
+   "Rubén Pérez",
+   "Tariq",
+   "Julio José Iglesias"
+  ]
+ },
+ "Villarreal": {
+  "fs": 29,
+  "tm": 26,
+  "match": 20,
+  "fs_only": [
+   "Moisés",
+   "Jaime",
+   "Víctor Manuel",
+   "Unai",
+   "Gerikoitz Basauri",
+   "José Manuel Roca",
+   "Pablo Box",
+   "Sergio Morán",
+   "Xavi Gracia"
+  ]
+ }
+}

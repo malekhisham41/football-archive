@@ -1838,6 +1838,7 @@ def build_club_pages():
 def build_es_club_pages():
     import json
     sq = json.load(open(os.path.join(OUT, "data", "clubs_es_squad.json")))
+    ver = json.load(open(os.path.join(OUT, "data", "club_verify_es.json")))
     os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
     made = 0
     for club, d in sq.items():
@@ -1850,6 +1851,20 @@ def build_es_club_pages():
         squad_tbl = ('<table class="pl-tbl"><thead><tr><th>No</th><th class="l">Player</th><th>Pos</th>'
                      '<th>Born</th><th class="l">Birthplace</th><th class="l">Previous club</th></tr></thead>'
                      f'<tbody>{squad_rows}</tbody></table>')
+        v = ver.get(club) or {}
+        if v.get("fs"):
+            only = v.get("fs_only") or []
+            if only:
+                only_txt = ("These %d appear only in the FootballSquads list; some are reserve or youth "
+                            "players, others the same man under another spelling: %s. ") % (len(only), ", ".join(only))
+            else:
+                only_txt = "Every name appears in both lists. "
+            verify_html = ('<div class="note" style="margin-top:34px"><div class="k">Cross-check</div><p>'
+                           "Checked against Transfermarkt's 2000/01 squad for this club: %d of %d names appear "
+                           "in both. " % (v["match"], v["fs"]) + only_txt +
+                           "Transfermarkt lists %d players for the season.</p></div>" % v.get("tm", 0))
+        else:
+            verify_html = ""
         body = f"""
 <section class="comp-head">
   <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/la-liga.html">La Liga</a></div>
@@ -1861,6 +1876,7 @@ def build_es_club_pages():
   <div class="sec-head" id="squad"><div class="no">01</div><h2>The squad</h2><div class="fill"></div>
     <div class="meta">{len(squad)} players</div></div>
   {squad_tbl}
+  {verify_html}
   <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
     <div class="meta">Not sourced yet</div></div>
   <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet. Spanish club season articles on Wikipedia are far thinner than the English ones, so rather than guess or leave an empty table, this page says so and stops.</p>
