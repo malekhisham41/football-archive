@@ -331,10 +331,10 @@ COMPS = [
    note="Built: the match in Cairo, with scorers and attendance."),
 
  dict(id="arab-cup", name="Arab Cup", short="Arab Cup", region="Arab world", group="Local · Egypt and Africa",
-   format="Zonal mini-leagues, then a final tournament", status="mapped",
-   facts=[("Edition","17th &#183; 2001"),("Winner","Al-Sadd (Doha)")],
+   format="Zonal mini-leagues, then a final tournament", status="open",
+   facts=[("Edition","17th &#183; 2001"),("Winner","Al-Sadd (Doha)"),("Final","3&#8211;1 v MC Oran")],
    intro="The 17th Arab Club Champions Cup, the edition that ran through this season and the last before the competition was merged. Zamalek were Egypt's entrant and played their qualifying ties in August 2000.",
-   note="Not built yet: the source lays this edition out as zonal mini-leagues with withdrawals and unplayed matches, so it needs its own pass rather than a rushed page."),
+   note="Built: final stage complete, Zone 1 complete; Zones 2-4 with participants and qualifiers only, as the source gives."),
 
  dict(id="wc-qualifying", name="World Cup 2002 qualifying", short="World Cup qualifying",
    region="International", group="International", format="Confederation groups · Apr 2000 — Jul 2001",
@@ -3057,6 +3057,109 @@ def build_afcon_qual():
     print("afcon qualifying built:", len(ties), "ties")
 
 
+def build_arab_cup():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "arabchamp2001.json")))
+    def tbl(rows, label="Team"):
+        out = ('<table class="pl-tbl"><thead><tr><th></th><th class="l">%s</th><th>P</th><th>W</th><th>D</th>'
+               '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>' % label)
+        for t in rows:
+            try:
+                gd = int(t["gf"]) - int(t["ga"]); gds = f'{gd:+d}'
+            except Exception:
+                gds = ""
+            nm = t["team"]
+            out += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cn3">{crest(nm, root="../")}'
+                    f'<span>{esc(nm)}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                    f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gds}</td><td class="pts">{t["pts"]}</td></tr>')
+        return out + '</tbody></table>'
+    def mrows(ms, start=1):
+        out = ""
+        for i, m in enumerate(ms, start):
+            if m["score"] == "n/p":
+                out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                        f'<div class="ko-t">{esc(m["h"])} v {esc(m["a"])}</div>'
+                        f'<div class="ko-agg">not played</div></div></div>')
+                continue
+            hs, as_ = m["score"].split("-")
+            gh, ga = es_scorers(m["sc"], hs, as_)
+            out += cl_row(i, m["date"], m["h"], m["a"], hs, as_, "", "", gh, ga)
+        return out
+    g1 = d["groups"][0]; g2 = d["groups"][1]
+    sf = [k for k in d["ko"] if k["name"] == "Semifinals"][0]
+    fin = [k for k in d["ko"] if k["name"] == "Final"][0]
+    zone1 = d["zones"][0]
+    zrows = ""
+    for z in d["zones"][1:]:
+        parts = [n.replace("participants:", "").strip() for n in z["notes"] if n.startswith("participants")]
+        qual = [n.replace("qualified:", "").strip() for n in z["notes"] if n.startswith("qualified")]
+        zrows += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">&#183;</div>'
+                  f'<div class="ko-t">{esc(z["name"])}</div>'
+                  f'<div class="ko-agg">{"qualified: " + esc(", ".join(qual)) if qual else ""}</div></div>'
+                  f'<div style="font-size:12.5px;color:var(--dim);padding:10px 0;line-height:1.6">'
+                  f'{esc(" ".join(parts))}</div></div>')
+    facts = [("Edition", "17th &#183; 2001"), ("Winner", "Al-Sadd (Doha)"), ("Final", "3&#8211;1 v MC Oran"),
+             ("Final stage", "Doha &#183; 28 November &#8212; 12 December 2001"), ("Egypt", "Zamalek, qualifying round")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Arab world</span></div>
+  <h1>Arab Club<br>Champions Cup</h1>
+  <div class="comp-sub">17th edition &#183; zonal qualifying through 2000 and 2001 &#183; final stage in Doha, November &#8212; December 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Doha &#183; 10 December 2001</div></div>
+  <div class="final-card">
+    <div class="fc-k">Final &#183; Doha &#183; 10 December 2001</div>
+    <div class="fc-line">
+      <div class="fc-t"><span>Al-Sadd</span>{crest("Al-Sadd", root="../", cls="fc-cr")}</div>
+      <div class="fc-sc">3&#8211;1</div>
+      <div class="fc-t">{crest("MC Oran", root="../", cls="fc-cr")}<span>MC Oran</span></div>
+    </div>
+    <div class="fc-sub">Ahmed Khalifa scored twice and John Otaka once</div>
+    <div class="fc-goals"><span>Khalifa 25&#8242;, 53&#8242;, Otaka 82&#8242;</span><span>Hadou 61&#8242; pen</span></div>
+  </div>
+  <p class="lede" style="margin-top:26px">Al-Sadd, hosts of the final stage, won the last Arab Club Champions Cup before the competition was merged into the Prince Faysal bin Fahad Tournament. MC Oran had knocked out Al-Ahly of Jeddah on penalties in the semi-final.</p>
+
+  <div class="sec-head" id="g1"><div class="no">02</div><h2>Final stage &#183; Group 1</h2><div class="fill"></div>
+    <div class="meta">{len(g1["matches"])} matches</div></div>
+  <div class="tbl-wrap">{tbl(g1["table"])}</div><div class="ko-div">Matches</div>{mrows(g1["matches"])}
+
+  <div class="sec-head" id="g2"><div class="no">03</div><h2>Final stage &#183; Group 2</h2><div class="fill"></div>
+    <div class="meta">{len(g2["matches"])} matches</div></div>
+  <div class="tbl-wrap">{tbl(g2["table"])}</div><div class="ko-div">Matches</div>{mrows(g2["matches"])}
+  <p style="font-size:12.5px;color:var(--dim);margin-top:14px">Al-Faysali withdrew from the group; their matches are shown as not played.</p>
+
+  <div class="sec-head" id="sf"><div class="no">04</div><h2>Semi-finals</h2><div class="fill"></div>
+    <div class="meta">7 December 2001</div></div>
+  {mrows(sf["matches"])}
+
+  <div class="sec-head" id="z1"><div class="no">05</div><h2>Preliminary stage &#183; Zone 1</h2><div class="fill"></div>
+    <div class="meta">{len(zone1["matches"])} matches</div></div>
+  <div class="tbl-wrap">{tbl(zone1["table"])}</div><div class="ko-div">Matches</div>{mrows(zone1["matches"])}
+
+  <div class="sec-head" id="z234"><div class="no">06</div><h2>Preliminary stage &#183; Zones 2, 3 and 4</h2><div class="fill"></div>
+    <div class="meta">Participants and qualifiers</div></div>
+  {zrows}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>The final stage is complete: both groups with their tables and every match, the semi-finals and the final. Zone 1 of the preliminary stage is here with its table and all fifteen matches. Zones 2, 3 and 4 are listed with their participants and who came through, because the source gives no match results for them &#8212; that is a gap in the record, not something left out. Also not carried: lineups, attendances and video.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date and scorer from the RSSSF archive of the 17th Arab Club Champions Cup. Single source. The 16th edition was completed in April 2000, before this season began.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Arab Club Champions Cup 2001 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "arab-cup.html"), "w").write(doc)
+    print("arab cup built")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup()
     print("built:", sorted(os.listdir(OUT)))

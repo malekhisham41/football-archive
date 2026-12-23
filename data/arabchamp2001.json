@@ -1,0 +1,434 @@
+{
+ "zones": [
+  {
+   "kind": "zone",
+   "name": "Zone 1",
+   "matches": [
+    {
+     "date": "Jan 3",
+     "h": "Ain",
+     "score": "2-1",
+     "a": "West Riffa",
+     "sc": "Subeit Khater 53, Salem Johar 86: Hameed Darwish 82"
+    },
+    {
+     "date": "Jan 4",
+     "h": "Ittihad J",
+     "score": "0-1",
+     "a": "Salmiya",
+     "sc": "Jasem Al-Huwaidi 29"
+    },
+    {
+     "date": "Jan 4",
+     "h": "Zofar",
+     "score": "2-0",
+     "a": "Ittihad D",
+     "sc": "Salem Al-Katheeri 79, Hani Al-Dhabet 91pen"
+    },
+    {
+     "date": "Jan 6",
+     "h": "Ain",
+     "score": "2-1",
+     "a": "Salmiya",
+     "sc": "Subeit Khater 47, Ghareeb Hareb 70; Jasem Al-Huwaidi 95"
+    },
+    {
+     "date": "Jan 6",
+     "h": "West Riffa",
+     "score": "1-4",
+     "a": "Ittihad D",
+     "sc": "Hussain Humaida 71; Ali Al-Kaabi 11, Abdulla Al-Mazroo'e 53, 92, Saad Masoud 57og"
+    },
+    {
+     "date": "Jan 7",
+     "h": "Ittihad J",
+     "score": "0-0",
+     "a": "Zofar",
+     "sc": ""
+    },
+    {
+     "date": "Jan 8",
+     "h": "Ain",
+     "score": "1-0",
+     "a": "Ittihad D",
+     "sc": "Gahreeb Hareb 45"
+    },
+    {
+     "date": "Jan 9",
+     "h": "Salmiya",
+     "score": "0-1",
+     "a": "Zofar",
+     "sc": "Ahmed Ba-Alawi 34"
+    },
+    {
+     "date": "Jan 9",
+     "h": "West Riffa",
+     "score": "0-7",
+     "a": "Ittihad J",
+     "sc": "Al-Hassan Al-Yami 5, 33, 63pen, 67, Marzooq Al-Otaibi 19, 92, Saleh Al-Saqri 38"
+    },
+    {
+     "date": "Jan 11",
+     "h": "Salmiya",
+     "score": "1-1",
+     "a": "West Riffa",
+     "sc": "Bashar Abdulla 51pen; Saad Masoud 88pen"
+    },
+    {
+     "date": "Jan 11",
+     "h": "Ittihad D",
+     "score": "0-1",
+     "a": "Ittihad J",
+     "sc": "Tareq Omar 93"
+    },
+    {
+     "date": "Jan 12",
+     "h": "Ain",
+     "score": "1-0",
+     "a": "Zofar",
+     "sc": "Fahad Ali 9"
+    },
+    {
+     "date": "Jan 13",
+     "h": "Ittihad D",
+     "score": "2-2",
+     "a": "Salmiya",
+     "sc": "Abdulla Al-Maz-roo'e 5pen, Yousef Adam 74: Jasem Al-Huwaidi 45pen, 62"
+    },
+    {
+     "date": "Jan 14",
+     "h": "Zofar",
+     "score": "3-2",
+     "a": "West Riffa",
+     "sc": "Hassan Al-Hedhari, ?, Salem Al-Kathiri 84; Hussain Hamaida 79, Ahmed Taleb 93"
+    },
+    {
+     "date": "Jan 14",
+     "h": "Ain",
+     "score": "0-2",
+     "a": "Ittihad J",
+     "sc": "Al-Hassan Al-Yami 23, 78"
+    }
+   ],
+   "table": [
+    {
+     "pos": "1",
+     "team": "Al-Ain",
+     "p": "5",
+     "w": "4",
+     "d": "0",
+     "l": "1",
+     "gf": "6",
+     "ga": "4",
+     "pts": "12"
+    },
+    {
+     "pos": "2",
+     "team": "Al-Ittihad Jeddah",
+     "p": "5",
+     "w": "3",
+     "d": "1",
+     "l": "1",
+     "gf": "10",
+     "ga": "1",
+     "pts": "10"
+    },
+    {
+     "pos": "3",
+     "team": "Zofar",
+     "p": "5",
+     "w": "3",
+     "d": "1",
+     "l": "1",
+     "gf": "6",
+     "ga": "3",
+     "pts": "10"
+    },
+    {
+     "pos": "4",
+     "team": "Salmiya",
+     "p": "5",
+     "w": "1",
+     "d": "2",
+     "l": "2",
+     "gf": "5",
+     "ga": "6",
+     "pts": "5"
+    },
+    {
+     "pos": "5",
+     "team": "Al-Ittihad Doha",
+     "p": "5",
+     "w": "1",
+     "d": "1",
+     "l": "3",
+     "gf": "6",
+     "ga": "7",
+     "pts": "4"
+    },
+    {
+     "pos": "6",
+     "team": "West Riffa",
+     "p": "5",
+     "w": "0",
+     "d": "1",
+     "l": "4",
+     "gf": "5",
+     "ga": "17",
+     "pts": "1"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "kind": "zone",
+   "name": "Zone 2 (in Jeddah)",
+   "matches": [],
+   "table": [],
+   "notes": [
+    "participants: Al-Ahly (Saudi Arabia), Al-Merreikh (Sudan), Al-Ahli (Yemen)",
+    "qualified: Al-Ahly (Jeddah), Al-Ahli (Sana)"
+   ]
+  },
+  {
+   "kind": "zone",
+   "name": "Zone 3",
+   "matches": [],
+   "table": [],
+   "notes": [
+    "participants: MC Oran (Algeria), MAS Fès (Morocco), Al-Ahly Tripoli (Libya),",
+    "qualified: MC Oran"
+   ]
+  },
+  {
+   "kind": "zone",
+   "name": "Zone 4 (in Amman, Jordan)",
+   "matches": [],
+   "table": [],
+   "notes": [
+    "participants: Al-Faysali (Jordan), Hottin (Syria), Al-Nijmeh (Lebanon),",
+    "qualified: Al-Faysali, Hottin"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "kind": "group",
+   "name": "Group 1",
+   "matches": [
+    {
+     "date": "28-11",
+     "h": "Ahli Sana",
+     "score": "2-1",
+     "a": "Sadd",
+     "sc": "Talal Ahmed 67, 76; Karim Bagheri 90"
+    },
+    {
+     "date": "28-11",
+     "h": "Hottin",
+     "score": "0-2",
+     "a": "MC Oran",
+     "sc": "Saied Ahmed Zarouki 7, Faris El-Ouni"
+    },
+    {
+     "date": "30-11",
+     "h": "Ahli Sana",
+     "score": "0-3",
+     "a": "MC Oran",
+     "sc": "El-Cheikh Binrizgha 28, Fares El-Ouni 42, 58"
+    },
+    {
+     "date": "30-11",
+     "h": "Hottin",
+     "score": "1-6",
+     "a": "Sadd",
+     "sc": ""
+    },
+    {
+     "date": "3-12",
+     "h": "Ahli Sana",
+     "score": "1-1",
+     "a": "Hottin",
+     "sc": "Omar Al-Barek 85; Talal Shuman 92"
+    },
+    {
+     "date": "3-12",
+     "h": "MC Oran",
+     "score": "0-7",
+     "a": "Sadd",
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": "1",
+     "team": "Al-Sadd (Doha)",
+     "p": "3",
+     "w": "2",
+     "d": "0",
+     "l": "1",
+     "gf": "14",
+     "ga": "3",
+     "pts": "6"
+    },
+    {
+     "pos": "2",
+     "team": "MC Oran",
+     "p": "3",
+     "w": "2",
+     "d": "0",
+     "l": "1",
+     "gf": "5",
+     "ga": "7",
+     "pts": "6"
+    },
+    {
+     "pos": "3",
+     "team": "Al-Ahli (Sana)",
+     "p": "3",
+     "w": "1",
+     "d": "1",
+     "l": "1",
+     "gf": "3",
+     "ga": "5",
+     "pts": "4"
+    },
+    {
+     "pos": "4",
+     "team": "Hottin (Latakia)",
+     "p": "3",
+     "w": "0",
+     "d": "1",
+     "l": "2",
+     "gf": "2",
+     "ga": "9",
+     "pts": "1"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "kind": "group",
+   "name": "Group 2",
+   "matches": [
+    {
+     "date": "29-11",
+     "h": "Rayyan",
+     "score": "0-5",
+     "a": "Ahly Jeddah",
+     "sc": ""
+    },
+    {
+     "date": "29-11",
+     "h": "Sfaxien",
+     "score": "2-2",
+     "a": "Faysali        [Faysali withdrew; result annulled]",
+     "sc": ""
+    },
+    {
+     "date": "1-12",
+     "h": "Rayyan",
+     "score": "n/p",
+     "a": "Faysali",
+     "sc": ""
+    },
+    {
+     "date": "1-12",
+     "h": "Sfaxien",
+     "score": "2-2",
+     "a": "Ahly Jeddah",
+     "sc": "Ndai Tnima 53, Imad Binyounis 80pen; Fahad Fallata 3, Walid Al-Jizani 13"
+    },
+    {
+     "date": "4-12",
+     "h": "Rayyan",
+     "score": "5-1",
+     "a": "Sfaxien",
+     "sc": "Bashar Abdulla 6, 81, 90, Jasem Al-Huwaidi 9, 46; Sami El-Trabilsi 67"
+    },
+    {
+     "date": "4-12",
+     "h": "Faysali",
+     "score": "n/p",
+     "a": "Ahly Jeddah",
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": "1",
+     "team": "Al-Ahly (Jeddah)",
+     "p": "2",
+     "w": "1",
+     "d": "1",
+     "l": "0",
+     "gf": "7",
+     "ga": "2",
+     "pts": "4"
+    },
+    {
+     "pos": "2",
+     "team": "Al-Rayyan",
+     "p": "2",
+     "w": "1",
+     "d": "0",
+     "l": "1",
+     "gf": "5",
+     "ga": "6",
+     "pts": "3"
+    },
+    {
+     "pos": "3",
+     "team": "CS Sfaxien",
+     "p": "2",
+     "w": "0",
+     "d": "1",
+     "l": "1",
+     "gf": "3",
+     "ga": "7",
+     "pts": "1"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "ko": [
+  {
+   "kind": "ko",
+   "name": "Semifinals",
+   "matches": [
+    {
+     "date": "7-12",
+     "h": "Sadd",
+     "score": "5-1",
+     "a": "Al-Rayyan",
+     "sc": ""
+    },
+    {
+     "date": "7-12",
+     "h": "Al-Ahly (J)",
+     "score": "2-2",
+     "a": "MC Oran        [aet, 3-5 pen]",
+     "sc": ""
+    }
+   ],
+   "table": [],
+   "notes": []
+  },
+  {
+   "kind": "ko",
+   "name": "Final",
+   "matches": [
+    {
+     "date": "10-12",
+     "h": "Sadd",
+     "score": "3-1",
+     "a": "MC Oran",
+     "sc": "Ahmed Khalifa 25, 53, John Ottaka 82; Maoulai Hadou 61pen"
+    }
+   ],
+   "table": [],
+   "notes": []
+  }
+ ]
+}
