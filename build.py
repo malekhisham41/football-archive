@@ -288,9 +288,10 @@ COMPS = [
    intro="The summer route into Europe, played before the domestic seasons started.", note="Mapped, not built."),
 
  dict(id="caf-champions-league", name="CAF Champions League", short="CAF Champions League", region="Africa",
-   group="African", format="Two-legged knockout across the calendar year", status="mapped",
-   facts=[("Al Ahly","Egypt's entrant")],
-   intro="Africa's club championship, played across the calendar year.", note="Mapped, not built."),
+   group="African", format="Two-legged knockout, two groups of four, then a two-legged final", status="open",
+   facts=[("Champion","Al Ahly"),("Final","1&#8211;1 and 0&#8211;3 v Mamelodi Sundowns")],
+   intro="Africa's club championship, played across the calendar year. Al Ahly won it in December 2001.",
+   note="Built: every tie of the 2001 competition, both group tables, and the two-legged final."),
 
  dict(id="caf-cup", name="CAF Cup", short="CAF Cup", region="Africa", group="African",
    format="Two-legged knockout", status="mapped", facts=[],
