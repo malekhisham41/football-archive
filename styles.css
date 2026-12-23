@@ -469,7 +469,11 @@ a.comp:hover .cn{color:var(--brass)}
   .crumb{font-size:8px;margin-bottom:22px}
   .comp-head h1{font-size:13.5vw;margin-top:14px}
   .comp-sub{font-size:17px;margin-top:12px}
-  .facts-row{display:grid;grid-template-columns:1fr 1fr;margin-top:26px}
+  .facts-row{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:26px;background:transparent}
+  .fact{border-left:0}
+  .fact:nth-child(2n){border-left:1px solid var(--hair)}
+  .fact:nth-child(n+3){border-top:1px solid var(--hair)}
+  .fact:last-child:nth-child(odd){grid-column:1/-1;border-left:0}
   .fact{padding:14px 14px 16px}
   .lede{font-size:14px;line-height:1.75}
 
