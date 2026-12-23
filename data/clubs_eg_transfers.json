@@ -1,0 +1,710 @@
+{
+ "Al Ahly": {
+  "in": [
+   {
+    "player": "Samir Kamouna",
+    "club": "1.FC K'lautern",
+    "fee": "?"
+   },
+   {
+    "player": "Khaled Bebo",
+    "club": "Ismaily",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Farouk",
+    "club": "Ankaragücü",
+    "fee": "?"
+   },
+   {
+    "player": "Hussein Amin",
+    "club": "Dina Farms",
+    "fee": "?"
+   },
+   {
+    "player": "Robert Akaruye",
+    "club": "Lobi Stars Nigeria",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed El Sayed",
+    "club": "Al Ahly U19",
+    "fee": "-"
+   },
+   {
+    "player": "Hossam Ghaly",
+    "club": "Al Ahly U21",
+    "fee": "-"
+   },
+   {
+    "player": "Hossam Hassan",
+    "club": "Al-Ain United Arab Emirates",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Ibrahim Hassan",
+    "club": "Zamalek",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Hossam Hassan",
+    "club": "Zamalek",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Azima",
+    "club": "Fortuna Köln Regionalliga Nord",
+    "fee": "?"
+   },
+   {
+    "player": "Mostafa Kamal",
+    "club": "Qanah",
+    "fee": "?"
+   },
+   {
+    "player": "Yakubu Yusif",
+    "club": "Ch. Brothers National Football League ('96-'07)",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Farouk",
+    "club": "Ankaragücü",
+    "fee": "?"
+   },
+   {
+    "player": "Moshir Hanafi",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Dina Farms": {
+  "in": [
+   {
+    "player": "Hamad Ibrahim",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Abdallah",
+    "club": "Zamalek",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Ashraf Youssef",
+    "club": "SH Sohag",
+    "fee": "?"
+   },
+   {
+    "player": "Yasser Mohamed",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Mahmoud Abdelhakim",
+    "club": "Unknown",
+    "fee": "?"
+   },
+   {
+    "player": "Hussein Amin",
+    "club": "Al Ahly",
+    "fee": "?"
+   },
+   {
+    "player": "Hesham Ibrahim",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Al Masry": {
+  "in": [
+   {
+    "player": "Yasser El Kinany",
+    "club": "Mansoura",
+    "fee": "?"
+   },
+   {
+    "player": "Tamer Bagato",
+    "club": "Suez SC",
+    "fee": "?"
+   },
+   {
+    "player": "Mazhar Abdelrahman",
+    "club": "El Mokawloon",
+    "fee": "?"
+   },
+   {
+    "player": "Yasser Mohamed",
+    "club": "Dina Farms",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Saher",
+    "club": "Zamalek U21",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Shawky",
+    "club": "Masry U21",
+    "fee": "-"
+   }
+  ],
+  "out": [
+   {
+    "player": "Effat Sayed Nassar",
+    "club": "Siirtspor",
+    "fee": "?"
+   },
+   {
+    "player": "Hassan Nasr",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "Mowafak El Basha",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "Hamad Ibrahim",
+    "club": "Dina Farms",
+    "fee": "?"
+   },
+   {
+    "player": "Elhassan Mohamed",
+    "club": "Zamalek",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Heshmat",
+    "club": "Qanah",
+    "fee": "?"
+   }
+  ]
+ },
+ "Mokawloon al-Arab": {
+  "in": [
+   {
+    "player": "Ahmed Fekri",
+    "club": "Qanah",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Abdelnaser Mohamed",
+    "club": "Tersana",
+    "fee": "?"
+   },
+   {
+    "player": "Mazhar Abdelrahman",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Abdelrahim El Nagar",
+    "club": "Asyut Cement",
+    "fee": "?"
+   }
+  ]
+ },
+ "Al Mehalla": {
+  "in": [
+   {
+    "player": "Ramadan Ragab",
+    "club": "Zamalek U21",
+    "fee": "?"
+   },
+   {
+    "player": "Momen Abdelghafar",
+    "club": "Qanah",
+    "fee": "?"
+   },
+   {
+    "player": "Tallal Aboul-Magd",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "El Louzi",
+    "club": "Baladiya",
+    "fee": "?"
+   },
+   {
+    "player": "Karam Gaber",
+    "club": "A. Nag Hamadi",
+    "fee": "?"
+   },
+   {
+    "player": "Amir Salah",
+    "club": "Zamalek U21",
+    "fee": "?"
+   }
+  ],
+  "out": []
+ },
+ "Ismaily": {
+  "in": [
+   {
+    "player": "Abdulrazak Ekpoki",
+    "club": "Plateau United Nigeria",
+    "fee": "?"
+   },
+   {
+    "player": "Tarek Mostafa",
+    "club": "Ankaragücü",
+    "fee": "?"
+   },
+   {
+    "player": "Amr El Dali",
+    "club": "Team FC",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Khaled Bebo",
+    "club": "Al Ahly",
+    "fee": "?"
+   },
+   {
+    "player": "Tarek Fahim",
+    "club": "Qanah",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Samy",
+    "club": "Tersana",
+    "fee": "?"
+   },
+   {
+    "player": "Abdelkader El Brazi",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Ittihad Alexandria": {
+  "in": [
+   {
+    "player": "Abu Bakar Bah",
+    "club": "Tersana",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Hassan Mostafa",
+    "club": "Al Ahly U21",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Mostafa Reyad",
+    "club": "Retired",
+    "fee": "?"
+   },
+   {
+    "player": "Kofta",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "Karam Morsi",
+    "club": "Unknown",
+    "fee": "?"
+   },
+   {
+    "player": "Magdy El Rashidi",
+    "club": "Tersana",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed El Kass",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Amr El Hadidi Defender",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Koroum": {
+  "in": [
+   {
+    "player": "Ahmed Gomaa",
+    "club": "G. Shebin",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Elsayed Zaki Defender",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Ahmed El Shazly",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Mansoura": {
+  "in": [
+   {
+    "player": "Bedeir Sherbini",
+    "club": "El Sharkia SC",
+    "fee": "?"
+   },
+   {
+    "player": "Islam Abdallah",
+    "club": "Unknown",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Farghaly",
+    "club": "Aswan SC",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Yasser El Kinany",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Ashraf Mamdouh",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "Tamer Abdelhamid",
+    "club": "Zamalek",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Eid",
+    "club": "Baladiya",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed El Mahali Defender",
+    "club": "Qanah",
+    "fee": "?"
+   },
+   {
+    "player": "Yasser Farouk",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Qanat": {
+  "in": [
+   {
+    "player": "Tarek Fahim",
+    "club": "Ismaily",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Ayoub",
+    "club": "El Sharkia SC",
+    "fee": "?"
+   },
+   {
+    "player": "Mostafa Kamal",
+    "club": "Al Ahly",
+    "fee": "?"
+   },
+   {
+    "player": "Cherno Mansaray",
+    "club": "Al-Shabab United Arab Emirates",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed El Mahali Defender",
+    "club": "Mansoura",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Heshmat",
+    "club": "El Masry",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Momen Abdelghafar",
+    "club": "El Mahalla",
+    "fee": "?"
+   },
+   {
+    "player": "Zamel Hilel",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Fekri",
+    "club": "El Mokawloon",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Fekri",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Reda Abdel-Aal",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Fawzi Gamal",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Amr Anwar",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Hamada Faty",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Sohag Railways": {
+  "in": [
+   {
+    "player": "Ashraf Youssef",
+    "club": "Dina Farms",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed Abdelraouf",
+    "club": "Suez SC",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Saad Metwali",
+    "club": "Team FC",
+    "fee": "?"
+   }
+  ]
+ },
+ "Al Tersana": {
+  "in": [
+   {
+    "player": "Abdelnaser Mohamed",
+    "club": "El Mokawloon",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Samy",
+    "club": "Ismaily",
+    "fee": "?"
+   },
+   {
+    "player": "Mouhanad Bouchi",
+    "club": "Al-Ahli SC Syria",
+    "fee": "?"
+   },
+   {
+    "player": "Mohannad Al Boushi",
+    "club": "Al-Ahli SC Syria",
+    "fee": "?"
+   },
+   {
+    "player": "Gharib Hafez",
+    "club": "Suez SC",
+    "fee": "?"
+   },
+   {
+    "player": "Magdy El Rashidi",
+    "club": "Ittihad Alex",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Abu Bakar Bah",
+    "club": "Ittihad Alex",
+    "fee": "free transfer"
+   }
+  ]
+ },
+ "Zamalek": {
+  "in": [
+   {
+    "player": "Ibrahim Hassan",
+    "club": "Al Ahly",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Hazem Emam",
+    "club": "Udinese",
+    "fee": "?"
+   },
+   {
+    "player": "Hossam Abdelmonem",
+    "club": "Kocaelispor",
+    "fee": "?"
+   },
+   {
+    "player": "Hossam Hassan",
+    "club": "Al Ahly",
+    "fee": "?"
+   },
+   {
+    "player": "Medhat Abdelhadi",
+    "club": "Kocaelispor",
+    "fee": "?"
+   },
+   {
+    "player": "Tamer Abdelhamid",
+    "club": "Mansoura",
+    "fee": "?"
+   },
+   {
+    "player": "Elhassan Mohamed",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed El Fayoumi",
+    "club": "Zamalek U19",
+    "fee": "-"
+   }
+  ],
+  "out": [
+   {
+    "player": "Mido",
+    "club": "Gent Jupiler Liga",
+    "fee": "€420.0K"
+   },
+   {
+    "player": "Soumaila Coulibaly",
+    "club": "Freiburg",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Mohamed El Kout",
+    "club": "Team FC",
+    "fee": "?"
+   },
+   {
+    "player": "Ahmed Abdallah",
+    "club": "Dina Farms",
+    "fee": "?"
+   },
+   {
+    "player": "Ayman Abdelaziz",
+    "club": "Kocaelispor",
+    "fee": "?"
+   },
+   {
+    "player": "Medhat Abdelhadi",
+    "club": "Kocaelispor",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Ma'aden": {
+  "in": [
+   {
+    "player": "Wael Kondi",
+    "club": "A. Nag Hamadi",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Hassan Nasr",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Kofta",
+    "club": "Ittihad Alex",
+    "fee": "?"
+   },
+   {
+    "player": "Mohamed El Kout",
+    "club": "Zamalek",
+    "fee": "?"
+   },
+   {
+    "player": "Zamel Hilel",
+    "club": "Qanah",
+    "fee": "?"
+   },
+   {
+    "player": "Mowafak El Basha",
+    "club": "El Masry",
+    "fee": "?"
+   },
+   {
+    "player": "Nader El-Sayed",
+    "club": "Club Brugge Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Ashraf Mamdouh",
+    "club": "Mansoura",
+    "fee": "?"
+   },
+   {
+    "player": "Amr Abdou",
+    "club": "Unknown",
+    "fee": "?"
+   },
+   {
+    "player": "Saad Metwali",
+    "club": "SH Sohag",
+    "fee": "?"
+   },
+   {
+    "player": "Hany Younes",
+    "club": "A. Nag Hamadi",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "Tallal Aboul-Magd",
+    "club": "El Mahalla",
+    "fee": "?"
+   },
+   {
+    "player": "Amr El Dali",
+    "club": "Ismaily",
+    "fee": "?"
+   },
+   {
+    "player": "Emad Ayoub",
+    "club": "Sohag FC",
+    "fee": "?"
+   },
+   {
+    "player": "Atef Abdelhady",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Yehia Nabil Defender",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ }
+}

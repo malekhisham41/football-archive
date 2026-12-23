@@ -1,0 +1,3772 @@
+{
+ "AC Milan": {
+  "in": [
+   {
+    "player": "Fernando Redondo",
+    "club": "Real Madrid",
+    "fee": "€17.50M"
+   },
+   {
+    "player": "Kakhaber Kaladze",
+    "club": "Dynamo Kyiv Vyshcha Liga",
+    "fee": "€16.00M"
+   },
+   {
+    "player": "Gianni Comandini",
+    "club": "LR Vicenza",
+    "fee": "€10.30M"
+   },
+   {
+    "player": "Roque Júnior",
+    "club": "Palmeiras",
+    "fee": "€8.50M"
+   },
+   {
+    "player": "Pablo García",
+    "club": "Atl. Madrileño 2ª B - Grupo I",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Luca Saudati",
+    "club": "FC Empoli",
+    "fee": "€500.0K"
+   },
+   {
+    "player": "Drazen Brncic",
+    "club": "Monza",
+    "fee": "?"
+   },
+   {
+    "player": "Paolo Ginestra",
+    "club": "Lecco Serie C1 - A",
+    "fee": "?"
+   },
+   {
+    "player": "Stefano Scardala",
+    "club": "Ancona",
+    "fee": "?"
+   },
+   {
+    "player": "Júlio César",
+    "club": "Real Madrid",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Michele Ferri",
+    "club": "Milan U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Luca Antonini",
+    "club": "Milan U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Andrea Rabito",
+    "club": "Milan U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Marco Donadel",
+    "club": "Milan U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Francesco Coco",
+    "club": "Torino",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Daniele Daino",
+    "club": "Perugia",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "George Weah",
+    "club": "Chelsea",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Pierluigi Orlandini",
+    "club": "Venezia",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Dida",
+    "club": "Corinthians",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Max Tonetto",
+    "club": "Bologna",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Massimo Oddo",
+    "club": "Napoli",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Carlo Teodorani",
+    "club": "Ternana",
+    "fee": "End of loan 31/01/2001"
+   },
+   {
+    "player": "Matteo Pelatti",
+    "club": "Sassuolo Serie C2 - B",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Mattia Graffiedi",
+    "club": "Ternana",
+    "fee": "End of loan 14/01/2001"
+   },
+   {
+    "player": "Matteo Contini",
+    "club": "Livorno Serie C1 - A",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Samir Beloufa",
+    "club": "Monza",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Diego De Ascentis",
+    "club": "Torino",
+    "fee": "€6.00M"
+   },
+   {
+    "player": "Roberto Ayala",
+    "club": "Valencia",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Luca Saudati",
+    "club": "Perugia",
+    "fee": "€3.50M"
+   },
+   {
+    "player": "Carlo Teodorani",
+    "club": "Hellas Verona",
+    "fee": "€2.28M"
+   },
+   {
+    "player": "Massimo Oddo",
+    "club": "Hellas Verona",
+    "fee": "€1.00M"
+   },
+   {
+    "player": "Taribo West",
+    "club": "Derby",
+    "fee": "Loan fee: €750.0K"
+   },
+   {
+    "player": "Alessandro Budel",
+    "club": "Spezia Calcio Serie C1 - A",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Fabricio Coloccini",
+    "club": "San Lorenzo Clausura",
+    "fee": "Loan fee: €100.0K"
+   },
+   {
+    "player": "George Weah",
+    "club": "Man City",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Leonardo",
+    "club": "São Paulo",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Samir Beloufa",
+    "club": "Beerschot AC Jupiler Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Roberto Colombo",
+    "club": "Padova Serie C2 - A",
+    "fee": "?"
+   },
+   {
+    "player": "Pierluigi Orlandini",
+    "club": "Brescia",
+    "fee": "?"
+   },
+   {
+    "player": "Max Tonetto",
+    "club": "Lecce",
+    "fee": "?"
+   },
+   {
+    "player": "Matteo Pelatti",
+    "club": "Prato Serie C2 - B",
+    "fee": "?"
+   },
+   {
+    "player": "Stefano Scardala",
+    "club": "Juve Stabia Serie C2 - C",
+    "fee": "?"
+   },
+   {
+    "player": "Matteo Contini",
+    "club": "SPAL Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Drazen Brncic",
+    "club": "LR Vicenza",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Gabriele Aldegani",
+    "club": "Monza",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Paolo Ginestra",
+    "club": "Castel Sangro Serie C1 - B",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mattia Graffiedi",
+    "club": "Cesena Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Andrea Rabito",
+    "club": "Reggiana Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mattia Graffiedi",
+    "club": "Ternana",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Aliyu Datti",
+    "club": "Monza",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Júlio César",
+    "club": "Real Madrid",
+    "fee": "End of loan 31/12/2000"
+   }
+  ]
+ },
+ "Sparta Prague": {
+  "in": [
+   {
+    "player": "Zdenek Grygera",
+    "club": "Drnovice Gambrinus Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Patrice Abanda",
+    "club": "Kalamaria B' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Marek Kincl",
+    "club": "Viktoria Zizkov Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Leandro Lazzaro",
+    "club": "Slovan Liberec Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Radek Mynar",
+    "club": "Pribram Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Radim Holub",
+    "club": "Jablonec Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Václav Koloušek",
+    "club": "Salernitana",
+    "fee": "?"
+   },
+   {
+    "player": "Petr Papousek",
+    "club": "Jablonec Gambrinus Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Tomas Hübschman",
+    "club": "Zlin Czech Republic",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Tomas Rosicky",
+    "club": "Dortmund",
+    "fee": "€14.50M"
+   },
+   {
+    "player": "Vratislav Lokvenc",
+    "club": "1.FC K'lautern",
+    "fee": "€3.15M"
+   },
+   {
+    "player": "Milan Fukal",
+    "club": "Hamburg",
+    "fee": "€2.90M"
+   },
+   {
+    "player": "Petr Gabriel",
+    "club": "1.FC K'lautern",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Miroslav Baranek",
+    "club": "1.FC Köln",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Horst Siegl",
+    "club": "Pribram Gambrinus Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Pavel Hapal",
+    "club": "Sigma Olomouc Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Martin Prohaszka",
+    "club": "Banik Ostrava Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Rene Bolf",
+    "club": "Banik Ostrava Gambrinus Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Jan Flachbart",
+    "club": "Jablonec Gambrinus Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Michal Pospisil",
+    "club": "Viktoria Zizkov Gambrinus Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Tomas Hübschman",
+    "club": "Jablonec Gambrinus Liga",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Monaco": {
+  "in": [
+   {
+    "player": "Shabani Nonda",
+    "club": "Rennes",
+    "fee": "€20.00M"
+   },
+   {
+    "player": "Stéphane Porato",
+    "club": "Marseille",
+    "fee": "€10.50M"
+   },
+   {
+    "player": "Christian Panucci",
+    "club": "Inter",
+    "fee": "Loan fee: €3.00M"
+   },
+   {
+    "player": "Hassan El Fakiri",
+    "club": "Lyn 1. divisjon",
+    "fee": "€1.10M"
+   },
+   {
+    "player": "Franck Jurietti",
+    "club": "SC Bastia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Éric Abidal",
+    "club": "Lyon La Duchère France",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Xavier Gravelaine",
+    "club": "Le Havre AC",
+    "fee": "?"
+   },
+   {
+    "player": "Nicolas Bonnal",
+    "club": "AC Ajaccio",
+    "fee": "?"
+   },
+   {
+    "player": "Uliano Courville",
+    "club": "AC Ajaccio",
+    "fee": "?"
+   },
+   {
+    "player": "Jaroslav Plasil",
+    "club": "Hradec Kralove Czech Republic",
+    "fee": "?"
+   },
+   {
+    "player": "Florin Răducioiu",
+    "club": "FC Dinamo Romania",
+    "fee": "?"
+   },
+   {
+    "player": "André Biancarelli",
+    "club": "FC Metz",
+    "fee": "?"
+   },
+   {
+    "player": "Ousmane Dabo",
+    "club": "Parma",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Grégory Lacombe",
+    "club": "Monaco U19 Monaco",
+    "fee": "-"
+   }
+  ],
+  "out": [
+   {
+    "player": "David Trezeguet",
+    "club": "Juventus",
+    "fee": "€23.24M"
+   },
+   {
+    "player": "Fabien Barthez",
+    "club": "Man United",
+    "fee": "€11.70M"
+   },
+   {
+    "player": "Sabri Lamouchi",
+    "club": "Parma",
+    "fee": "€7.85M"
+   },
+   {
+    "player": "Willy Sagnol",
+    "club": "FC Bayern",
+    "fee": "€7.70M"
+   },
+   {
+    "player": "Fabien Lefèvre",
+    "club": "Montpellier",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Salif Diao",
+    "club": "CS Sedan",
+    "fee": "free transfer"
+   },
+   {
+    "player": "David di Tommaso",
+    "club": "CS Sedan",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Moussa N'Diaye",
+    "club": "CS Sedan",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Christophe Pignol",
+    "club": "Lille",
+    "fee": "?"
+   },
+   {
+    "player": "Renaud Connen",
+    "club": "AC Ajaccio",
+    "fee": "?"
+   },
+   {
+    "player": "Hassan El Fakiri",
+    "club": "Lyn Tippeligaen",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Tony Sylva",
+    "club": "AC Ajaccio",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Pablo Contreras",
+    "club": "Racing Club Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ousmane Dabo",
+    "club": "Parma",
+    "fee": "End of loan 31/12/2000"
+   }
+  ]
+ },
+ "Bayer Leverkusen": {
+  "in": [
+   {
+    "player": "Lúcio",
+    "club": "Internacional",
+    "fee": "€8.50M"
+   },
+   {
+    "player": "Diego Placente",
+    "club": "River Plate Clausura",
+    "fee": "€7.30M"
+   },
+   {
+    "player": "Marquinhos",
+    "club": "Avaí FC Brazil",
+    "fee": "€4.50M"
+   },
+   {
+    "player": "Dimitar Berbatov",
+    "club": "CSKA Sofia",
+    "fee": "€2.50M"
+   },
+   {
+    "player": "Pascal Ojigwe",
+    "club": "1.FC Köln",
+    "fee": "€2.10M"
+   },
+   {
+    "player": "Pascal Zuberbühler",
+    "club": "Basel Nationalliga A",
+    "fee": "Loan fee: €1.50M"
+   },
+   {
+    "player": "Andreas Neuendorf",
+    "club": "Hertha BSC",
+    "fee": "€750.0K"
+   },
+   {
+    "player": "Seyed Ali Mousavi",
+    "club": "Fortuna Köln Regionalliga Nord",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Tom Starke",
+    "club": "Leverkusen U19 Germany",
+    "fee": "-"
+   },
+   {
+    "player": "Anel Dzaka",
+    "club": "Leverkusen II Oberliga Nordrhein",
+    "fee": "-"
+   },
+   {
+    "player": "Landon Donovan",
+    "club": "Leverkusen II Oberliga Nordrhein",
+    "fee": "-"
+   },
+   {
+    "player": "Mehdi Pashazadeh",
+    "club": "Fortuna Köln 2.",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Andreas Voss",
+    "club": "MSV Duisburg",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Emerson",
+    "club": "Roma",
+    "fee": "€18.00M"
+   },
+   {
+    "player": "Vratislav Gresko",
+    "club": "Inter",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Torben Hoffmann",
+    "club": "1860 Munich",
+    "fee": "€750.0K"
+   },
+   {
+    "player": "Zoran Mamic",
+    "club": "VfL Bochum",
+    "fee": "€500.0K"
+   },
+   {
+    "player": "Miroslaw Spizak",
+    "club": "Unterhaching",
+    "fee": "Loan fee: €150.0K"
+   },
+   {
+    "player": "Andreas Voss",
+    "club": "Wolfsburg",
+    "fee": "Loan fee: €150.0K"
+   },
+   {
+    "player": "Stefan Beinlich",
+    "club": "Hertha BSC",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Mehdi Pashazadeh",
+    "club": "Esteghlal FC Azadegan League (- 2001)",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Seyed Ali Mousavi",
+    "club": "Esteghlal FC Azadegan League (- 2001)",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Landon Donovan",
+    "club": "SJ Earthquakes",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Rüdiger Vollborn",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Pascal Zuberbühler",
+    "club": "Basel Nationalliga A",
+    "fee": "End of loan 31/12/2000"
+   }
+  ]
+ },
+ "Besiktas": {
+  "in": [
+   {
+    "player": "Pascal Nouma",
+    "club": "Lens",
+    "fee": "€4.00M"
+   },
+   {
+    "player": "Ümit Bozkurt",
+    "club": "Denizlispor",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Fazlı Ulusal",
+    "club": "Antalyaspor",
+    "fee": "€2.50M"
+   },
+   {
+    "player": "Erman Güraçar",
+    "club": "Samsunspor",
+    "fee": "€2.25M"
+   },
+   {
+    "player": "İbrahim Üzülmez",
+    "club": "Gaziantepspor",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Miroslav Karhan",
+    "club": "Real Betis",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Yunus Ceylan",
+    "club": "Nisantasispor Türkiye",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dmitriy Khlestov",
+    "club": "Spartak Moscow",
+    "fee": "?"
+   },
+   {
+    "player": "Ozan Yörükcü",
+    "club": "Besiktas Yth Türkiye",
+    "fee": "-"
+   },
+   {
+    "player": "Hüseyin Anekli Defender",
+    "club": "Kahramanmaras 3.Lig Grup 3",
+    "fee": "-"
+   },
+   {
+    "player": "Sertaç Kale",
+    "club": "Besiktas U21 Türkiye",
+    "fee": "-"
+   },
+   {
+    "player": "Osman Üstünel",
+    "club": "Amasyaspor 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Osman Üstünel",
+    "club": "C. Rizespor 1.Lig",
+    "fee": "End of loan 30/06/1999"
+   },
+   {
+    "player": "Sertan Eser",
+    "club": "Istanbulspor",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Guillermo del Solar",
+    "club": "Universitario Peru",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Sinan Demircioğlu",
+    "club": "Basaksehir 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Yasin Emre Halıcıoğlu",
+    "club": "Nisantasispor Türkiye",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Mustafa Öztürk",
+    "club": "Kartal 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Emre Eren",
+    "club": "C. Rizespor 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Hikmet Çapanoğlu",
+    "club": "Diyarbakirspor 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Barbaros Yavaşoğlu",
+    "club": "Amasyaspor 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Sertaç Kale",
+    "club": "Büyükcekmece FK 1.Lig",
+    "fee": "End of loan 29/11/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Ertuğrul Sağlam",
+    "club": "Samsunspor",
+    "fee": "€500.0K"
+   },
+   {
+    "player": "Oliver Schäfer",
+    "club": "Hannover 96 2.",
+    "fee": "€75.0K"
+   },
+   {
+    "player": "Atilla Birlik",
+    "club": "Antalyaspor",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Hikmet Çapanoğlu",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Guillermo del Solar",
+    "club": "Mechelen Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Mutlu Topçu",
+    "club": "Adanaspor",
+    "fee": "?"
+   },
+   {
+    "player": "Sinan Demircioğlu",
+    "club": "Basaksehir 1.Lig",
+    "fee": "?"
+   },
+   {
+    "player": "Hüseyin Anekli Defender",
+    "club": "Kahramanmaras 3.Lig Grup 3",
+    "fee": "?"
+   },
+   {
+    "player": "Osman Üstünel",
+    "club": "Kirklarelispor 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sertan Eser",
+    "club": "Istanbulspor",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ozan Yörükcü",
+    "club": "Darica GB 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Yasin Emre Halıcıoğlu",
+    "club": "Kahramanmaras 3.Lig Grup 3",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Emre Eren",
+    "club": "Diyarbakirspor 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Barbaros Yavaşoğlu",
+    "club": "Büyükcekmece FK 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ersen Martin",
+    "club": "Siirtspor",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sertaç Kale",
+    "club": "Pendikspor Türkiye",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sertaç Kale",
+    "club": "Büyükcekmece FK 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Yunus Ceylan",
+    "club": "Darica GB 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Daniel Amokachi",
+    "club": "Without Club",
+    "fee": "-"
+   }
+  ]
+ },
+ "Dynamo Kyiv": {
+  "in": [
+   {
+    "player": "Georgi Peev",
+    "club": "Loko Sofia",
+    "fee": "€2.00M"
+   },
+   {
+    "player": "Goran Gavrancic",
+    "club": "Cukaricki Serbia",
+    "fee": "€2.00M"
+   },
+   {
+    "player": "Florin Cernat",
+    "club": "FC Dinamo Romania",
+    "fee": "€940.0K"
+   },
+   {
+    "player": "Ilya Blyznyuk",
+    "club": "Rostov",
+    "fee": "?"
+   },
+   {
+    "player": "Gennadiy Moroz",
+    "club": "Kryvbas Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Oleksandr Melashchenko",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "László Bodnár",
+    "club": "Debrecen NB II.",
+    "fee": "?"
+   },
+   {
+    "player": "Vladimir Kuzmichev",
+    "club": "Chernomorets N.",
+    "fee": "?"
+   },
+   {
+    "player": "Lucky Idahor",
+    "club": "FC Heartland Nigeria",
+    "fee": "?"
+   },
+   {
+    "player": "Vitaliy Lysytskyi",
+    "club": "Dynamo-2 Kyiv Persha Liga",
+    "fee": "-"
+   },
+   {
+    "player": "Vladimir Makovskiy",
+    "club": "CSKA Kyiv Vyshcha Liga",
+    "fee": "End of loan 31/08/2000"
+   },
+   {
+    "player": "Vladimir Makovskiy",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "End of loan 31/12/2000"
+   },
+   {
+    "player": "Mikhail Makovskiy",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "End of loan 31/12/2000"
+   },
+   {
+    "player": "Mikhail Makovskiy",
+    "club": "CSKA Kyiv Vyshcha Liga",
+    "fee": "End of loan 31/08/2000"
+   },
+   {
+    "player": "Vladimir Makovskiy",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Volodymyr Yezerskyi",
+    "club": "Kryvbas Vyshcha Liga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Sergiy Rebrov",
+    "club": "Tottenham",
+    "fee": "€18.00M"
+   },
+   {
+    "player": "Kakhaber Kaladze",
+    "club": "AC Milan",
+    "fee": "€16.00M"
+   },
+   {
+    "player": "Giorgi Demetradze",
+    "club": "Real Sociedad",
+    "fee": "€5.40M"
+   },
+   {
+    "player": "Sergey Kormiltsev",
+    "club": "Torpedo Moscow",
+    "fee": "€800.0K"
+   },
+   {
+    "player": "Igor Kostyuk",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Ilya Blyznyuk",
+    "club": "Rostov",
+    "fee": "?"
+   },
+   {
+    "player": "Ramiz Mamedov",
+    "club": "Sturm Graz",
+    "fee": "?"
+   },
+   {
+    "player": "Roman Maksymyuk",
+    "club": "Dnipro Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Volodymyr Yezerskyi",
+    "club": "Dnipro Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Mikhail Makovskiy",
+    "club": "CSKA Kyiv Vyshcha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sergiy Konovalov",
+    "club": "Dnipro Vyshcha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Dmytro Mykhaylenko",
+    "club": "Hapoel Tel Aviv Ligat ha'Al",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Vladimir Makovskiy",
+    "club": "Goverla Persha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Vladimir Makovskiy",
+    "club": "CSKA Kyiv Vyshcha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mikhail Makovskiy",
+    "club": "Goverla Persha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Vladimir Makovskiy",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mikhail Makovskiy",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Bayern Munich": {
+  "in": [
+   {
+    "player": "Willy Sagnol",
+    "club": "Monaco",
+    "fee": "€7.70M"
+   },
+   {
+    "player": "Ciriaco Sforza",
+    "club": "1.FC K'lautern",
+    "fee": "€2.30M"
+   },
+   {
+    "player": "Alou Diarra",
+    "club": "Louh.-Cuiseaux Ch. National",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Owen Hargreaves",
+    "club": "FC Bayern II Regionalliga Süd",
+    "fee": "-"
+   },
+   {
+    "player": "Alexander Bugera",
+    "club": "MSV Duisburg",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Berkant Göktan",
+    "club": "Arm. Bielefeld",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "David Jarolím",
+    "club": "1.FC Nuremberg 2.",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Alexander Bugera",
+    "club": "Unterhaching",
+    "fee": "Loan fee: €75.0K"
+   },
+   {
+    "player": "Markus Babbel",
+    "club": "Liverpool",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Frank Wiblishauser",
+    "club": "1.FC Nuremberg 2.",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Nils-Eric Johansson",
+    "club": "1.FC Nuremberg 2.",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Sven Scheuer",
+    "club": "Adanaspor",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Thomas Strunz",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Galatasaray": {
+  "in": [
+   {
+    "player": "Jardel",
+    "club": "Porto",
+    "fee": "€17.05M"
+   },
+   {
+    "player": "Bülent Akın",
+    "club": "Denizlispor",
+    "fee": "€5.50M"
+   },
+   {
+    "player": "Serkan Aykut",
+    "club": "Samsunspor",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Arif Erdem",
+    "club": "Real Sociedad",
+    "fee": "€3.54M"
+   },
+   {
+    "player": "Emre Aşık",
+    "club": "Istanbulspor",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Mehmet Yozgatlı",
+    "club": "Adanaspor",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Faruk Atalay",
+    "club": "Galatasaray U21 Türkiye",
+    "fee": "-"
+   },
+   {
+    "player": "Saffet Akyüz",
+    "club": "Kocaelispor",
+    "fee": "End of loan 16/01/2001"
+   },
+   {
+    "player": "Ufuk Talay",
+    "club": "Bursaspor",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Tolunay Kafkas",
+    "club": "Bursaspor",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Saffet Akyüz",
+    "club": "Ankaragücü",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Mehmet Gönülaçar",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "End of loan 09/11/2000"
+   },
+   {
+    "player": "Osman Coşkun",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "End of loan 04/11/2000"
+   },
+   {
+    "player": "Mehmet Gönülaçar",
+    "club": "Yozgatspor AS 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Vedat İnceefe",
+    "club": "Istanbulspor",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Burak Akdiş",
+    "club": "Göztepe",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Gökmen Kore",
+    "club": "Zbrojovka Brno Gambrinus Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Orkun Usak",
+    "club": "Bakirköyspor 1.Lig",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Hakan Şükür",
+    "club": "Inter",
+    "fee": "€6.30M"
+   },
+   {
+    "player": "Arif Erdem",
+    "club": "Real Sociedad",
+    "fee": "€4.01M"
+   },
+   {
+    "player": "Tolunay Kafkas",
+    "club": "Denizlispor",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Volkan Kilimci",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Gündüz Gürol Azer",
+    "club": "C. Rizespor",
+    "fee": "?"
+   },
+   {
+    "player": "Tarık Eroğlu Defender",
+    "club": "Agrispor 1.Lig",
+    "fee": "?"
+   },
+   {
+    "player": "Gökmen Kore",
+    "club": "Pogon Szczecin I Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Saffet Akyüz",
+    "club": "C. Rizespor",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Saffet Akyüz",
+    "club": "Kocaelispor",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Osman Coşkun",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mehmet Gönülaçar",
+    "club": "Diyarbakirspor 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mehmet Gönülaçar",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Burak Akdiş",
+    "club": "K. Erciyesspor 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Emrah Eren",
+    "club": "Istanbulspor",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Orkun Usak",
+    "club": "Büyükcekmece FK 1.Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sergen Yalçın",
+    "club": "Siirtspor",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Mehmet Yozgatlı",
+    "club": "Adanaspor",
+    "fee": "End of loan 15/01/2001"
+   },
+   {
+    "player": "Mehmet Yozgatlı",
+    "club": "Adanaspor",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Hamburger SV": {
+  "in": [
+   {
+    "player": "Jörg Albertz",
+    "club": "Rangers Premiership",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Milan Fukal",
+    "club": "Sparta Praha Gambrinus Liga",
+    "fee": "€2.90M"
+   },
+   {
+    "player": "Marcel Ketelaer",
+    "club": "Mönchengladbach 2.",
+    "fee": "€2.80M"
+   },
+   {
+    "player": "Sergej Barbarez",
+    "club": "Dortmund",
+    "fee": "€1.80M"
+   },
+   {
+    "player": "Marek Heinz",
+    "club": "Sigma Olomouc Gambrinus Liga",
+    "fee": "€1.60M"
+   },
+   {
+    "player": "Tomas Ujfalusi",
+    "club": "Sigma Olomouc Gambrinus Liga",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Carsten Wehlmann",
+    "club": "St. Pauli 2.",
+    "fee": "€400.0K"
+   },
+   {
+    "player": "Mathias Schober",
+    "club": "FC Schalke 04",
+    "fee": "Loan fee: €100.0K"
+   },
+   {
+    "player": "Marinus Bester",
+    "club": "Lüneburger SK Regionalliga Nord",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jochen Kientz",
+    "club": "1860 Munich",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jan Sandmann",
+    "club": "1.FC Magdeburg NOFV-Oberliga Süd",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Erik Meijer",
+    "club": "Liverpool",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Stig Tøfting",
+    "club": "Aarhus Faxe Kondi Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Ronald Maul",
+    "club": "Arm. Bielefeld 2.",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Benjamin Kruse",
+    "club": "SC Norderstedt OL Hamburg/S-H",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Thomas Hillenbrand",
+    "club": "Karlsruhe II Oberliga Ba-Wü",
+    "fee": "free transfer"
+   }
+  ],
+  "out": [
+   {
+    "player": "Thomas Gravesen",
+    "club": "Everton",
+    "fee": "€3.50M"
+   },
+   {
+    "player": "Fabian Ernst",
+    "club": "Werder Bremen",
+    "fee": "€1.00M"
+   },
+   {
+    "player": "Dimitrios Grammozis",
+    "club": "1.FC K'lautern",
+    "fee": "€900.0K"
+   },
+   {
+    "player": "Alexander Bade",
+    "club": "1.FC Köln",
+    "fee": "€125.0K"
+   },
+   {
+    "player": "Vanja Grubac",
+    "club": "OFK Beograd Serbia",
+    "fee": "€100.0K"
+   },
+   {
+    "player": "Christof Babatz",
+    "club": "Mainz 2.",
+    "fee": "€50.0K"
+   },
+   {
+    "player": "Jacek Dembiński",
+    "club": "Widzew Lodz I Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Harald Spörl",
+    "club": "Rot Weiss Ahlen 2.",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Sasa Ilic",
+    "club": "Vardar North Macedonia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Karsten Bäron",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Rasoul Khatibi",
+    "club": "PAS Tehran Azadegan League (- 2001)",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Helsingborg": {
+  "in": [
+   {
+    "player": "Christian Järdler",
+    "club": "Ängelholms FF Sweden",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jozo Matovac",
+    "club": "Aalborg BK Faxe Kondi Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Michael Hansson",
+    "club": "Trelleborg",
+    "fee": "?"
+   },
+   {
+    "player": "Hans Eklund",
+    "club": "Viborg FF Faxe Kondi Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Jesper Jansson",
+    "club": "Genk Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Mikael Rosén",
+    "club": "Halmstads BK",
+    "fee": "?"
+   },
+   {
+    "player": "Rogério",
+    "club": "América-MG",
+    "fee": "loan transfer"
+   }
+  ],
+  "out": [
+   {
+    "player": "Andreas Jakobsson",
+    "club": "Hansa Rostock",
+    "fee": "€1.25M"
+   },
+   {
+    "player": "Jens Gustafsson",
+    "club": "Brage",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Roland Nilsson",
+    "club": "Coventry",
+    "fee": "?"
+   },
+   {
+    "player": "Magnus Powell",
+    "club": "Lillestrøm Tippeligaen",
+    "fee": "?"
+   },
+   {
+    "player": "Niklas Sandberg",
+    "club": "Cafe Opera",
+    "fee": "?"
+   },
+   {
+    "player": "Sven Peter Markstedt",
+    "club": "Hammarby",
+    "fee": "?"
+   },
+   {
+    "player": "Johan Wallinder",
+    "club": "Djurgården",
+    "fee": "?"
+   },
+   {
+    "player": "Marcus Ekenberg",
+    "club": "Mjällby",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Juventus": {
+  "in": [
+   {
+    "player": "David Trezeguet",
+    "club": "Monaco",
+    "fee": "€23.24M"
+   },
+   {
+    "player": "Fabián O'Neill",
+    "club": "Cagliari",
+    "fee": "€9.50M"
+   },
+   {
+    "player": "Fabián Carini",
+    "club": "Danubio FC Uruguay",
+    "fee": "€8.30M"
+   },
+   {
+    "player": "Michele Paramatti",
+    "club": "Bologna",
+    "fee": "€5.20M"
+   },
+   {
+    "player": "Giacomo Cipriani",
+    "club": "Bologna",
+    "fee": "€2.32M"
+   },
+   {
+    "player": "Alessandro Gamberini",
+    "club": "Bologna",
+    "fee": "€2.32M"
+   },
+   {
+    "player": "Athirson",
+    "club": "Flamengo",
+    "fee": "€2.30M"
+   },
+   {
+    "player": "Matteo Brighi",
+    "club": "Rimini Serie C2 - B",
+    "fee": "€350.0K"
+   },
+   {
+    "player": "Ivan Ergic",
+    "club": "Perth Glory Australia",
+    "fee": "€240.0K"
+   },
+   {
+    "player": "Vincent Péricard",
+    "club": "Saint-Étienne",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Massimiliano Zazzetta Defender",
+    "club": "Como Serie C1 - A",
+    "fee": "€75.0K"
+   },
+   {
+    "player": "Marco Zanchi",
+    "club": "Udinese",
+    "fee": "?"
+   },
+   {
+    "player": "Francesco Scardina",
+    "club": "Juventus U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Andrea Gasbarroni",
+    "club": "Juventus U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Andreas Isaksson",
+    "club": "Juventus U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Marco Rigoni",
+    "club": "Ravenna",
+    "fee": "End of loan 30/06/2001"
+   },
+   {
+    "player": "Nicola Amoruso",
+    "club": "Perugia",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Patrick Müller",
+    "club": "Grasshoppers Nationalliga A",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Riccardo Bonetto",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Massimiliano Vieri",
+    "club": "Brescello Serie C1 - A",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Luigi Lavecchia",
+    "club": "Crotone Serie C1 - B",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Patrick Müller",
+    "club": "Lyon",
+    "fee": "€8.00M"
+   },
+   {
+    "player": "Sunday Oliseh",
+    "club": "Dortmund",
+    "fee": "€7.50M"
+   },
+   {
+    "player": "Nicola Amoruso",
+    "club": "Napoli",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Zoran Mirkovic",
+    "club": "Fenerbahçe",
+    "fee": "€4.00M"
+   },
+   {
+    "player": "Juan Esnáider",
+    "club": "Real Zaragoza",
+    "fee": "Loan fee: €1.50M"
+   },
+   {
+    "player": "Giuseppe Sculli",
+    "club": "Crotone",
+    "fee": "Loan fee: €500.0K"
+   },
+   {
+    "player": "Enzo Maresca",
+    "club": "Bologna",
+    "fee": "Loan fee: €140.0K"
+   },
+   {
+    "player": "Raffaele Ametrano",
+    "club": "Crotone",
+    "fee": "?"
+   },
+   {
+    "player": "Simone Malatesta",
+    "club": "Maceratese Serie C2 - B",
+    "fee": "?"
+   },
+   {
+    "player": "Ivan Ergic",
+    "club": "Basel Nationalliga A",
+    "fee": "?"
+   },
+   {
+    "player": "Andreas Isaksson",
+    "club": "Djurgården",
+    "fee": "?"
+   },
+   {
+    "player": "Jonathan Bachini",
+    "club": "Brescia",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Marco Zanchi",
+    "club": "LR Vicenza",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Massimiliano Vieri",
+    "club": "Ancona",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Riccardo Bonetto",
+    "club": "Arezzo Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Andrea Gentile",
+    "club": "Brescello Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Massimiliano Zazzetta Defender",
+    "club": "Padova Serie C2 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Giacomo Cipriani",
+    "club": "Bologna",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Alessandro Gamberini",
+    "club": "Bologna",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Luigi Lavecchia",
+    "club": "Brescello Serie C1 - A",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Olympiacos": {
+  "in": [
+   {
+    "player": "Zé Elias",
+    "club": "Bologna",
+    "fee": "€5.80M"
+   },
+   {
+    "player": "Pär Zetterberg",
+    "club": "Anderlecht Jupiler Liga",
+    "fee": "€900.0K"
+   },
+   {
+    "player": "Grigoris Georgatos",
+    "club": "Inter",
+    "fee": "Loan fee: €750.0K"
+   },
+   {
+    "player": "Christos Patsatzoglou",
+    "club": "Xanthi A' Ethniki",
+    "fee": "€300.0K"
+   },
+   {
+    "player": "Angelos Georgiou",
+    "club": "Paniliakos A' Ethniki",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Christos Kontis",
+    "club": "Panionios A' Ethniki",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Nery Castillo",
+    "club": "Danubio FC Uruguay",
+    "fee": "€60.0K"
+   },
+   {
+    "player": "Gabriel Álvez",
+    "club": "Nacional Uruguay",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Georgios Melabianakis",
+    "club": "Olympiacos U19 Greece",
+    "fee": "-"
+   },
+   {
+    "player": "Luigi Cennamo",
+    "club": "Egaleo B' Ethniki",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Kleopas Giannou",
+    "club": "Olymp. Volos B' Ethniki",
+    "fee": "End of loan 31/12/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Zlatko Zahovič",
+    "club": "Valencia",
+    "fee": "€8.00M"
+   },
+   {
+    "player": "Savvas Poursaitidis",
+    "club": "Xanthi A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Stelios Sfakianakis",
+    "club": "Xanthi A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Sinisa Gogic",
+    "club": "APOEL Nicosia A' Katigoria",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Kyriakos Tochouroglou",
+    "club": "PAOK A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dimitrios Kalykas",
+    "club": "Xanthi A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Rodrigo Riep",
+    "club": "Caracas FC Venezuela",
+    "fee": "?"
+   },
+   {
+    "player": "Georgios Melabianakis",
+    "club": "Egaleo B' Ethniki",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Kleopas Giannou",
+    "club": "Chalkidona Greece",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Kleopas Giannou",
+    "club": "Olymp. Volos B' Ethniki",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Vasilios Karapialis",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Gus Kartes",
+    "club": "Without Club",
+    "fee": "-"
+   }
+  ]
+ },
+ "Lyon": {
+  "in": [
+   {
+    "player": "Edmílson",
+    "club": "São Paulo",
+    "fee": "€11.00M"
+   },
+   {
+    "player": "Marc-Vivien Foé",
+    "club": "West Ham",
+    "fee": "€9.00M"
+   },
+   {
+    "player": "Patrick Müller",
+    "club": "Juventus",
+    "fee": "€8.00M"
+   },
+   {
+    "player": "Steve Marlet",
+    "club": "AJ Auxerre",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Eric Deflandre",
+    "club": "Club Brugge Jupiler Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Patrice Loko",
+    "club": "Montpellier",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jean-Marc Chanelet",
+    "club": "FC Nantes",
+    "fee": "?"
+   },
+   {
+    "player": "Cláudio Caçapa",
+    "club": "Atlético-MG",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Guillaume Lacour",
+    "club": "Olymp. Lyon B France",
+    "fee": "-"
+   },
+   {
+    "player": "Florent Balmont",
+    "club": "Olymp. Lyon B France",
+    "fee": "-"
+   },
+   {
+    "player": "Nicolas Puydebois",
+    "club": "Olymp. Lyon B France",
+    "fee": "-"
+   },
+   {
+    "player": "Nicolas Priet",
+    "club": "Olymp. Lyon U19 France",
+    "fee": "-"
+   },
+   {
+    "player": "Frédéric Fouret",
+    "club": "Nîmes Olympique",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "David Hellebuyck",
+    "club": "Guingamp",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Jean-Christophe Devaux",
+    "club": "Servette FC Nationalliga A",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Anthony Braizat",
+    "club": "Stade Lavallois",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Frédéric Kanouté",
+    "club": "West Ham",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Frédéric Kanouté",
+    "club": "West Ham",
+    "fee": "€5.63M"
+   },
+   {
+    "player": "Cédric Uras",
+    "club": "Toulouse",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Olivier Bernard",
+    "club": "Newcastle",
+    "fee": "free transfer"
+   },
+   {
+    "player": "M'Saddek Senoussi",
+    "club": "US Créteil",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Hubert Fournier",
+    "club": "Guingamp",
+    "fee": "?"
+   },
+   {
+    "player": "Patrice Carteron",
+    "club": "Saint-Étienne",
+    "fee": "?"
+   },
+   {
+    "player": "David Hellebuyck",
+    "club": "Lausanne-Sport Nationalliga A",
+    "fee": "?"
+   },
+   {
+    "player": "Tony Vairelles",
+    "club": "G. Bordeaux",
+    "fee": "?"
+   },
+   {
+    "player": "Jean-Christophe Devaux",
+    "club": "R. Strasbourg",
+    "fee": "?"
+   },
+   {
+    "player": "Sébastien Grimaldi",
+    "club": "Cannes",
+    "fee": "?"
+   },
+   {
+    "player": "Frédéric Fouret",
+    "club": "AS Nancy",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Roland Vieira",
+    "club": "Angers SCO",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "PSV Eindhoven": {
+  "in": [
+   {
+    "player": "Mateja Kežman",
+    "club": "Partizan Serbia",
+    "fee": "€14.00M"
+   },
+   {
+    "player": "John de Jong",
+    "club": "Utrecht KPN",
+    "fee": "€3.80M"
+   },
+   {
+    "player": "Kevin Hofland",
+    "club": "Fortuna Sittard KPN",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dennis Bo Mortensen",
+    "club": "Copenhagen U19 Denmark",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Marquinho",
+    "club": "Alianza Lima Peru",
+    "fee": "?"
+   },
+   {
+    "player": "Cleberson Defender",
+    "club": "São Paulo",
+    "fee": "?"
+   },
+   {
+    "player": "Jürgen Colin",
+    "club": "PSV U19 Netherlands",
+    "fee": "-"
+   },
+   {
+    "player": "Kasper Bøgelund",
+    "club": "PSV U19 Netherlands",
+    "fee": "-"
+   },
+   {
+    "player": "Gino Coutinho",
+    "club": "PSV U19 Netherlands",
+    "fee": "-"
+   },
+   {
+    "player": "Theo Lucius",
+    "club": "Utrecht KPN",
+    "fee": "End of loan 01/07/2000"
+   },
+   {
+    "player": "Cláudio Tauá",
+    "club": "EC Vitória",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Robert Fuchs",
+    "club": "De Graafschap KPN",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Adil Ramzi",
+    "club": "Udinese",
+    "fee": "End of loan 01/07/2000"
+   },
+   {
+    "player": "Erik Korchagin",
+    "club": "MVV Maastricht KPN",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Andrius Skerla",
+    "club": "Dunfermline A. Premiership",
+    "fee": "€240.0K"
+   },
+   {
+    "player": "Tomasz Iwan",
+    "club": "Trabzonspor",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Luc Nilis",
+    "club": "Aston Villa",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Sergey Temryukov",
+    "club": "FC Eindhoven",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ivica Kralj",
+    "club": "Partizan Serbia",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Robert Fuchs",
+    "club": "De Graafschap KPN",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Cláudio Tauá",
+    "club": "EC Vitória",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Erik Korchagin",
+    "club": "Akademisk BK Faxe Kondi Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Stan Valckx",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Panathinaikos": {
+  "in": [
+   {
+    "player": "Emmanuel Olisadebe",
+    "club": "Pol. Warsaw I Liga",
+    "fee": "€1.85M"
+   },
+   {
+    "player": "Paulo Sousa",
+    "club": "Inter",
+    "fee": "€1.80M"
+   },
+   {
+    "player": "Derek Boateng",
+    "club": "Kalamata A' Ethniki",
+    "fee": "€320.0K"
+   },
+   {
+    "player": "Georgios Seitaridis",
+    "club": "PAS Giannina A' Ethniki",
+    "fee": "€172.0K"
+   },
+   {
+    "player": "Andreas Koutelieris",
+    "club": "Marko Greece",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Daniel Saric",
+    "club": "GNK Dinamo Croatia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Goran Vlaovic",
+    "club": "Valencia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Konstantinos Daskalakis",
+    "club": "Kalamata A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dimitrios Patsiavouras",
+    "club": "PAO U19 Greece",
+    "fee": "-"
+   },
+   {
+    "player": "Christos Delmekouras",
+    "club": "PAO U19 Greece",
+    "fee": "-"
+   },
+   {
+    "player": "Georgios Simos",
+    "club": "Agios Nikolaos B' Ethniki",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Vladan Milojevic",
+    "club": "Iraklis A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Alexis Alexoudis",
+    "club": "Asteras (-2022) A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Bledar Kola",
+    "club": "AEK Athens A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Georgios Alexopoulos",
+    "club": "Iraklis A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Georgios Simos",
+    "club": "OFI Crete A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Aljoša Asanović",
+    "club": "Austria Vienna",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Erik Mykland",
+    "club": "1860 Munich",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Igor Sypniewski",
+    "club": "OFI Crete A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Konstantinos Ipirotis",
+    "club": "OFI Crete A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Simphorien Noundou Kinding",
+    "club": "Vauban S. France",
+    "fee": "free transfer"
+   }
+  ]
+ },
+ "Paris Saint-Germain": {
+  "in": [
+   {
+    "player": "Nicolas Anelka",
+    "club": "Real Madrid",
+    "fee": "€34.50M"
+   },
+   {
+    "player": "Vampeta",
+    "club": "Inter",
+    "fee": "€20.00M"
+   },
+   {
+    "player": "Peter Luccin",
+    "club": "Marseille",
+    "fee": "€13.70M"
+   },
+   {
+    "player": "Stéphane Dalmat",
+    "club": "Marseille",
+    "fee": "€10.75M"
+   },
+   {
+    "player": "Frédéric Déhu",
+    "club": "Barcelona",
+    "fee": "€6.00M"
+   },
+   {
+    "player": "Didier Domi",
+    "club": "Newcastle",
+    "fee": "€5.34M"
+   },
+   {
+    "player": "Mauricio Pochettino",
+    "club": "Espanyol",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Bernard Mendy",
+    "club": "SM Caen",
+    "fee": "€2.70M"
+   },
+   {
+    "player": "Sylvain Distin",
+    "club": "FC Gueugnon",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jean-Claude Lanoizelet",
+    "club": "FC Nantes",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Lionel Létizi",
+    "club": "FC Metz",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Quique de Lucas",
+    "club": "Espanyol",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mikel Arteta",
+    "club": "Barcelona",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Kaba Diawara",
+    "club": "West Ham",
+    "fee": "End of loan 31/05/2001"
+   },
+   {
+    "player": "Kaba Diawara",
+    "club": "Blackburn",
+    "fee": "End of loan 20/09/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Stéphane Dalmat",
+    "club": "Inter",
+    "fee": "€7.00M"
+   },
+   {
+    "player": "Grégory Paisley",
+    "club": "Rennes",
+    "fee": "€585.0K"
+   },
+   {
+    "player": "Laurent Quiévreux",
+    "club": "Istres FC Ch. National",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Bernard Lama",
+    "club": "Rennes",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Edvin Murati",
+    "club": "Lille",
+    "fee": "free transfer"
+   },
+   {
+    "player": "César Belli",
+    "club": "Rennes",
+    "fee": "?"
+   },
+   {
+    "player": "Patrice Grillon Defender",
+    "club": "LB Châteauroux",
+    "fee": "?"
+   },
+   {
+    "player": "Nicolas Laspalles",
+    "club": "FC Nantes",
+    "fee": "?"
+   },
+   {
+    "player": "Talal El Karkouri",
+    "club": "Aris Saloniki A' Ethniki",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Kaba Diawara",
+    "club": "Blackburn",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Kaba Diawara",
+    "club": "West Ham",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Fabrice Abriel",
+    "club": "Servette FC Nationalliga A",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Anderlecht": {
+  "in": [
+   {
+    "player": "Yves Vanderhaeghe",
+    "club": "Exc. Mouscron Jupiler Liga",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Aruna Dindane",
+    "club": "ASEC Mimosas Cote d'Ivoire",
+    "fee": "€1.40M"
+   },
+   {
+    "player": "Besnik Hasi",
+    "club": "Genk Jupiler Liga",
+    "fee": "€400.0K"
+   },
+   {
+    "player": "Tristan Peersman",
+    "club": "KSK Beveren Jupiler Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Željko Pavlović",
+    "club": "LASK",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Aleksandar Ilic",
+    "club": "Club Brugge Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Emmanuel Pirard",
+    "club": "La Louvière Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Hamad Ndikumana",
+    "club": "AS Rangers Burundi",
+    "fee": "?"
+   },
+   {
+    "player": "Souleymane Youla",
+    "club": "KSC Lokeren Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Frédéric Pierre",
+    "club": "Standard Liège Jupiler Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sven Van Der Jeugt",
+    "club": "Anderlecht U19 Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Gabriel N'Galula",
+    "club": "Anderlecht U19 Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Ben Mbemba Mangaka",
+    "club": "Anderlecht U19 Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Yannick Vervalle",
+    "club": "Anderlecht U19 Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Olivier Deschacht",
+    "club": "Anderlecht U19 Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Kurt Carlier",
+    "club": "RSCA Futures Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Yasin Karaca",
+    "club": "Anderlecht U19 Belgium",
+    "fee": "-"
+   },
+   {
+    "player": "Stijn Meert",
+    "club": "MVV Maastricht KPN",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Giannis Anastasiou",
+    "club": "Roda JC KPN",
+    "fee": "€1.00M"
+   },
+   {
+    "player": "Pär Zetterberg",
+    "club": "Olympiacos A' Ethniki",
+    "fee": "€900.0K"
+   },
+   {
+    "player": "Christos Kostis",
+    "club": "AEK Athens A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Muscal Mvuezolo",
+    "club": "Yozgatspor AS",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Enzo Scifo",
+    "club": "Charleroi Jupiler Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Edrissa Sonko",
+    "club": "Roda JC KPN",
+    "fee": "?"
+   },
+   {
+    "player": "Lorenzo Staelens",
+    "club": "Oita Trinita J.League Div.2",
+    "fee": "?"
+   },
+   {
+    "player": "Stéphane Stassin",
+    "club": "Mönchengladbach 2.",
+    "fee": "?"
+   },
+   {
+    "player": "Stijn Meert",
+    "club": "Sint-Truidense Jupiler Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Hamad Ndikumana",
+    "club": "KFC Turnhout Challenger",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Yannick Vervalle",
+    "club": "Go Ahead Eagles",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Rangers": {
+  "in": [
+   {
+    "player": "Tore André Flo",
+    "club": "Chelsea",
+    "fee": "€18.00M"
+   },
+   {
+    "player": "Bert Konterman",
+    "club": "Feyenoord KPN",
+    "fee": "€7.25M"
+   },
+   {
+    "player": "Ronald de Boer",
+    "club": "Barcelona",
+    "fee": "€5.50M"
+   },
+   {
+    "player": "Fernando Ricksen",
+    "club": "AZ Alkmaar KPN",
+    "fee": "€5.40M"
+   },
+   {
+    "player": "Kenny Miller",
+    "club": "Hibernian FC Premiership",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Jesper Christiansen",
+    "club": "Odense BK Faxe Kondi Liga",
+    "fee": "€2.55M"
+   },
+   {
+    "player": "Peter Løvenkrands",
+    "club": "Akademisk BK Faxe Kondi Liga",
+    "fee": "€2.20M"
+   },
+   {
+    "player": "Marcus Gayle",
+    "club": "Wimbledon FC",
+    "fee": "€1.55M"
+   },
+   {
+    "player": "Claudio Caniggia",
+    "club": "Dundee FC Premiership",
+    "fee": "€1.10M"
+   },
+   {
+    "player": "Paul Reid",
+    "club": "Carlisle United England",
+    "fee": "€885.0K"
+   },
+   {
+    "player": "Paul Ritchie",
+    "club": "Bolton",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jani Kauppila",
+    "club": "Tervarit Finland",
+    "fee": "?"
+   },
+   {
+    "player": "Allan Johnston",
+    "club": "Sunderland",
+    "fee": "?"
+   },
+   {
+    "player": "Fabrice Fernandes",
+    "club": "Rennes",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Cacá",
+    "club": "Mirassol-SP Brazil",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Paul McHale",
+    "club": "Rangers U20 Scotland",
+    "fee": "-"
+   },
+   {
+    "player": "Peter Leven",
+    "club": "Rangers FC U17 Scotland",
+    "fee": "-"
+   },
+   {
+    "player": "Mark Brown",
+    "club": "Rangers U20 Scotland",
+    "fee": "-"
+   },
+   {
+    "player": "Stephen Dobbie",
+    "club": "Rangers U20 Scotland",
+    "fee": "-"
+   },
+   {
+    "player": "Andrey Kanchelskis",
+    "club": "Man City",
+    "fee": "End of loan 31/05/2001"
+   },
+   {
+    "player": "Daniel Prodan",
+    "club": "Progresul Romania",
+    "fee": "End of loan 01/01/2001"
+   },
+   {
+    "player": "Daniel Prodan",
+    "club": "FCSB Romania",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Lee Feeney",
+    "club": "NWS Spirit Australia",
+    "fee": "End of loan 01/05/2001"
+   }
+  ],
+  "out": [
+   {
+    "player": "Jörg Albertz",
+    "club": "Hamburg",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Jonatan Johansson",
+    "club": "Charlton",
+    "fee": "€4.30M"
+   },
+   {
+    "player": "Andrey Kanchelskis",
+    "club": "Man City",
+    "fee": "Loan fee: €800.0K"
+   },
+   {
+    "player": "Derek McInnes",
+    "club": "West Brom",
+    "fee": "€675.0K"
+   },
+   {
+    "player": "Ståle Stensaas",
+    "club": "Rosenborg BK Tippeligaen",
+    "fee": "€420.0K"
+   },
+   {
+    "player": "Barry Nicholson",
+    "club": "Dunfermline A. Premiership",
+    "fee": "€300.0K"
+   },
+   {
+    "player": "Sebastián Rozental",
+    "club": "Colo-Colo Liga Primera",
+    "fee": "Loan fee: €200.0K"
+   },
+   {
+    "player": "Sebastián Rozental",
+    "club": "Independiente Clausura",
+    "fee": "Loan fee: €175.0K"
+   },
+   {
+    "player": "Gordon Durie",
+    "club": "Hearts Premiership",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Paul McKnight",
+    "club": "St. Mirren Premiership",
+    "fee": "?"
+   },
+   {
+    "player": "Darren Fitzgerald",
+    "club": "Glentoran Premiership",
+    "fee": "?"
+   },
+   {
+    "player": "Daniel Prodan",
+    "club": "Rocar Romania",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Lee Feeney",
+    "club": "NWS Spirit Australia",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Daniel Prodan",
+    "club": "Without Club",
+    "fee": "-"
+   },
+   {
+    "player": "Cacá",
+    "club": "Mirassol-SP Brazil",
+    "fee": "End of loan 01/05/2001"
+   },
+   {
+    "player": "Fabrice Fernandes",
+    "club": "Rennes",
+    "fee": "End of loan 21/05/2001"
+   }
+  ]
+ },
+ "Rosenborg": {
+  "in": [
+   {
+    "player": "Christer George",
+    "club": "Strømsgodset 1. divisjon",
+    "fee": "€1.40M"
+   },
+   {
+    "player": "Janne Saarinen",
+    "club": "HJK Helsinki",
+    "fee": "€800.0K"
+   },
+   {
+    "player": "Espen Johnsen",
+    "club": "IK Start 1. divisjon",
+    "fee": "€700.0K"
+   },
+   {
+    "player": "Ståle Stensaas",
+    "club": "Rangers Premiership",
+    "fee": "€420.0K"
+   },
+   {
+    "player": "Dagfinn Enerly",
+    "club": "Moss Tippeligaen",
+    "fee": "€375.0K"
+   },
+   {
+    "player": "Lars Blixt",
+    "club": "Skjetten Norway",
+    "fee": "€50.0K"
+   },
+   {
+    "player": "Petter Belsvik",
+    "club": "Stabæk Tippeligaen",
+    "fee": "?"
+   },
+   {
+    "player": "Tor Eivind Trondsen",
+    "club": "Moss Tippeligaen",
+    "fee": "?"
+   },
+   {
+    "player": "Harald Brattbakk",
+    "club": "Copenhagen Faxe Kondi Liga",
+    "fee": "?"
+   }
+  ],
+  "out": [
+   {
+    "player": "John Carew",
+    "club": "Valencia",
+    "fee": "€8.50M"
+   },
+   {
+    "player": "Bjørn Otto Bragstad",
+    "club": "Derby",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Jan Derek Sørensen",
+    "club": "Dortmund",
+    "fee": "€800.0K"
+   },
+   {
+    "player": "Tor Hogne Aarøy",
+    "club": "Aalesunds FK 1. divisjon",
+    "fee": "€100.0K"
+   },
+   {
+    "player": "Øyvind Storflor",
+    "club": "Moss Tippeligaen",
+    "fee": "€65.0K"
+   },
+   {
+    "player": "Petter Belsvik",
+    "club": "Vålerenga 1. divisjon",
+    "fee": "?"
+   },
+   {
+    "player": "André Bergdølmo",
+    "club": "Ajax KPN",
+    "fee": "?"
+   },
+   {
+    "player": "Robert Boateng",
+    "club": "King Faisal Ghana",
+    "fee": "?"
+   },
+   {
+    "player": "Espen Isaksen",
+    "club": "Byåsen TF 1. divisjon",
+    "fee": "?"
+   },
+   {
+    "player": "Börge Hernes",
+    "club": "Skeid 1. divisjon",
+    "fee": "?"
+   },
+   {
+    "player": "Peder Winsnes",
+    "club": "IF Sylvia",
+    "fee": "?"
+   },
+   {
+    "player": "Øyvind Svenning",
+    "club": "Moss Tippeligaen",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ole Johan Singsdal",
+    "club": "Byåsen TF 1. divisjon",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Lasse Strand",
+    "club": "Bryne Tippeligaen",
+    "fee": ""
+   }
+  ]
+ },
+ "Heerenveen": {
+  "in": [
+   {
+    "player": "Marcus Allbäck",
+    "club": "Örgryte",
+    "fee": "€1.10M"
+   },
+   {
+    "player": "Said Bakkati",
+    "club": "GVAV-Rapiditas Netherlands",
+    "fee": "free transfer"
+   },
+   {
+    "player": "René van der Weij",
+    "club": "Cambuur U19 Netherlands",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Arjan Ebbinge",
+    "club": "Veendam",
+    "fee": "?"
+   },
+   {
+    "player": "Rafael",
+    "club": "HJK Helsinki",
+    "fee": "?"
+   },
+   {
+    "player": "Santi Kolk",
+    "club": "ADO Den Haag",
+    "fee": "?"
+   },
+   {
+    "player": "Ignacio Tuhuteru",
+    "club": "PEC Zwolle",
+    "fee": "?"
+   },
+   {
+    "player": "Ian Claes",
+    "club": "STVV Youth Belgium",
+    "fee": "?"
+   },
+   {
+    "player": "Dragan Sladakovic",
+    "club": "FC Emmen",
+    "fee": "?"
+   },
+   {
+    "player": "Sander van Gessel",
+    "club": "FC Groningen KPN",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Angelo Cijntje",
+    "club": "Heerenveen U21 Beloften",
+    "fee": "-"
+   },
+   {
+    "player": "Meindert Postma",
+    "club": "Veendam",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Allan Jepsen",
+    "club": "Aalborg BK Faxe Kondi Liga",
+    "fee": "€540.0K"
+   },
+   {
+    "player": "Meindert Postma",
+    "club": "SC Cambuur",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Mendes",
+    "club": "Camaçari-BA Brazil",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Ivan Tsvetkov",
+    "club": "Veendam",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Boudewijn Pahlplatz",
+    "club": "Twente KPN",
+    "fee": "?"
+   },
+   {
+    "player": "Mika Pulkkinen",
+    "club": "SW Bregenz",
+    "fee": "?"
+   },
+   {
+    "player": "Dumitru Mitriţă",
+    "club": "FCSB Romania",
+    "fee": "?"
+   },
+   {
+    "player": "Angelo Cijntje",
+    "club": "KuPS Kuopio",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Dennis de Nooijer",
+    "club": "Sparta R. KPN",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ties Heldens",
+    "club": "Veendam",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Richard Elsinga",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Sturm Graz": {
+  "in": [
+   {
+    "player": "Charles Amoah",
+    "club": "FC St. Gallen Nationalliga A",
+    "fee": "€3.93M"
+   },
+   {
+    "player": "Mario Haas",
+    "club": "R. Strasbourg",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Alexander Späth Defender",
+    "club": "FC Memmingen OL Bayern (- 2008)",
+    "fee": "€20.5K"
+   },
+   {
+    "player": "Arnold Wetl",
+    "club": "Rapid Vienna",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Ramiz Mamedov",
+    "club": "Dynamo Kyiv Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Peter Hlinka",
+    "club": "Presov Slovakia",
+    "fee": "?"
+   },
+   {
+    "player": "Robert Ibertsberger",
+    "club": "Venezia",
+    "fee": "loan transfer"
+   }
+  ],
+  "out": [
+   {
+    "player": "Michael Bochtler",
+    "club": "VfR Aalen Regionalliga Süd",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Georg Bardel",
+    "club": "Admira Wacker",
+    "fee": "?"
+   },
+   {
+    "player": "Darko Milanič",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Mario Posch",
+    "club": "Career break",
+    "fee": "-"
+   },
+   {
+    "player": "Didier Angibeaud",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Marko Pantelić",
+    "club": "Celta",
+    "fee": "End of loan 01/06/2000"
+   },
+   {
+    "player": "Thomas Gröbl",
+    "club": "LASK",
+    "fee": ""
+   }
+  ]
+ },
+ "Lazio": {
+  "in": [
+   {
+    "player": "Hernán Crespo",
+    "club": "Parma",
+    "fee": "€56.81M"
+   },
+   {
+    "player": "Claudio López",
+    "club": "Valencia",
+    "fee": "€23.00M"
+   },
+   {
+    "player": "Angelo Peruzzi",
+    "club": "Inter",
+    "fee": "€17.90M"
+   },
+   {
+    "player": "Lucas Castromán",
+    "club": "Vélez Sarsfield Clausura",
+    "fee": "€8.61M"
+   },
+   {
+    "player": "Dino Baggio",
+    "club": "Parma",
+    "fee": "€7.50M"
+   },
+   {
+    "player": "Roberto Baronio",
+    "club": "Reggina",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Karel Poborský",
+    "club": "Benfica",
+    "fee": "€2.25M"
+   },
+   {
+    "player": "Stefano Lombardi",
+    "club": "Napoli",
+    "fee": "€1.25M"
+   },
+   {
+    "player": "Francesco Colonnese",
+    "club": "Inter",
+    "fee": "?"
+   },
+   {
+    "player": "Emanuele Pesaresi",
+    "club": "Sampdoria",
+    "fee": "?"
+   },
+   {
+    "player": "Daniel Ola",
+    "club": "Etoile Carouge Nationalliga B",
+    "fee": "?"
+   },
+   {
+    "player": "Paolo Orlandoni",
+    "club": "Reggina",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Daniele Ruggiu",
+    "club": "Lazio U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Marcello Fiorentini",
+    "club": "Lazio U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Andrea Luciani",
+    "club": "Lazio U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Denis Boshnjaku",
+    "club": "Lazio U20 Italy",
+    "fee": "-"
+   },
+   {
+    "player": "Maurizio Domizzi",
+    "club": "Livorno Serie C1 - A",
+    "fee": "End of loan 01/06/2000"
+   },
+   {
+    "player": "Iván de la Peña",
+    "club": "Barcelona",
+    "fee": "End of loan 30/06/2001"
+   },
+   {
+    "player": "Iván de la Peña",
+    "club": "Marseille",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Giorgio Santarelli",
+    "club": "Catania Serie C1 - B",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Gasperino Cinelli",
+    "club": "Ternana",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Matías Almeyda",
+    "club": "Parma",
+    "fee": "€23.00M"
+   },
+   {
+    "player": "Sérgio Conceição",
+    "club": "Parma",
+    "fee": "€17.00M"
+   },
+   {
+    "player": "Alen Bokšić",
+    "club": "Middlesbrough",
+    "fee": "€3.45M"
+   },
+   {
+    "player": "Roberto Sensini",
+    "club": "Parma",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Stefano Lombardi",
+    "club": "Inter",
+    "fee": "€750.0K"
+   },
+   {
+    "player": "Marco Ballotta",
+    "club": "Inter",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Giampiero Pinzi",
+    "club": "Udinese",
+    "fee": "?"
+   },
+   {
+    "player": "Attilio Lombardo",
+    "club": "Sampdoria",
+    "fee": "?"
+   },
+   {
+    "player": "Dario Marcolin",
+    "club": "Sampdoria",
+    "fee": "?"
+   },
+   {
+    "player": "Francesco Carnevale",
+    "club": "Sora Serie C2 - C",
+    "fee": "?"
+   },
+   {
+    "player": "Emanuele Concetti",
+    "club": "Arezzo Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Iván de la Peña",
+    "club": "Barcelona",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Marcello Fiorentini",
+    "club": "Pescara",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Gasperino Cinelli",
+    "club": "Arezzo Serie C1 - A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Roberto Mancini",
+    "club": "Career break",
+    "fee": "-"
+   },
+   {
+    "player": "Luca Mondini",
+    "club": "Napoli",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Shakhtar Donetsk": {
+  "in": [
+   {
+    "player": "Julius Aghahowa",
+    "club": "Esperance",
+    "fee": "€750.0K"
+   },
+   {
+    "player": "Marian Savu",
+    "club": "Progresul Romania",
+    "fee": "?"
+   },
+   {
+    "player": "Assane N'Diaye",
+    "club": "Jeanne d'Arc Senegal",
+    "fee": "?"
+   },
+   {
+    "player": "Isaac Okoronkwo",
+    "club": "FC Sheriff Moldova",
+    "fee": "?"
+   },
+   {
+    "player": "Vyacheslav Shevchuk",
+    "club": "Metalurg Z. Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Yaroslav Khoma",
+    "club": "Karpaty Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Andriy Konyushenko",
+    "club": "Metalurg Z. Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Igor Strelkov",
+    "club": "Lada Togliatti 1.Division",
+    "fee": "?"
+   },
+   {
+    "player": "Oleksiy Gay",
+    "club": "Metalurg-2 Ukraine",
+    "fee": "-"
+   },
+   {
+    "player": "Andrejs Stolcers",
+    "club": "Spartak Moscow",
+    "fee": "End of loan 30/11/2000"
+   },
+   {
+    "player": "Oleg Shelayev",
+    "club": "Metalurg D. Vyshcha Liga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Andrejs Stolcers",
+    "club": "Fulham",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Oleg Matveyev",
+    "club": "Metalurg Z. Vyshcha Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Yevgen Kotov",
+    "club": "Stal Alchevsk Vyshcha Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Marian Savu",
+    "club": "Metalurg D. Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Aleksandr Shmarko",
+    "club": "Rostov",
+    "fee": "?"
+   },
+   {
+    "player": "Volodymyr Mykytin",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Gennadiy Orbu",
+    "club": "Vorskla Poltava Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Oleg Shelayev",
+    "club": "Dnipro Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Andrejs Stolcers",
+    "club": "Spartak Moscow",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sergiy Kovalyov",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Spartak Moscow": {
+  "in": [
+   {
+    "player": "Jerry-Christian Tchuisse",
+    "club": "Chernomorets N.",
+    "fee": "€800.0K"
+   },
+   {
+    "player": "Maksym Levitskyi",
+    "club": "Saint-Étienne",
+    "fee": "€500.0K"
+   },
+   {
+    "player": "Eduard Tsykhmeystruk",
+    "club": "Levski Sofia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Igor Mitreski",
+    "club": "Sileks North Macedonia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Mikhail Kupriyanov",
+    "club": "Rostov",
+    "fee": "?"
+   },
+   {
+    "player": "Alexandre Lopes",
+    "club": "Fluminense",
+    "fee": "?"
+   },
+   {
+    "player": "Gerard Mukunku",
+    "club": "AS Vita Club DR Congo",
+    "fee": "?"
+   },
+   {
+    "player": "Jafar Irismetov",
+    "club": "Dustlik Uzbekistan",
+    "fee": "?"
+   },
+   {
+    "player": "Oleksandr Granovskyi",
+    "club": "Kryvbas Vyshcha Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Lawrence Adjei",
+    "club": "Asante Kotoko Ghana",
+    "fee": "?"
+   },
+   {
+    "player": "Dmitriy Bugakov",
+    "club": "Sokol Saratov",
+    "fee": "?"
+   },
+   {
+    "player": "Nikola Gjoševski",
+    "club": "Sileks North Macedonia",
+    "fee": "?"
+   },
+   {
+    "player": "Otar Khizaneishvili",
+    "club": "Dinamo Tbilisi Umaghlesi Liga (until 12/2016)",
+    "fee": "?"
+   },
+   {
+    "player": "Andrejs Stolcers",
+    "club": "Shakhtar Vyshcha Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Marcão",
+    "club": "Araçatuba Brazil",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Maksim Buznikin",
+    "club": "Saturn",
+    "fee": "End of loan 31/12/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Maksim Buznikin",
+    "club": "Loko Moscow",
+    "fee": "€500.0K"
+   },
+   {
+    "player": "Valeriy Kechinov",
+    "club": "Saturn",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Aleksandr Shchegolev",
+    "club": "Fakel Voronezh",
+    "fee": "?"
+   },
+   {
+    "player": "Aleksey Meleshin",
+    "club": "Saturn",
+    "fee": "?"
+   },
+   {
+    "player": "Viktor Bukievskiy",
+    "club": "Saturn",
+    "fee": "?"
+   },
+   {
+    "player": "Andrey Tikhonov",
+    "club": "KS Samara",
+    "fee": "?"
+   },
+   {
+    "player": "Evgeniy Bushmanov",
+    "club": "KS Samara",
+    "fee": "?"
+   },
+   {
+    "player": "Dmitriy Khlestov",
+    "club": "Beşiktaş",
+    "fee": "?"
+   },
+   {
+    "player": "Eduard Mor",
+    "club": "Saturn",
+    "fee": "?"
+   },
+   {
+    "player": "Gerard Mukunku",
+    "club": "AS Vita Club DR Congo",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Maksim Buznikin",
+    "club": "Saturn",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Andrejs Stolcers",
+    "club": "Shakhtar Vyshcha Liga",
+    "fee": "End of loan 30/11/2000"
+   },
+   {
+    "player": "Milan Jovic",
+    "club": "Chernomorets N.",
+    "fee": ""
+   }
+  ]
+ },
+ "Sporting CP": {
+  "in": [
+   {
+    "player": "Rodrigo Tello",
+    "club": "U. de Chile Liga Primera",
+    "fee": "€7.00M"
+   },
+   {
+    "player": "Ricardo Sá Pinto",
+    "club": "Real Sociedad",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Pavel Horvath",
+    "club": "Slavia Prague Gambrinus Liga",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Hugo",
+    "club": "Sampdoria",
+    "fee": "€1.00M"
+   },
+   {
+    "player": "Phil Babb",
+    "club": "Liverpool",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Alan Mahon",
+    "club": "Tranmere",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Houssine Kharja",
+    "club": "GFC Ajaccio Ch. National",
+    "fee": "free transfer"
+   },
+   {
+    "player": "João Pinto",
+    "club": "Benfica",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Bruno Caires",
+    "club": "Celta",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jovan Kirovski",
+    "club": "Dortmund",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Paulo Teixeira",
+    "club": "Lourinhanense Portugal",
+    "fee": "?"
+   },
+   {
+    "player": "Dimas",
+    "club": "Standard Liège Jupiler Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Paulo Bento",
+    "club": "Real Oviedo",
+    "fee": "?"
+   },
+   {
+    "player": "César Prates",
+    "club": "RM Castilla 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Hélder Rosário",
+    "club": "Lourinhanense Portugal",
+    "fee": "?"
+   },
+   {
+    "player": "Mario Cáceres",
+    "club": "Colo-Colo Liga Primera",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Rodrigo Fabri",
+    "club": "Real Madrid",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Márcio Ramos",
+    "club": "Lourinhanense Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Julián Kmet",
+    "club": "Lanús Clausura",
+    "fee": "End of loan 31/12/2000"
+   },
+   {
+    "player": "Facundo Quiroga",
+    "club": "Napoli",
+    "fee": "End of loan 30/06/2001"
+   },
+   {
+    "player": "Damas",
+    "club": "Lourinhanense Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Ricardo Fernandes",
+    "club": "Freamunde Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Moisés",
+    "club": "Moreirense Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Nuno Assis",
+    "club": "Alverca",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Gabriel",
+    "club": "Lourinhanense Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Patacas",
+    "club": "Santa Clara",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Vargas",
+    "club": "Espinho Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Nuno Santos",
+    "club": "Lourinhanense Portugal",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Juan Francisco Viveros",
+    "club": "Alverca",
+    "fee": "End of loan 31/05/2001"
+   },
+   {
+    "player": "João Filipe",
+    "club": "Lourinhanense Portugal",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Aldo Duscher",
+    "club": "Dep. A Coruña",
+    "fee": "€13.00M"
+   },
+   {
+    "player": "José Luís Vidigal",
+    "club": "Napoli",
+    "fee": "€6.50M"
+   },
+   {
+    "player": "Abdelilah Saber",
+    "club": "Napoli",
+    "fee": "€2.50M"
+   },
+   {
+    "player": "Alan Mahon",
+    "club": "Blackburn",
+    "fee": "€2.30M"
+   },
+   {
+    "player": "Vinícius",
+    "club": "Standard Liège Jupiler Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Gabriel",
+    "club": "Alverca",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Kwame Ayew",
+    "club": "Yozgatspor AS",
+    "fee": "?"
+   },
+   {
+    "player": "Marcos",
+    "club": "EC Vitória",
+    "fee": "?"
+   },
+   {
+    "player": "Julián Kmet",
+    "club": "Nueva Chicago Prim. B Nacional",
+    "fee": "?"
+   },
+   {
+    "player": "Mauricio Hanuch",
+    "club": "Estudiantes LP Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Moisés",
+    "club": "Varzim Portugal",
+    "fee": "?"
+   },
+   {
+    "player": "Vasco Faísca",
+    "club": "Inter U20 Italy",
+    "fee": "?"
+   },
+   {
+    "player": "Marco Almeida",
+    "club": "Campomaiorense",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Damas",
+    "club": "Alverca",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Facundo Quiroga",
+    "club": "Napoli",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Nuno Assis",
+    "club": "Gil Vicente",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Patacas",
+    "club": "Campomaiorense",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ricardo Fernandes",
+    "club": "Santa Clara Portugal",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Fumo",
+    "club": "Maia Portugal",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Juan Francisco Viveros",
+    "club": "Alverca",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Vargas",
+    "club": "Sporting B Portugal",
+    "fee": "-"
+   },
+   {
+    "player": "João Filipe",
+    "club": "Sporting B Portugal",
+    "fee": "-"
+   },
+   {
+    "player": "Ivone De Franceschi",
+    "club": "Venezia",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "César Prates",
+    "club": "RM Castilla 2ª B - Grupo I",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Toni Robaina",
+    "club": "CD Tenerife",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ }
+}

@@ -1924,9 +1924,22 @@ def build_es_club_pages():
 
 
 
+def _trx_block(tx):
+    t_in = (tx or {}).get("in", []); t_out = (tx or {}).get("out", [])
+    def rows(rs, col):
+        if not rs:
+            return '<p class="lede">No list for this club.</p>'
+        html = "".join('<tr><td class="l">' + esc(r.get("player", "")) + '</td><td class="l">' +
+                       esc(r.get("club", "")) + '</td><td>' + esc(r.get("fee", "")) + '</td></tr>' for r in rs)
+        return ('<table class="pl-tbl tr-tbl"><thead><tr><th class="l">Player</th><th class="l">' + col +
+                '</th><th>Fee</th></tr></thead><tbody>' + html + '</tbody></table>')
+    return ('<div class="tsec">In</div>' + rows(t_in, "From") +
+            '<div class="tsec">Out</div>' + rows(t_out, "To")), len(t_in), len(t_out)
+
 def build_cl_club_pages():
     import json
     sq = json.load(open(os.path.join(OUT, "data", "clubs_cl_squad.json")))
+    trx = json.load(open(os.path.join(OUT, "data", "clubs_cl_transfers.json")))
     os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
     made = 0
     for club, d in sq.items():
@@ -1934,6 +1947,7 @@ def build_cl_club_pages():
         if not slug:
             continue
         squad = d["players"]
+        tr_html, t_in_n, t_out_n = _trx_block(trx.get(club))
         rows = "".join(
             f'<tr><td class="l">{esc(pl["name"])}</td><td class="l">{esc(pl.get("pos",""))}</td></tr>'
             for pl in squad)
@@ -1951,8 +1965,8 @@ def build_cl_club_pages():
     <div class="meta">{len(squad)} players</div></div>
   {tbl}
   <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
-    <div class="meta">Not sourced yet</div></div>
-  <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet, so the page says so rather than showing an empty table.</p>
+    <div class="meta">{t_in_n} in &#183; {t_out_n} out</div></div>
+  {tr_html}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
     <p>The squad list for this club comes from Transfermarkt's 2000/01 squad page. It is single-sourced for now: the FootballSquads archive does not cover this club's league for 2000/01, so no second list has been compared against it yet. Shirt numbers and dates of birth are not carried here.</p></div>
   <div class="next" style="margin-top:44px">
@@ -1971,11 +1985,13 @@ def build_cl_club_pages():
 def build_eg_club_pages():
     import json
     sq = json.load(open(os.path.join(OUT, "data", "clubs_eg_squad.json")))
+    trx = json.load(open(os.path.join(OUT, "data", "clubs_eg_transfers.json")))
     os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
     made = 0
     for club, d in sq.items():
         slug = CREST.get(club) or re.sub(r"[^a-z0-9]+", "-", club.lower()).strip("-")
         squad = d["players"]
+        tr_html, t_in_n, t_out_n = _trx_block(trx.get(club))
         rows = "".join(
             f'<tr><td class="l">{esc(pl["name"])}</td><td class="l">{esc(pl.get("pos",""))}</td></tr>'
             for pl in squad)
@@ -1993,8 +2009,8 @@ def build_eg_club_pages():
     <div class="meta">{len(squad)} players</div></div>
   {tbl}
   <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
-    <div class="meta">Not sourced yet</div></div>
-  <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet. Egyptian transfer records for that season are thin, so the page says so rather than showing an empty table.</p>
+    <div class="meta">{t_in_n} in &#183; {t_out_n} out</div></div>
+  {tr_html}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
     <p>The squad list comes from Transfermarkt's 2000/01 squad page for this club. It is single-sourced: no second list exists for most Egyptian clubs of that season, and none has been compared yet. Shirt numbers and dates of birth are not carried here.</p></div>
   <div class="next" style="margin-top:44px">
