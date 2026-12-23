@@ -1157,7 +1157,7 @@ def build_champions_league():
   <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
   <div class="kicker"><div class="rule"></div><span>Europe</span></div>
   <h1>Champions<br>League</h1>
-  <div class="comp-sub">32 clubs · two group stages · 16 knockout nights · 12 September 2000 — 23 May 2001</div>
+  <div class="comp-sub">32 clubs · two group stages · 13 knockout matches · 12 September 2000 — 23 May 2001</div>
   <div class="facts-row">{facts_html}</div>
 </section>
 <div class="wrap">
