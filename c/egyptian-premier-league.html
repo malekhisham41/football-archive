@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Egyptian Premier League 2000/01 — Anno Zero</title>
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../fonts2.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../index.html">
+    <div class="mark">00</div><div class="wordmark">Anno Zero</div>
+  </a>
+  <nav>
+    <a href="../index.html" class="">Seasons</a>
+    <a href="../season-2000-01.html" class="on">Season 2000/01</a>
+    <a href="../season-2000-01.html#competitions">Competitions</a>
+    <a href="../season-2000-01.html#clubs">Clubs</a>
+    <a href="../season-2000-01.html#matches">Matches</a>
+  </nav>
+  <div class="nav-right">
+    <div class="season-tag">Season 2000/01</div>
+    <a class="btn" href="../index.html">Choose season</a>
+  </div>
+</header>
+
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic · Egypt</span></div>
+  <h1>Egyptian Premier League</h1>
+  <div class="comp-sub">14 clubs · 26 rounds · 182 matches</div>
+  <div class="facts-row"><div class="fact"><div class="k">Clubs</div><div class="v">14</div></div><div class="fact"><div class="k">Matches</div><div class="v">182</div></div><div class="fact"><div class="k">Opened</div><div class="v">15 September 2000</div></div><div class="fact"><div class="k">Champions 1999/2000</div><div class="v">Al Ahly · 60 pts</div></div></div>
+</section>
+<div class="wrap">
+  <div class="sec-head"><div class="no">01</div><h2>What this competition was</h2><div class="fill"></div>
+    <div class="meta">2000/01</div></div>
+  <p class="lede">Fourteen clubs, 182 matches, and a season that opened on 15 September 2000. Al Ahly came in as champions on 60 points, Ismaily second on 54, and Zamalek third on 52 — a champion's summer for everyone except the champions.</p>
+  <div class="note"><div class="k">Coverage</div><p>This page holds Zamalek's opening fixtures and the first two matches with links. The other 13 clubs and the full calendar are being mapped.</p></div>
+  
+      <div class="sec-head"><div class="no">02</div><h2>Matches with a link</h2><div class="fill"></div>
+        <div class="meta">2 links</div></div>
+      <div class="match">
+        <div class="d">15 Sep</div>
+        <div class="t"><a href="https://www.youtube.com/watch?v=ufR1FFDzVJU" target="_blank" rel="noopener">El Koroum v Zamalek</a></div>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <div class="c">Egyptian Premier League</div>
+        <div class="b ">Highlights · Ahmed Shobeir · 11:29</div>
+        <a class="go" href="https://www.youtube.com/watch?v=ufR1FFDzVJU" target="_blank" rel="noopener">Watch &#8599;</a>
+      </div><div class="match">
+        <div class="d">21 Sep</div>
+        <div class="t"><a href="https://www.youtube.com/watch?v=0eUEi6ElrCg" target="_blank" rel="noopener">Zamalek v El Tersana</a></div>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <div class="c">Egyptian Premier League</div>
+        <div class="b ">Highlights · 8:23</div>
+        <a class="go" href="https://www.youtube.com/watch?v=0eUEi6ElrCg" target="_blank" rel="noopener">Watch &#8599;</a>
+      </div>
+      <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
+        <span class="reveal-note">Covered by default so a season read in order does not spoil itself. One tap shows a score.</span></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('click', e => {
+    const s = e.target.closest('.score');
+    if (s) {
+      s.classList.toggle('on');
+      if (s.classList.contains('on')) {
+        const v = s.dataset.score;
+        s.querySelector('.v').textContent = v ? v : '—';
+        s.querySelector('.k').textContent = v ? '' : 'not verified';
+      } else {
+        s.querySelector('.v').textContent = '—';
+        s.querySelector('.k').textContent = 'Result';
+      }
+      return;
+    }
+    const all = e.target.closest('.reveal-all');
+    if (all) {
+      const on = all.classList.toggle('on');
+      all.textContent = on ? 'Hide all results' : 'Show all results';
+      document.querySelectorAll('.score').forEach(s => {
+        s.classList.toggle('on', on);
+        const v = s.dataset.score;
+        s.querySelector('.v').textContent = '—';
+        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Result';
+        if (on && v) s.querySelector('.v').textContent = v;
+      });
+    }
+  });
+</script>
+
+<footer>
+  <div class="foot-row">
+    <div class="f">Anno Zero — a football archive</div>
+    <div class="f">Season 2000/01 · Stage 01 — The Opening</div>
+    <div class="lang"><b>EN</b><span>/</span><span>AR</span></div>
+  </div>
+  <div class="foot-src">
+    Sources: Wikipedia season pages (club seasons 2000/01, Egyptian Premier League 2000/01 and 1999/2000,
+    Premier League 1999/2000, African Cup Winners' Cup 2000, Champions League 2000/01, AFCON 2000 and 2002,
+    2002 World Cup qualification) · Zamalek archive (zamalek-eg.net, footballdatabase.eu,
+    national-football-teams.com) · YouTube links opened and checked by title, channel and duration, 23 December 2026.
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>African Cup Winners' Cup 2000/01 — Anno Zero</title>
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../fonts2.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../index.html">
+    <div class="mark">00</div><div class="wordmark">Anno Zero</div>
+  </a>
+  <nav>
+    <a href="../index.html" class="">Seasons</a>
+    <a href="../season-2000-01.html" class="on">Season 2000/01</a>
+    <a href="../season-2000-01.html#competitions">Competitions</a>
+    <a href="../season-2000-01.html#clubs">Clubs</a>
+    <a href="../season-2000-01.html#matches">Matches</a>
+  </nav>
+  <div class="nav-right">
+    <div class="season-tag">Season 2000/01</div>
+    <a class="btn" href="../index.html">Choose season</a>
+  </div>
+</header>
+
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>African</span></div>
+  <h1>African Cup Winners' Cup</h1>
+  <div class="comp-sub">Two-legged knockout</div>
+  <div class="facts-row"><div class="fact"><div class="k">Zamalek</div><div class="v">Entered at the quarter-final</div></div><div class="fact"><div class="k">Opponent</div><div class="v">Ndiambour (Senegal)</div></div><div class="fact"><div class="k">First leg</div><div class="v">5/6 August 2000</div></div><div class="fact"><div class="k">Second leg</div><div class="v">19/20 August 2000</div></div></div>
+</section>
+<div class="wrap">
+  <div class="sec-head"><div class="no">01</div><h2>What this competition was</h2><div class="fill"></div>
+    <div class="meta">2000/01</div></div>
+  <p class="lede">Zamalek's African season started before the Egyptian league did, in the quarter-final of the Cup Winners' Cup against Ndiambour of Senegal.</p>
+  <div class="note"><div class="k">Coverage</div><p>Only a television report of the first leg exists; there is no full match.</p></div>
+  
+      <div class="sec-head"><div class="no">02</div><h2>Matches with a link</h2><div class="fill"></div>
+        <div class="meta">1 links</div></div>
+      <div class="match">
+        <div class="d">5/6 Aug</div>
+        <div class="t"><a href="https://www.youtube.com/watch?v=m2SjJxp3OV4" target="_blank" rel="noopener">Zamalek v Ndiambour</a></div>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <div class="c">African Cup Winners' Cup</div>
+        <div class="b ">Nile TV report</div>
+        <a class="go" href="https://www.youtube.com/watch?v=m2SjJxp3OV4" target="_blank" rel="noopener">Watch &#8599;</a>
+      </div>
+      <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
+        <span class="reveal-note">Covered by default so a season read in order does not spoil itself. One tap shows a score.</span></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('click', e => {
+    const s = e.target.closest('.score');
+    if (s) {
+      s.classList.toggle('on');
+      if (s.classList.contains('on')) {
+        const v = s.dataset.score;
+        s.querySelector('.v').textContent = v ? v : '—';
+        s.querySelector('.k').textContent = v ? '' : 'not verified';
+      } else {
+        s.querySelector('.v').textContent = '—';
+        s.querySelector('.k').textContent = 'Result';
+      }
+      return;
+    }
+    const all = e.target.closest('.reveal-all');
+    if (all) {
+      const on = all.classList.toggle('on');
+      all.textContent = on ? 'Hide all results' : 'Show all results';
+      document.querySelectorAll('.score').forEach(s => {
+        s.classList.toggle('on', on);
+        const v = s.dataset.score;
+        s.querySelector('.v').textContent = '—';
+        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Result';
+        if (on && v) s.querySelector('.v').textContent = v;
+      });
+    }
+  });
+</script>
+
+<footer>
+  <div class="foot-row">
+    <div class="f">Anno Zero — a football archive</div>
+    <div class="f">Season 2000/01 · Stage 01 — The Opening</div>
+    <div class="lang"><b>EN</b><span>/</span><span>AR</span></div>
+  </div>
+  <div class="foot-src">
+    Sources: Wikipedia season pages (club seasons 2000/01, Egyptian Premier League 2000/01 and 1999/2000,
+    Premier League 1999/2000, African Cup Winners' Cup 2000, Champions League 2000/01, AFCON 2000 and 2002,
+    2002 World Cup qualification) · Zamalek archive (zamalek-eg.net, footballdatabase.eu,
+    national-football-teams.com) · YouTube links opened and checked by title, channel and duration, 23 December 2026.
+  </div>
+</footer>
+</body>
+</html>

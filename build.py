@@ -1,0 +1,732 @@
+# -*- coding: utf-8 -*-
+"""Anno Zero — static site builder.
+season selector -> season page -> competition pages
+"""
+import os, html
+
+OUT = "/workspace/site"
+
+def esc(t): return html.escape(t, quote=False)
+
+# ---------------------------------------------------------------- shared shell
+HEAD = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<link rel="stylesheet" href="{root}fonts.css">
+<link rel="stylesheet" href="{root}fonts2.css">
+<link rel="stylesheet" href="{root}styles.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="{root}index.html">
+    <div class="mark">00</div><div class="wordmark">Anno Zero</div>
+  </a>
+  <nav>
+    <a href="{root}index.html" class="{n_home}">Seasons</a>
+    <a href="{root}season-2000-01.html" class="{n_season}">Season 2000/01</a>
+    <a href="{root}season-2000-01.html#competitions">Competitions</a>
+    <a href="{root}season-2000-01.html#clubs">Clubs</a>
+    <a href="{root}season-2000-01.html#matches">Matches</a>
+  </nav>
+  <div class="nav-right">
+    <div class="season-tag">Season 2000/01</div>
+    <a class="btn" href="{root}index.html">Choose season</a>
+  </div>
+</header>
+"""
+
+FOOT = """
+<footer>
+  <div class="foot-row">
+    <div class="f">Anno Zero — a football archive</div>
+    <div class="f">Season 2000/01 · Stage 01 — The Opening</div>
+    <div class="lang"><b>EN</b><span>/</span><span>AR</span></div>
+  </div>
+  <div class="foot-src">
+    Sources: Wikipedia season pages (club seasons 2000/01, Egyptian Premier League 2000/01 and 1999/2000,
+    Premier League 1999/2000, African Cup Winners' Cup 2000, Champions League 2000/01, AFCON 2000 and 2002,
+    2002 World Cup qualification) · Zamalek archive (zamalek-eg.net, footballdatabase.eu,
+    national-football-teams.com) · YouTube links opened and checked by title, channel and duration, 23 December 2026.
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+def page(title, body, root="", active=""):
+    head = HEAD.format(title=esc(title), root=root,
+                       n_home="on" if active == "home" else "",
+                       n_season="on" if active == "season" else "")
+    return head + body + FOOT
+
+# ---------------------------------------------------------------- data: seasons
+SEASONS = [(y, f"{y}/{(y+1)%100:02d}") for y in range(2000, 2027)]
+OPEN = {2000}
+
+# ---------------------------------------------------------------- data: clubs
+CLUBS = [
+ dict(no="01", name="Zamalek", anchor="zamalek", country="Egypt", league="Egyptian Premier League",
+   colour="#E8E2D6", ghost="Z",
+   facts=[("Manager","Otto Pfister (Germany)"),("Shape","3-5-2"),("Stadium","Cairo Stadium"),
+          ("President","Kamal Darwish"),("1999/2000","Third · 52 pts")],
+   body=["Pfister arrived in December 1999, so 2000/01 is his first full season in charge. He works with a 3-5-2 and a staff that includes Holmy Toulan as general manager, with Ashraf Kasem and Ahmed Ramzy alongside him.",
+         "The side that finished third spent the summer making the loudest signing in Egypt: Hossam and Ibrahim Hassan, both Al Ahly icons, joined on free transfers on 4 August. Hazem Emam came back in September on a six-month loan from Udinese."],
+   said="Zamalek had bigger names than their league position, and the time for names was over.",
+   keys=["Tarek El Said (22)","Walid Salah Abdel Latif (23)","Hossam Hassan (34, captain)","Ibrahim Hassan (34)",
+         "Haitham Farouk","Bashir El Tabei","Hossam Abdel Moneim","Khaled El Ghandour","Tamer Abdel Hamid",
+         "Abdel Wahed El Sayed (GK)","Mohamed Abdel Monsef (GK)"],
+   moves=[("Hossam Hassan","Free · 4 Aug","Al Ain (UAE) → in",1),("Ibrahim Hassan","Free · 4 Aug","Al Ahly → in",1),
+          ("Tamer Abdel Hamid","—","El Mansoura → in",1),("Walid Salah Abdel Latif","—","El Mansoura → in",1),
+          ("El Hassan Mohamed","—","El Masry → in",1),("Hazem Emam","Loan · 6 months","Udinese → in",1)],
+   first="African Cup Winners' Cup quarter-final against Ndiambour of Senegal (5/6 and 19/20 August), then Arab Cup qualifiers against Al Merreikh (27 August) and Al Nasr (29 August). The league opened on 15 September with 14 clubs and 182 matches."),
+
+ dict(no="02", name="Real Madrid", anchor="real-madrid", country="Spain", league="La Liga",
+   colour="#C6A15B", ghost="R",
+   facts=[("Manager","Vicente del Bosque"),("President","Florentino Pérez"),("1999/2000","Fifth in La Liga · European champions"),
+          ("Stadium","Santiago Bernabéu"),("Europe","Group A — Spartak, Leverkusen, Sporting")],
+   body=["Del Bosque took the team in November 1999 and in May 2000 won the Champions League in Paris against Valencia. Before the new season a new president arrived: Florentino Pérez, with one large election promise, and he kept it.",
+         "Luís Figo moved from Barcelona for €60m, the biggest fee in the game at the time. Claude Makélélé, Flávio Conceição, Pedro Munitis and Santiago Solari followed him in. Fernando Redondo left for Milan."],
+   said="Favourites for Europe, not clear favourites for La Liga, because Deportivo were the champions.",
+   keys=["Raúl (23)","Fernando Morientes","Roberto Carlos","Fernando Hierro","Claude Makélélé","Guti",
+         "Santiago Solari","Steve McManaman","Sávio","Iker Casillas (19)","Bodo Illgner","César"],
+   moves=[("Luís Figo","€60m","Barcelona → in",1),("Flávio Conceição","€25m","Deportivo → in",1),
+          ("Claude Makélélé","€14m","Celta Vigo → in",1),("Pedro Munitis","€12m","Racing → in",1),
+          ("César","€7m","Valladolid → in",1),("Santiago Solari","€4m","Atlético → in",1),
+          ("Fernando Redondo","—","→ Milan",0),("Nicolas Anelka","—","→ Paris Saint-Germain",0),
+          ("Christian Karembeu","—","→ Middlesbrough",0),("Samuel Eto'o","—","→ Mallorca",0)],
+   first="UEFA Super Cup against Galatasaray in Monaco on 25 August. The La Liga opener at the Bernabéu against Valencia on 9 September, and the first Champions League match in Lisbon against Sporting on 12 September."),
+
+ dict(no="03", name="Manchester United", anchor="manchester-united", country="England", league="Premier League",
+   colour="#DA291C", ghost="M",
+   facts=[("Manager","Sir Alex Ferguson"),("Captain","Roy Keane"),("1999/2000","Champions · 91 pts"),
+          ("Stadium","Old Trafford"),("Europe","Group G — Anderlecht, PSV, Dynamo Kyiv")],
+   body=["Champions of England for the sixth time in the Premier League, by 18 points. The summer was quiet: one signing, Fabien Barthez from Monaco in May 2000.",
+         "The reason was obvious. Goalkeeping had been the weak point through injuries and errors in 1999/2000, and Barthez arrived as a world and European champion with France."],
+   said="Was there a team in England that could stop them? Arsenal was the only logical answer.",
+   keys=["Roy Keane (captain)","David Beckham","Paul Scholes","Ryan Giggs","Andy Cole","Dwight Yorke",
+         "Teddy Sheringham","Ole Gunnar Solskjær","Gary Neville","Jaap Stam","Ronny Johnsen","Denis Irwin"],
+   moves=[("Fabien Barthez","May 2000","Monaco → in",1),("Danny Higginbotham","£2m","→ Derby",0),
+          ("Massimo Taibi","£2.5m","→ Reggina",0),("Jordi Cruyff","Free","→ Alavés",0),
+          ("Alex Notman","—","→ Norwich",0)],
+   first="The Charity Shield against Chelsea at Wembley on 13 August, the last match at the old stadium. Newcastle at Old Trafford on 20 August, then Anderlecht in the Champions League on 13 September."),
+
+ dict(no="04", name="Arsenal", anchor="arsenal", country="England", league="Premier League",
+   colour="#EF0107", ghost="A",
+   facts=[("Manager","Arsène Wenger"),("Captain","Tony Adams"),("1999/2000","Second · 73 pts"),
+          ("Stadium","Highbury"),("Europe","Group B — Lazio, Shakhtar, Sparta Prague")],
+   body=["Arsenal spent the summer rebuilding the midfield from scratch: Overmars to Barcelona for £25m and Petit to Barcelona for £7m, the heart of the team in one move.",
+         "Wenger answered quickly: Pires from Marseille, Lauren from Mallorca, Edu from Corinthians, and Wiltord from Bordeaux at the end of August for a club record of about £13m."],
+   said="Everyone saw Arsenal as United's only real challenge, on one condition: could Pires and Wiltord replace Overmars and Petit in their first season?",
+   keys=["Thierry Henry (23)","Dennis Bergkamp","Patrick Vieira","Freddie Ljungberg","Robert Pires",
+         "Tony Adams","Martin Keown","David Seaman"],
+   moves=[("Lauren","30 May","Mallorca → in",1),("Robert Pires","3 Jul","Marseille → in",1),
+          ("Edu","3 Jul","Corinthians → in",1),("Sylvain Wiltord","~£13m · 26 Aug","Bordeaux → in",1),
+          ("Marc Overmars","£25m","→ Barcelona",0),("Emmanuel Petit","£7m","→ Barcelona",0),
+          ("Nigel Winterburn","Free","→ West Ham",0),("Davor Šuker","Free","→ West Ham",0)],
+   first="Sunderland away on 19 August, Liverpool at Highbury on 21 August, Charlton on 26 August and Chelsea on 6 September. The first Champions League match came on 12 September."),
+
+ dict(no="05", name="Chelsea", anchor="chelsea", country="England", league="Premier League",
+   colour="#2E6BB0", ghost="C",
+   facts=[("Manager","Gianluca Vialli"),("1999/2000","Fifth · 65 pts · FA Cup winners"),
+          ("Stadium","Stamford Bridge"),("Europe","UEFA Cup"),("Pressure","The highest in the league")],
+   body=["An Italian manager with five trophies in two and a half years, the last of them the 2000 FA Cup. The problem was that they were cups, and the league had never been close: fifth on 65 points.",
+         "The summer was aggressive in the market: Hasselbaink from Atlético for a club-record fee, Gudjohnsen from Bolton, Stanić from Parma, Jokanović, Bogarde free from Barcelona, and Panucci on loan from Inter."],
+   said="Could Vialli turn a cup team into a league team? The board wanted the title.",
+   keys=["Marcel Desailly (captain)","Frank Leboeuf","Graeme Le Saux","Dennis Wise","Gustavo Poyet",
+         "Roberto Di Matteo","Gianfranco Zola (34)","Jimmy Floyd Hasselbaink","Carlo Cudicini","Ed de Goey"],
+   moves=[("Jimmy Floyd Hasselbaink","Club record","Atlético → in",1),("Eiður Guðjohnsen","—","Bolton → in",1),
+          ("Mario Stanić","—","Parma → in",1),("Winston Bogarde","Free","Barcelona → in",1),
+          ("Christian Panucci","Loan","Inter → in",1)],
+   first="The Charity Shield against United at Wembley on 13 August, West Ham at Stamford Bridge on 19 August, Bradford away on 22 August, and St. Gallen in the UEFA Cup on 14 September."),
+
+ dict(no="06", name="Liverpool", anchor="liverpool", country="England", league="Premier League",
+   colour="#C8102E", ghost="L",
+   facts=[("Manager","Gérard Houllier"),("Captain","Sami Hyypiä"),("1999/2000","Fourth · 67 pts"),
+          ("Stadium","Anfield"),("Europe","UEFA Cup")],
+   body=["Houllier's third year, and the project was clear: a team built from the back, a few young English players, a few cheap and clever Europeans. Fourth on 67 points the season before.",
+         "Every signing was value for money: Babbel free from Bayern, McAllister free from Coventry, Barmby £6m from Everton, Ziege £5.5m from Middlesbrough, Diomède £3m from Auxerre."],
+   said="Liverpool had become hard to beat. Did they have the goals to challenge for the title, and could Owen play a full season without injury?",
+   keys=["Michael Owen (20)","Robbie Fowler","Emile Heskey","Steven Gerrard (20)","Sami Hyypiä (captain)",
+         "Markus Babbel","Christian Ziege","Dietmar Hamann","Vladimír Šmicer","Patrik Berger"],
+   moves=[("Markus Babbel","Free","Bayern → in",1),("Gary McAllister","Free","Coventry → in",1),
+          ("Nick Barmby","£6m","Everton → in",1),("Christian Ziege","£5.5m","Middlesbrough → in",1),
+          ("Bernard Diomède","£3m","Auxerre → in",1),("Dominic Matteo","£4.75m","→ Leeds",0),
+          ("David Thompson","£2.75m","→ Coventry",0),("Phil Babb","Free","→ Sporting",0)],
+   first="Bradford at Anfield on 19 August, Arsenal away on 21 August, Southampton away on 26 August, and Rapid Bucharest in the UEFA Cup in Romania on 14 September."),
+
+ dict(no="07", name="Manchester City", anchor="manchester-city", country="England", league="Premier League",
+   colour="#6CABDD", ghost="M",
+   facts=[("Manager","Joe Royle"),("Promoted","Second in the First Division"),("Target","Survival"),
+          ("Stadium","Maine Road"),("1999/2000","Promoted")],
+   body=["City came back to the Premier League after four years away, and quickly: promoted from the second tier to the first, then promoted again in the same season. Joe Royle did it.",
+         "Teams that climb that fast usually pay for it. The signings were limited: Paulo Wanchope from Derby and Alf Inge Håland from Leeds, real additions but not enough on their own."],
+   said="City were the first candidates for relegation, not because they were bad, but because teams promoted that fast need two or three seasons to build, and there was no time.",
+   keys=["Shaun Goater","Paulo Wanchope","Alf Inge Håland","Steve Howey","Richard Dunne","Steve Vickers",
+         "Kevin Horlock","Danny Tiatto","Paul Dickov","Nicky Weaver (GK)"],
+   moves=[("Paulo Wanchope","—","Derby → in",1),("Alf Inge Håland","—","Leeds → in",1),
+          ("Richard Dunne","—","Everton → in",1)],
+   first="Charlton away on 19 August, Sunderland at Maine Road on 23 August, Coventry on 26 August, Leeds away on 5 September and Liverpool at Anfield on 9 September."),
+]
+
+# ---------------------------------------------------------------- data: matches
+MATCHES = [
+ ("13 Aug","Charity Shield · Wembley","Chelsea v Manchester United","Full match","1:48","https://www.youtube.com/watch?v=187yUNoTcGw","full"),
+ ("19 Aug","Premier League","Chelsea v West Ham","24 minutes","24:00","https://www.youtube.com/watch?v=WB3raL7oMM0",""),
+ ("19 Aug","Premier League","Sunderland v Arsenal","Full match · Spanish commentary","1:38","https://www.youtube.com/watch?v=64QCfpsnyYc","full"),
+ ("19 Aug","Premier League","Sunderland v Arsenal","Short highlights","6:41","https://www.youtube.com/watch?v=_ARMndCzm30",""),
+ ("20 Aug","Premier League","Manchester United v Newcastle","Full match","1:37","https://www.youtube.com/watch?v=wfUlLzbXT-k","full"),
+ ("21 Aug","Premier League","Arsenal v Liverpool","Full match","3:03","https://www.youtube.com/watch?v=tgGMfEUnzLg","full"),
+ ("23 Aug","Premier League","Manchester City v Sunderland","Highlights","25:00","https://www.youtube.com/watch?v=fUaqPnpfeJg",""),
+ ("25 Aug","UEFA Super Cup · Monaco","Galatasaray v Real Madrid","Full match · club channel","—","https://www.youtube.com/watch?v=9Gp0r242Igo","full"),
+ ("26 Aug","Premier League","Arsenal v Charlton","Highlights · HD","—","https://www.youtube.com/watch?v=L5FAGVvQJHU",""),
+ ("5 Sep","Premier League","Manchester United v Bradford","Extended highlights","21:00","https://www.youtube.com/watch?v=nU0_JFRKz34",""),
+ ("12 Sep","Champions League","Sporting Lisbon v Real Madrid","Full match","1:39","https://www.youtube.com/watch?v=nW3tG8A1eNw","full"),
+ ("13 Sep","Champions League","Manchester United v Anderlecht","Highlights","8:32","https://www.youtube.com/watch?v=jGLK1WGZmog",""),
+ ("15 Sep","Egyptian Premier League","El Koroum v Zamalek","Highlights · Ahmed Shobeir","11:29","https://www.youtube.com/watch?v=ufR1FFDzVJU",""),
+ ("21 Sep","Egyptian Premier League","Zamalek v El Tersana","Highlights","8:23","https://www.youtube.com/watch?v=0eUEi6ElrCg",""),
+ ("5/6 Aug","African Cup Winners' Cup","Zamalek v Ndiambour","Nile TV report","—","https://www.youtube.com/watch?v=m2SjJxp3OV4",""),
+]
+
+# ---------------------------------------------------------------- data: competitions
+COMPS = [
+ # id, name, region, group, format, status, note, [facts], intro, matches, sections
+ dict(id="premier-league", name="Premier League", short="Premier League",
+   region="England", group="Domestic · England", format="20 clubs · 38 rounds · Aug — May",
+   status="open",
+   facts=[("Clubs","20"),("Rounds","38"),("Opened","19 August 2000"),("Champions 1999/2000","Manchester United · 91 pts")],
+   intro="The English top flight in 2000/01 opened on 19 August. Manchester United came in as champions by 18 points, Arsenal as runners-up on 73, and two promoted clubs — Manchester City and Ipswich Town — came up into it.",
+   note="This page holds the opening weeks: the fixtures from 19 August to 5 September with a link for each. The full 380-match calendar is being mapped and is not on the page yet.",
+   matches=[m for m in MATCHES if m[1].startswith("Premier League")]),
+
+ dict(id="la-liga", name="La Liga", short="La Liga",
+   region="Spain", group="Domestic · Spain", format="20 clubs · 38 rounds · Sep — Jun",
+   status="mapped",
+   facts=[("Clubs","20"),("Rounds","38"),("Champions 1999/2000","Deportivo La Coruña")],
+   intro="The Spanish league in 2000/01 began on 9 September, with Deportivo arriving as champions and Real Madrid arriving as champions of Europe.",
+   note="Mapped, not built. The opening rounds are known; the page opens when the fixture map for the season is done."),
+
+ dict(id="egyptian-premier-league", name="Egyptian Premier League", short="Egyptian PL",
+   region="Egypt", group="Domestic · Egypt", format="14 clubs · 26 rounds · 182 matches",
+   status="open",
+   facts=[("Clubs","14"),("Matches","182"),("Opened","15 September 2000"),("Champions 1999/2000","Al Ahly · 60 pts")],
+   intro="Fourteen clubs, 182 matches, and a season that opened on 15 September 2000. Al Ahly came in as champions on 60 points, Ismaily second on 54, and Zamalek third on 52 — a champion's summer for everyone except the champions.",
+   note="This page holds Zamalek's opening fixtures and the first two matches with links. The other 13 clubs and the full calendar are being mapped.",
+   matches=[m for m in MATCHES if m[1].startswith("Egyptian")]),
+
+ dict(id="champions-league", name="UEFA Champions League", short="Champions League",
+   region="Europe", group="European", format="Two group stages, then knockouts",
+   status="open",
+   facts=[("Format","Two group stages"),("First matchday","12 September 2000"),("Real Madrid","Group A"),("Arsenal","Group B"),("Manchester United","Group G")],
+   intro="The 2000/01 Champions League ran two group stages. Real Madrid were drawn in Group A with Spartak Moscow, Bayer Leverkusen and Sporting. Arsenal were in Group B with Lazio, Shakhtar and Sparta Prague. Manchester United were in Group G with Anderlecht, PSV and Dynamo Kyiv.",
+   note="This page holds the first matchday for the three clubs, with links. The rest of the group stage is mapped.",
+   matches=[m for m in MATCHES if m[1].startswith("Champions")]),
+
+ dict(id="uefa-super-cup", name="UEFA Super Cup", short="UEFA Super Cup",
+   region="Europe", group="European", format="One match · Monaco",
+   status="open",
+   facts=[("Date","25 August 2000"),("Venue","Stade Louis II, Monaco"),("Real Madrid","Champions League winners"),("Galatasaray","UEFA Cup winners")],
+   intro="The European Super Cup was a single match in Monaco: the winners of the Champions League against the winners of the UEFA Cup.",
+   note="The full match is available on Galatasaray's official channel.",
+   matches=[m for m in MATCHES if "Super Cup" in m[1]]),
+
+ dict(id="charity-shield", name="FA Charity Shield", short="Charity Shield",
+   region="England", group="Domestic · England", format="One match · Wembley",
+   status="open",
+   facts=[("Date","13 August 2000"),("Venue","Wembley"),("Chelsea","FA Cup winners"),("Manchester United","League champions")],
+   intro="The traditional curtain-raiser: the league champions against the FA Cup winners. In 2000 it was also the last match played at the old Wembley.",
+   note="The full match is on YouTube.",
+   matches=[m for m in MATCHES if "Charity Shield" in m[1]]),
+
+ dict(id="cup-winners-cup", name="African Cup Winners' Cup", short="Cup Winners' Cup",
+   region="Africa", group="African", format="Two-legged knockout",
+   status="open",
+   facts=[("Zamalek","Entered at the quarter-final"),("Opponent","Ndiambour (Senegal)"),("First leg","5/6 August 2000"),("Second leg","19/20 August 2000")],
+   intro="Zamalek's African season started before the Egyptian league did, in the quarter-final of the Cup Winners' Cup against Ndiambour of Senegal.",
+   note="Only a television report of the first leg exists; there is no full match.",
+   matches=[m for m in MATCHES if "Cup Winners" in m[1]]),
+
+ dict(id="fa-cup", name="FA Cup", short="FA Cup", region="England", group="Domestic · England",
+   format="Knockout · 32 clubs from the third round", status="mapped",
+   facts=[("Third round","January 2001")],
+   intro="The 2000/01 FA Cup ran from the winter into the spring.", note="Mapped, not built."),
+
+ dict(id="league-cup", name="League Cup", short="League Cup", region="England", group="Domestic · England",
+   format="Knockout", status="mapped",
+   facts=[("Also called","Worthington Cup")],
+   intro="The English League Cup ran alongside the league through the autumn and winter.", note="Mapped, not built."),
+
+ dict(id="copa-del-rey", name="Copa del Rey", short="Copa del Rey", region="Spain", group="Domestic · Spain",
+   format="Knockout", status="mapped", facts=[],
+   intro="The Spanish cup competition ran through the season.", note="Mapped, not built."),
+
+ dict(id="supercopa", name="Supercopa de España", short="Supercopa", region="Spain", group="Domestic · Spain",
+   format="Two legs", status="mapped", facts=[],
+   intro="The Spanish season opener between the league champions and the cup winners.", note="Mapped, not built."),
+
+ dict(id="egypt-cup", name="Egypt Cup", short="Egypt Cup", region="Egypt", group="Domestic · Egypt",
+   format="Knockout", status="mapped", facts=[],
+   intro="The Egyptian domestic cup ran alongside the league.", note="Mapped, not built."),
+
+ dict(id="uefa-cup", name="UEFA Cup", short="UEFA Cup", region="Europe", group="European",
+   format="Knockout · two legs", status="mapped",
+   facts=[("Chelsea","Entered"),("Liverpool","Entered")],
+   intro="The UEFA Cup ran through the season with two-legged rounds.", note="Mapped, not built."),
+
+ dict(id="intertoto", name="UEFA Intertoto Cup", short="Intertoto", region="Europe", group="European",
+   format="Summer qualifying route into the UEFA Cup", status="mapped", facts=[],
+   intro="The summer route into Europe, played before the domestic seasons started.", note="Mapped, not built."),
+
+ dict(id="caf-champions-league", name="CAF Champions League", short="CAF Champions League", region="Africa",
+   group="African", format="Two-legged knockout across the calendar year", status="mapped",
+   facts=[("Al Ahly","Egypt's entrant")],
+   intro="Africa's club championship, played across the calendar year.", note="Mapped, not built."),
+
+ dict(id="caf-cup", name="CAF Cup", short="CAF Cup", region="Africa", group="African",
+   format="Two-legged knockout", status="mapped", facts=[],
+   intro="Africa's second club competition, for league runners-up.", note="Mapped, not built."),
+
+ dict(id="caf-super-cup", name="CAF Super Cup", short="CAF Super Cup", region="Africa", group="African",
+   format="One match", status="mapped", facts=[],
+   intro="The African season opener between the Champions League and Cup Winners' Cup holders.",
+   note="Mapped, not built."),
+
+ dict(id="wc-qualifying", name="World Cup 2002 qualifying", short="World Cup qualifying",
+   region="International", group="International", format="Confederation groups · Apr 2000 — Jul 2001",
+   status="mapped",
+   facts=[("Started","7 April 2000"),("Ended","29 July 2001"),("Egypt's group","Senegal, Morocco, Algeria, Namibia")],
+   intro="Qualification for Korea and Japan ran through the whole season. Egypt were drawn with Senegal, Morocco, Algeria and Namibia.",
+   note="Mapped, not built. Egypt's qualifiers go into the stage they fall in."),
+
+ dict(id="afcon-qualifying", name="AFCON 2002 qualifying", short="AFCON qualifying", region="International",
+   group="International", format="Groups through 2000 and 2001", status="mapped", facts=[],
+   intro="Qualification for the 2002 Africa Cup of Nations ran through the season.", note="Mapped, not built."),
+
+ dict(id="olympics-2000", name="Olympic football · Sydney 2000", short="Sydney 2000", region="International",
+   group="International", format="Under-23 tournament · September 2000", status="mapped",
+   facts=[("Dates","September 2000")],
+   intro="The men's Olympic tournament in Sydney was the first international event inside the season.",
+   note="Mapped, not built."),
+
+ dict(id="confederations-2001", name="FIFA Confederations Cup 2001", short="Confederations Cup",
+   region="International", group="International", format="Korea and Japan · 30 May — 10 June 2001",
+   status="mapped", facts=[("Dates","30 May — 10 June 2001")],
+   intro="The Confederations Cup closed the season, in Korea and Japan.", note="Mapped, not built."),
+]
+
+NOT_HELD = [
+ ("Africa Cup of Nations","AFCON 2000 finished on 13 February 2000, six months before this season; the next one is in Mali in January 2002."),
+ ("FIFA World Cup","Korea and Japan, 31 May — 30 June 2002, after the season ends."),
+ ("European Championship","Euro 2000 finished on 2 July 2000, before the season started."),
+ ("Copa América","Played in the summer after the European season ends."),
+ ("CAF Confederation Cup","Did not exist yet — it began in 2004."),
+]
+
+# ---------------------------------------------------------------- renderers
+def hero_home():
+    years = ""
+    for y, lab in SEASONS:
+        cls = "year"
+        if y in OPEN: cls += " open"
+        if y == 2000: cls += " sel"
+        years += f'<button class="{cls}" data-y="{y}" data-lab="{lab}" data-open="{1 if y in OPEN else 0}"><span>{lab}</span><i class="pip"></i></button>'
+    return f"""
+<section class="hero">
+  <div class="hero-media"><img src="assets/hero.png" alt=""></div>
+  <div class="scrim"></div><div class="grain"></div>
+  <div class="rail"><span>Volume I</span><div class="ln"></div><span>Season 01 / 26</span></div>
+  <div class="hero-inner">
+    <div class="kicker"><div class="rule"></div><span>Choose a season</span></div>
+    <div>
+      <div class="season-line"><div class="dot"></div><span id="selLabel">Season</span></div>
+      <h1 class="season" id="selNum">2000<em>/01</em></h1>
+      <div class="standfirst" id="selLine">The season as it began.<br>Nothing after it has happened yet.</div>
+      <div class="hero-meta">
+        <a class="cta" id="selCta" href="season-2000-01.html"><span id="ctaText">Open 2000/01</span><span class="arrow">&#8594;</span></a>
+        <div class="hero-note" id="selNote"><b>One season is open.</b>Pick a year on the rail below.<br>The rest open when their research is done.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="selector">
+  <div class="sel-label">
+    <div class="k">The Seasons</div>
+    <div class="v">2000 &#8594; 2026</div>
+  </div>
+  <div class="sel-grid" id="rail">{years}</div>
+  <div class="sel-note"><b>27 seasons</b><br>1 open<br>26 in research</div>
+</section>
+"""
+
+def clubs_row():
+    out = ""
+    for c in CLUBS:
+        out += f"""
+      <a class="club" href="season-2000-01.html#{c['anchor']}">
+        <div class="bar" style="background:{c['colour']}"></div>
+        <div class="top"><div class="no">{c['no']}</div><div class="cty">{c['country']}</div></div>
+        <div class="ghost">{c['ghost']}</div>
+        <div class="name"><div class="n">{c['name']}</div><div class="l">{c['league']}</div></div>
+      </a>"""
+    return f"""
+<div class="sec-head" style="padding-left:56px;padding-right:56px">
+  <div class="no">02</div><h2>The seven, built in depth</h2><div class="fill"></div>
+  <div class="meta">7 clubs · 3 leagues</div>
+</div>
+<div class="clubs">{out}</div>
+<p style="padding:18px 56px 0;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(242,236,225,.30)">
+  The rest of the three leagues — all 54 clubs in 2000/01 — arrive with the season map.</p>
+"""
+
+def stages_row():
+    items = [
+      ("01","The squads as they stood","Managers, formations and the eleven each club began the season with.","Squads","season-2000-01.html#clubs","on"),
+      ("02","Summer 2000","Every arrival and departure that reshaped the seven before a ball was kicked.","Transfers","season-2000-01.html#market","on"),
+      ("03","Matchday one","The opening fixtures, with the full match where one survives, highlights where it does not.","Matches","season-2000-01.html#matches","on"),
+      ("04","The rivalries","The derbies and the fixtures that give the calendar its shape.","Fixtures","#","locked"),
+      ("05","The table, as it stood","Standings week by week, frozen at the moment you are reading.","Standings","#","locked"),
+    ]
+    out = ""
+    for no,t,d,l,href,state in items:
+        arrow = "&#8594;" if state == "on" else "&#8226;"
+        out += f"""
+      <a class="stage {state}" href="{href}">
+        <div><div class="no">{no}</div><h3>{t}</h3><p>{d}</p></div>
+        <div class="foot"><span>{l}</span><span class="ar">{arrow}</span></div>
+      </a>"""
+    return f"""
+<div class="sec-head" style="padding-left:56px;padding-right:56px">
+  <div class="no">03</div><h2>Inside a season</h2><div class="fill"></div>
+  <div class="meta">Stages 01 — 05</div>
+</div>
+<div class="stages">{out}</div>
+"""
+
+HOME_JS = """
+<script>
+  const rail = document.getElementById('rail');
+  const num = document.getElementById('selNum');
+  const cta = document.getElementById('selCta');
+  const ctaText = document.getElementById('ctaText');
+  const note = document.getElementById('selNote');
+  const line = document.getElementById('selLine');
+  const selLabel = document.getElementById('selLabel');
+  rail.addEventListener('click', e => {
+    const b = e.target.closest('.year'); if (!b) return;
+    rail.querySelectorAll('.year').forEach(x => x.classList.remove('sel'));
+    b.classList.add('sel');
+    const lab = b.dataset.lab, y = b.dataset.y, open = b.dataset.open === '1';
+    const parts = lab.split('/');
+    num.innerHTML = parts[0] + '<em>/' + parts[1] + '</em>';
+    selLabel.textContent = 'Season ' + lab;
+    if (open) {
+      cta.href = 'season-2000-01.html'; cta.classList.remove('off');
+      ctaText.textContent = 'Open ' + lab;
+      line.innerHTML = 'The season as it began.<br>Nothing after it has happened yet.';
+      note.innerHTML = '<b>One season is open.</b>Stage 01 — the opening,<br>August to September 2000.';
+    } else {
+      cta.href = '#'; cta.classList.add('off');
+      ctaText.textContent = 'In research';
+      line.innerHTML = 'Not built yet.<br>The season opens when its map is done.';
+      note.innerHTML = '<b>' + lab + ' is in research.</b>Built so far: 2000/01.<br>The rail shows every season to come.';
+    }
+  });
+</script>
+"""
+
+def build_home():
+    body = hero_home() + clubs_row() + stages_row() + HOME_JS
+    html_doc = page("Anno Zero — choose a season", body, root="", active="home")
+    open(os.path.join(OUT, "index.html"), "w").write(html_doc)
+
+# ---------------- season page
+def comp_row(c):
+    st = c["status"]
+    label = {"open":"Open","mapped":"Mapped","out":"—"}[st]
+    href = f'c/{c["id"]}.html' if st == "open" else "#"
+    tag = "a" if st == "open" else "div"
+    return f"""<{tag} class="comp" {'href="'+href+'"' if st=='open' else ''}>
+        <div class="cn">{c['name']}</div>
+        <div class="cr">{c['region']}</div>
+        <div class="cf">{c['format']}</div>
+        <div class="st {st}">{label}</div>
+      </{tag}>"""
+
+def competitions_section():
+    groups = ["Domestic · Spain","Domestic · England","Domestic · Egypt","European","African","International"]
+    out = ""
+    for g in groups:
+        rows = "".join(comp_row(c) for c in COMPS if c["group"] == g)
+        out += f'<div class="comp-group"><h3>{g}</h3>{rows}</div>'
+    notheld = "".join(
+        f'<div class="comp"><div class="cn" style="color:rgba(242,236,225,.55)">{n}</div>'
+        f'<div class="cr">—</div><div class="cf">{d}</div><div class="st out">Not held</div></div>'
+        for n, d in NOT_HELD)
+    out += f'<div class="comp-group"><h3>Not in this season</h3>{notheld}</div>'
+    return out
+
+def picture():
+    items = [
+      ("England","Manchester United finished champions on 91 points, Arsenal second on 73, Leeds third on 69, Liverpool fourth on 67, Chelsea fifth on 65. United were chasing a fourth title in a row; Arsenal were looking for a way to close an 18-point gap."),
+      ("Europe","Real Madrid won the 1999/2000 Champions League in Paris against Valencia on 24 May 2000, having knocked Manchester United out at Old Trafford in the quarter-final. United came into the summer with a wound; Madrid came in as champions."),
+      ("National teams","Euro 2000 in Belgium and the Netherlands ended with France beating Italy on 2 July 2000. The 2000 Africa Cup of Nations, in Ghana and Nigeria from 22 January to 13 February, was won by Cameroon."),
+      ("Egypt","Al Ahly took the 1999/2000 Egyptian league on 60 points, Ismaily second on 54 and Zamalek third on 52 — so Zamalek started the new season without the title, which framed everything they did in the summer."),
+    ]
+    out = "".join(f'<div class="pic"><div class="k">{k}</div><p>{t}</p></div>' for k, t in items)
+    return f'<div class="picture">{out}</div>'
+
+def club_blocks():
+    out = ""
+    for c in CLUBS:
+        facts = "".join(f"<div>{k}<b>{v}</b></div>" for k, v in c["facts"])
+        keys = "".join(f"<div>{k}</div>" for k in c["keys"])
+        moves = ""
+        for p, fee, ctx, isin in c["moves"]:
+            cls = "tr" if isin else "tr out"
+            moves += f'<div class="{cls}"><div class="p">{p}</div><div class="f">{fee}</div><div class="c">{ctx}</div></div>'
+        body = "".join(f"<p>{p}</p>" for p in c["body"])
+        out += f"""
+      <div class="club-block" id="{c['anchor']}">
+        <div class="club-top">
+          <div class="left"><div class="idx">{c['no']}</div><h3>{c['name']}</h3></div>
+          <div class="facts">{facts}</div>
+        </div>
+        <div class="club-body">
+          <div>{body}<div class="said">{c['said']}</div></div>
+          <div><div class="col-k">Key players</div><div class="klist">{keys}</div></div>
+          <div><div class="col-k">Summer 2000</div>{moves}</div>
+        </div>
+      </div>"""
+    return out
+
+MARKET = [
+ ("Luís Figo","Barcelona","Real Madrid","€60m","Biggest fee in the game at the time"),
+ ("Flávio Conceição","Deportivo","Real Madrid","€25m","Midfield"),
+ ("Claude Makélélé","Celta Vigo","Real Madrid","€14m","The holding player who freed the stars"),
+ ("Pedro Munitis","Racing","Real Madrid","€12m","Forward"),
+ ("Santiago Solari","Atlético","Real Madrid","€4m","Winger"),
+ ("Fernando Redondo","Real Madrid","Milan","—","The biggest exit of the summer"),
+ ("Nicolas Anelka","Real Madrid","Paris Saint-Germain","—","Forward"),
+ ("Marc Overmars","Arsenal","Barcelona","£25m","Winger"),
+ ("Emmanuel Petit","Arsenal","Barcelona","£7m","Midfield"),
+ ("Sylvain Wiltord","Bordeaux","Arsenal","~£13m","Arsenal record"),
+ ("Robert Pires","Marseille","Arsenal","—","Overmars' replacement"),
+ ("Fabien Barthez","Monaco","Manchester United","—","United's only signing"),
+ ("Jimmy Floyd Hasselbaink","Atlético","Chelsea","Club record","Forward"),
+ ("Eiður Guðjohnsen","Bolton","Chelsea","—","Forward"),
+ ("Winston Bogarde","Barcelona","Chelsea","Free","Huge contract, a season on the bench"),
+ ("Markus Babbel","Bayern","Liverpool","Free","Right-back"),
+ ("Gary McAllister","Coventry","Liverpool","Free","Experience in midfield"),
+ ("Nick Barmby","Everton","Liverpool","£6m","A move between neighbours"),
+ ("Christian Ziege","Middlesbrough","Liverpool","£5.5m","Left-back"),
+ ("Hossam Hassan","Al Ain (UAE)","Zamalek","Free","The Al Ahly twins in white"),
+ ("Ibrahim Hassan","Al Ahly","Zamalek","Free","The Al Ahly twins in white"),
+ ("Tamer Abdel Hamid","El Mansoura","Zamalek","—","Midfield"),
+ ("Walid Salah Abdel Latif","El Mansoura","Zamalek","—","Forward"),
+ ("Hazem Emam","Udinese","Zamalek","Loan · 6 months","Playmaker"),
+ ("Paulo Wanchope","Derby","Manchester City","—","Forward"),
+ ("Alf Inge Håland","Leeds","Manchester City","—","Midfield"),
+]
+
+def market_table():
+    rows = ""
+    for p, f, t, fee, why in MARKET:
+        rows += f"<tr><td class='p'>{p}</td><td class='m'>{f}</td><td class='m'>{t}</td><td class='f'>{fee}</td><td class='w'>{why}</td></tr>"
+    return f"""<table class="mkt">
+      <thead><tr><th style="width:22%">Player</th><th style="width:16%">From</th><th style="width:16%">To</th><th style="width:12%">Fee</th><th>Why it mattered</th></tr></thead>
+      <tbody>{rows}</tbody></table>"""
+
+def match_rows(ms):
+    out = ""
+    for d, comp, m, kind, dur, url, cls in ms:
+        out += f"""<div class="match">
+        <div class="d">{d}</div>
+        <div class="t"><a href="{url}" target="_blank" rel="noopener">{m}</a></div>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <div class="c">{comp}</div>
+        <div class="b {cls}">{kind}{' · '+dur if dur not in ('—','') else ''}</div>
+        <a class="go" href="{url}" target="_blank" rel="noopener">Watch &#8599;</a>
+      </div>"""
+    return out
+
+def calendar():
+    items = [
+      ("Before the season","Africa Cup of Nations 2000","22 Jan — 13 Feb 2000 · Ghana & Nigeria"),
+      ("Before the season","Euro 2000","10 Jun — 2 Jul 2000 · Belgium & Netherlands"),
+      ("Inside the season","Olympic football, Sydney","September 2000"),
+      ("Inside the season","World Cup 2002 qualifying","7 Apr 2000 — 29 Jul 2001"),
+      ("Inside the season","AFCON 2002 qualifying","Through 2000 and 2001"),
+      ("End of the season","Confederations Cup 2001","30 May — 10 Jun 2001 · Korea & Japan"),
+      ("After the season","Africa Cup of Nations 2002","19 Jan — 10 Feb 2002 · Mali"),
+      ("After the season","World Cup 2002","31 May — 30 Jun 2002 · Korea & Japan"),
+    ]
+    out = "".join(f'<div class="c"><div class="w">{w}</div><div class="n">{n}</div><div class="d">{d}</div></div>' for w,n,d in items)
+    return f'<div class="cal">{out}</div>'
+
+def stage_index():
+    rows = [
+      ("01","The opening","now"),
+      ("02","October — November 2000",""),
+      ("03","December — January",""),
+      ("04","February — March 2001",""),
+      ("05","April — May 2001",""),
+    ]
+    out = ""
+    for i,t,state in rows:
+        cls = "now" if state else ""
+        tag = f'<span class="tag">You are here</span>' if state else ''
+        out += f'<div class="{cls}"><span class="i">{i}</span><span>{t}</span>{tag}</div>'
+    return f"""<div class="stage-index">
+      <div class="k">This season · five stages</div>{out}
+    </div>"""
+
+def build_season():
+    body = f"""
+<section class="season-head">
+  <div>
+    <div class="kicker"><div class="rule"></div><span>Season One — The Opening</span></div>
+    <h1>2000<em>/01</em></h1>
+    <div class="standfirst">Seven clubs, every competition, read in the order it happened.</div>
+  </div>
+  {stage_index()}
+</section>
+
+<div class="dateline">
+  <div>Stage <b>01</b> · 5 August — 27 September 2000</div>
+  <div>Every competition of the season</div>
+  <div><b>Results covered</b> — tap to reveal</div>
+</div>
+
+<div class="wrap">
+  <div class="sec-head" id="competitions">
+    <div class="no">01</div><h2>Every competition of 2000/01</h2><div class="fill"></div>
+    <div class="meta">{sum(1 for c in COMPS if c['status']=='open')} open · {sum(1 for c in COMPS if c['status']=='mapped')} mapped</div>
+  </div>
+  {competitions_section()}
+
+  <div class="sec-head">
+    <div class="no">02</div><h2>Before the first whistle</h2><div class="fill"></div>
+    <div class="meta">Summer 2000</div>
+  </div>
+  {picture()}
+
+  <div class="sec-head" id="clubs">
+    <div class="no">03</div><h2>The seven, as they stood</h2><div class="fill"></div>
+    <div class="meta">Managers · squads · expectations</div>
+  </div>
+  {club_blocks()}
+
+  <div class="sec-head" id="market">
+    <div class="no">04</div><h2>Summer 2000 — the market</h2><div class="fill"></div>
+    <div class="meta">26 deals</div>
+  </div>
+  {market_table()}
+
+  <div class="sec-head" id="matches">
+    <div class="no">05</div><h2>The first matches</h2><div class="fill"></div>
+    <div class="meta">15 links · checked 23 Dec 2026</div>
+  </div>
+  {match_rows(MATCHES)}
+  <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
+    <span class="reveal-note">Covered by default so a season read in order does not spoil itself. One tap shows a score.</span></div>
+  <div class="note">
+    <div class="k">Spoilers</div>
+    <p>YouTube titles and thumbnails give results away. Open the link without reading the title and without enlarging the thumbnail, or play the video straight from the link. Nothing on this page tells you a score.</p>
+  </div>
+
+  <div class="sec-head">
+    <div class="no">06</div><h2>The clock around the season</h2><div class="fill"></div>
+    <div class="meta">What sat before, inside and after</div>
+  </div>
+  {calendar()}
+
+  <div class="next">
+    <div>
+      <div class="k">Stage 02</div>
+      <h3>October — November 2000</h3>
+      <p>The season starts to show who is serious: the first clásico at Camp Nou on 21 October, the Champions League second group stage, Zamalek's African run into the semi-final, and the first managerial changes in the Premier League.</p>
+    </div>
+    <div class="lock"><b>Locked</b>Opens when you say stage 01 is done</div>
+  </div>
+</div>
+"""
+    open(os.path.join(OUT, "season-2000-01.html"), "w").write(page("Season 2000/01 — Anno Zero", body + REVEAL_JS, active="season"))
+
+# ---------------- competition pages
+def build_comps():
+    os.makedirs(os.path.join(OUT, "c"), exist_ok=True)
+    for c in COMPS:
+        if c["status"] != "open":
+            continue
+        facts = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in c.get("facts", []))
+        matches = ""
+        if c.get("matches"):
+            matches = f"""
+      <div class="sec-head"><div class="no">02</div><h2>Matches with a link</h2><div class="fill"></div>
+        <div class="meta">{len(c['matches'])} links</div></div>
+      {match_rows(c['matches'])}
+      <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
+        <span class="reveal-note">Covered by default so a season read in order does not spoil itself. One tap shows a score.</span></div>"""
+        body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>{c['group']}</span></div>
+  <h1>{c['name']}</h1>
+  <div class="comp-sub">{c['format']}</div>
+  <div class="facts-row">{facts}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head"><div class="no">01</div><h2>What this competition was</h2><div class="fill"></div>
+    <div class="meta">2000/01</div></div>
+  <p class="lede">{c['intro']}</p>
+  <div class="note"><div class="k">Coverage</div><p>{c['note']}</p></div>
+  {matches}
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+        doc = page(f"{c['name']} 2000/01 — Anno Zero", body + REVEAL_JS, root="../", active="season")
+        open(os.path.join(OUT, "c", c["id"] + ".html"), "w").write(doc)
+
+
+REVEAL_JS = """
+<script>
+  document.addEventListener('click', e => {
+    const s = e.target.closest('.score');
+    if (s) {
+      s.classList.toggle('on');
+      if (s.classList.contains('on')) {
+        const v = s.dataset.score;
+        s.querySelector('.v').textContent = v ? v : '—';
+        s.querySelector('.k').textContent = v ? '' : 'not verified';
+      } else {
+        s.querySelector('.v').textContent = '—';
+        s.querySelector('.k').textContent = 'Result';
+      }
+      return;
+    }
+    const all = e.target.closest('.reveal-all');
+    if (all) {
+      const on = all.classList.toggle('on');
+      all.textContent = on ? 'Hide all results' : 'Show all results';
+      document.querySelectorAll('.score').forEach(s => {
+        s.classList.toggle('on', on);
+        const v = s.dataset.score;
+        s.querySelector('.v').textContent = '—';
+        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Result';
+        if (on && v) s.querySelector('.v').textContent = v;
+      });
+    }
+  });
+</script>
+"""
+
+if __name__ == "__main__":
+    build_home(); build_season(); build_comps()
+    print("built:", sorted(os.listdir(OUT)))
