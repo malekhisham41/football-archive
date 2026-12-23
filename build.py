@@ -2,7 +2,7 @@
 """Anno Zero — static site builder.
 season selector -> season page -> competition pages
 """
-import os, html, hashlib
+import os, re, html, hashlib
 
 OUT = "/workspace/site"
 
@@ -630,7 +630,7 @@ def build_season():
 <div class="dateline">
   <div>Stage <b>01</b> · 5 August — 27 September 2000</div>
   <div>Every competition of the season</div>
-  <div><b>Results covered</b> — tap to reveal</div>
+  <div><b>Every result</b> in the open</div>
 </div>
 
 <div class="wrap">
@@ -914,6 +914,37 @@ PL_CLUBS = [
  ("West Ham United","Boleyn Ground","35,647"),
 ]
 
+def parse_goals(seg):
+    """'Andy Hunt 10, John Robinson 42pen, Mario Stanic 78, 90' ->
+    [{'name':'Andy Hunt','mins':[('10','')]}, ...]"""
+    out, cur = [], None
+    for chunk in (seg or "").split(","):
+        c = chunk.strip()
+        if not c:
+            continue
+        m = re.match(r"^(\d+)(pen|og)?$", c)
+        if m and cur:
+            cur["mins"].append((m.group(1), m.group(2) or ""))
+            continue
+        mm = re.match(r"^(.*?)\s+(\d+)(pen|og)?$", c)
+        if mm:
+            cur = {"name": mm.group(1).strip(), "mins": [(mm.group(2), mm.group(3) or "")]}
+        else:
+            cur = {"name": c, "mins": []}
+        out.append(cur)
+    return out
+
+def goal_lines(players, side):
+    """Home goals read '10' Andy Hunt' toward the score; away goals mirror it."""
+    if not players:
+        return ""
+    rows = ""
+    for p in players:
+        mins = ", ".join(f"{mi}&#8242;{' ' + t if t else ''}" for mi, t in p["mins"])
+        nm = p["name"].replace("&", "&amp;")
+        rows += f'<span class="g">{nm}<i>{mins}</i></span>'
+    return rows
+
 def _fd(d):
     if not d: return ""
     p = d.split()
@@ -929,11 +960,25 @@ CREST = {
  "Real Madrid":"real-madrid","Zamalek":"zamalek",
 }
 
+FULLNAME = {
+ "Arsenal":"Arsenal","Aston Villa":"Aston Villa","Bradford":"Bradford City","Charlton":"Charlton Athletic",
+ "Chelsea":"Chelsea","Coventry":"Coventry City","Derby":"Derby County","Everton":"Everton",
+ "Ipswich":"Ipswich Town","Leeds":"Leeds United","Leicester":"Leicester City","Liverpool":"Liverpool",
+ "Man City":"Manchester City","Man Utd":"Manchester United","Middlesbrough":"Middlesbrough",
+ "Newcastle":"Newcastle United","Southampton":"Southampton","Sunderland":"Sunderland",
+ "Tottenham":"Tottenham Hotspur","West Ham":"West Ham United",
+}
+def fullname(club):
+    return FULLNAME.get(club, club)
+
+DARK_CRESTS = {"derby", "tottenham"}
+
 def crest(club, root="../", cls="crest"):
     slug = CREST.get(club)
     if not slug:
         return ""
-    return f'<img class="{cls}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
+    extra = " cd" if slug in DARK_CRESTS else ""
+    return f'<img class="{cls}{extra}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
 
 def _pl_links():
     full, hi = {}, {}
@@ -964,19 +1009,25 @@ def build_premier_league():
             hgl = hi.get((m["h"], m["a"]))
             slots = ""
             slots += (f'<a class="wl on" href="{f[0]}" target="_blank" rel="noopener">Full match &#8599;</a>'
-                      if f else '<span class="wl off">No full match yet</span>')
+                      if f else '<span class="wl off">No full match</span>')
             slots += (f'<a class="wl on" href="{hgl[0]}" target="_blank" rel="noopener">Highlights &#8599;</a>'
-                      if hgl else '<span class="wl off">No highlights yet</span>')
+                      if hgl else '<span class="wl off">No highlights</span>')
             score_v = str(m['hs']) + "\u2013" + str(m['as'])
-            ht_line = ("<b>Half-time " + m['ht'] + "</b>" + (" \u00b7 " if sc else "")) if m['ht'] else ""
-            sc_line = sc if sc else ("No scorers recorded" if not m['ht'] else "")
+            segs = sc.split(";")
+            hg = parse_goals(segs[0]) if sc else []
+            ag = parse_goals(segs[1]) if len(segs) > 1 else []
+            ht_chip = ""
+            if m['ht']:
+                ht_chip = '<span class="pm-htk">HT</span> ' + m['ht'].replace("-", "\u2013")
             ms += f"""<div class="pm">
-          <div class="n">{i:02d}</div>
-          <div class="h">{m['h']}</div>
-          <div class="sc-val">{score_v}</div>
-          <div class="a">{m['a']}</div>
-          <div class="sc">{ht_line}{sc_line}</div>
-          <div class="watch">{slots}</div>
+          <div class="pm-n">{i:02d}</div>
+          <div class="pm-h"><span class="pm-tn">{fullname(m['h'])}</span>{crest(fullname(m['h']), cls='pm-cr')}</div>
+          <div class="pm-sc">{score_v}</div>
+          <div class="pm-a">{crest(fullname(m['a']), cls='pm-cr')}<span class="pm-tn">{fullname(m['a'])}</span></div>
+          <div class="pm-w">{slots}</div>
+          <div class="pm-gh">{goal_lines(hg, 'h')}</div>
+          <div class="pm-ht">{ht_chip}</div>
+          <div class="pm-ga">{goal_lines(ag, 'a')}</div>
         </div>"""
         op = " open" if r["round"] == 1 else ""
         rid = ' id="gw1"' if r["round"] == 1 else ""
@@ -1034,8 +1085,8 @@ def build_premier_league():
   <div class="clubgrid">{cg}</div>
 
   <div class="sec-head"><div class="no">03</div><h2>The 38 rounds</h2><div class="fill"></div>
-    <div class="meta">380 matches · scores covered</div></div>
-  <p class="lede">Every match of the season, in the order it was played, with the score, the half-time score and the scorers on the line.</p>
+    <div class="meta">380 matches · every result</div></div>
+  <p class="lede">Every match of the season in the order it was played: the score, the half-time score, and the scorers listed under the team they scored for.</p>
   <div class="rounds">{rout}</div>
 
   <div class="sec-head"><div class="no">04</div><h2>The scorers</h2><div class="fill"></div>

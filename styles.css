@@ -540,7 +540,8 @@ details.story[open]>summary{margin-bottom:26px}
 .scorer-row .n{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--brass);letter-spacing:.1em}
 
 @media (max-width:760px){
-  details.rnd>summary{grid-template-columns:52px 1fr;gap:10px;font-size:8.5px}
+  details.rnd>summary{grid-template-columns:auto 1fr;gap:10px;font-size:8.5px}
+  details.rnd>summary .rn{white-space:nowrap}
   details.rnd>summary .rc{display:none}
   .pm{grid-template-columns:1fr 64px 1fr;gap:8px 10px}
   .pm .h,.pm .a{font-size:12.5px}
@@ -660,3 +661,52 @@ details.story[open]>summary{margin-bottom:26px}
 }
 .pl-tbl .cnm .crest{width:22px;height:22px;padding:2px;background:rgba(242,236,225,.07);border-radius:4px}
 @media (max-width:760px){.pl-tbl .cnm .crest{width:16px;height:16px;padding:1px}}
+
+/* ---------- gameweek match rows: crests, scorers split by side ---------- */
+.pm{display:grid;max-width:900px;margin:0 auto;padding:16px 0 18px;
+  grid-template-columns:26px 1fr 84px 1fr 170px;
+  grid-template-areas:"n h sc a w" "n gh ht ga w";
+  column-gap:14px;row-gap:2px;align-items:center}
+.pm + .pm{border-top:1px solid var(--hair-2)}
+.pm-n{grid-area:n;align-self:start;padding-top:6px;font-family:'JetBrains Mono',monospace;
+  font-size:9px;letter-spacing:.1em;color:rgba(198,161,91,.5)}
+.pm-h{grid-area:h;display:flex;align-items:center;justify-content:flex-end;gap:10px;text-align:right}
+.pm-a{grid-area:a;display:flex;align-items:center;gap:10px;text-align:left}
+.pm-tn{font-size:13.5px;line-height:1.3;color:rgba(242,236,225,.86);letter-spacing:-.005em}
+.pm-cr{width:20px;height:20px;flex:none;padding:2px;background:rgba(242,236,225,.06);border-radius:4px}
+.pm-sc{grid-area:sc;justify-self:center;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;
+  letter-spacing:-.01em;color:var(--paper);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pm-w{grid-area:w;align-self:center;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.pm-gh{grid-area:gh;align-self:start;text-align:right;margin-top:5px}
+.pm-ga{grid-area:ga;align-self:start;text-align:left;margin-top:5px}
+.pm-ht{grid-area:ht;justify-self:center;align-self:start;margin-top:5px;font-family:'JetBrains Mono',monospace;
+  font-size:7.5px;letter-spacing:.16em;color:rgba(242,236,225,.3);white-space:nowrap}
+.pm-htk{color:rgba(242,236,225,.18)}
+.pm-gh .g,.pm-ga .g{display:block;font-size:11.5px;line-height:1.72;color:rgba(242,236,225,.6)}
+.pm-gh .g i,.pm-ga .g i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:9px;
+  letter-spacing:.04em;color:rgba(198,161,91,.72);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pm-gh .g i{margin-left:9px}
+.pm-ga .g i{margin-left:9px}
+.wl{font-family:'JetBrains Mono',monospace;font-size:7px;letter-spacing:.14em;text-transform:uppercase;
+  white-space:nowrap;border:0;padding:0;background:none;color:rgba(242,236,225,.34)}
+.wl.on{color:var(--brass);border-bottom:1px solid rgba(198,161,91,.4);padding-bottom:2px}
+.wl.on:hover{color:var(--paper);border-bottom-color:var(--paper)}
+.wl.off{color:rgba(242,236,225,.2);font-size:6.5px}
+
+@media (max-width:760px){
+  .pm{grid-template-columns:18px 1fr 48px 1fr;
+    grid-template-areas:"n h sc a" "n gh ht ga" "w w w w";column-gap:9px;padding:13px 0 15px}
+  .pm-tn{font-size:11.5px}
+  .pm-cr{width:16px;height:16px;padding:1px}
+  .pm-h,.pm-a{gap:6px}
+  .pm-sc{font-size:16px}
+  .pm-w{flex-direction:row;justify-content:flex-start;align-items:center;gap:14px;margin-top:8px;padding-left:27px}
+  .pm-gh .g,.pm-ga .g{font-size:10.5px;line-height:1.6}
+  .pm-gh .g i,.pm-ga .g i{font-size:8px}
+  .pm-gh .g i{margin-left:5px}
+  .pm-ga .g i{margin-left:5px}
+}
+
+/* badges whose own colour is too dark to read on black get a cream tile */
+.crest.cd{background:rgba(242,236,225,.9)}
+.pl-tbl .cnm .crest.cd,.clubgrid .cn2 .crest.cd,.club-top .left .crest.cd,.pm-cr.cd{background:rgba(242,236,225,.9)}
