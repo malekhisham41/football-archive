@@ -1,0 +1,1746 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Sep 21",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al-Masry",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ekrami Abdulaziz 26, 45, Ramadan Ragab 75; Ahmed Abdulmonhem 89",
+     "h": "Sohag",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 22",
+     "h": "Mokawloon al-Arab",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Saeed Saad 78",
+     "h": "Ittihad",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 25",
+     "h": "Suez",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 26",
+     "h": "Ismaily",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 27",
+     "h": "Zamalek",
+     "a": "Goldy",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 29",
+     "h": "Qanah",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Al-Agouz 44, Mohamed Abdulrahman 85; Hamdi Abdulal 64",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Mokawloon al-Arab",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Al Ahly",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Bilal 56",
+     "h": "Al-Masry",
+     "a": "Sohag",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Yasser Mohamed 34; Abdou Mahmoud 73",
+     "h": "Ismaily",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Imad Al-Nahhas 61, Abdulhamid Bassiouni 73",
+     "h": "Al-Tersana",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Mansoura",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Oct 5",
+     "h": "Ittihad",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Ayman Al-Gamal 61, 70; Mohamed Abdulrahman 69, Ayman Fathi 83",
+     "h": "Sohag",
+     "a": "Al-Tersana",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ayman Al-Gamal 61, 70; Mohamed Abdulrahman 69, Ayman Fathi 83",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Suez",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 6",
+     "h": "Ismaily",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 6",
+     "h": "Mokawloon al-Arab",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Adel 14; Amrou Al-Dousouqi 89",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 30",
+     "h": "Al Ahly",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Oct 14",
+     "h": "Zamalek",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Karam Jaber 25og, Mohamed Abdulwahed 43, Hossam Abdulmonhem 66",
+     "h": "Mansoura",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Muhsin Abou-Greishah 3, Ala'a Khalifa 88",
+     "h": "Al-Masry",
+     "a": "Suez",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Mohamed 90",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ittihad",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 19, 74, Bassem Wajdi 59, 79; Tamer Abdulhamid 73",
+     "h": "Al-Tersana",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Mohannad Al-Boushi 19, Mohamed Abou-Tarikah 66; Ayman Zeid 51,"
+    },
+    {
+     "d": "Oct 15",
+     "h": "Al Ahly",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Cherno Mansarai 2",
+     "h": "Goldy",
+     "a": "Sohag",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Oct 19",
+     "h": "Sohag",
+     "a": "Zamalek",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Walid Saad 45pen, Harbi Toufiq 48, 68; Hossam Hassan 21, 72,"
+    },
+    {
+     "d": "Oct 19",
+     "h": "Suez",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Islam Fathi 61",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdulhamid Bassiouni 26",
+     "h": "Qanah",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 20",
+     "h": "Mokawloon al-Arab",
+     "a": "Goldy",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ali Ashour 20, Sameh Youssouf 30, 89, Ali Abdulghani 90; Nabil Abou-Zeid 53pen",
+     "h": "Ittihad",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28?",
+     "h": "Al Ahly",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Oct 26",
+     "h": "Al-Masry",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mazhar Abdulrahman 92pen; Cherno Mansarai 51",
+     "h": "Ismaily",
+     "a": "Sohag",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Muhsin Abou-Greishah 6, 40, Abdulhamid Bassiouni 35, 45, 79",
+     "h": "Al-Tersana",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Boubacar Bah 43, Mohannad Al-Boushi 69; Ayman Khalil 2pen",
+     "h": "Goldy",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Amrou Al-Dali 5, 61; Islam Fathi 54'pen",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 27",
+     "h": "Mokawloon al-Arab",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Ahmed Fekri Al-Saghir 73; Mohamed Awda 36og, Hossam Hassan 66,"
+    },
+    {
+     "d": "Oct 27",
+     "h": "Mansoura",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Nov 2",
+     "h": "Ismaily",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdulhamid Bassiouni 24, Abdulrazzaq  Ekimi Yoko 85",
+     "h": "Zamalek",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Kammouna 70, Gamal Hamza 81; Gamal Gad 32",
+     "h": "Mansoura",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Kammouna 70, Gamal Hamza 81; Gamal Gad 32",
+     "h": "Ittihad",
+     "a": "Goldy",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Kammouna 70, Gamal Hamza 81; Gamal Gad 32",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Sohag",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 3",
+     "h": "Qanah",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Al Ahly",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Nov 19",
+     "h": "Ittihad",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Hassan 57, Hazem Emam 75, 90, Tareq Al-Sayyed 78",
+     "h": "Ismaily",
+     "a": "Suez",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Islam Al-Shater 1pen, Simon Molama 31, Imad Al-Nahhas 56pen, Atiyya Saber 64",
+     "h": "Al-Masry",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mazhar Abdulrahman 7; Anthony Samuel 11, 67, ?",
+     "h": "Al-Tersana",
+     "a": "Qanah",
+     "hg": 5,
+     "ag": 3,
+     "sc": "Mohamed Abou-Tarikah 26, 71, Imad Ayyoub 31, 45, Mohannad Al-Boushi 80;"
+    },
+    {
+     "d": "Mazhar Abdulrahman 7; Anthony Samuel 11, 67, ?",
+     "h": "Sohag",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Yasser Farouq 63",
+     "h": "Mokawloon al-Arab",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 12",
+     "h": "Goldy",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Nov 23",
+     "h": "Al Ahly",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Ala'a Ibrahim 89; Hazem Emam 21pen, 55",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 44; Imad Ayyoub 45, Moemen Abdulghaffar 85",
+     "h": "Suez",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 2,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Nov 24",
+     "h": "Ittihad",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 24",
+     "h": "Mokawloon al-Arab",
+     "a": "Sohag",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Robert Okobori 12, 41, 63, Ahmed Fekri Al-Saghir 45, 79; Mohamed Abdulaziz 78",
+     "h": "Qanah",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Hassan Moussa 23, Mohamed Hankash 54; Sidi Camara 8og, Tareq Mustapha 87",
+     "h": "Al-Masry",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Nov 30",
+     "h": "Al-Tersana",
+     "a": "Al-Masry",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohannad Al-Boushi 17, Moemen Abdulghaffar 59, Imad Ayyoub 89",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Yasser Ali 89",
+     "h": "Sohag",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Zamalek",
+     "a": "Qanah",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hazem Emam 28, 90, Walid Salah Abdullatif 89; Hassan Moussa 15",
+     "h": "Goldy",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10?",
+     "h": "Mansoura",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Ismaily",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Dec 6",
+     "h": "Al-Tersana",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abou-Tarikah 47, 84, Ahmed Aabdulzaher 58; Ashraf Khamis 28",
+     "h": "Suez",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 7",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Salam 73pen; Hazem Emam 33pen",
+     "h": "Qanah",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Hassan Moussa 30; Imad Al-Nahhas 51, Mohamed Salah Abou-Greyshah 75,"
+    },
+    {
+     "d": "Mohamed Salam 73pen; Hazem Emam 33pen",
+     "h": "Al-Masry",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mustapha Ja'afar 5; Nabil Abou-Zeid 28, Amrou Abdou 81",
+     "h": "Ittihad",
+     "a": "Sohag",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "Al Ahly",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Dec 13",
+     "h": "Goldy",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 14",
+     "h": "Suez",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 14",
+     "h": "Ismaily",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Barakat 76",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Qanah",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Barakat 76",
+     "h": "Sohag",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Khaled Bibo 76",
+     "h": "Mokawloon al-Arab",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Dec 15",
+     "h": "Zamalek",
+     "a": "Al-Masry",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Hossam Hassan 17, 30, Tareq Al-Sayyed 53, 80;"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Dec 22",
+     "h": "Qanah",
+     "a": "Sohag",
+     "hg": 5,
+     "ag": 2,
+     "sc": "Hassan Moussa 13, 55, Ahmed Ayyoub 31, Mohamed Abdulrahman 40, Ahmed Al-Agouz 76;"
+    },
+    {
+     "d": "Dec 22",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Akram Abdulmajid 32, Mohamed Gamal 73; Hossam Abdulal 11, Ramadan Ragab 44,"
+    },
+    {
+     "d": "Dec 22",
+     "h": "Al-Tersana",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 5,
+     "sc": "Imad Ayyoub 77, 92; Hazem Emam 18, Medhat Abdulhadi 26, Mohamed Abou Al-Ila 32, 56,"
+    },
+    {
+     "d": "Dec 22",
+     "h": "Mansoura",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Salam 81",
+     "h": "Ittihad",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ayman Al-Gamal 1, 76",
+     "h": "Al-Masry",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 25",
+     "h": "Al Ahly",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Mar 1",
+     "h": "Zamalek",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hazem Emam 6, Hossam Hassan 55pen; Wael Al-Qabbani 69og",
+     "h": "Al-Tersana",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Omar 62; Atiyya Saber 45",
+     "h": "Al-Masry",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Ekrami Abdulaziz 8pen, 82; Ashraf Kabonga 45og, Amrou Al-Dousouqi 87",
+     "h": "Mansoura",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Ramadan 68pen; Tamer Abdulhakim 55",
+     "h": "Qanah",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Al Ahly",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ala'a Ibrahim 80, Ibrahim Saeed 90pen",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Sohag",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Mar 16",
+     "h": "Suez",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hamdi Abdulal 60, Sameh Adlan 89; Mohamed Abou Al-Ezz 41",
+     "h": "Ismaily",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Muhsin Abou-Greyshah 38",
+     "h": "Sohag",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Moulai Keita 76",
+     "h": "Zamalek",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Mokawloon al-Arab",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Saeed Saad 27",
+     "h": "Al-Tersana",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "Ittihad",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Mar 29",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Suez",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Akram Abdulmajid 30, Talhat Ragheb 33, 84, Mohamed Salem 68, Sami Qomsan 90;"
+    },
+    {
+     "d": "Mar 29",
+     "h": "Al-Tersana",
+     "a": "Sohag",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ayman Khalil 41, 83, Mohamed Abou-Tarikah 89; Mahmoud Khalil 60",
+     "h": "Goldy",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nabil Abou-Zeid 30, Amrou Al-Dali 51; Ramadan Ragab 70",
+     "h": "Qanah",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Zamalek",
+     "a": "Ismaily",
+     "hg": 3,
+     "ag": 4,
+     "sc": "Ahmed Felix Aboagye 54, Hazem Emam 71, 82; Abdulhamid Bassiouni 12, 61,"
+    },
+    {
+     "d": "Mar 30",
+     "h": "Mansoura",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ala'a Ibrahim 90",
+     "h": "Al-Masry",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "matches": [
+    {
+     "d": "Apr 2",
+     "h": "Sohag",
+     "a": "Goldy",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 2",
+     "h": "Ittihad",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 3",
+     "h": "Ismaily",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Salah Abou-Greyshah 25, Saad Abdulbaqi 88pen, Mohamed Muhsin Abou-Greyshah 90",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abdulwahed 20",
+     "h": "Al Ahly",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Wael Goma'a 72, Ahmed Bilal 81; Ahmed Ayyoub 27",
+     "h": "Suez",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hamdi Abdulal 38",
+     "h": "Al-Tersana",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Apr 7",
+     "h": "Ismaily",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Salah Abou-Greyshah 8",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 70; Ahmed Bilal 20, 37",
+     "h": "Zamalek",
+     "a": "Sohag",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Ahhmed Felix Aboagye 10, Mohamed Abdulwahed 20, Hossam Hassan 30;"
+    },
+    {
+     "d": "Akram Abdulmajid 70; Ahmed Bilal 20, 37",
+     "h": "Goldy",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 70; Ahmed Bilal 20, 37",
+     "h": "Al-Tersana",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 70; Ahmed Bilal 20, 37",
+     "h": "Mansoura",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 9",
+     "h": "Al-Masry",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Apr 19",
+     "h": "Suez",
+     "a": "Goldy",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Samuel Eto 40",
+     "h": "Ittihad",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ashraf Mamdouh 84",
+     "h": "Mokawloon al-Arab",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sameh Youssouf 35, Mamdouh Abdulhayy 50; Hossam Hassan 85",
+     "h": "Sohag",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Amrou Fahim 71",
+     "h": "Qanah",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Al Ahly",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "May 2",
+     "h": "Mokawloon al-Arab",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdulhamid Bassiouni 69",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Omar Zaki 10, Saber Al-Sharbini 40, Mohamed Mahmoud 5. 59",
+     "h": "Goldy",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Tareq Mustapha 53",
+     "h": "Sohag",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 3",
+     "h": "Al-Masry",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 3",
+     "h": "Al-Tersana",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Suez",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "matches": [
+    {
+     "d": "May 11",
+     "h": "Suez",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hani Kamel 33pen; Ahmed Fathi 70",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hani Kamel 33pen; Ahmed Fathi 70",
+     "h": "Sohag",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hani Kamel 33pen; Ahmed Fathi 70",
+     "h": "Qanah",
+     "a": "Al-Tersana",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hani Kamel 33pen; Ahmed Fathi 70",
+     "h": "Ittihad",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Tamer Abdulhakim 53; Hossam Hassan 50pen, Walid Salah Abdullatif 82",
+     "h": "Al Ahly",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Gilberto 1pen, Khaled Bibo 71pen; Nabil Abou-Zeid 25pen",
+     "h": "Mokawloon al-Arab",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Ali Ashour 10, 50, Sameh Youssouf 74, 77; Ekrami Abdulaziz 45,"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "May 15",
+     "h": "Ismaily",
+     "a": "Ittihad",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Islam Al-Shater 9pen, Mohamed Salah Abou-Greyshah 90, Atiyya Saber 90",
+     "h": "Mansoura",
+     "a": "Al-Masry",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Ahmed Salem 56, Hisham Saeed 63, Mohamed Mahmoud 73, Ahmed Farghali 83;"
+    },
+    {
+     "d": "Islam Al-Shater 9pen, Mohamed Salah Abou-Greyshah 90, Atiyya Saber 90",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Abdulal 25, Ameer Salah Zaki 45; Nasr Abdulfattah 50",
+     "h": "Goldy",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mustapha Merhi 22, Hassan Awwad 54; Mohamed Abou Al-Ezz 47",
+     "h": "Al-Tersana",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Mohannad Al-Boushi 11, Mohamed Abou-Tarikah 65, Hussein Shukri 88;"
+    },
+    {
+     "d": "Mustapha Merhi 22, Hassan Awwad 54; Mohamed Abou Al-Ezz 47",
+     "h": "Sohag",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 16",
+     "h": "Zamalek",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 6,
+     "sc": "Hossam Hassan 41; Ridha Shehata 4, Ibrahim Saeed 28,"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "May 20",
+     "h": "Al Ahly",
+     "a": "Ismaily",
+     "hg": 4,
+     "ag": 4,
+     "sc": "Ahmed Bilal 39, 76, Mohamed Farouq 45, Ala'a Ibrahim 88pen;"
+    },
+    {
+     "d": "May 20",
+     "h": "Qanah",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Abdulrahman 8pen]."
+    },
+    {
+     "d": "May 20",
+     "h": "Ittihad",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Ibrahim 61",
+     "h": "Mokawloon al-Arab",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Ibrahim 61",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 54; Amrou Abdou 90",
+     "h": "Suez",
+     "a": "Sohag",
+     "hg": 6,
+     "ag": 0,
+     "sc": "Amido Karim 7, Ahmed Saeed 13, Husni Hassan 24, Hani Kamel 66, 83,"
+    },
+    {
+     "d": "Akram Abdulmajid 54; Amrou Abdou 90",
+     "h": "Al-Masry",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "May 24",
+     "h": "Qanah",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Moatassem Bellah 27; Mohamed Salah Abou-Greyshah 35, Imad Al-Nahhas 77",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Mohsen Al-Etrawi 89; Ridha Shehata 29",
+     "h": "Zamalek",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Hazem Emam 24, Gamal Hamza 42; Mohamed Salam 45, Akram Abdulmajid 45",
+     "h": "Mansoura",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hisham Saeed 42, Ahmed Farghali 69; Mustapha Al-Sherqawi 44",
+     "h": "Sohag",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Hisham Saeed 42, Ahmed Farghali 69; Mustapha Al-Sherqawi 44",
+     "h": "Goldy",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdullah Ragab 38; Samuel 6",
+     "h": "Mokawloon al-Arab",
+     "a": "Suez",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "May 28",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Salah Abou-Greyshah 23, 79, Abdulhamid Bassiouni 69",
+     "h": "Al Ahly",
+     "a": "Sohag",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Bilal 17, 77, Ala'a Ibrahim 60, 70",
+     "h": "Al-Masry",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Amrou Al-Dousouqi 29, Walid Abou Al-Ela 71; Medhat Abdulhadi 55",
+     "h": "Mansoura",
+     "a": "Suez",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Amrou Al-Dousouqi 29, Walid Abou Al-Ela 71; Medhat Abdulhadi 55",
+     "h": "Ittihad",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Hakim (2); Rami Adel, Ali Ashour, Said Saad, Ayman Zain",
+     "h": "Qanah",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 2,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Hakim (2); Rami Adel, Ali Ashour, Said Saad, Ayman Zain",
+     "h": "Al-Tersana",
+     "a": "Goldy",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "Abdel Hakim (2); Rami Adel, Ali Ashour, Said Saad, Ayman Zain",
+     "h": "Sohag",
+     "a": "Qanah",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Hammam Ahmed (2), A.El-Sayed; Ahmed El-Agouz (2)",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hammam Ahmed (2), A.El-Sayed; Ahmed El-Agouz (2)",
+     "h": "Zamalek",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Felix, Tamer Abdel Hamid; Moa'men Abdel Ghafar",
+     "h": "Goldy",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Hani Younis, Samara; R.Mahmoud, A.Salem, H.Said, M.Ramadan",
+     "h": "Suez",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hani Kamel; Wakil Salama",
+     "h": "Ismaily",
+     "a": "Al-Masry",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Amr Fahim (2), Emad El-Nahhas; Ihab Galal, Amr El-Desouki",
+     "h": "Mokawloon al-Arab",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Ismaily",
+   "p": 26,
+   "w": 20,
+   "d": 6,
+   "l": 0,
+   "gf": 52,
+   "ga": 14,
+   "pts": 66
+  },
+  {
+   "pos": 2,
+   "team": "Al Ahly",
+   "p": 26,
+   "w": 20,
+   "d": 4,
+   "l": 2,
+   "gf": 50,
+   "ga": 17,
+   "pts": 64
+  },
+  {
+   "pos": 3,
+   "team": "Zamalek",
+   "p": 26,
+   "w": 16,
+   "d": 5,
+   "l": 5,
+   "gf": 58,
+   "ga": 37,
+   "pts": 53
+  },
+  {
+   "pos": 4,
+   "team": "Ghazl Al-Mehalla",
+   "p": 26,
+   "w": 9,
+   "d": 8,
+   "l": 9,
+   "gf": 28,
+   "ga": 28,
+   "pts": 35
+  },
+  {
+   "pos": 5,
+   "team": "Mokawloon al-Arab",
+   "p": 26,
+   "w": 8,
+   "d": 9,
+   "l": 9,
+   "gf": 32,
+   "ga": 31,
+   "pts": 33
+  },
+  {
+   "pos": 6,
+   "team": "Goldy",
+   "p": 26,
+   "w": 8,
+   "d": 8,
+   "l": 10,
+   "gf": 26,
+   "ga": 34,
+   "pts": 32
+  },
+  {
+   "pos": 7,
+   "team": "Mansoura",
+   "p": 26,
+   "w": 8,
+   "d": 7,
+   "l": 11,
+   "gf": 27,
+   "ga": 31,
+   "pts": 31
+  },
+  {
+   "pos": 8,
+   "team": "Al-Tersana",
+   "p": 26,
+   "w": 8,
+   "d": 6,
+   "l": 12,
+   "gf": 36,
+   "ga": 45,
+   "pts": 30
+  },
+  {
+   "pos": 9,
+   "team": "Al-Masry",
+   "p": 26,
+   "w": 7,
+   "d": 9,
+   "l": 10,
+   "gf": 24,
+   "ga": 33,
+   "pts": 30
+  },
+  {
+   "pos": 10,
+   "team": "Baladiyyat Al-Mehalla",
+   "p": 26,
+   "w": 6,
+   "d": 10,
+   "l": 10,
+   "gf": 30,
+   "ga": 34,
+   "pts": 28
+  },
+  {
+   "pos": 11,
+   "team": "Ittihad",
+   "p": 26,
+   "w": 6,
+   "d": 9,
+   "l": 11,
+   "gf": 23,
+   "ga": 32,
+   "pts": 27
+  },
+  {
+   "pos": 12,
+   "team": "Suez",
+   "p": 26,
+   "w": 7,
+   "d": 5,
+   "l": 14,
+   "gf": 29,
+   "ga": 40,
+   "pts": 26
+  },
+  {
+   "pos": 13,
+   "team": "Qanah",
+   "p": 26,
+   "w": 6,
+   "d": 6,
+   "l": 14,
+   "gf": 37,
+   "ga": 46,
+   "pts": 24
+  },
+  {
+   "pos": 14,
+   "team": "Sohag",
+   "p": 26,
+   "w": 1,
+   "d": 12,
+   "l": 13,
+   "gf": 23,
+   "ga": 53,
+   "pts": 15
+  }
+ ]
+}
