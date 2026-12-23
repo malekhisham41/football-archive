@@ -1,0 +1,683 @@
+[
+ {
+  "name": "Preliminary round",
+  "meta": "Preliminary Round [Aug 30, Sep 6]",
+  "ties": [
+   {
+    "h": "Coslada",
+    "a": "Mensajero",
+    "l1": "2-1",
+    "l2": "4-1",
+    "note": "aggregate 5-2?",
+    "sc": ""
+   },
+   {
+    "h": "Lealtad",
+    "a": "San Sebastian Reyes",
+    "l1": "1-4",
+    "l2": "1-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Lemona",
+    "a": "Barakaldo",
+    "l1": "2-1",
+    "l2": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Fraga",
+    "a": "Beasain",
+    "l1": "2-4",
+    "l2": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "At. Baleares",
+    "a": "Gandia",
+    "l1": "2-1",
+    "l2": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Hercules",
+    "a": "At. Gramanet",
+    "l1": "0-1",
+    "l2": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Olimpico Totana",
+    "a": "Ceuta",
+    "l1": "0-2",
+    "l2": "0-6",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Don Benito",
+    "a": "Xerez",
+    "l1": "2-1",
+    "l2": "1-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Almeria",
+    "a": "Algeciras",
+    "l1": "0-0",
+    "l2": "1-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Xove Lago",
+    "a": "Ourense",
+    "l1": "0-1",
+    "l2": "0-4",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "La Baneza",
+    "a": "Orotava",
+    "l1": "1-2",
+    "l2": "1-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Noja",
+    "a": "Burgos",
+    "l1": "0-1",
+    "l2": "2-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Aurrera",
+    "a": "Pena Sport",
+    "l1": "0-0",
+    "l2": "1-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Balaguer",
+    "a": "Burriana",
+    "l1": "2-2",
+    "l2": "1-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Castellon",
+    "a": "Figueres",
+    "l1": "1-1",
+    "l2": "0-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Puertollano",
+    "a": "Guadix",
+    "l1": "2-4",
+    "l2": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Dos Hermanas",
+    "a": "Polideportivo Ejido",
+    "l1": "2-2",
+    "l2": "1-2",
+    "note": "",
+    "sc": ""
+   }
+  ],
+  "matches": []
+ },
+ {
+  "name": "First round",
+  "meta": "First Round",
+  "ties": [],
+  "matches": [
+   {
+    "date": "Dec 12",
+    "h": "Burriana",
+    "a": "Villarreal",
+    "score": "1-2",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Dec 12",
+    "h": "Gandia",
+    "a": "Barcelona",
+    "score": "0-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 12",
+    "h": "Gramanet",
+    "a": "Valencia",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Toledo",
+    "a": "Real Madrid",
+    "score": "2-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Orotava",
+    "a": "Rayo Vallecano",
+    "score": "1-1",
+    "note": "aet, 3-5 pen",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Ourense",
+    "a": "Valladolid",
+    "score": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Mensajero",
+    "a": "Celta Vigo",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Universidad Las Palmas",
+    "a": "Deportivo Coruna",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Tenerife",
+    "a": "Real Oviedo",
+    "score": "2-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Sporting Gijon",
+    "a": "Las Palmas",
+    "score": "1-1",
+    "note": "aet, 4-5 pen",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Racing Ferrol",
+    "a": "Leganes",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Compostela",
+    "a": "Getafe",
+    "score": "3-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Atletico Madrid",
+    "a": "Salamanca",
+    "score": "1-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Logrones",
+    "a": "Osasuna",
+    "score": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Aurrera Vitoria",
+    "a": "Athletic Bilbao",
+    "score": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Gimnastica Torrelavega",
+    "a": "Alaves",
+    "score": "2-2",
+    "note": "aet, 4-2 pen",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Barakaldo",
+    "a": "Numancia",
+    "score": "1-1",
+    "note": "aet, 3-4 pen",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Burgos",
+    "a": "Racing Santander",
+    "score": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Beasain",
+    "a": "Real Sociedad",
+    "score": "2-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Eibar",
+    "a": "Real Zaragoza",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Figueres",
+    "a": "Real Mallorca",
+    "score": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Albacete",
+    "a": "Espanyol",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Levante",
+    "a": "Lleida",
+    "score": "3-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Murcia",
+    "a": "Elche",
+    "score": "3-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Ceuta",
+    "a": "Malaga",
+    "score": "3-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Xerez",
+    "a": "Sevilla",
+    "score": "2-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Cordoba",
+    "a": "Badajoz",
+    "score": "0-2",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Jaen",
+    "a": "Real Betis",
+    "score": "2-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Granada",
+    "a": "Recreativo Huelva",
+    "score": "1-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Polideportivo Ejido",
+    "a": "Guadix",
+    "score": "1-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Dec 13",
+    "h": "Algeciras",
+    "a": "Extremadura",
+    "score": "0-3",
+    "note": "aet",
+    "sc": ""
+   }
+  ]
+ },
+ {
+  "name": "Second round",
+  "meta": "Second Round",
+  "ties": [],
+  "matches": [
+   {
+    "date": "Jan 2",
+    "h": "San Sebastian de los Reyes",
+    "a": "Athletic Bilbao",
+    "score": "1-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 2",
+    "h": "Granada",
+    "a": "Villarreal",
+    "score": "1-1",
+    "note": "aet, 4-2 pen",
+    "sc": ""
+   },
+   {
+    "date": "Jan 2",
+    "h": "Levante",
+    "a": "Espanyol",
+    "score": "0-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Gimnastica Torrelavega",
+    "a": "Las Palmas",
+    "score": "2-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Beasain",
+    "a": "Real Zaragoza",
+    "score": "0-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Toledo",
+    "a": "Rayo Vallecano",
+    "score": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Compostela",
+    "a": "Celta Vigo",
+    "score": "1-3",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Atletico Madrid",
+    "a": "Osasuna",
+    "score": "3-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Extremadura",
+    "a": "Valladolid",
+    "score": "2-1",
+    "note": "aet",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Tenerife",
+    "a": "Deportivo Coruna",
+    "score": "3-2",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Badajoz",
+    "a": "Racing Santander",
+    "score": "0-4",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Leganes",
+    "a": "Numancia",
+    "score": "2-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Xerez",
+    "a": "Real Mallorca",
+    "score": "0-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Ceuta",
+    "a": "Barcelona",
+    "score": "0-3",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Guadix",
+    "a": "Valencia",
+    "score": "4-4",
+    "note": "aet, 6-5 pen",
+    "sc": ""
+   },
+   {
+    "date": "Jan 3",
+    "h": "Jaen",
+    "a": "Murcia",
+    "score": "1-1",
+    "note": "aet, 6-7 pen",
+    "sc": ""
+   }
+  ]
+ },
+ {
+  "name": "Round of 16",
+  "meta": "1/8 Finals [Jan 10 and 17]",
+  "ties": [
+   {
+    "h": "Atletico Madrid",
+    "a": "Rayo Vallecano",
+    "l1": "2-2",
+    "l2": "2-0",
+    "note": "1st leg Jan 11",
+    "sc": ""
+   },
+   {
+    "h": "Extremadura",
+    "a": "Espanyol",
+    "l1": "1-1",
+    "l2": "0-1",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Gimnastica Torrelavega",
+    "a": "Barcelona",
+    "l1": "0-1",
+    "l2": "0-0",
+    "note": "2nd leg Jan 16",
+    "sc": ""
+   },
+   {
+    "h": "Guadix",
+    "a": "Granada",
+    "l1": "0-0",
+    "l2": "0-0",
+    "note": "aet, 4-5 pen",
+    "sc": ""
+   },
+   {
+    "h": "Leganes",
+    "a": "Celta Vigo",
+    "l1": "1-2",
+    "l2": "1-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Murcia",
+    "a": "Real Zaragoza",
+    "l1": "2-3",
+    "l2": "1-4",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Racing Santander",
+    "a": "Athletic Bilbao",
+    "l1": "2-0",
+    "l2": "0-0",
+    "note": "",
+    "sc": ""
+   },
+   {
+    "h": "Tenerife",
+    "a": "Real Mallorca",
+    "l1": "0-2",
+    "l2": "0-2",
+    "note": "",
+    "sc": ""
+   }
+  ],
+  "matches": []
+ },
+ {
+  "name": "Quarter-finals",
+  "meta": "Quarterfinals [Jan 31 and Feb 7]",
+  "ties": [
+   {
+    "h": "Espanyol",
+    "a": "Barcelona",
+    "l1": "1-2",
+    "l2": "1-1",
+    "note": "",
+    "sc": "Raul Tamudo 57; Rivaldo 13, Alfonso 42]              [1st leg Jan 30 Frank de Boer 7; Roger Garcia 19"
+   },
+   {
+    "h": "Racing Santander",
+    "a": "Real Zaragoza",
+    "l1": "1-1",
+    "l2": "0-2",
+    "note": "",
+    "sc": "Claudio Arzeno 72; Yordi 1 Toro Acuna 33, Xavier Aguado 59"
+   },
+   {
+    "h": "Celta Vigo",
+    "a": "Real Mallorca",
+    "l1": "3-1",
+    "l2": "1-2",
+    "note": "",
+    "sc": "Gustavo Lopez 51pen, 69, Fernando Caceres 78; Finidi 15 Miguel Angel Nadal 45, Vicente Engonga 84pen; Catanha 73"
+   },
+   {
+    "h": "Granada",
+    "a": "Atletico Madrid",
+    "l1": "0-1",
+    "l2": "1-3",
+    "note": "2nd leg Feb 6",
+    "sc": "Fernando Correa 41 Salva 31, 74pen, Dani Carvalho 51; Puntas 75"
+   }
+  ],
+  "matches": []
+ },
+ {
+  "name": "Semi-finals",
+  "meta": "Semifinals",
+  "ties": [
+   {
+    "h": "Atletico Madrid",
+    "a": "Real Zaragoza",
+    "l1": "0-2",
+    "l2": "1-0",
+    "note": "",
+    "sc": "Toro Acuna 29, Paolo Jamelli 70 Daniel Fagiani 30"
+   },
+   {
+    "h": "Celta Vigo",
+    "a": "Barcelona",
+    "l1": "3-1",
+    "l2": "1-1",
+    "note": "",
+    "sc": "Eduardo Berizzo 45, Alexander Mostovoi 52, Jesuli 72; Simao Sabrosa 6 Patrick Kluivert 5; Eduardo Berizzo 3"
+   }
+  ],
+  "matches": []
+ },
+ {
+  "name": "Final",
+  "meta": "Final [Jun 30, Sevilla]",
+  "ties": [],
+  "matches": [
+   {
+    "date": "Jun 30",
+    "h": "Real Zaragoza",
+    "a": "Celta de Vigo",
+    "score": "3-1",
+    "note": "",
+    "sc": "Xavier Aguado 24, Paulo Jamelli 38pen, Yordi 90; Alexander Mostovoi 6"
+   }
+  ]
+ }
+]

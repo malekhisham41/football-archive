@@ -283,8 +283,10 @@ COMPS = [
    note="Built: every tie and match from the first round to the final."),
 
  dict(id="copa-del-rey", name="Copa del Rey", short="Copa del Rey", region="Spain", group="Domestic · Spain",
-   format="Knockout", status="mapped", facts=[],
-   intro="The Spanish cup competition ran through the season.", note="Mapped, not built."),
+   format="Two-legged rounds, one match in the final", status="open",
+   facts=[("Winner","Real Zaragoza"),("Final","3&#8211;1 v Celta de Vigo")],
+   intro="The Spanish cup ran from August to June; Zaragoza won the final in Seville.",
+   note="Built: every tie and match from the preliminary round to the final."),
 
  dict(id="supercopa", name="Supercopa de España", short="Supercopa", region="Spain", group="Domestic · Spain",
    format="Two legs", status="mapped", facts=[],
@@ -2692,6 +2694,92 @@ def build_caf_super_cup():
     print("caf super cup built")
 
 
+def build_copa_del_rey():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "copadelrey2001.json")))
+    def matches(ms):
+        out = ""
+        for i, m in enumerate(ms, 1):
+            hs, as_ = m["score"].split("-")
+            gh, ga = es_scorers(m["sc"], hs, as_)
+            label = m["date"] or ""
+            if m["note"]:
+                label = (label + " &#183; " if label else "") + esc(m["note"])
+            out += cl_row(i, label, m["h"], m["a"], hs, as_, "", "", gh, ga)
+        return out
+    def ties(ts, no):
+        out = ""
+        for i, t in enumerate(ts, 1):
+            h, a = t["h"], t["a"]
+            l1h, l1a = t["l1"].split("-"); l2h, l2a = t["l2"].split("-")
+            hg = int(l1h) + int(l2a); ag = int(l1a) + int(l2h)
+            note = f' &#183; {esc(t["note"])}' if t.get("note") and "aggregate" not in t["note"] else ""
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(h)} v {esc(a)}</div>'
+                    f'<div class="ko-agg">{hg}&#8211;{ag} on aggregate{note}</div></div>'
+                    + _legrow("first leg", h, a, l1h, l1a)
+                    + _legrow("second leg", a, h, l2h, l2a)
+                    + '</div>')
+        return out
+    parts = ""
+    total = 0
+    for no, r in enumerate(d[:-1], 2):
+        n_t, n_m = len(r["ties"]), len(r["matches"])
+        total += n_t * 2 + n_m
+        meta_txt = f'{n_t} ties' if n_t else f'{n_m} matches'
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{r["name"]}</h2>'
+                  f'<div class="fill"></div><div class="meta">{meta_txt}</div></div>')
+        parts += ties(r["ties"], no) if n_t else matches(r["matches"])
+    fin = d[-1]["matches"][0]
+    total += 1
+    fgh, fga = es_scorers(fin["sc"], "3", "1")
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Seville &#183; 30 June 2001</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Real Zaragoza</span>{crest("Real Zaragoza", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">3&#8211;1</div>
+        <div class="fc-t">{crest("Celta de Vigo", root="../", cls="fc-cr")}<span>Celta de Vigo</span></div>
+      </div>
+      <div class="fc-sub">Zaragoza's third Copa del Rey in eight years</div>
+      <div class="fc-goals"><span>Aguado 24&#8242;, Jamelli 38&#8242; pen, Yordi 90&#8242;</span><span>Mostovoi 6&#8242;</span></div>
+    </div>"""
+    clubs = set()
+    for r in d:
+        for t in r["ties"]: clubs.add(t["h"]); clubs.add(t["a"])
+        for m in r["matches"]: clubs.add(m["h"]); clubs.add(m["a"])
+    clubs = sorted(c for c in clubs if c)
+    facts = [("Clubs", str(len(clubs))), ("Matches", str(total)), ("Rounds", "Seven, from the preliminary round"),
+             ("Winner", "Real Zaragoza"), ("Final", "3&#8211;1 v Celta de Vigo")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Spain</span></div>
+  <h1>Copa<br>del Rey</h1>
+  <div class="comp-sub">{total} matches &#183; August 2000 &#8212; June 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Seville &#183; 30 June 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Zaragoza went ahead through Aguado and Jamelli, Mostovoi pulled one back for Celta, and Yordi settled it in the ninetieth minute. It was the club's second Copa in eight seasons and it came in a year they were also fighting relegation.</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie and match from the preliminary round to the final, with dates, aggregates and the source's notes on extra time and penalties. Scorers appear where the source gives them; the early rounds list scores only, and those rows say the scorers are not in the source. Not carried: lineups, attendances except where the source states them, and video, since nothing has been checked yet.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date and scorer from the RSSSF archive of the Spanish cups of 2000/01. Single source &#8212; not yet cross-checked against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Copa del Rey 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "copa-del-rey.html"), "w").write(doc)
+    print("copa built:", len(clubs), "clubs,", total, "matches")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey()
     print("built:", sorted(os.listdir(OUT)))
