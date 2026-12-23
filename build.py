@@ -48,13 +48,13 @@ HEAD = """<!DOCTYPE html>
   </a>
   <nav>
     <a href="{root}index.html" class="{n_home}">Seasons</a>
-    <a href="{root}season-2000-01.html" class="{n_season}">Season 2000/01</a>
-    <a href="{root}season-2000-01.html#competitions">Competitions</a>
-    <a href="{root}season-2000-01.html#clubs">Clubs</a>
-    <a href="{root}season-2000-01.html#matches">Matches</a>
+    <a href="{root}{nav_season}" class="{n_season}">{nav_label}</a>
+    <a href="{root}{nav_season}#competitions">Competitions</a>
+    <a href="{root}{nav_season}#clubs">Clubs</a>
+    <a href="{root}{nav_season}#matches">Matches</a>
   </nav>
   <div class="nav-right">
-    <div class="season-tag">Season 2000/01</div>
+    <div class="season-tag">{nav_label}</div>
     <a class="btn" href="{root}index.html">Choose season</a>
   </div>
 </header>
@@ -78,10 +78,11 @@ FOOT = """
 </html>
 """
 
-def page(title, body, root="", active=""):
+def page(title, body, root="", active="", nav_season="season-2000-01.html", nav_label="Season 2000/01"):
     head = HEAD.format(title=esc(title), root=root, cssv=_v("styles.css"),
                        n_home="on" if active == "home" else "",
-                       n_season="on" if active == "season" else "")
+                       n_season="on" if active == "season" else "",
+                       nav_season=nav_season, nav_label=nav_label)
     return head + body + FOOT
 
 # ---------------------------------------------------------------- data: seasons
@@ -3253,7 +3254,8 @@ def build_pl_season(season_label, rounds_file, table_file, out_name, season_page
                "rounds": [{"n": r["round"], "matches": [[m["h"], m["a"], m["hs"], m["as"]] for m in r["matches"]]} for r in rounds]}
     import json as _json
     data_js = "<script>const PLDATA = " + _json.dumps(payload, ensure_ascii=False) + ";</script>"
-    doc = page("Premier League %s — Anno Zero" % season_label, body + data_js + PL_JS, root="../", active="season")
+    doc = page("Premier League %s — Anno Zero" % season_label, body + data_js + PL_JS, root="../", active="season",
+               nav_season="../" + season_page, nav_label="Season " + season_label)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(table), "clubs")
 
@@ -3311,7 +3313,8 @@ def build_season_2002():
   </div>
 </div>
 """
-    doc = page("Season 2001/02 — Anno Zero", body, root="", active="season")
+    doc = page("Season 2001/02 — Anno Zero", body, root="", active="season",
+               nav_season="season-2001-02.html", nav_label="Season 2001/02")
     open(os.path.join(OUT, "season-2001-02.html"), "w").write(doc)
     print("season 2001/02 built:", open_count, "open")
 
@@ -3384,7 +3387,8 @@ def build_la_liga_season(season_label, rounds_file, out_name, season_page, champ
   </div>
 </div>
 """
-    doc = page("La Liga %s — Anno Zero" % season_label, body, root="../", active="season")
+    doc = page("La Liga %s — Anno Zero" % season_label, body, root="../", active="season",
+               nav_season="../" + season_page, nav_label="Season " + season_label)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
@@ -3458,7 +3462,8 @@ def build_league_season(title_html, kicker, rounds_file, out_name, season_page, 
   </div>
 </div>
 """
-    doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season")
+    doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season",
+               nav_season="../" + season_page, nav_label="Season " + season_label)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
@@ -3534,7 +3539,8 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
   </div>
 </div>
 """
-    doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season")
+    doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season",
+               nav_season="../" + season_page, nav_label="Season " + season_label)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", total + 1, "matches")
 
