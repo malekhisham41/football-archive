@@ -1,0 +1,3451 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Aug 25",
+     "h": "Valencia",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Real Sociedad",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Mallorca",
+     "a": "Las Palmas",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Osasuna",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Deportivo La Coruña",
+     "a": "Real Valladolid",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Espanyol",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Málaga",
+     "a": "Real Betis",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Sevilla",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Rayo Vallecano",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Tenerife",
+     "a": "Deportivo Alavés",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 8",
+     "h": "Athletic Bilbao",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 8",
+     "h": "Villarreal",
+     "a": "Osasuna",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 8",
+     "h": "Real Madrid",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 8",
+     "h": "Las Palmas",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 9",
+     "h": "Deportivo Alavés",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 9",
+     "h": "Celta Vigo",
+     "a": "Tenerife",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 9",
+     "h": "Barcelona",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 9",
+     "h": "Real Valladolid",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 9",
+     "h": "Real Betis",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 9",
+     "h": "Real Zaragoza",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Sep 15",
+     "h": "Mallorca",
+     "a": "Deportivo Alavés",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 15",
+     "h": "Deportivo La Coruña",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 15",
+     "h": "Osasuna",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 15",
+     "h": "Real Betis",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Real Sociedad",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Espanyol",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Málaga",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Rayo Vallecano",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Tenerife",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Valencia",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Sep 22",
+     "h": "Real Madrid",
+     "a": "Espanyol",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 22",
+     "h": "Barcelona",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 22",
+     "h": "Las Palmas",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 22",
+     "h": "Deportivo Alavés",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Sep 22",
+     "h": "Villarreal",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Valladolid",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "Celta Vigo",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "Sevilla",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Zaragoza",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "Athletic Bilbao",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Sep 29",
+     "h": "Málaga",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 29",
+     "h": "Real Madrid",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 29",
+     "h": "Espanyol",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 29",
+     "h": "Real Sociedad",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Real Betis",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Tenerife",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Osasuna",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Mallorca",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Valencia",
+     "a": "Deportivo Alavés",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Deportivo La Coruña",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Oct 3",
+     "h": "Deportivo Alavés",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Rayo Vallecano",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Real Valladolid",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Real Zaragoza",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Barcelona",
+     "a": "Mallorca",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Athletic Bilbao",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Sevilla",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Villarreal",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 3",
+     "h": "Las Palmas",
+     "a": "Real Madrid",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 4",
+     "h": "Celta Vigo",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Oct 6",
+     "h": "Deportivo La Coruña",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 6",
+     "h": "Real Madrid",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Valencia",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Tenerife",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Mallorca",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Espanyol",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Real Sociedad",
+     "a": "Sevilla",
+     "hg": 3,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Málaga",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Real Betis",
+     "a": "Deportivo Alavés",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Real Valladolid",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Oct 13",
+     "h": "Real Zaragoza",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 13",
+     "h": "Sevilla",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 13",
+     "h": "Deportivo Alavés",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Osasuna",
+     "a": "Tenerife",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Rayo Vallecano",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Villarreal",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Athletic Bilbao",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Barcelona",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Las Palmas",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Celta Vigo",
+     "a": "Real Betis",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Oct 20",
+     "h": "Real Betis",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 20",
+     "h": "Las Palmas",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 20",
+     "h": "Deportivo La Coruña",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 20",
+     "h": "Real Sociedad",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 20",
+     "h": "Málaga",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Real Valladolid",
+     "a": "Deportivo Alavés",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Mallorca",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Espanyol",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Real Madrid",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Valencia",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Oct 27",
+     "h": "Tenerife",
+     "a": "Real Sociedad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 27",
+     "h": "Barcelona",
+     "a": "Real Betis",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 27",
+     "h": "Osasuna",
+     "a": "Mallorca",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 27",
+     "h": "Rayo Vallecano",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 27",
+     "h": "Villarreal",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Deportivo Alavés",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Sevilla",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Celta Vigo",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Real Zaragoza",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Athletic Bilbao",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Nov 3",
+     "h": "Athletic Bilbao",
+     "a": "Deportivo Alavés",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Real Betis",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Deportivo La Coruña",
+     "a": "Osasuna",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Espanyol",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Málaga",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Mallorca",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Valencia",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Real Valladolid",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Las Palmas",
+     "a": "Celta Vigo",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Real Madrid",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Nov 10",
+     "h": "Sevilla",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Deportivo Alavés",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Celta Vigo",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Villarreal",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Barcelona",
+     "a": "Real Valladolid",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Real Zaragoza",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Rayo Vallecano",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Osasuna",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Tenerife",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "Real Sociedad",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Nov 17",
+     "h": "Las Palmas",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 17",
+     "h": "Deportivo La Coruña",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 17",
+     "h": "Real Madrid",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Espanyol",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Valencia",
+     "a": "Tenerife",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Málaga",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Real Valladolid",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Athletic Bilbao",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Deportivo Alavés",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Real Betis",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Nov 24",
+     "h": "Barcelona",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Celta Vigo",
+     "a": "Espanyol",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Osasuna",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Real Sociedad",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Rayo Vallecano",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Sevilla",
+     "a": "Real Valladolid",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Villarreal",
+     "a": "Deportivo Alavés",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Real Zaragoza",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Tenerife",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Mallorca",
+     "a": "Deportivo La Coruña",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Dec 1",
+     "h": "Deportivo Alavés",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 1",
+     "h": "Valencia",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 1",
+     "h": "Real Madrid",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 1",
+     "h": "Espanyol",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Athletic Bilbao",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Real Valladolid",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Real Betis",
+     "a": "Tenerife",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Málaga",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Las Palmas",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Celta Vigo",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Dec 8",
+     "h": "Tenerife",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 8",
+     "h": "Sevilla",
+     "a": "Athletic Bilbao",
+     "hg": 3,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Real Zaragoza",
+     "a": "Deportivo Alavés",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Rayo Vallecano",
+     "a": "Las Palmas",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Osasuna",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Real Sociedad",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Mallorca",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Deportivo La Coruña",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Villarreal",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Barcelona",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "matches": [
+    {
+     "d": "Dec 15",
+     "h": "Las Palmas",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 15",
+     "h": "Espanyol",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Dec 15",
+     "h": "Real Madrid",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Betis",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Valladolid",
+     "a": "Tenerife",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Athletic Bilbao",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Deportivo Alavés",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Celta Vigo",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Villarreal",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Málaga",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Dec 22",
+     "h": "Real Sociedad",
+     "a": "Real Valladolid",
+     "hg": 6,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 22",
+     "h": "Deportivo La Coruña",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 22",
+     "h": "Sevilla",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 22",
+     "h": "Espanyol",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 22",
+     "h": "Valencia",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 22",
+     "h": "Tenerife",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Dec 23",
+     "h": "Mallorca",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 23",
+     "h": "Osasuna",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 23",
+     "h": "Real Zaragoza",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 23",
+     "h": "Rayo Vallecano",
+     "a": "Deportivo Alavés",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Jan 5",
+     "h": "Villarreal",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 5",
+     "h": "Celta Vigo",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 5",
+     "h": "Las Palmas",
+     "a": "Real Sociedad",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 5",
+     "h": "Real Madrid",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Barcelona",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Deportivo Alavés",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Athletic Bilbao",
+     "a": "Tenerife",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Real Valladolid",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Real Betis",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Málaga",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "Jan 12",
+     "h": "Athletic Bilbao",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 12",
+     "h": "Villarreal",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Madrid",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Las Palmas",
+     "a": "Mallorca",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Valladolid",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Deportivo Alavés",
+     "a": "Tenerife",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Celta Vigo",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Zaragoza",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Barcelona",
+     "a": "Sevilla",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Betis",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "Jan 19",
+     "h": "Málaga",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 19",
+     "h": "Real Sociedad",
+     "a": "Deportivo Alavés",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Deportivo La Coruña",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Tenerife",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Sevilla",
+     "a": "Real Zaragoza",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Osasuna",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Espanyol",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Rayo Vallecano",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Valencia",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 20",
+     "h": "Mallorca",
+     "a": "Athletic Bilbao",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "Jan 26",
+     "h": "Celta Vigo",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 26",
+     "h": "Las Palmas",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Real Valladolid",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Athletic Bilbao",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Deportivo Alavés",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Villarreal",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Barcelona",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Real Zaragoza",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Sevilla",
+     "a": "Espanyol",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Real Madrid",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "Feb 2",
+     "h": "Mallorca",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 2",
+     "h": "Deportivo La Coruña",
+     "a": "Deportivo Alavés",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 2",
+     "h": "Real Sociedad",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 2",
+     "h": "Rayo Vallecano",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 2",
+     "h": "Tenerife",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 6,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Espanyol",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Real Betis",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Málaga",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Osasuna",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Valencia",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "Feb 5",
+     "h": "Celta Vigo",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Athletic Bilbao",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Deportivo Alavés",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Rayo Vallecano",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Real Valladolid",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Villarreal",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Barcelona",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Real Zaragoza",
+     "a": "Tenerife",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Sevilla",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 6",
+     "h": "Las Palmas",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "Feb 9",
+     "h": "Valencia",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 9",
+     "h": "Mallorca",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Espanyol",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Real Madrid",
+     "a": "Las Palmas",
+     "hg": 7,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Málaga",
+     "a": "Deportivo Alavés",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Deportivo La Coruña",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Real Sociedad",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Osasuna",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Tenerife",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Real Betis",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "Feb 16",
+     "h": "Villarreal",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Athletic Bilbao",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Barcelona",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Deportivo Alavés",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Real Zaragoza",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Sevilla",
+     "a": "Real Sociedad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Rayo Vallecano",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Osasuna",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Las Palmas",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Celta Vigo",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "matches": [
+    {
+     "d": "Feb 23",
+     "h": "Deportivo La Coruña",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 23",
+     "h": "Valencia",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 23",
+     "h": "Real Madrid",
+     "a": "Deportivo Alavés",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Espanyol",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Málaga",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Real Sociedad",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Mallorca",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Real Valladolid",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Tenerife",
+     "a": "Osasuna",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Real Betis",
+     "a": "Celta Vigo",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "matches": [
+    {
+     "d": "Mar 2",
+     "h": "Villarreal",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Celta Vigo",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Sevilla",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Rayo Vallecano",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Osasuna",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Deportivo Alavés",
+     "a": "Real Valladolid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Barcelona",
+     "a": "Málaga",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Real Zaragoza",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Tenerife",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 3",
+     "h": "Athletic Bilbao",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "matches": [
+    {
+     "d": "Mar 9",
+     "h": "Las Palmas",
+     "a": "Deportivo Alavés",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Deportivo La Coruña",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Real Betis",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Real Madrid",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 10",
+     "h": "Espanyol",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 10",
+     "h": "Valencia",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 10",
+     "h": "Mallorca",
+     "a": "Osasuna",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 10",
+     "h": "Real Valladolid",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Mar 10",
+     "h": "Málaga",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 10",
+     "h": "Real Sociedad",
+     "a": "Tenerife",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "matches": [
+    {
+     "d": "Mar 16",
+     "h": "Osasuna",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Barcelona",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Deportivo Alavés",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Celta Vigo",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Real Sociedad",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Sevilla",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Villarreal",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Real Zaragoza",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Tenerife",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Rayo Vallecano",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "matches": [
+    {
+     "d": "Mar 23",
+     "h": "Las Palmas",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Real Betis",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Málaga",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Real Valladolid",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Valencia",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Espanyol",
+     "a": "Deportivo Alavés",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Athletic Bilbao",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 6,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Real Madrid",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Deportivo La Coruña",
+     "a": "Tenerife",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 24",
+     "h": "Mallorca",
+     "a": "Real Sociedad",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "matches": [
+    {
+     "d": "Mar 30",
+     "h": "Tenerife",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Barcelona",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Celta Vigo",
+     "a": "Deportivo Alavés",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Real Sociedad",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Sevilla",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 31",
+     "h": "Rayo Vallecano",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 31",
+     "h": "Mallorca",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 31",
+     "h": "Osasuna",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 31",
+     "h": "Villarreal",
+     "a": "Athletic Bilbao",
+     "hg": 5,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 31",
+     "h": "Real Zaragoza",
+     "a": "Real Valladolid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "matches": [
+    {
+     "d": "Apr 6",
+     "h": "Las Palmas",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Athletic Bilbao",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Deportivo La Coruña",
+     "a": "Mallorca",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Real Madrid",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 7",
+     "h": "Real Betis",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 7",
+     "h": "Valencia",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 7",
+     "h": "Deportivo Alavés",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 7",
+     "h": "Real Valladolid",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 7",
+     "h": "Espanyol",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 7",
+     "h": "Málaga",
+     "a": "Tenerife",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "matches": [
+    {
+     "d": "Apr 13",
+     "h": "Mallorca",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Villarreal",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Rayo Vallecano",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Real Sociedad",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Sevilla",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Deportivo La Coruña",
+     "a": "Espanyol",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Barcelona",
+     "a": "Deportivo Alavés",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Tenerife",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Real Zaragoza",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Osasuna",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "matches": [
+    {
+     "d": "Apr 20",
+     "h": "Celta Vigo",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Real Madrid",
+     "a": "Tenerife",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Las Palmas",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Real Valladolid",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Real Betis",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Málaga",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Espanyol",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Deportivo Alavés",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Athletic Bilbao",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Valencia",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "matches": [
+    {
+     "d": "Apr 27",
+     "h": "Barcelona",
+     "a": "Villarreal",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Valencia",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Real Sociedad",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Real Zaragoza",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Sevilla",
+     "a": "Deportivo Alavés",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Rayo Vallecano",
+     "a": "Athletic Bilbao",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Osasuna",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Tenerife",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Mallorca",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Deportivo La Coruña",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Deportivo Alavés",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Athletic Bilbao",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Barcelona",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Real Betis",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Celta Vigo",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Las Palmas",
+     "a": "Tenerife",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Málaga",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Real Madrid",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Real Valladolid",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 28",
+     "h": "Villarreal",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "matches": [
+    {
+     "d": "May 10",
+     "h": "Deportivo La Coruña",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Real Zaragoza",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Sevilla",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Rayo Vallecano",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Osasuna",
+     "a": "Deportivo Alavés",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Tenerife",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Real Sociedad",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Mallorca",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Valencia",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Espanayol",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": "*] Deportivo successfully protested against having to play the 1st leg on"
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Valencia",
+   "p": 38,
+   "w": 21,
+   "d": 12,
+   "l": 5,
+   "gf": 51,
+   "ga": 27,
+   "pts": 75
+  },
+  {
+   "pos": 2,
+   "team": "Deportivo La Coruña",
+   "p": 38,
+   "w": 20,
+   "d": 8,
+   "l": 10,
+   "gf": 65,
+   "ga": 41,
+   "pts": 68
+  },
+  {
+   "pos": 3,
+   "team": "Real Madrid",
+   "p": 38,
+   "w": 19,
+   "d": 9,
+   "l": 10,
+   "gf": 69,
+   "ga": 44,
+   "pts": 66
+  },
+  {
+   "pos": 4,
+   "team": "Barcelona",
+   "p": 38,
+   "w": 18,
+   "d": 10,
+   "l": 10,
+   "gf": 65,
+   "ga": 37,
+   "pts": 64
+  },
+  {
+   "pos": 5,
+   "team": "Celta Vigo",
+   "p": 38,
+   "w": 16,
+   "d": 12,
+   "l": 10,
+   "gf": 64,
+   "ga": 46,
+   "pts": 60
+  },
+  {
+   "pos": 6,
+   "team": "Real Betis",
+   "p": 38,
+   "w": 15,
+   "d": 14,
+   "l": 9,
+   "gf": 42,
+   "ga": 34,
+   "pts": 59
+  },
+  {
+   "pos": 7,
+   "team": "Deportivo Alavés",
+   "p": 38,
+   "w": 17,
+   "d": 3,
+   "l": 18,
+   "gf": 41,
+   "ga": 44,
+   "pts": 54
+  },
+  {
+   "pos": 8,
+   "team": "Athletic Bilbao",
+   "p": 38,
+   "w": 14,
+   "d": 11,
+   "l": 13,
+   "gf": 54,
+   "ga": 66,
+   "pts": 53
+  },
+  {
+   "pos": 9,
+   "team": "Sevilla",
+   "p": 38,
+   "w": 14,
+   "d": 11,
+   "l": 13,
+   "gf": 51,
+   "ga": 40,
+   "pts": 53
+  },
+  {
+   "pos": 10,
+   "team": "Málaga",
+   "p": 38,
+   "w": 13,
+   "d": 14,
+   "l": 11,
+   "gf": 44,
+   "ga": 44,
+   "pts": 53
+  },
+  {
+   "pos": 11,
+   "team": "Rayo Vallecano",
+   "p": 38,
+   "w": 13,
+   "d": 10,
+   "l": 15,
+   "gf": 46,
+   "ga": 52,
+   "pts": 49
+  },
+  {
+   "pos": 12,
+   "team": "Real Valladolid",
+   "p": 38,
+   "w": 13,
+   "d": 9,
+   "l": 16,
+   "gf": 45,
+   "ga": 58,
+   "pts": 48
+  },
+  {
+   "pos": 13,
+   "team": "Real Sociedad",
+   "p": 38,
+   "w": 13,
+   "d": 8,
+   "l": 17,
+   "gf": 48,
+   "ga": 54,
+   "pts": 47
+  },
+  {
+   "pos": 14,
+   "team": "Espanyol",
+   "p": 38,
+   "w": 13,
+   "d": 8,
+   "l": 17,
+   "gf": 47,
+   "ga": 56,
+   "pts": 47
+  },
+  {
+   "pos": 15,
+   "team": "Villarreal",
+   "p": 38,
+   "w": 11,
+   "d": 10,
+   "l": 17,
+   "gf": 46,
+   "ga": 55,
+   "pts": 43
+  },
+  {
+   "pos": 16,
+   "team": "RCD Mallorca (Palma de M.)",
+   "p": 38,
+   "w": 11,
+   "d": 10,
+   "l": 17,
+   "gf": 40,
+   "ga": 52,
+   "pts": 43
+  },
+  {
+   "pos": 17,
+   "team": "Osasuna",
+   "p": 38,
+   "w": 10,
+   "d": 12,
+   "l": 16,
+   "gf": 36,
+   "ga": 49,
+   "pts": 42
+  },
+  {
+   "pos": 18,
+   "team": "Las Palmas",
+   "p": 38,
+   "w": 9,
+   "d": 13,
+   "l": 16,
+   "gf": 40,
+   "ga": 50,
+   "pts": 40
+  },
+  {
+   "pos": 19,
+   "team": "Tenerife",
+   "p": 38,
+   "w": 10,
+   "d": 8,
+   "l": 20,
+   "gf": 32,
+   "ga": 58,
+   "pts": 38
+  },
+  {
+   "pos": 20,
+   "team": "Real Zaragoza",
+   "p": 38,
+   "w": 9,
+   "d": 10,
+   "l": 19,
+   "gf": 35,
+   "ga": 54,
+   "pts": 37
+  }
+ ]
+}
