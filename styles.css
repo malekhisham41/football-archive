@@ -832,3 +832,9 @@ a.cglink:hover{opacity:.72}
 /* ---------- transfer section labels ---------- */
 .tsec{margin-top:26px;margin-bottom:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;
   letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+
+/* ---------- transfer tables that must not overflow on a phone ---------- */
+.tr-tbl{table-layout:fixed;width:100%}
+.tr-tbl th,.tr-tbl td{font-size:12px;white-space:normal;word-break:break-word;padding-right:8px}
+.tr-tbl th:nth-child(3),.tr-tbl td:nth-child(3){width:86px;text-align:right;padding-right:0}
+.tr-tbl th:nth-child(4),.tr-tbl td:nth-child(4){width:78px;text-align:right;padding-right:0}

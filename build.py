@@ -1786,7 +1786,7 @@ def build_club_pages():
                 html += (f'<tr><td class="l">{esc(r["player"])}{tag}</td><td class="l">{esc(r["club"])}</td>'
                          f'<td>{esc(r["fee"])}</td><td>{esc(r["date"])}</td></tr>')
             col = "From" if side == "in" else "To"
-            return ('<table class="pl-tbl"><thead><tr><th class="l">Player</th><th class="l">' + col +
+            return ('<table class="pl-tbl tr-tbl"><thead><tr><th class="l">Player</th><th class="l">' + col +
                     '</th><th>Fee</th><th>Date</th></tr></thead><tbody>' + html + '</tbody></table>')
         v = ver.get(club) or {}
         if v.get("fs"):
@@ -1855,6 +1855,7 @@ def build_es_club_pages():
     import json
     sq = json.load(open(os.path.join(OUT, "data", "clubs_es_squad.json")))
     ver = json.load(open(os.path.join(OUT, "data", "club_verify_es.json")))
+    trx = json.load(open(os.path.join(OUT, "data", "clubs_es_transfers.json")))
     os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
     made = 0
     for club, d in sq.items():
@@ -1881,6 +1882,18 @@ def build_es_club_pages():
                            "Transfermarkt lists %d players for the season.</p></div>" % v.get("tm", 0))
         else:
             verify_html = ""
+        tx = trx.get(club) or {"in": [], "out": []}
+        t_in, t_out = tx.get("in", []), tx.get("out", [])
+        def _trows(rows, col):
+            if not rows:
+                return '<p class="lede">No list for this club.</p>'
+            html = "".join('<tr><td class="l">' + esc(r.get("player", "")) + '</td><td class="l">' +
+                           esc(r.get("club", "")) + '</td><td>' + esc(r.get("fee", "")) + '</td></tr>'
+                           for r in rows)
+            return ('<table class="pl-tbl tr-tbl"><thead><tr><th class="l">Player</th><th class="l">' + col +
+                    '</th><th>Fee</th></tr></thead><tbody>' + html + '</tbody></table>')
+        tr_html = ('<div class="tsec">In</div>' + _trows(t_in, "From") +
+                   '<div class="tsec">Out</div>' + _trows(t_out, "To"))
         body = f"""
 <section class="comp-head">
   <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/la-liga.html">La Liga</a></div>
@@ -1894,10 +1907,10 @@ def build_es_club_pages():
   {squad_tbl}
   {verify_html}
   <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
-    <div class="meta">Not sourced yet</div></div>
-  <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet. Spanish club season articles on Wikipedia are far thinner than the English ones, so rather than guess or leave an empty table, this page says so and stops.</p>
+    <div class="meta">{len(t_in)} in &#183; {len(t_out)} out</div></div>
+  {tr_html}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
-    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Spanish league. Not carried: transfer lists, lineups, appearances and goals.</p></div>
+    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Spanish league, and is cross-checked against Transfermarkt as the note above records. The transfer lists come from Transfermarkt and are single-sourced for now: no second list for this season has been compared against them yet. Not carried: lineups, appearances and goals.</p></div>
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>La Liga 2000/01</h3><p>The table, the 20 clubs and all 380 matches.</p></div>
     <div class="lock"><b>Next</b><a href="../../c/la-liga.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
@@ -1924,7 +1937,7 @@ def build_cl_club_pages():
         rows = "".join(
             f'<tr><td class="l">{esc(pl["name"])}</td><td class="l">{esc(pl.get("pos",""))}</td></tr>'
             for pl in squad)
-        tbl = ('<table class="pl-tbl"><thead><tr><th class="l">Player</th><th class="l">Position</th>'
+        tbl = ('<table class="pl-tbl tr-tbl"><thead><tr><th class="l">Player</th><th class="l">Position</th>'
                f'</tr></thead><tbody>{rows}</tbody></table>')
         body = f"""
 <section class="comp-head">
@@ -1966,7 +1979,7 @@ def build_eg_club_pages():
         rows = "".join(
             f'<tr><td class="l">{esc(pl["name"])}</td><td class="l">{esc(pl.get("pos",""))}</td></tr>'
             for pl in squad)
-        tbl = ('<table class="pl-tbl"><thead><tr><th class="l">Player</th><th class="l">Position</th>'
+        tbl = ('<table class="pl-tbl tr-tbl"><thead><tr><th class="l">Player</th><th class="l">Position</th>'
                f'</tr></thead><tbody>{rows}</tbody></table>')
         body = f"""
 <section class="comp-head">
