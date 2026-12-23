@@ -985,12 +985,12 @@ DARK_CRESTS = {"derby", "tottenham", "juventus"}
 
 def crest(club, root="../", cls="crest"):
     slug = CREST.get(club)
-    if not slug:
-        return ""
-    if not os.path.exists(os.path.join(OUT, "assets", "crests", slug + ".png")):
-        return ""
-    extra = " cd" if slug in DARK_CRESTS else ""
-    return f'<img class="{cls}{extra}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
+    if slug and os.path.exists(os.path.join(OUT, "assets", "crests", slug + ".png")):
+        extra = " cd" if slug in DARK_CRESTS else ""
+        return f'<img class="{cls}{extra}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
+    words = [w for w in club.replace("-", " ").split() if w]
+    init = "".join(w[0] for w in words[:2]).upper() if words else "?"
+    return f'<span class="{cls} mono" aria-hidden="true">{init}</span>'
 
 def _pl_links():
     full, hi = {}, {}
@@ -1062,10 +1062,12 @@ def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
     ht = ""
     if hht != "" and aht != "":
         ht = f'<span class="pm-htk">HT</span> {hht}&#8211;{aht}'
+    gh_html = cl_goals(hg, 'h') or '<span class="g">No goals</span>'
+    ga_html = cl_goals(ag, 'a') or '<span class="g">No goals</span>'
     detail = f"""<div class="pm-more">
-            <div class="pm-gh">{cl_goals(hg, 'h')}</div>
+            <div class="pm-gh"><span class="gt">{h}</span>{gh_html}</div>
             <div class="pm-ht">{ht}</div>
-            <div class="pm-ga">{cl_goals(ag, 'a')}</div>
+            <div class="pm-ga"><span class="gt">{a}</span>{ga_html}</div>
           </div>"""
     return f"""<details class="pm nowatch">
           <summary>
@@ -1392,28 +1394,56 @@ ES_CREST = {
 }
 CREST.update(ES_CREST)
 
-def es_scorers(seg):
-    """'Rivaldo 30, 36; Dario Silva 75' -> ([{'n','m'}], [{'n','m'}])"""
+def es_scorers(seg, hs=None, as_=None):
+    """'Rivaldo 30, 36; Dario Silva 75' -> ([{'n','m'}], [{'n','m'}]) oriented to the scoreline."""
     seg = (seg or "").strip()
     if not seg: return [], []
-    sides = seg.split(";")
-    out = []
-    for side in sides[:2]:
+    seg = seg.replace("(", " ").replace(")", " ")
+    if ";" not in seg and re.search(r"\d\s*:\s*[A-Z]", seg):
+        seg = re.sub(r"(\d)\s*:\s*(?=[A-Z])", r"\1;", seg)
+    parts = [x for x in seg.split(";")]
+    if len(parts) > 2:
+        parts = [parts[0], ";".join(parts[1:])]
+    sides = []
+    for side in parts[:2]:
         players, cur = [], None
-        for tok in side.split(","):
+        for tok in side.replace(";", ",").split(","):
             tok = tok.strip()
             if not tok: continue
-            m = re.match(r"^(.*?)\s+(\d+)\s*(pen|og)?$", tok)
-            if m and m.group(1).strip():
-                cur = {"n": m.group(1).strip(), "m": [(int(m.group(2)), m.group(3) or "")]}
+            mm = re.match(r"^(.*?)\s+(\d+)\s*(pen|og)?$", tok)
+            if mm and mm.group(1).strip():
+                cur = {"n": mm.group(1).strip(), "m": [(int(mm.group(2)), mm.group(3) or "")]}
                 players.append(cur)
-            else:
-                m2 = re.match(r"^(\d+)\s*(pen|og)?$", tok)
-                if m2 and cur:
-                    cur["m"].append((int(m2.group(1)), m2.group(2) or ""))
-        out.append(players)
-    while len(out) < 2: out.append([])
-    return out[0], out[1]
+                continue
+            m2 = re.match(r"^(\d+)\s*(pen|og)?$", tok)
+            if m2 and cur:
+                cur["m"].append((int(m2.group(1)), m2.group(2) or ""))
+                continue
+            # minute followed by a new name and another minute: "67 Jorge Lopez 41"
+            m3 = re.match(r"^(\d+)\s+([A-Za-z][^,]*?)\s+(\d+)\s*(pen|og)?$", tok)
+            if m3:
+                if cur: cur["m"].append((int(m3.group(1)), ""))
+                cur = {"n": m3.group(2).strip(), "m": [(int(m3.group(3)), m3.group(4) or "")]}
+                players.append(cur)
+                continue
+            # a name with no minutes at all
+            if re.match(r"^[A-Za-z]", tok):
+                cur = {"n": tok, "m": []}
+                players.append(cur)
+        sides.append(players)
+    while len(sides) < 2: sides.append([])
+    a, b = sides[0], sides[1]
+    def _n(pl): return sum(len(x["m"]) or (1 if x["m"] == [] else 0) for x in pl)
+    ca, cb = _n(a), _n(b)
+    if not b:
+        if hs is not None and as_ is not None:
+            if as_ and not hs: return [], a
+            if hs and not as_: return a, []
+            if ca == as_ and ca != hs: return [], a
+        return a, []
+    if hs is not None and as_ is not None and ca == as_ and cb == hs and not (ca == hs and cb == as_):
+        return b, a
+    return a, b
 
 def es_notes(note):
     n = re.sub(r"\[[^\]]*\]", "", note or "").strip()
@@ -1470,8 +1500,8 @@ def build_la_liga():
             if m["d"] != last_d:
                 rows_html += f'<div class="md-div"><span>{m["d"]}</span></div>'
                 last_d = m["d"]
-            hg, ag = es_scorers(m["sc"])
-            rows_html += cl_row(i, m["d"], m["h"], m["a"], m["hg"], m["ag"], "", "", hg, ag)
+            gh, ga = es_scorers(m["sc"], m["hg"], m["ag"])
+            rows_html += cl_row(i, m["d"], m["h"], m["a"], m["hg"], m["ag"], "", "", gh, ga)
         dates = [m["d"] for m in r["matches"] if m["d"]]
         span = dates[0] if len(set(dates)) == 1 else (f"{dates[0]} &#8211; {dates[-1]}" if dates else "")
         rhtml += f"""<details class="rnd" id="r{r['n']}">
@@ -1540,6 +1570,17 @@ EG_CREST = {"Zamalek":"zamalek","Al Ahly":"ahly","Ismaily":"ismaily","Al Masry":
  "Dina Farms":"dina","Ma'aden":"maaden"}
 CREST.update(EG_CREST)
 
+EG_WATCH_ROWS = [
+ {"fix":"Zamalek 1&#8211;1 Al Ahly","ctx":"Round 8 &#183; 16 November 2000 &#183; the first Cairo derby of the season",
+  "links":[("Highlights","6:54","i_AuSkGL5qs","hi"),("Highlights","11:53","y_vtdgzMfSo","hi")]},
+ {"fix":"Al Ahly 1&#8211;3 Zamalek","ctx":"Round 21 &#183; 2 March 2001 &#183; the second derby",
+  "links":[("Highlights","13:07","rAjyTDTOwJA","hi")]},
+ {"fix":"Zamalek 2&#8211;1 Ismaily","ctx":"Round 10 &#183; 19 December 2000",
+  "links":[("Highlights","11:29","eTnRF-YHqLs","hi"),("Highlights","4:38","MfClp0Xymxc","hi")]},
+ {"fix":"Al Ahly v Zamalek","ctx":"Cairo derby, season 2000/01 &#183; the upload does not say which of the two meetings",
+  "links":[("Full match","1:35:01","vkzbLrfDOHM","full"),("Full match","2:37:08","yujKSwLxpls","full"),("Full match","1:36:38","3kS-xrSVnQg","full")]},
+]
+
 def build_egypt_pl():
     import json
     d = json.load(open(os.path.join(OUT, "data", "eg2001.json")))
@@ -1561,14 +1602,14 @@ def build_egypt_pl():
             if m["d"] != last_d:
                 rows_html += f'<div class="md-div"><span>{m["d"]}</span></div>'
                 last_d = m["d"]
-            hg, ag = es_scorers(m["sc"])
-            rows_html += cl_row(i, m["d"], m["h"], m["a"], m["hg"], m["ag"], "", "", hg, ag)
+            gh, ga = es_scorers(m["sc"], m["hg"], m["ag"])
+            rows_html += cl_row(i, m["d"], m["h"], m["a"], m["hg"], m["ag"], "", "", gh, ga)
         dates = [m["d"] for m in r["matches"] if m["d"]]
         span = dates[0] if len(set(dates)) == 1 else (f"{dates[0]} &#8211; {dates[-1]}" if dates else "")
         rhtml += f"""<details class="rnd" id="r{r['n']}">
         <summary><span class="rn">Round {r['n']}</span><span class="rd">{span}</span><span class="rc">7 matches</span></summary>
           <div class="gw-body">{rows_html}
-            <div class="nowatch-note">No verified video for these matches yet.</div>
+            {"" if r['n'] in (8,10,21) else '<div class="nowatch-note">No verified video for these matches yet.</div>'}
             <div class="tbl-after"><div class="k">The table after round {r['n']}</div>{es_table(es_standings(played))}</div>
           </div>
         </details>"""
@@ -1601,6 +1642,9 @@ def build_egypt_pl():
     <div class="meta">Every match · the table after each round</div></div>
   <p class="lede">Open a round for its seven fixtures, the scorers behind each score, and the table as it stood when that round finished.</p>
   {rhtml}
+
+  {watch_section("04", "Watch", "Verified video", EG_WATCH_ROWS,
+     "The Egyptian league of 2000/01 is thin on video, but not empty: the two Cairo derbies and Zamalek's 2-1 with Ismaily survive as highlights, and three full-match uploads of the derby are on YouTube. Each is labelled for what it is. Where an upload does not say which of the two derbies it is, the row says so rather than guessing.")}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
     <p>All 182 matches of the 2000/01 Egyptian Premier League are on this page with their dates, scores and goalscorers, and every round carries the table as it stood afterwards. Not carried: lineups, attendance, minutes played, and video — no verified match video for this season has been found yet. Some clubs have no crest on the page because no usable badge file exists for them; their names stand alone rather than carrying a guessed badge.</p></div>

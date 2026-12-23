@@ -804,3 +804,16 @@ details.pm.nowatch{padding-bottom:4px}
 .wc{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7d7d7d}
 .wb{display:flex;gap:8px;flex-wrap:wrap}
 @media(max-width:640px){.wrow{flex-direction:column;align-items:flex-start;gap:12px}.wb{width:100%}}
+
+/* ---------- scorer side labels + monogram fallback ---------- */
+.pm-more .gt{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;
+  text-transform:uppercase;color:#8f8f8f;margin-bottom:5px}
+.pm-more .pm-ga{text-align:right}
+.pm-more .pm-ga .gt{text-align:right}
+.mono{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#9c9c9c;
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.02em;
+  width:22px;height:22px;flex:0 0 auto}
+.pm-cr.mono{width:20px;height:20px;font-size:8px}
+.fc-cr.mono{width:26px;height:26px;font-size:9px}
+@media(max-width:640px){.pm-more .pm-ga{text-align:left}.pm-more .pm-ga .gt{text-align:left}}
