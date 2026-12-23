@@ -890,10 +890,11 @@ def build_premier_league():
           <div class="h">{m['h']}</div>
           <button class="score" type="button" data-score="{m['hs']}–{m['as']}"><span class="v">—</span><span class="k">Tap to see</span></button>
           <div class="a">{m['a']}</div>
-          <div class="sc">{sc if sc else 'No scorers recorded'}</div>
+          <div class="sc">{('<b>Half-time ' + m['ht'] + '</b>' + (' · ' if sc else '')) if m['ht'] else ''}{sc if sc else ('No scorers recorded' if not m['ht'] else '')}</div>
         </div>"""
         op = " open" if r["round"] == 1 else ""
-        rout += f"""<details class="rnd"{op}><summary><span class="rn">Round {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
+        rid = ' id="gw1"' if r["round"] == 1 else ""
+        rout += f"""<details class="rnd"{op}{rid}><summary><span class="rn">Round {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
         {ms}
       </details>"""
     # table
@@ -923,6 +924,7 @@ def build_premier_league():
   <div class="kicker"><div class="rule"></div><span>Domestic · England</span></div>
   <h1>Premier League</h1>
   <div class="comp-sub">20 clubs · 38 rounds · 380 matches · 19 August 2000 — 19 May 2001</div>
+  <a class="cta" href="#gw1" style="margin-top:26px"><span>Start at gameweek 1</span><span class="arrow">&#8594;</span></a>
   <div class="facts-row">
     <div class="fact"><div class="k">Clubs</div><div class="v">20</div></div>
     <div class="fact"><div class="k">Matches</div><div class="v">380, all present</div></div>
@@ -969,7 +971,7 @@ def build_premier_league():
   </details>
 
   <div class="note" style="margin-top:34px"><div class="k">Sources</div>
-    <p>All 380 results, dates and goalscorers from the RSSSF archive of the 2000/01 English season; the final table and the top-scorer list cross-checked against Wikipedia's 2000–01 FA Premier League. Goal totals in the table reconcile exactly with the 380 match results.</p></div>
+    <p>All 380 results and dates from the RSSSF archive of the 2000/01 English season, then cross-checked match by match against the openfootball England 2000/01 dataset: all 380 agree on scoreline and matchday, and the half-time scores come from that second source. The final table and the top-scorer list are cross-checked against Wikipedia's 2000–01 FA Premier League, and the goal totals reconcile exactly with the 380 results. What none of these carry: lineups, attendance, or the minutes played.</p></div>
 
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>Season 2000/01</h3>

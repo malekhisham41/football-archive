@@ -593,3 +593,4 @@ details.story[open]>summary{margin-bottom:26px}
 .pm .score{min-width:96px;white-space:nowrap;padding:6px 20px 5px 10px}
 .score .k{white-space:nowrap}
 @media (max-width:760px){.pm{max-width:100%}.pm .score{min-width:78px;padding:5px 16px 4px 7px}}
+.pm .sc b{color:rgba(242,236,225,.62);font-weight:400}
