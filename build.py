@@ -1103,6 +1103,44 @@ def cl_group(g, idx):
       </details>
     </div>"""
 
+
+def watch_section(no, title, meta, rows, lead=""):
+    out = [f'<div class="sec-head" id="watch"><div class="no">{no}</div><h2>{title}</h2><div class="fill"></div>'
+           f'<div class="meta">{meta}</div></div>']
+    if lead:
+        out.append(f'<p class="lede">{lead}</p>')
+    out.append('<div class="watchlist">')
+    for r in rows:
+        btns = "".join(wbtn((f"https://youtu.be/{vid}", label, dur, kind), "") for label, dur, vid, kind in r["links"])
+        out.append(f'<div class="wrow"><div class="wfix"><span class="wt">{r["fix"]}</span>'
+                   f'<span class="wc">{r["ctx"]}</span></div><div class="wb">{btns}</div></div>')
+    out.append('</div>')
+    return "".join(out)
+
+CL_WATCH_ROWS = [
+ {"fix":"Bayern Munich 1&#8211;1 Valencia","ctx":"The final · San Siro · 23 May 2001 · Bayern won 5&#8211;4 on penalties",
+  "links":[("Full match","1:35:29","0P4Nev-JjBs","full"),("Highlights","1:58","imGy71tsgtQ","hi"),("Penalty shoot-out","11:24","U2zTwY64ZpM","clip")]},
+ {"fix":"Valencia 3&#8211;0 Leeds United","ctx":"Semi-final, second leg · 8 May 2001",
+  "links":[("Full match","1:41:45","x2pJYAXO1Jo","full")]},
+ {"fix":"Manchester United 0&#8211;1 Bayern Munich","ctx":"Quarter-final, first leg · 3 April 2001",
+  "links":[("Extended highlights","9:28","psTZZKdzkP0","hi")]},
+ {"fix":"Bayern Munich 2&#8211;1 Manchester United","ctx":"Quarter-final, second leg · 18 April 2001",
+  "links":[("Clip","2:09","aVUa9CdYYyg","clip")]},
+ {"fix":"Real Madrid 0&#8211;1 Bayern Munich","ctx":"Semi-final, first leg · 1 May 2001",
+  "links":[("Clip","0:31","6j7ZVWEgw78","clip")]},
+ {"fix":"Bayern Munich 2&#8211;1 Real Madrid","ctx":"Semi-final, second leg · 9 May 2001",
+  "links":[("Clip","0:39","fzLIDPO5frg","clip")]},
+]
+
+ES_WATCH_ROWS = [
+ {"fix":"Barcelona 2&#8211;0 Real Madrid","ctx":"Round 6 · 21 October 2000 · Camp Nou",
+  "links":[("Highlights","5:39","UfkYjE84-LQ","hi"),("Full match","1:43:16","lVnXC5GRz4c","full")]},
+ {"fix":"Real Madrid 2&#8211;2 Barcelona","ctx":"Round 25 · 3 March 2001 · Bernab&#233;u",
+  "links":[("Goals &amp; highlights","15:56","OrS8hfkFPmY","hi")]},
+ {"fix":"Deportivo La Coru&#241;a 2&#8211;2 Real Madrid","ctx":"Round 24 · 24 February 2001",
+  "links":[("Goals &amp; highlights","25:28","Wevzag7neo8","hi")]},
+]
+
 def build_champions_league():
     import json
     d = json.load(open(os.path.join(OUT, "data", "cl2001.json")))
@@ -1185,6 +1223,9 @@ def build_champions_league():
     <div class="meta">Quarter-finals · semi-finals</div></div>
   {two_legged(qf, 'Quarter-finals')}
   {two_legged(sf, 'Semi-finals')}
+
+  {watch_section("06", "Watch", "Verified video", CL_WATCH_ROWS,
+     "Six matches of the competition have video that plays and matches the fixture. Each is labelled for what it is: two are full matches, one is extended highlights, one is UEFA's own two-minute highlights of the final, and three are short clips of the goals. Nothing else has been found yet.")}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
     <p>This page carries the two group stages and the knockout rounds: all 96 first-stage matches, all 48 second-stage matches, both legs of every quarter-final and semi-final, and the final. Not carried: the three qualifying rounds from July and August 2000 (96 clubs, 48 ties), lineups, attendance and minutes played. The competition had no single league table — the group tables above are the real standings — so the "final table" on this page is the final itself.</p></div>
@@ -1469,6 +1510,9 @@ def build_la_liga():
     <div class="meta">Every match · the table after each round</div></div>
   <p class="lede">Open a round for its ten fixtures, the scorers behind each score, and the table as it stood when that round finished.</p>
   {rhtml}
+
+  {watch_section("04", "Watch", "Verified video", ES_WATCH_ROWS,
+     "Three La Liga matches have video that plays and matches the fixture: both cl&#225;sicos of the season and Deportivo's 2-2 with Real Madrid. Nothing else has been found yet, and the round pages say so where they are empty.")}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
     <p>All 380 matches of the 2000/01 Primera División are on this page with their dates, scores and goalscorers, and every round carries the table as it stood afterwards. Not carried: lineups, attendance, minutes played, and video — no verified match video for this season's La Liga has been found yet. Espanyol v Real Sociedad in round 4 was abandoned at half-time (1-2) in torrential rain and completed on 18 October, only the second half played; the page shows the completed result.</p></div>
