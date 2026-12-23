@@ -307,8 +307,10 @@ COMPS = [
    note="Built: 143 ties from the qualifying round to the final, with the final's goal list."),
 
  dict(id="intertoto", name="UEFA Intertoto Cup", short="Intertoto", region="Europe", group="European",
-   format="Summer qualifying route into the UEFA Cup", status="mapped", facts=[],
-   intro="The summer route into Europe, played before the domestic seasons started.", note="Mapped, not built."),
+   format="Summer qualifying route into the UEFA Cup", status="open",
+   facts=[("Winners","Udinese, Celta de Vigo, VfB Stuttgart"),("Ties","57")],
+   intro="The summer route into Europe, played before the domestic seasons started.",
+   note="Built: all 57 ties, five rounds, with aggregates."),
 
  dict(id="caf-champions-league", name="CAF Champions League", short="CAF Champions League", region="Africa",
    group="African", format="Two-legged knockout, two groups of four, then a two-legged final", status="open",
@@ -2906,6 +2908,76 @@ def build_olympics():
     print("olympics built:", len(teams), "teams")
 
 
+def build_intertoto():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "intertoto2000.json")))
+    def ties(ts):
+        out = ""
+        for i, t in enumerate(ts, 1):
+            h, a = t["h"], t["a"]
+            l1h, l1a = _sc2(t["l1"]); l2h, l2a = _sc2(t["l2"])
+            try:
+                hg = int(l1h) + int(l2a); ag = int(l1a) + int(l2h)
+                agg = f'{hg}&#8211;{ag}'
+            except Exception:
+                agg = esc(t["agg"])
+            note = " &#183; away goals" if "*" in t["agg"] else ""
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(h)} v {esc(a)}</div>'
+                    f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
+                    + _legrow("first leg", h, a, l1h, l1a)
+                    + _legrow("second leg", a, h, l2h, l2a)
+                    + '</div>')
+        return out
+    parts = ""
+    total = 0
+    for no, r in enumerate(d, 2):
+        total += len(r["ties"])
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{r["name"]}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(r["ties"])} ties &#183; {esc(r["meta"].split("(")[-1].rstrip(")"))}</div></div>'
+                  + ties(r["ties"]))
+    clubs = sorted({t["h"] for r in d for t in r["ties"]} | {t["a"] for r in d for t in r["ties"]})
+    facts = [("Clubs", str(len(clubs))), ("Ties", str(total)),
+             ("Winners", "Udinese, Celta de Vigo, VfB Stuttgart"),
+             ("Route", "Three winners into the UEFA Cup"), ("Played", "June &#8212; August 2000")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Europe</span></div>
+  <h1>UEFA<br>Intertoto</h1>
+  <div class="comp-sub">Five two-legged rounds &#183; 57 ties &#183; June &#8212; August 2000</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The three places</h2><div class="fill"></div>
+    <div class="meta">Round 5 winners</div></div>
+  <div class="final-card">
+    <div class="fc-k">Intertoto Cup 2000 &#183; the winners went into the UEFA Cup</div>
+    <div class="fc-line" style="justify-content:space-around">
+      <div class="fc-t"><span>Udinese</span>{crest("Udinese", root="../", cls="fc-cr")}</div>
+      <div class="fc-t"><span>Celta de Vigo</span>{crest("Celta de Vigo", root="../", cls="fc-cr")}</div>
+      <div class="fc-t"><span>VfB Stuttgart</span>{crest("VfB Stuttgart", root="../", cls="fc-cr")}</div>
+    </div>
+    <div class="fc-sub">Udinese beat Sigma Olomouc, Celta beat Zenit Sankt-Peterburg and Stuttgart beat AJ Auxerre in the fifth round</div>
+  </div>
+  <p class="lede" style="margin-top:26px">The Intertoto was a summer ladder: five two-legged rounds through June, July and August, and the three winners of the fifth round went into the UEFA Cup. In 2000 they were Udinese, Celta de Vigo and VfB Stuttgart &#8212; each of them winning their last tie by two goals or more.</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 57 ties with both legs and the aggregate, from round one to round five. Not carried: scorers (the source gives results only for this competition), lineups, attendances and video. The source's markers for away-goal decisions are shown beside the aggregate where it states them.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result and date from the RSSSF archive of the 2000 UEFA Intertoto Cup. Single source.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("UEFA Intertoto Cup 2000 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "intertoto.html"), "w").write(doc)
+    print("intertoto built:", len(clubs), "clubs,", total, "ties")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto()
     print("built:", sorted(os.listdir(OUT)))
