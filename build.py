@@ -1197,8 +1197,18 @@ def build_champions_league():
             if nm not in seen:
                 seen.add(nm); clubs.append(nm)
     clubs.sort()
-    clubgrid = "".join(
-        f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+    _plq = json.load(open(os.path.join(OUT, "data", "clubs_pl_squad.json")))
+    _esq = json.load(open(os.path.join(OUT, "data", "clubs_es_squad.json")))
+    def _cllink(c):
+        sl = CREST.get(c)
+        href = None
+        if sl and c in _plq: href = f"club/{sl}.html"
+        elif sl and c in _esq: href = f"club/es-{sl}.html"
+        elif sl and os.path.exists(os.path.join(OUT, "data", "clubs_cl_squad.json")): href = f"club/cl-{sl}.html"
+        if href:
+            return f'<a class="cglink" href="{href}"><div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div></a>'
+        return f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>'
+    clubgrid = "".join(_cllink(c) for c in clubs)
 
     g1html = "".join(cl_group(g, i) for i, g in enumerate(g1, 1))
     g2html = "".join(cl_group(g, i) for i, g in enumerate(g2, 1))
@@ -1894,6 +1904,50 @@ def build_es_club_pages():
     print("la liga club pages built:", made)
 
 
+
+def build_cl_club_pages():
+    import json
+    sq = json.load(open(os.path.join(OUT, "data", "clubs_cl_squad.json")))
+    os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
+    made = 0
+    for club, d in sq.items():
+        slug = CREST.get(club)
+        if not slug:
+            continue
+        squad = d["players"]
+        rows = "".join(
+            f'<tr><td class="l">{esc(pl["name"])}</td><td class="l">{esc(pl.get("pos",""))}</td></tr>'
+            for pl in squad)
+        tbl = ('<table class="pl-tbl"><thead><tr><th class="l">Player</th><th class="l">Position</th>'
+               f'</tr></thead><tbody>{rows}</tbody></table>')
+        body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/champions-league.html">Champions League</a></div>
+  <div class="kicker"><div class="rule"></div><span>Champions League &#183; 2000/01</span></div>
+  <h1>{esc(club)}</h1>
+  <div class="comp-sub">{len(squad)} players in the squad list</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="squad"><div class="no">01</div><h2>The squad</h2><div class="fill"></div>
+    <div class="meta">{len(squad)} players</div></div>
+  {tbl}
+  <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
+    <div class="meta">Not sourced yet</div></div>
+  <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet, so the page says so rather than showing an empty table.</p>
+  <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
+    <p>The squad list for this club comes from Transfermarkt's 2000/01 squad page. It is single-sourced for now: the FootballSquads archive does not cover this club's league for 2000/01, so no second list has been compared against it yet. Shirt numbers and dates of birth are not carried here.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Champions League 2000/01</h3><p>The two group stages, the knockouts and the final.</p></div>
+    <div class="lock"><b>Next</b><a href="../../c/champions-league.html" style="color:var(--brass)">Back to the competition &#8594;</a></div>
+  </div>
+</div>
+"""
+        doc = page(f"{club} 2000/01 — Anno Zero", body, root="../../", active="season")
+        open(os.path.join(OUT, "c", "club", "cl-" + slug + ".html"), "w").write(doc)
+        made += 1
+    print("CL club pages built:", made)
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages()
     print("built:", sorted(os.listdir(OUT)))

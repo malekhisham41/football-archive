@@ -1,0 +1,3622 @@
+{
+ "AC Milan": {
+  "players": [
+   {
+    "name": "Sebastiano Rossi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Christian Abbiati",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Roberto Colombo",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Dida",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Valerio Fiori",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Gabriele Aldegani",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "José Chamot",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Alessandro Costacurta",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Taribo West",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Júlio César",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Kakhaber Kaladze",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Roberto Ayala",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Roque Júnior",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Luigi Sala",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Fabricio Coloccini",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Michele Ferri",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Samir Beloufa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Paolo Maldini",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Serginho",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Luca Antonini",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Marco Gabrielli",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Francesco Coco",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Thomas Helveg",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Daniele Daino",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Fernando Redondo",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Demetrio Albertini",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Diego De Ascentis",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Federico Giunti",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Marco Donadel",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Pablo García",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Gennaro Gattuso",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Drazen Brncic",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Massimo Ambrosini",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Paolo Sammarco",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Lorenzo Rossetti",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Ibrahim Ba",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Andrés Guglielminpietro",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Zvonimir Boban",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Leonardo",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Andrea Rabito",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Eder Baù",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Andriy Shevchenko",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Gianni Comandini",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "José Mari",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Oliver Bierhoff",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mattia Graffiedi",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Aliyu Datti",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Luca Saudati",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Sparta Prague": {
+  "players": [
+   {
+    "name": "Patrik Kolar",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jaromir Blazek",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Tomas Postulka",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Milan Fukal",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Rene Bolf",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Jiri Jarosik",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Jiri Novotny",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Martin Klein",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ivica Krizanac",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Roman Lengyel",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Michal Hornak",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Patrice Abanda",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Vladimír Labant",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Michael Zizka",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Pavel Novotny",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Zdenek Grygera",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Jan Flachbart",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Radek Mynar",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Martin Hašek",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Václav Koloušek",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Petr Prokop",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Petr Papousek",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Tomas Rosicky",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Zdenek Svoboda",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Radek Sloncik",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Filip Dort",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Libor Sionko",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Tomáš Jun",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Horst Siegl",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marek Kincl",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Radim Holub",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Josef Obajdin",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Leandro Lazzaro",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Martin Prohaszka",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Monaco": {
+  "players": [
+   {
+    "name": "André Biancarelli",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Stéphane Porato",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Patrice Luzi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jean-Marie Aubry",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Bruno Irles",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Pablo Contreras",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Rafa Márquez",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Philippe Christanval",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Martin Djetou",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "David di Tommaso",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Julien Rodriguez",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Nicolas Plestan",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Gaël Givet",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Yanis Cavaglia",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "John Arne Riise",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Franck Jurietti",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Philippe Léonard",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Éric Abidal",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Christian Panucci",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Costinha",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ousmane Dabo",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Uliano Courville",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Pontus Farnerud",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Nicolas Bonnal",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Marcelo Gallardo",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Ludovic Giuly",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Grégory Lacombe",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Marco Simone",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Xavier Gravelaine",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Florin Răducioiu",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Wagneau Eloi",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Shabani Nonda",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Dado Prso",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Bayer Leverkusen": {
+  "players": [
+   {
+    "name": "Adam Matysek",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Frank Juric",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Pascal Zuberbühler",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Tom Starke",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jens Nowotny Sweeper",
+    "pos": ""
+   },
+   {
+    "name": "Lúcio",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Torben Hoffmann",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Robert Kovac",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mile Bozic",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Thomas Kleine",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Vratislav Gresko",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Diego Placente",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Boris Zivkovic",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Frankie Hejduk",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Jörg Reeb",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Jurica Vranjes",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Pascal Ojigwe",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Carsten Ramelow",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Michael Ballack",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Andreas Neuendorf",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Bernd Schneider",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Marko Babic",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Zé Roberto",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Robson Ponté",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Marquinhos",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Anel Dzaka",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Seyed Ali Mousavi",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ulf Kirsten",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Paulo Rink",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Dimitar Berbatov",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Thomas Brdaric",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Landon Donovan",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Oliver Neuville",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Markus Daun",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Besiktas": {
+  "players": [
+   {
+    "name": "Ike Shorunmu",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Sertaç Kale",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ekrem Köse",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Fevzi Tuncay",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Rahim Zafer Sweeper",
+    "pos": ""
+   },
+   {
+    "name": "Ümit Bozkurt Sweeper",
+    "pos": ""
+   },
+   {
+    "name": "Ömer Çetinkaya Defender",
+    "pos": ""
+   },
+   {
+    "name": "Sead Halilagic",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Erman Güraçar",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "İskender Köksal",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Markus Münch",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "İbrahim Üzülmez",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ali Eren Beşerler",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Dmitriy Khlestov",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Tayfur Havutçu",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Tunç Kip",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Jamal Sellami",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Yasin Sülün",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Hakan Delil",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Miroslav Karhan",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Bayram Bektaş",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ayhan Akman",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Murat Alaçayır",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Salih Akkaya",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Mutlu Topçu",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Mehmet Özdilek",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "İlhan Şahin",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Pascal Nouma",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ali Cansun Begeçarslan",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ahmet Dursun",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Nihat Kahveci",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Fazlı Ulusal",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Recep Ferdi Yazır",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Dynamo Kyiv": {
+  "players": [
+   {
+    "name": "Oleksandr Shovkovskyi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Vyacheslav Kernozenko",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ilya Blyznyuk",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Marian Marushchak",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Kakhaber Kaladze",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sergiy Fedorov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Oleksandr Golovko",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Goran Gavrancic",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Vladyslav Vashchuk",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Vitaliy Lysytskyi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Andriy Nesmachnyi",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Oleksandr Radchenko",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Yuriy Dmytrulin",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "László Bodnár",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Volodymyr Yezerskyi",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Pavlo Kutas",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Andriy Gusin",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Aleksandr Khatskevich",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Zoran Kulic",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Oleg Krasnopyorov",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Vasyl Kardash",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Sergiy Konovalov",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Sergiy Serebrennikov",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Igor Skoba",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Dmytro Mykhaylenko",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Georgi Peev",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Roman Maksymyuk",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Artem Yashkin",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Gennadiy Moroz",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Florin Cernat",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Valentin Belkevich",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Vladimir Kuzmichev",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Vitaliy Kosovskyi",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Oleksandr Melashchenko",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Maksim Shatskikh",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Oleg Venglynskyi",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Giorgi Demetradze",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Aleksey Gerasimenko",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Bayern Munich": {
+  "players": [
+   {
+    "name": "Oliver Kahn",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Bernd Dreher",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Stefan Wessels",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Patrik Andersson",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Robert Kovac",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Samuel Kuffour",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Thomas Linke",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sebastian Backer",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Bixente Lizarazu",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Michael Tarnat",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Stephan Kling",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Willy Sagnol",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Niko Kovač",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Pablo Thiam",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Thomas Strunz",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Jens Jeremies",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Thorsten Fink",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Owen Hargreaves",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Alou Diarra",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ciriaco Sforza",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Michael Wiesinger",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Hasan Salihamidzic",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Slawomir Wojciechowski",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Patrick Mölzl",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Mehmet Scholl",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Stefan Effenberg",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Paulo Sérgio",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Claudio Pizarro",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Giovane Élber",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Carsten Jancker",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Alexander Zickler",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Roque Santa Cruz",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Antonio Di Salvo",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Berkant Göktan",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Galatasaray": {
+  "players": [
+   {
+    "name": "Claudio Taffarel",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Kerem İnan",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mehmet Bölükbaşı",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Recep Ata",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Vedat İnceefe",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Bülent Korkmaz",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Gheorghe Popescu",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Emre Aşık",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hakan Ünsal",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ergün Penbe",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Sabri Sarıoğlu",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Emrah Eren",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Fatih Akyel",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Capone",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Ümit Aydın",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ahmet Yıldırım",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Suat Kaya",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Bülent Akın",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Emre Belözoğlu",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ufuk Talay",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Sedat Yeşilkaya",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Okan Buruk",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Ümit Davala",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Gheorghe Hagi",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Faruk Atalay",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Hasan Şaş",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Sedat Debreli",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Jardel",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Serkan Aykut",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Burak Akdiş",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Arif Erdem",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Márcio Mixirica",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Hamburger SV": {
+  "players": [
+   {
+    "name": "Hans Jörg Butt",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Carsten Wehlmann",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mathias Schober",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Thomas Hillenbrand",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jochen Kientz",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Andrej Panadić",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ingo Hertzsch",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Nico-Jan Hoogma",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Benjamin Kruse",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Tomas Ujfalusi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Milan Fukal",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ronald Maul",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Bernd Hollerbach",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Jan Sandmann",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Christof Babatz",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Niko Kovač",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Stig Tøfting",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Andreas Fischer",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Harald Spörl",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Martin Groth",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Marcel Ketelaer",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Thomas Doll",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Rodolfo Cardoso",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Jacek Dembiński",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Mehdi Mahdavikia",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Sergej Barbarez",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Soner Uysal",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Roy Präger",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Vanja Grubac",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marek Heinz",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Vahid Hashemian",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Anthony Yeboah",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mahmut Yilmaz",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marinus Bester",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Karsten Bäron",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Erik Meijer",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Helsingborg": {
+  "players": [
+   {
+    "name": "Oscar Berglund",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Sven Andersson",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Fredrik Larsson",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ola Nilsson Defender",
+    "pos": ""
+   },
+   {
+    "name": "Nicklas Persson Defender",
+    "pos": ""
+   },
+   {
+    "name": "Mats Wejsfelt",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Niklas Sandberg",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Marcus Lindberg",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Jozo Matovac",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Christian Järdler",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Erik Wahlstedt",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Christoffer Andersson",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Mikael Rosén",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Roland Nilsson",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Jesper Jansson",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ulrik Jansson",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Lars Bakkerud",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Rogério",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Bjørn Johansen",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mattias Lindström",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Michael Hansson",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Rade Prica",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Álvaro Santos",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Stig Johansen",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "John Pelu",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marcus Ekenberg",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Hans Eklund",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Juventus": {
+  "players": [
+   {
+    "name": "Edwin van der Sar",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Michelangelo Rampulla",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Andreas Isaksson",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Andrea D'Amico",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Fabián Carini",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Antonio Mirante",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ciro Ferrara",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Paolo Montero",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Igor Tudor",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mark Iuliano",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Marco Zanchi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Domenico Maietta",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Francesco Scardina",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Michele Paramatti",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Gianluca Pessotto",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Athirson",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Vito Redavid",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Alessandro Birindelli",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Gianluca Zambrotta",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Salvatore Papa",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Alessio Tacchinardi",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Alessandro Frara",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Antonio Conte",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Enzo Maresca",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Matteo Brighi",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Edgar Davids",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Marco Rigoni",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Jonathan Bachini",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Fabián O'Neill",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Zinédine Zidane",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Tomás Guzmán",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Alessandro Del Piero",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Andrea Gasbarroni",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Filippo Inzaghi",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Daniel Fonseca",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "David Trezeguet",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Darko Kovacevic",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Juan Esnáider",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Massimiliano Vieri",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Vincent Péricard",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Olympiacos": {
+  "players": [
+   {
+    "name": "Michalis Sifakis",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Angelos Georgiou",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Luigi Cennamo",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Dimitrios Eleftheropoulos",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Kyriakos Karataidis",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Georgios Amanatidis",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Athanasios Kostoulas",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Christos Kontis",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Paraskevas Antzas",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Georgios Anatolakis",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Stavros Tziortziopoulos",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Grigoris Georgatos",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Dimitrios Mavrogenidis",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Christos Patsatzoglou",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ilias Poursanidis",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Zé Elias",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Petros Passalis",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Predrag Djordjevic",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Pär Zetterberg",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Andreas Niniadis",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Luciano de Souza",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Giovanni",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Stelios Giannakopoulos",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Nery Castillo",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Alexis Alexandris",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Lampros Choutos",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Gabriel Álvez",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Peter Ofori-Quaye",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Lyon": {
+  "players": [
+   {
+    "name": "Angelo Hugues",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Grégory Coupet",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Nicolas Puydebois",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Florent Laville",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Jacek Bąk",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Patrick Müller",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Jérémie Bréchet",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Cláudio Caçapa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Serge Blanc",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Christophe Delmotte",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Fréderic Ribeiro",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Eric Deflandre",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Jean-Marc Chanelet",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Marc-Vivien Foé",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Edmílson",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Philippe Violeau",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "David Linarès",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Florent Balmont",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Vikash Dhorasoo",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Pierre Laigle",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Steed Malbranque",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Sidney Govou",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Patrice Loko",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Frédéric Fouret",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Steve Marlet",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Sonny Anderson",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Tony Vairelles",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Julien Viale",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "PSV Eindhoven": {
+  "players": [
+   {
+    "name": "Ivica Kralj",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Patrick Lodewijks",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ronald Waterreus",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Gino Coutinho",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jürgen Dirkx",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "André Ooijer",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ernest Faber",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Eric Addo",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Yuriy Nikiforov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Kevin Hofland",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Jan Heintze",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Wilfred Bouma",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Chris van der Weerden",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Kasper Bøgelund",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Johann Vogel",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Theo Lucius",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Mark van Bommel",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Björn van der Doelen",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Robert Fuchs",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ovidiu Stîngă",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Tomasz Iwan",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Adil Ramzi",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Arnold Bruggink",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "John de Jong",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Marquinho",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Giorgi Gakhokidze",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Joonas Kolkka",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Dennis Rommedahl",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Ruud van Nistelrooy",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mateja Kežman",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Cláudio Tauá",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Panathinaikos": {
+  "players": [
+   {
+    "name": "Antonis Nikopolidis",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Stefanos Kotsolis",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Konstantinos Chalkias",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "René Henriksen",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Georgios Alexopoulos",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Giannis Goumas",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Leonidas Vokolos",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Andreas Koutelieris",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Georgios Simos",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Percy Olivares",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Takis Fyssas",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Daniel Saric",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Georgios Seitaridis",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Fernando Galetto",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Paulo Sousa",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Vangelis Koutsoures",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Angelos Basinas",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Derek Boateng",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Georgios Karagounis",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Konstantinos Kiassos",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Bledar Kola",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Karlheinz Pflipsen",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Konstantinos Daskalakis",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Goran Vlaovic",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Krzysztof Warzycha",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Helgi Sigurdsson",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Igor Sypniewski",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Georgios Nasiopoulos",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Nikolaos Lyberopoulos",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Emmanuel Olisadebe",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Christos Delmekouras",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marco Villa",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Paris Saint-Germain": {
+  "players": [
+   {
+    "name": "Thomas Levaux",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Dominique Casagrande",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Lionel Létizi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Fabrice Kelban",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Talal El Karkouri",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Godwin Okpara",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Frédéric Déhu",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mauricio Pochettino",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sylvain Distin",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Grégory Paisley",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Didier Domi",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Jimmy Algérino",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Bernard Mendy",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Peter Luccin",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Éric Rabésandratana",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Édouard Cissé",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Pierre Ducrocq",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Aliou Cissé",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Vampeta",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mikel Arteta",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Stéphane Dalmat",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Fabrice Abriel",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Igor Yanovskiy",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ali Benarbia",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Jay-Jay Okocha",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Selim Benachour",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Quique de Lucas",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Laurent Robert",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Christian",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Nicolas Anelka",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Kaba Diawara",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Laurent Leroy",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Matthias Verschave",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mickaël Madar",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Anderlecht": {
+  "players": [
+   {
+    "name": "Sven Van Der Jeugt",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Filip De Wilde",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Zvonko Milojevic",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Tristan Peersman",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Željko Pavlović",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Kurt Carlier",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Glen De Boeck",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Aleksandar Ilic",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Olivier Doll",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mike Verstraeten",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Lamine Traoré",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Olivier Deschacht",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Davy Oyen",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Didier Dheedene",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Kevin Nicolay",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Bertrand Crasson",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Emmanuel Pirard",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Yves Vanderhaeghe",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Patrick van Diemen",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Besnik Hasi",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Gabriel N'Galula",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Lorenzo Staelens",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Walter Baseggio",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Yasin Karaca",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Bart Goor",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Alin Stoica",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Oleg Yashchuk",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Edrissa Sonko",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Aruna Dindane",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Giannis Anastasiou",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Jan Koller",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Tomasz Radzinski",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Elos Elonga-Ekakia",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Frédéric Pierre",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Souleymane Youla",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ben Mbemba Mangaka",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Rangers": {
+  "players": [
+   {
+    "name": "Graeme Smith",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Stefan Klos",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jesper Christiansen",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Lionel Charbonnier",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mark Brown",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Bert Konterman",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Scott Wilson",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Paul Ritchie",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Andy Dowie",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Craig Moore",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Lorenzo Amoruso",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Bob Malcolm",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Tony Vidmar",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Arthur Numan",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Giovanni van Bronckhorst",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Tero Penttilä",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Mo Ross",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Billy Gibson",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Fernando Ricksen",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Sergio Porrini",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Barry Ferguson",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Tugay Kerimoğlu",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Dariusz Adamczuk",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Claudio Reyna",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Jani Kauppila",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Stephen Hughes",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Andrey Kanchelskis",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Ronald de Boer",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Allan Johnston",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Jörg Albertz",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Peter Leven",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Neil McCann",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Fabrice Fernandes",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Stephen Carson",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Jonatan Johansson",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marco Negri",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Steven McAdam",
+    "pos": "Striker"
+   },
+   {
+    "name": "Michael Mols",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Rod Wallace",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Billy Dodds",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Tore André Flo",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Kenny Miller",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Peter Løvenkrands",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marcus Gayle",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Rosenborg": {
+  "players": [
+   {
+    "name": "Jørn Jamtfall",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Árni Arason",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Espen Johnsen",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Joachim Eriksen Defender",
+    "pos": ""
+   },
+   {
+    "name": "Martin Høyem",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Tor Eivind Trondsen",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Are Tronseth",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Øyvind Svenning",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Lasse Strand",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Erik Hoftun",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Christer Basma",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ståle Stensaas",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Hassan El Fakiri",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Börge Hernes",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Lars Blixt",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Mads Skjaervold",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Bent Skammelsrud",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Bent Inge Johnsen",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Roar Strand",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ørjan Berg",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Jarle Steinsland",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Fredrik Winsnes",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Dagfinn Enerly",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Janne Saarinen",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Kenneth Storvik",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Odd Inge Olsen",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Morten Knutsen",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Jan Derek Sørensen",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Christer George",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Robert Boateng",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Arne Winsnes",
+    "pos": "Striker"
+   },
+   {
+    "name": "Petter Belsvik",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Frode Johnsen",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Harald Brattbakk",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Sigurd Rushfeldt",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Heerenveen": {
+  "players": [
+   {
+    "name": "Hans Vonk",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Barry Ditewig",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Harvey Wijngaarde Defender",
+    "pos": ""
+   },
+   {
+    "name": "Tieme Klompe",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Arjan Ebbinge",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Johan Hansma",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Gérard de Nooijer",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Godfrey Nwankpa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Said Bakkati",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Ronny Venema",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Arkadiusz Radomski",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Sander van Gessel",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Dragan Sladakovic",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Thomas Holm",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Daniel Jensen",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mile Krstev",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mika Nurmela",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Max Houttuin",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Djuric Winklaar",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Anthony Lurling",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Jesper Håkansson",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Ignacio Tuhuteru",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Thijs Sluijter",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Romano Denneboom",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Santi Kolk",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Jeffrey Talan",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Dennis de Nooijer",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marcus Allbäck",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Rafael",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ian Claes",
+    "pos": "Striker"
+   },
+   {
+    "name": "Harris Huizingh",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Sturm Graz": {
+  "players": [
+   {
+    "name": "Kazimierz Sidorczuk",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Josef Schicklgruber",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Alexander Knezevic",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Abiodun Baruwa",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Franco Foda Sweeper",
+    "pos": ""
+   },
+   {
+    "name": "Georgios Koutsoupias Defender",
+    "pos": ""
+   },
+   {
+    "name": "Darko Milanič",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "György Korsós",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Gilbert Prilasnig",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ferdinand Feldhofer",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ranko Popović",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Emmanuel Atangana",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mehrdad Minavand",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Michael Bochtler",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Günther Neukirchner",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ramiz Mamedov",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Robert Ibertsberger",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Peter Hlinka",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Roman Mählich",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Gerald Strafner",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Andrés Fleurquín",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Markus Schopp",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Markus Schupp",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Hannes Reinmayr",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Jan-Pieter Martens",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Ivica Vastic",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Imre Szabics",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Tomislav Kocijan",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Didier Angibeaud",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Sergey Yuran",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mario Haas",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Charles Amoah",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Lazio": {
+  "players": [
+   {
+    "name": "Luca Marchegiani",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Francesco Scotti",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Paolo Orlandoni",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Diego Favazza",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Angelo Peruzzi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Emiliano Conti Defender",
+    "pos": ""
+   },
+   {
+    "name": "Sinisa Mihajlovic",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Daniel Ola",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Roberto Sensini",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Alessandro Nesta",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Fernando Couto",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Maurizio Domizzi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Francesco Colonnese",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Emanuele Pesaresi",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Giuseppe Favalli",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Pietro Varriale",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Paolo Negro",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Giorgio Santarelli",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Giuseppe Pancaro",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Dino Baggio",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Roberto Baronio",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Andrea Luciani",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Diego Simeone",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Dejan Stanković",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Juan Sebastián Verón",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Guerino Gottardi",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Lucas Castromán",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Pavel Nedved",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Iván de la Peña",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Karel Poborský",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Attilio Lombardo",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Emanuele Berrettoni",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Claudio López",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marcelo Salas",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Hernán Crespo",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Simone Inzaghi",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Daniele Ruggiu",
+    "pos": "Striker"
+   },
+   {
+    "name": "Fabrizio Ravanelli",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Shakhtar Donetsk": {
+  "players": [
+   {
+    "name": "Dmytro Shutkov",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Yuriy Virt",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Yuriy Klymenko",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Oleg Shkred Defender",
+    "pos": ""
+   },
+   {
+    "name": "Aleksandr Shmarko",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Isaac Okoronkwo",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Dainius Gleveckas",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Assane N'Diaye",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sergiy Popov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Vyacheslav Shevchuk",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Andriy Konyushenko",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Mykhaylo Starostyak",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Anatoliy Tymoshchuk",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Yaroslav Khoma",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Aleksey Bakharev",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Oleksiy Gay",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Sergiy Kovalyov",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Gennadiy Zubov",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Oleg Pestryakov",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Dmytro Yesin",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Valeriy Kryventsov",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Marian Aliuta",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Vitaliy Abramov",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Gennadiy Orbu",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Marian Savu",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Sergiy Atelkin",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Julius Aghahowa",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Oleksiy Belik",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Andriy Vorobey",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Roman Adamov",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Igor Strelkov",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Spartak Moscow": {
+  "players": [
+   {
+    "name": "Aleksandr Filimonov",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Adnan Guso",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Predrag Ristovic",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Andrey Smetanin",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Maksym Levitskyi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Maksim Kabanov",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Igor Stamenovski Defender",
+    "pos": ""
+   },
+   {
+    "name": "Otar Khizaneishvili",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Aleksandr Belozerov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Anton Monakhov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Evgeniy Bushmanov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Alexandre Lopes",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Dmitriy Bugakov",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Dmitriy Ananko",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Igor Mitreski",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Nikola Gjoševski",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Slavko Matic",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Yuriy Kovtun",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ibra Kébé",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Oleg Kuzmin",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Andrey Streltsov",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Oleksandr Granovskyi",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Aleksandr Shchegolev",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Jerry-Christian Tchuisse",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Mikhail Kupriyanov",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Dmitriy Parfenov",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Kakhaber Mzhavanadze",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Lawrence Adjei",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Sergey Gurchenkov",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Viktor Bulatov",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Maksim Grigorjev",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Aleksandr Pavlenko",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Yevgen Lysytsyn",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Vasiliy Baranov",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Maksym Kalynychenko",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Andrejs Stolcers",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Andrey Tikhonov",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Egor Titov",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Eduard Tsykhmeystruk",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Artem Bezrodnyi",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Sergey Lebedkov",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Robson",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Marcão",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Goran Maznov",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Pavel Pogrebnyak",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Aleksandr Sonin",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Aleksandr Shirko",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Nikolay Pisarev",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Jafar Irismetov",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Vladimir Beschastnykh",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Roman Vasilyuk",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Aleksandr Danishevskiy",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Okon Flo Essien",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "German Lovchev",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Sporting CP": {
+  "players": [
+   {
+    "name": "Peter Schmeichel",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Nuno Santos",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Nélson",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Márcio Ramos",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Beto",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Phil Babb",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hugo",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Beto",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hélder Rosário",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "André Cruz",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Dimas",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Rui Jorge",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Quim Berto",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "César Prates",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Bruno Caires",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Delfim",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Paulo Bento",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Pavel Horvath",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Bino",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Alan Mahon",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Pedro Barbosa",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Hugo Machado",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Ivaylo Yordanov",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Toñito",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Afonso Martins",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Rodrigo Fabri",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Carlos Martins",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Rodrigo Tello",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Edmílson",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Jovan Kirovski",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "João Pinto",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Ricardo Sá Pinto",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Alberto Acosta",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mario Cáceres",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Chiquinho",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mbo Mpenza",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Robert Spehar",
+    "pos": "Centre-Forward"
+   }
+  ]
+ }
+}
