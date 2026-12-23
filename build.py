@@ -273,8 +273,10 @@ COMPS = [
    intro="The Spanish season opener between the league champions and the cup winners.", note="Mapped, not built."),
 
  dict(id="egypt-cup", name="Egypt Cup", short="Egypt Cup", region="Egypt", group="Domestic · Egypt",
-   format="Knockout", status="mapped", facts=[],
-   intro="The Egyptian domestic cup ran alongside the league.", note="Mapped, not built."),
+   format="Knockout · 27 matches", status="open",
+   facts=[("Clubs","17 reached the last sixteen"),("Matches","27"),("Winner","Al Ahly"),("Final","Cairo · 15 June 2001")],
+   intro="Al Ahly won the 2001 Egypt Cup, beating Al Mehalla 2-0 after extra time in Cairo in front of 50,000.",
+   note="Complete from the round of 16 to the final: both legs of every tie, the aggregates, the scorers and the final. Not carried: the preliminary rounds before the last sixteen, lineups, and video."),
 
  dict(id="uefa-cup", name="UEFA Cup", short="UEFA Cup", region="Europe", group="European",
    format="Knockout · two legs", status="mapped",
@@ -2025,6 +2027,98 @@ def build_eg_club_pages():
     print("egypt club pages built:", made)
 
 
+
+def build_egypt_cup():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "egcup2001.json")))
+    rounds = {r["name"]: r for r in d}
+    order = [("1/8 Finals", "Round of 16"), ("Quarterfinals", "Quarter-finals"),
+             ("Semifinals", "Semi-finals"), ("Final", "The final")]
+    parts = []
+    for key, label in order[:3]:
+        r = rounds.get(key)
+        if not r: continue
+        ties = {}
+        for m in r["matches"]:
+            k = frozenset([m["h"], m["a"]])
+            ties.setdefault(k, []).append(m)
+        html = ""
+        for i, (k, legs) in enumerate(sorted(ties.items(), key=lambda kv: sorted(kv[0])), 1):
+            home = legs[0]["h"]
+            names = sorted(k)
+            agg = {}
+            for m in legs:
+                agg[m["h"]] = agg.get(m["h"], 0) + m["hg"]
+                agg[m["a"]] = agg.get(m["a"], 0) + m["ag"]
+            if len(legs) == 2:
+                agg_txt = "%s %d&#8211;%d %s on aggregate" % (names[0], agg.get(names[0], 0), agg.get(names[1], 0), names[1])
+            else:
+                agg_txt = legs[0].get("note", "")
+            body = ""
+            for j, m in enumerate(legs, 1):
+                gh, ga = es_scorers(m["sc"], m["hg"], m["ag"])
+                body += cl_row(j, m["date"] or "", m["h"], m["a"], m["hg"], m["ag"], "", "", gh, ga)
+            html += ('<div class="ko-pair"><div class="ko-head"><div class="ko-n">%02d</div>'
+                     '<div class="ko-t">%s v %s</div><div class="ko-agg">%s</div></div>%s</div>'
+                     % (i, names[0], names[1], agg_txt, body))
+        parts.append((label, html, len(r["matches"])))
+
+    fin = rounds["Final"]["matches"][0]
+    meta = rounds["Final"].get("meta", "")
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; {esc(meta)}</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>{esc(fin['h'])}</span>{crest(fin['h'], root='../', cls='fc-cr')}</div>
+        <div class="fc-sc">{fin['hg']}&#8211;{fin['ag']}</div>
+        <div class="fc-t">{crest(fin['a'], root='../', cls='fc-cr')}<span>{esc(fin['a'])}</span></div>
+      </div>
+      <div class="fc-sub">After extra time</div>
+      <div class="fc-goals"><span>Ala'a Ibrahim 96&#8242;</span><span>Mohamed Gouda 115&#8242; pen</span></div>
+    </div>"""
+
+    clubs = sorted({m["h"] for r in d for m in r["matches"]} | {m["a"] for r in d for m in r["matches"]})
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+    rounds_html = "".join(
+        f'<div class="sec-head" id="r{i}"><div class="no">{i+1:02d}</div><h2>{lab}</h2><div class="fill"></div>'
+        f'<div class="meta">{n} matches</div></div>{html}'
+        for i, (lab, html, n) in enumerate(parts, 1))
+
+    facts = [("Clubs", str(len(clubs))), ("Matches", "27"), ("Winner", "Al Ahly"),
+             ("Final", "Cairo &#183; 15 June 2001"), ("Attendance", "50,000")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic &#183; Egypt</span></div>
+  <h1>Egypt<br>Cup</h1>
+  <div class="comp-sub">Knockout &#183; 27 matches &#183; March &#8212; June 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Cairo &#183; 15 June 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Al Ahly won the 2001 Egypt Cup with two goals in extra time against Al Mehalla, who had held them for ninety minutes. Ala'a Ibrahim scored six minutes into the extra period and Mohamed Gouda made it safe from the penalty spot in the 115th.</p>
+  {rounds_html}
+  <div class="sec-head" id="clubs"><div class="no">05</div><h2>The clubs</h2><div class="fill"></div>
+    <div class="meta">{len(clubs)} clubs reached the last sixteen</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie from the round of 16 to the final is on this page with both legs, the aggregate, the dates and the scorers. Not carried: the preliminary rounds before the last sixteen, lineups, and video &#8212; no verified footage of this competition exists that I could find. Three clubs from outside the top division reached the last sixteen (Anwar and Varscor from the third, Aluminium, Nabrouah and Sohag from the second); they carry their names without a crest because no badge file exists for them.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer and the final's attendance and referee from the RSSSF archive of the Egyptian 2000/01 season.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Egypt Cup 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "egypt-cup.html"), "w").write(doc)
+    print("egypt cup built:", len(clubs), "clubs")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup()
     print("built:", sorted(os.listdir(OUT)))

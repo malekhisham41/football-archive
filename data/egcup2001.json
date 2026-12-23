@@ -1,0 +1,266 @@
+[
+ {
+  "name": "1/8 Finals",
+  "matches": [
+   {
+    "date": "Mar 7",
+    "h": "Al Ahly",
+    "a": "Al Masry",
+    "hg": 2,
+    "ag": 0,
+    "note": "",
+    "sc": "Khaled Bibo 49, Hadi Khashaba 55pen"
+   },
+   {
+    "date": "Mar 7",
+    "h": "Mansoura",
+    "a": "Sohag Railways",
+    "hg": 6,
+    "ag": 2,
+    "note": "",
+    "sc": "Mohamed Mahmoud 11, Ayman Mohebb 18, 19', Hamdi Abdulqader 60, 78,"
+   },
+   {
+    "date": "Mar 8",
+    "h": "Qanat",
+    "a": "Zamalek",
+    "hg": 3,
+    "ag": 2,
+    "note": "",
+    "sc": "Mahmoud Rizq 2, Hassan Moussa 38, Camara Seita 81pen;"
+   },
+   {
+    "date": "Mar 8",
+    "h": "Anwar",
+    "a": "Al Mehalla",
+    "hg": 2,
+    "ag": 1,
+    "note": "",
+    "sc": "Yasser Abdulrahman 25, Mohamed Zaghloul 74; Talal Abou Al-Majd 20"
+   },
+   {
+    "date": "Mar 8",
+    "h": "Aluminium",
+    "a": "Ma'aden",
+    "hg": 1,
+    "ag": 1,
+    "note": "",
+    "sc": "Wael Kondi 38; Ragab Mahmoud 75"
+   },
+   {
+    "date": "Mar 8",
+    "h": "Mokawloon al-Arab",
+    "a": "Varscor",
+    "hg": 2,
+    "ag": 0,
+    "note": "",
+    "sc": "Tamer Mustapha 24, Ahmed Al-Sadat 65og"
+   },
+   {
+    "date": "Mar 8",
+    "h": "Nabrouah",
+    "a": "Dina Farms",
+    "hg": 3,
+    "ag": 0,
+    "note": "",
+    "sc": "Metwalli Abdulwahed 23, 28, Adulaziz Ahmed 90"
+   },
+   {
+    "date": "Mar 8",
+    "h": "Sohag",
+    "a": "Ittihad Alexandria",
+    "hg": 1,
+    "ag": 0,
+    "note": "",
+    "sc": "Walid Saad 37"
+   },
+   {
+    "date": "Mar 20",
+    "h": "Zamalek",
+    "a": "Qanat",
+    "hg": 3,
+    "ag": 2,
+    "note": "aet, 2-4pen",
+    "sc": "Hazem Emam 47, Abdulhalim Ali 51, 75; Mustapha Merhi 62, Ahmed Al-Ajouz 85"
+   },
+   {
+    "date": "Mar 21",
+    "h": "Al Masry",
+    "a": "Al Ahly",
+    "hg": 2,
+    "ag": 1,
+    "note": "",
+    "sc": "Seif Dawood 40, Mohamed Abdulsattar 45; Khaled Bibo 38"
+   },
+   {
+    "date": "Mar 21",
+    "h": "Sohag Railways",
+    "a": "Mansoura",
+    "hg": 1,
+    "ag": 4,
+    "note": "",
+    "sc": "Mohamed Abdulraouf 37; Mohamed Ramadan 12, Hamdi Albulqader 24pen,"
+   },
+   {
+    "date": "Mar 21",
+    "h": "Al Mehalla",
+    "a": "Anwar",
+    "hg": 1,
+    "ag": 0,
+    "note": "",
+    "sc": "Talal Abou Al-Majd 9"
+   },
+   {
+    "date": "Mar 21",
+    "h": "Ma'aden",
+    "a": "Aluminium",
+    "hg": 2,
+    "ag": 1,
+    "note": "",
+    "sc": "Nabil Abou-Zeid 13, Aboulnasr Al-Arabi 58; Harbi Salem 31"
+   },
+   {
+    "date": "Mar 21",
+    "h": "Varscor",
+    "a": "Mokawloon al-Arab",
+    "hg": 0,
+    "ag": 0,
+    "note": "",
+    "sc": ""
+   },
+   {
+    "date": "Mar 21",
+    "h": "Dina Farms",
+    "a": "Nabrouah",
+    "hg": 1,
+    "ag": 2,
+    "note": "",
+    "sc": "Magdi Abdulati 35; Hamada Awwad 24, Ahmed Abdullah 85"
+   },
+   {
+    "date": "Mar 21",
+    "h": "Ittihad Alexandria",
+    "a": "Sohag",
+    "hg": 6,
+    "ag": 1,
+    "note": "",
+    "sc": "Haydar Boubacar 10, 30, Tamer Abdulhamid 47, 50, Ridha Moawwadh 63,"
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "matches": [
+   {
+    "date": "May 3",
+    "h": "Al Ahly",
+    "a": "Ittihad Alexandria",
+    "hg": 3,
+    "ag": 0,
+    "note": "",
+    "sc": "Hadi Khashaba 55pen, Ali Maher 69, Mohamed Gouda 85pen"
+   },
+   {
+    "date": "May 3",
+    "h": "Qanat",
+    "a": "Nabrouah",
+    "hg": 1,
+    "ag": 1,
+    "note": "",
+    "sc": "Mustapha Merhi 25; Ahmed Abdullah 63"
+   },
+   {
+    "date": "May 4",
+    "h": "Mokawloon al-Arab",
+    "a": "Ma'aden",
+    "hg": 1,
+    "ag": 1,
+    "note": "",
+    "sc": "Khaled Nabil 2; Nabil Abou-Zein 42pen"
+   },
+   {
+    "date": "May 5",
+    "h": "Mansoura",
+    "a": "Al Mehalla",
+    "hg": 2,
+    "ag": 2,
+    "note": "",
+    "sc": "Hisham Saeed 24, Mohamed Mahmoud 72; Amir Zaki 48, Mahmoud Sobhi 70"
+   },
+   {
+    "date": "May 26",
+    "h": "Nabrouah",
+    "a": "Qanat",
+    "hg": 0,
+    "ag": 4,
+    "note": "",
+    "sc": "Cherno Mansarai 11, Mohamed Al-Mahali 24, Mustapha Merhi 60, Ahmed Al-Agouz 88"
+   },
+   {
+    "date": "May 30",
+    "h": "Ittihad Alexandria",
+    "a": "Al Ahly",
+    "hg": 0,
+    "ag": 1,
+    "note": "",
+    "sc": "Khaled Bibo 19"
+   },
+   {
+    "date": "Jun 1",
+    "h": "Al Mehalla",
+    "a": "Mansoura",
+    "hg": 5,
+    "ag": 2,
+    "note": "",
+    "sc": "Ekrami Abdulaziz 11, 27, 90, Mustapha Abdou 73, Mohamed Al-Etrawi 83;"
+   },
+   {
+    "date": "Jun 1",
+    "h": "Ma'aden",
+    "a": "Mokawloon al-Arab",
+    "hg": 1,
+    "ag": 1,
+    "note": "aet, 4-3pen",
+    "sc": "Ashraf Mamdouh 56; Ahmed Fekri Al-Saghir 15"
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "matches": [
+   {
+    "date": "Jun 7",
+    "h": "Al Mehalla",
+    "a": "Ma'aden",
+    "hg": 0,
+    "ag": 0,
+    "note": "aet, 3-1pen",
+    "sc": ""
+   },
+   {
+    "date": "Jun 8",
+    "h": "Al Ahly",
+    "a": "Qanat",
+    "hg": 1,
+    "ag": 0,
+    "note": "",
+    "sc": "Ala'a Ibrahim 88"
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "matches": [
+   {
+    "date": null,
+    "h": "Al Ahly",
+    "a": "Al Mehalla",
+    "hg": 2,
+    "ag": 0,
+    "note": "aet",
+    "sc": "Ala'a Ibrahim 96, Mohamed Gouda 115pen"
+   }
+  ],
+  "meta": "Cairo, Jun 15; att: 50,000; ref: Ridha Al-Beltagi"
+ }
+]
