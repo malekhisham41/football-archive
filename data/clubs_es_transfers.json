@@ -1,0 +1,2557 @@
+{
+ "Athletic Bilbao": {
+  "in": [
+   {
+    "player": "Pablo Orbaiz",
+    "club": "CA Osasuna LaLiga",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Carlos Merino",
+    "club": "Nott'm Forest First Division",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Asier del Horno",
+    "club": "Bilbao Athletic 2ª B - Grupo II",
+    "fee": "-"
+   },
+   {
+    "player": "Fran Yeste",
+    "club": "Bilbao Athletic 2ª B - Grupo II",
+    "fee": "-"
+   },
+   {
+    "player": "Daniel Aranzubia",
+    "club": "Bilbao Athletic 2ª B - Grupo II",
+    "fee": "-"
+   },
+   {
+    "player": "Mario Bermejo",
+    "club": "CyD Leonesa 2ª B - Grupo I",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Edu Alonso",
+    "club": "UD Las Palmas LaLiga",
+    "fee": "€1.80M"
+   },
+   {
+    "player": "José Mari",
+    "club": "CD Leganés 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Patxi Ferreira",
+    "club": "Rayo Vallecano LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Sívori",
+    "club": "Córdoba CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "David Karanka",
+    "club": "CF Extremadura 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mario Bermejo",
+    "club": "Gimnástica 2ª B - Grupo II",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Osasuna": {
+  "in": [
+   {
+    "player": "Leonel Gancedo",
+    "club": "River Plate Clausura",
+    "fee": "€1.70M"
+   },
+   {
+    "player": "Risto Vidakovic",
+    "club": "Real Betis 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Leandro Sena",
+    "club": "CP Mérida Spain",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Moha",
+    "club": "Barça Atlètic 2ª B - Grupo III",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Mariano Armentano",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Javier Delgado",
+    "club": "FC Sion Nationalliga A",
+    "fee": "?"
+   },
+   {
+    "player": "Ángel Lekumberri",
+    "club": "SD Compostela 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Sergey Shustikov",
+    "club": "Racing LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Ángel Rodríguez",
+    "club": "Sevilla FC 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Óscar Ollés",
+    "club": "FC Cartagena 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Aitor Ocio",
+    "club": "Albacete 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Carlos Llorens",
+    "club": "Rayo Vallecano LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Nuno Espírito Santo",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Gerardo García",
+    "club": "Valencia LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Francisco Jusué",
+    "club": "Osasuna B 2ª B - Grupo II",
+    "fee": "-"
+   },
+   {
+    "player": "Mikel Pagola",
+    "club": "Osasuna U19 Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Patxi Puñal",
+    "club": "CD Leganés 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Manuel Almunia",
+    "club": "FC Cartagena 2ª B - Grupo III",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Sabino Sánchez",
+    "club": "CD Badajoz 2ª División",
+    "fee": ""
+   }
+  ],
+  "out": [
+   {
+    "player": "Pablo Orbaiz",
+    "club": "Athletic Club LaLiga",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Manuel Almunia",
+    "club": "CE Sabadell 2ª B - Grupo III",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Petar Vasiljevic",
+    "club": "Rot Weiss Ahlen 2. Bundesliga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dejan Marković",
+    "club": "Admira Wacker Bundesliga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Sergey Shustikov",
+    "club": "FC Moscow Premier Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Emilio López",
+    "club": "Real Jaén CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Luis Pérez",
+    "club": "Real Unión 2ª B - Grupo II",
+    "fee": "?"
+   },
+   {
+    "player": "Aitor Fresán",
+    "club": "Albacete 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Gorka de Carlos",
+    "club": "Burgos CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Moha",
+    "club": "Levante 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Carlos Llorens",
+    "club": "Rayo Vallecano LaLiga",
+    "fee": "End of loan 01/12/2000"
+   },
+   {
+    "player": "Irurzun",
+    "club": "Málaga CF LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Numancia": {
+  "in": [
+   {
+    "player": "Laurenţiu Roşu",
+    "club": "FCSB Romania",
+    "fee": "€1.29M"
+   },
+   {
+    "player": "Curro Montoya",
+    "club": "Valencia B Spain",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Iván Casquero",
+    "club": "SD Eibar 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "José Antonio Culebras",
+    "club": "CD Toledo 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Claudio Marini",
+    "club": "Colon Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Dani Mayo",
+    "club": "Alzira 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Mikel Antía",
+    "club": "Real Sociedad LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Iñaki Cenzano",
+    "club": "Talavera CF 2ª B - Grupo IV",
+    "fee": "?"
+   },
+   {
+    "player": "Iñaki Cenzano",
+    "club": "Talavera CF 2ª B - Grupo IV",
+    "fee": "?"
+   },
+   {
+    "player": "Gustavo de la Parra",
+    "club": "Atlético 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Rafael Clavero",
+    "club": "RM Castilla 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Manel Menéndez",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "David Pirri",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "José Manuel",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Iván Pérez",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Tito Blanco",
+    "club": "CF Extremadura 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Mario Larrea",
+    "club": "CE Sabadell 2ª B - Grupo III",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Fabrice Moreau",
+    "club": "Airdrie Championship",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Alberto Belsué",
+    "club": "Iraklis A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Javier Castaño",
+    "club": "Real Betis 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jorge Pérez",
+    "club": "CF Extremadura 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Eleder Acedo",
+    "club": "SD Eibar 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Iván Rocha",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Constantin Barbu",
+    "club": "FC Rapid 1923 Romania",
+    "fee": "?"
+   },
+   {
+    "player": "Dani Mayo",
+    "club": "FC Cartagena 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Iñaki Cenzano",
+    "club": "CD Toledo 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Iñaki Cenzano",
+    "club": "CD Toledo 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Raúl Muñoz",
+    "club": "Colo-Colo Liga Primera",
+    "fee": "?"
+   },
+   {
+    "player": "Roberto Urroz",
+    "club": "Calahorra 2ª B - Grupo II",
+    "fee": "?"
+   },
+   {
+    "player": "Jorge Delgado",
+    "club": "Nacional Uruguay",
+    "fee": "?"
+   },
+   {
+    "player": "Tito Blanco",
+    "club": "Real Jaén CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mario Larrea",
+    "club": "Xerez CD 2ª B - Grupo IV",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Alberto Rivera",
+    "club": "Real Madrid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Jandro Castro",
+    "club": "Valencia B Spain",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Celta Vigo": {
+  "in": [
+   {
+    "player": "Catanha",
+    "club": "Málaga CF LaLiga",
+    "fee": "€14.42M"
+   },
+   {
+    "player": "Jesuli",
+    "club": "Sevilla FC 2ª División",
+    "fee": "€5.10M"
+   },
+   {
+    "player": "Vágner",
+    "club": "Roma Serie A",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Doriva",
+    "club": "Sampdoria Serie B",
+    "fee": "€4.80M"
+   },
+   {
+    "player": "Pablo Cavallero",
+    "club": "Vélez Sarsfield Clausura",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Yago Yao",
+    "club": "Sporting Gijón 2ª División",
+    "fee": "€1.80M"
+   },
+   {
+    "player": "Juan Jayo",
+    "club": "Unión Santa Fe Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Eduardo Berizzo",
+    "club": "Marseille Division 1",
+    "fee": "?"
+   },
+   {
+    "player": "Manolo Sánchez",
+    "club": "Sporting Gijón 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Francisco Noguerol",
+    "club": "Racing Ferrol 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Edú",
+    "club": "São Paulo Série A",
+    "fee": "?"
+   },
+   {
+    "player": "Pablo Couñago",
+    "club": "Recr. Huelva 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Bruno Caires",
+    "club": "CD Tenerife 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Iván Kaviedes",
+    "club": "Puebla FC Primera Invierno",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Marko Pantelić",
+    "club": "Sturm Graz Bundesliga",
+    "fee": "End of loan 01/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Claude Makélélé",
+    "club": "Real Madrid LaLiga",
+    "fee": "€14.00M"
+   },
+   {
+    "player": "Haim Revivo",
+    "club": "Fenerbahçe Süper Lig",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Lyuboslav Penev",
+    "club": "CSKA Sofia Premier League",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Richard Dutruel",
+    "club": "Barcelona LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Bruno Caires",
+    "club": "Sporting Primeira Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Albert Celades",
+    "club": "Real Madrid LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "José María Mena",
+    "club": "CD Badajoz 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Mazinho",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Zoran Djorovic",
+    "club": "Unknown",
+    "fee": "?"
+   },
+   {
+    "player": "Iván Kaviedes",
+    "club": "Real Valladolid LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Marko Pantelić",
+    "club": "Yverdon Sport Nationalliga A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Rick Hoogendorp",
+    "club": "RKC Waalwijk KPN Eredivisie",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Djamel Belmadi",
+    "club": "Marseille Division 1",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Alavés": {
+  "in": [
+   {
+    "player": "Iván Alonso",
+    "club": "River Plate Uruguay",
+    "fee": "€424.0K"
+   },
+   {
+    "player": "Jordi Cruyff",
+    "club": "Man United Premier League",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Delfí Geli",
+    "club": "Albacete 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Vlatko Djolonga",
+    "club": "Hrv Dragovoljac Croatia",
+    "fee": "?"
+   },
+   {
+    "player": "Mario Rosas",
+    "club": "Barça Atlètic 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Pablo Brandán",
+    "club": "Huracán Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Ivan Tomic",
+    "club": "Roma Serie A",
+    "fee": "loan transfer"
+   }
+  ],
+  "out": [
+   {
+    "player": "Víctor Torres Mestre",
+    "club": "Real Betis 2ª División",
+    "fee": "€600.0K"
+   },
+   {
+    "player": "Meho Kodro",
+    "club": "M. Tel Aviv Ligat ha'Al",
+    "fee": "?"
+   },
+   {
+    "player": "Josete Tomás",
+    "club": "UE Lleida 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Julio Salinas",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Nan Ribera",
+    "club": "Espanyol LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Àngel Morales",
+    "club": "Espanyol LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Deportivo La Coruña": {
+  "in": [
+   {
+    "player": "Diego Tristán",
+    "club": "RCD Mallorca LaLiga",
+    "fee": "€17.75M"
+   },
+   {
+    "player": "Aldo Duscher",
+    "club": "Sporting Primeira Liga",
+    "fee": "€13.00M"
+   },
+   {
+    "player": "Juan Carlos Valerón",
+    "club": "Atlético 2ª División",
+    "fee": "€11.00M"
+   },
+   {
+    "player": "Emerson",
+    "club": "CD Tenerife 2ª División",
+    "fee": "€9.60M"
+   },
+   {
+    "player": "Joan Capdevila",
+    "club": "Atlético 2ª División",
+    "fee": "€6.40M"
+   },
+   {
+    "player": "José Francisco Molina",
+    "club": "Atlético 2ª División",
+    "fee": "€4.10M"
+   },
+   {
+    "player": "Changui",
+    "club": "SD Compostela 2ª División",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "César Sampaio",
+    "club": "Palmeiras Série A",
+    "fee": "€900.0K"
+   },
+   {
+    "player": "Walter Pandiani",
+    "club": "Peñarol Uruguay",
+    "fee": "€700.0K"
+   },
+   {
+    "player": "Héctor Berenguel",
+    "club": "Sevilla FC 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Gerardo Seoane",
+    "club": "AC Bellinzona Nationalliga B",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Renaldo",
+    "club": "UD Las Palmas 2ª División",
+    "fee": "End of loan 01/06/2000"
+   },
+   {
+    "player": "Hélder Cristóvão",
+    "club": "Newcastle Premier League",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "José Manuel",
+    "club": "SD Compostela 2ª División",
+    "fee": "End of loan 01/07/2000"
+   },
+   {
+    "player": "Nuno Espírito Santo",
+    "club": "CP Mérida 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "David Pirri",
+    "club": "UD Las Palmas 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "David Fernández",
+    "club": "CD Toledo 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Sebastián Abreu",
+    "club": "Tecos Primera Invierno",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Flávio Conceição",
+    "club": "Real Madrid LaLiga",
+    "fee": "€25.00M"
+   },
+   {
+    "player": "Pauleta",
+    "club": "G. Bordeaux Division 1",
+    "fee": "€9.10M"
+   },
+   {
+    "player": "Gabriel Schürrer",
+    "club": "UD Las Palmas LaLiga",
+    "fee": "€2.70M"
+   },
+   {
+    "player": "Slavisa Jokanovic",
+    "club": "Chelsea Premier League",
+    "fee": "€1.90M"
+   },
+   {
+    "player": "Sebastián Abreu",
+    "club": "San Lorenzo Clausura",
+    "fee": "Loan fee: €800.0K"
+   },
+   {
+    "player": "Luis Miguel Ramis",
+    "club": "Racing LaLiga",
+    "fee": "€240.0K"
+   },
+   {
+    "player": "José Ramón",
+    "club": "CD Ourense 2ª B - Grupo I",
+    "fee": "free transfer"
+   },
+   {
+    "player": "David Fernández",
+    "club": "Airdrie Championship",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Renaldo",
+    "club": "UE Lleida 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Manel Menéndez",
+    "club": "CD Numancia LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Jaime Sánchez",
+    "club": "Racing LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Nuno Espírito Santo",
+    "club": "CA Osasuna LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "David Pirri",
+    "club": "CD Numancia LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "José Manuel",
+    "club": "CD Numancia LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Iván Pérez",
+    "club": "CD Numancia LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Changui",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Barcelona": {
+  "in": [
+   {
+    "player": "Marc Overmars",
+    "club": "Arsenal Premier League",
+    "fee": "€29.30M"
+   },
+   {
+    "player": "Gerard López",
+    "club": "Valencia LaLiga",
+    "fee": "€21.60M"
+   },
+   {
+    "player": "Geovanni",
+    "club": "Cruzeiro Série A",
+    "fee": "€20.00M"
+   },
+   {
+    "player": "Alfonso",
+    "club": "Real Betis 2ª División",
+    "fee": "€16.50M"
+   },
+   {
+    "player": "Emmanuel Petit",
+    "club": "Arsenal Premier League",
+    "fee": "€15.00M"
+   },
+   {
+    "player": "Richard Dutruel",
+    "club": "Celta LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Iván de la Peña",
+    "club": "Lazio Serie A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mikel Arteta",
+    "club": "Barça Atlètic 2ª B - Grupo III",
+    "fee": "-"
+   },
+   {
+    "player": "Pepe Reina",
+    "club": "Barça Atlètic 2ª B - Grupo III",
+    "fee": "-"
+   },
+   {
+    "player": "Vítor Baía",
+    "club": "Porto Primeira Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Dragan Ciric",
+    "club": "AEK Athens A' Ethniki",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Luis García",
+    "club": "CD Toledo 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Samuel Okunowo",
+    "club": "Benfica Primeira Liga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Luís Figo",
+    "club": "Real Madrid LaLiga",
+    "fee": "€60.00M"
+   },
+   {
+    "player": "Frédéric Déhu",
+    "club": "PSG Division 1",
+    "fee": "€6.00M"
+   },
+   {
+    "player": "Ronald de Boer",
+    "club": "Rangers Premiership",
+    "fee": "€5.50M"
+   },
+   {
+    "player": "Ruud Hesp",
+    "club": "Fortuna Sittard KPN Eredivisie",
+    "fee": "€1.20M"
+   },
+   {
+    "player": "Vítor Baía",
+    "club": "Porto Primeira Liga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Emmanuel Amunike",
+    "club": "Albacete 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Winston Bogarde",
+    "club": "Chelsea Premier League",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jari Litmanen",
+    "club": "Liverpool Premier League",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dragan Ciric",
+    "club": "Real Valladolid LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Luis García",
+    "club": "CD Tenerife 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Samuel Okunowo",
+    "club": "CD Badajoz 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mikel Arteta",
+    "club": "PSG Division 1",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Iván de la Peña",
+    "club": "Lazio Serie A",
+    "fee": "End of loan 30/06/2001"
+   }
+  ]
+ },
+ "Málaga": {
+  "in": [
+   {
+    "player": "Manuel Canabal",
+    "club": "Real Madrid LaLiga",
+    "fee": "€2.70M"
+   },
+   {
+    "player": "Ivan Leko",
+    "club": "Hajduk Split Croatia",
+    "fee": "€200.0K"
+   },
+   {
+    "player": "Julio Dely Valdés",
+    "club": "Real Oviedo LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Martín Rivas",
+    "club": "Inter Serie A",
+    "fee": "?"
+   },
+   {
+    "player": "Andrés Pato",
+    "club": "Levante 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Ariel Zárate",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Basti Fernández",
+    "club": "Albacete 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Josemi",
+    "club": "Atl. Malagueño Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Higinio Vilches",
+    "club": "Málaga U19 Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Irurzun",
+    "club": "CA Osasuna 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Owusu Afriyie",
+    "club": "Chaves Portugal",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Catanha",
+    "club": "Celta LaLiga",
+    "fee": "€14.42M"
+   },
+   {
+    "player": "Javier Sánchez Broto",
+    "club": "Airdrie Championship",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dragoje Lekovic",
+    "club": "Dundalk FC Ireland",
+    "fee": "?"
+   },
+   {
+    "player": "Emmanuel Dorado",
+    "club": "Córdoba CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Albert Luque",
+    "club": "RCD Mallorca LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Espanyol": {
+  "in": [
+   {
+    "player": "Óscar García",
+    "club": "Valencia LaLiga",
+    "fee": "€3.60M"
+   },
+   {
+    "player": "Akinori Nishizawa",
+    "club": "Cerezo Osaka J1 - 1st Stage",
+    "fee": "€600.0K"
+   },
+   {
+    "player": "Innocent Hamga Defender",
+    "club": "Barça Atlètic 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Jordi Lardín",
+    "club": "Atlético 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Alfredo Argensó",
+    "club": "RCD Espanyol B 2ª B - Grupo III",
+    "fee": "-"
+   },
+   {
+    "player": "Iván Díaz",
+    "club": "RCD Espanyol B 2ª B - Grupo III",
+    "fee": "-"
+   },
+   {
+    "player": "Alberto Lopo",
+    "club": "RCD Espanyol B 2ª B - Grupo III",
+    "fee": "-"
+   },
+   {
+    "player": "Manel",
+    "club": "Sporting Gijón 2ª División",
+    "fee": "End of loan 30/06/2001"
+   },
+   {
+    "player": "Nan Ribera",
+    "club": "Alavés LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Àngel Morales",
+    "club": "Alavés LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Mauricio Pochettino",
+    "club": "PSG Division 1",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "César Santis",
+    "club": "Real Murcia 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "David Ávila",
+    "club": "CE L'Hospitalet 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Manel",
+    "club": "Sporting Gijón 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Quique de Lucas",
+    "club": "PSG Division 1",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Branko Brnovic",
+    "club": "Career break",
+    "fee": "-"
+   },
+   {
+    "player": "Pablo Cavallero",
+    "club": "Vélez Sarsfield Clausura",
+    "fee": "End of loan 01/06/2000"
+   }
+  ]
+ },
+ "Mallorca": {
+  "in": [
+   {
+    "player": "Finidi George",
+    "club": "Real Betis 2ª División",
+    "fee": "€5.40M"
+   },
+   {
+    "player": "Marcos Martín",
+    "club": "CP Mérida Spain",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Josemi Pérez",
+    "club": "UE Lleida 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Miki Garró",
+    "club": "RCD Mallorca B 2ª B - Grupo III",
+    "fee": "-"
+   },
+   {
+    "player": "Ariel López",
+    "club": "San Lorenzo Clausura",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Albert Luque",
+    "club": "Málaga CF LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Diego Tristán",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "€17.75M"
+   },
+   {
+    "player": "Laurén",
+    "club": "Arsenal Premier League",
+    "fee": "€10.70M"
+   },
+   {
+    "player": "Jovan Stankovic",
+    "club": "Marseille Division 1",
+    "fee": "€6.86M"
+   },
+   {
+    "player": "Josep Lluís Martí",
+    "club": "CD Tenerife 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "David Castedo",
+    "club": "Sevilla FC 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Ardijan Djokaj",
+    "club": "UE Lleida 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Alejandro Marañón",
+    "club": "FC Cartagena 2ª B - Grupo III",
+    "fee": "free transfer"
+   },
+   {
+    "player": "César Gálvez",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Rogério Gaúcho",
+    "club": "Santos Série A",
+    "fee": "?"
+   },
+   {
+    "player": "Jorge Quinteros",
+    "club": "San Lorenzo Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Ariel López",
+    "club": "Lanús Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Juan José Serrizuela",
+    "club": "San Lorenzo Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Paco Sanz",
+    "club": "Retired",
+    "fee": "-"
+   },
+   {
+    "player": "Samuel Eto'o",
+    "club": "Real Madrid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Racing Santander": {
+  "in": [
+   {
+    "player": "Federico Magallanes",
+    "club": "Real Madrid LaLiga",
+    "fee": "€1.00M"
+   },
+   {
+    "player": "Mehdi Nafti",
+    "club": "Toulouse Division 1",
+    "fee": "€750.0K"
+   },
+   {
+    "player": "Luis Miguel Ramis",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "€240.0K"
+   },
+   {
+    "player": "Juanma Delgado",
+    "club": "UD Salamanca 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Mario Regueiro",
+    "club": "Nacional Uruguay",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Javier Mazzoni",
+    "club": "Lausanne-Sport Nationalliga A",
+    "fee": "?"
+   },
+   {
+    "player": "Javier Pineda",
+    "club": "Gimnástica 2ª B - Grupo II",
+    "fee": "?"
+   },
+   {
+    "player": "Jaime Sánchez",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Maximiliano Estévez",
+    "club": "Racing Club Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Juan Cárdenas",
+    "club": "Unión Santa Fe Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Julio Álvarez",
+    "club": "RM Castilla 2ª B - Grupo I",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "José Moratón",
+    "club": "Rayo Cantabria 2ª B - Grupo II",
+    "fee": "-"
+   },
+   {
+    "player": "Nacho Rodríguez",
+    "club": "Rayo Cantabria 2ª B - Grupo II",
+    "fee": "-"
+   }
+  ],
+  "out": [
+   {
+    "player": "Pedro Munitis",
+    "club": "Real Madrid LaLiga",
+    "fee": "€13.20M"
+   },
+   {
+    "player": "Salva Ballesta",
+    "club": "Atlético 2ª División",
+    "fee": "€1.50M"
+   },
+   {
+    "player": "Léider Preciado",
+    "club": "Indep. Santa Fe Colombia",
+    "fee": "€1.20M"
+   },
+   {
+    "player": "Sergey Shustikov",
+    "club": "CA Osasuna LaLiga",
+    "fee": "?"
+   }
+  ]
+ },
+ "Rayo Vallecano": {
+  "in": [
+   {
+    "player": "Sergio Ballesteros",
+    "club": "CD Tenerife 2ª División",
+    "fee": "€2.10M"
+   },
+   {
+    "player": "Elvir Bolic",
+    "club": "Fenerbahçe Süper Lig",
+    "fee": "€2.00M"
+   },
+   {
+    "player": "Iván Iglesias",
+    "club": "Real Oviedo LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Patxi Ferreira",
+    "club": "Athletic Club LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Mami Quevedo",
+    "club": "Sevilla FC 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Mauro García",
+    "club": "SD Compostela 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Ramón de Quintana",
+    "club": "CP Mérida Spain",
+    "fee": "?"
+   },
+   {
+    "player": "Gustavo Bartelt",
+    "club": "Aston Villa Premier League",
+    "fee": "?"
+   },
+   {
+    "player": "Josep Setvalls",
+    "club": "UE Lleida 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Urbano Santos",
+    "club": "Sporting Gijón 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Gláucio",
+    "club": "América-RJ Brazil",
+    "fee": "?"
+   },
+   {
+    "player": "Mingo",
+    "club": "Sporting Gijón 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Sergio Mora",
+    "club": "Rayo B Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Javier Camuñas",
+    "club": "Rayo B Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Carlos Llorens",
+    "club": "CA Osasuna LaLiga",
+    "fee": "End of loan 01/12/2000"
+   },
+   {
+    "player": "Sergio Segura",
+    "club": "UD Sanse 2ª B - Grupo I",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Dani Bouzas",
+    "club": "CD Toledo 2ª División",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Jordi Ferrón",
+    "club": "Real Zaragoza LaLiga",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Dave van den Bergh",
+    "club": "Utrecht KPN Eredivisie",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jean-François Hernandez",
+    "club": "Atlético 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Carlos Llorens",
+    "club": "Atlético 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Eduardo Estibariz",
+    "club": "Aurrera 2ª B - Grupo II",
+    "fee": "?"
+   },
+   {
+    "player": "Juan Carlos Villamayor",
+    "club": "Cerro Porteño Paraguay",
+    "fee": "?"
+   },
+   {
+    "player": "Gilmar",
+    "club": "Palmeiras Série A",
+    "fee": "?"
+   },
+   {
+    "player": "Javier Yubero",
+    "club": "Amurrio Club 2ª B - Grupo II",
+    "fee": "?"
+   },
+   {
+    "player": "Míchel Carrilero",
+    "club": "Sevilla FC 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Martín Mandra",
+    "club": "Paniliakos A' Ethniki",
+    "fee": "?"
+   },
+   {
+    "player": "Iván Amaya",
+    "club": "Atlético 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Carlos Llorens",
+    "club": "CA Osasuna LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Sergio Mora",
+    "club": "CF Gandía 2ª B - Grupo III",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Mark Draper",
+    "club": "Aston Villa Premier League",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Manuel Canabal",
+    "club": "Real Madrid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Real Madrid": {
+  "in": [
+   {
+    "player": "Luís Figo",
+    "club": "Barcelona LaLiga",
+    "fee": "€60.00M"
+   },
+   {
+    "player": "Flávio Conceição",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "€25.00M"
+   },
+   {
+    "player": "Claude Makélélé",
+    "club": "Celta LaLiga",
+    "fee": "€14.00M"
+   },
+   {
+    "player": "Pedro Munitis",
+    "club": "Racing LaLiga",
+    "fee": "€13.20M"
+   },
+   {
+    "player": "César Sánchez",
+    "club": "Real Valladolid LaLiga",
+    "fee": "€6.25M"
+   },
+   {
+    "player": "Santiago Solari",
+    "club": "Atlético 2ª División",
+    "fee": "€3.50M"
+   },
+   {
+    "player": "Albert Celades",
+    "club": "Celta LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Rodrigo Fabri",
+    "club": "Real Valladolid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Alberto Rivera",
+    "club": "CD Numancia LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Manuel Canabal",
+    "club": "Rayo Vallecano LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Edwin Congo",
+    "club": "Real Valladolid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Júlio César",
+    "club": "AC Milan Serie A",
+    "fee": "End of loan 31/12/2000"
+   },
+   {
+    "player": "Tote",
+    "club": "Benfica Primeira Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Samuel Eto'o",
+    "club": "RCD Mallorca LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Nicolas Anelka",
+    "club": "PSG Division 1",
+    "fee": "€34.50M"
+   },
+   {
+    "player": "Fernando Redondo",
+    "club": "AC Milan Serie A",
+    "fee": "€17.50M"
+   },
+   {
+    "player": "Christian Karembeu",
+    "club": "Middlesbrough Premier League",
+    "fee": "€8.75M"
+   },
+   {
+    "player": "Manuel Canabal",
+    "club": "Málaga CF LaLiga",
+    "fee": "€2.70M"
+   },
+   {
+    "player": "Albano Bizzarri",
+    "club": "Real Valladolid LaLiga",
+    "fee": "€2.10M"
+   },
+   {
+    "player": "Federico Magallanes",
+    "club": "Racing LaLiga",
+    "fee": "€1.00M"
+   },
+   {
+    "player": "Luis Liendo",
+    "club": "The Strongest Bolivia",
+    "fee": "?"
+   },
+   {
+    "player": "David Aganzo",
+    "club": "CF Extremadura 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Elvir Baljic",
+    "club": "Fenerbahçe Süper Lig",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Rodrigo Fabri",
+    "club": "Sporting Primeira Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Edwin Congo",
+    "club": "Vit. Guimarães Primeira Liga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Javier Dorado",
+    "club": "UD Salamanca 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Júlio César",
+    "club": "Real Sociedad LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Júlio César",
+    "club": "AC Milan Serie A",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Fernando",
+    "club": "Real Valladolid LaLiga",
+    "fee": "loan transfer"
+   }
+  ]
+ },
+ "Oviedo": {
+  "in": [
+   {
+    "player": "Oli",
+    "club": "Real Betis 2ª División",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Djordje Tomic",
+    "club": "Partizan Serbia",
+    "fee": "€3.00M"
+   },
+   {
+    "player": "Rubén Reyes",
+    "club": "Real Avilés Spain",
+    "fee": "€210.0K"
+   },
+   {
+    "player": "Milan Martinovic",
+    "club": "Rad Serbia",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Stan Collymore",
+    "club": "Bradford Premier League",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Pedro Dorronsoro",
+    "club": "Torre Spain",
+    "fee": "?"
+   },
+   {
+    "player": "Gaspar Gálvez",
+    "club": "Atlético 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Ivo Rodríguez",
+    "club": "Atl. Madrileño 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Veljko Paunović",
+    "club": "Atlético 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Pepe Saavedra",
+    "club": "Oviedo Vetusta Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Geni",
+    "club": "Oviedo Vetusta Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Peter Møller",
+    "club": "Fulham First Division",
+    "fee": "End of loan 31/05/2001"
+   },
+   {
+    "player": "Peter Møller",
+    "club": "Bröndby IF Faxe Kondi Liga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Joyce Moreno",
+    "club": "CD Leganés 2ª División",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Gert Claessens",
+    "club": "Vitesse KPN Eredivisie",
+    "fee": "€765.0K"
+   },
+   {
+    "player": "Ricardo Bango",
+    "club": "Celaya Primera Invierno",
+    "fee": "€120.0K"
+   },
+   {
+    "player": "Julio Dely Valdés",
+    "club": "Málaga CF LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Iván Iglesias",
+    "club": "Rayo Vallecano LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Mateo Corbo",
+    "club": "Barnsley First Division",
+    "fee": "?"
+   },
+   {
+    "player": "Paulo Bento",
+    "club": "Sporting Primeira Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Roberto Pompei",
+    "club": "Estudiantes LP Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Fabio Pinto",
+    "club": "Internacional Série A",
+    "fee": "?"
+   },
+   {
+    "player": "Nacho Rodríguez",
+    "club": "Rayo Cantabria 2ª B - Grupo II",
+    "fee": "?"
+   },
+   {
+    "player": "Peter Møller",
+    "club": "Fulham First Division",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Albert Nadj",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Óscar Álvarez",
+    "club": "UE Lleida 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Xabier Eskurza",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Real Sociedad": {
+  "in": [
+   {
+    "player": "Giorgi Demetradze",
+    "club": "Dynamo Kyiv Vyshcha Liga",
+    "fee": "€5.40M"
+   },
+   {
+    "player": "Arif Erdem",
+    "club": "Galatasaray Süper Lig",
+    "fee": "€4.01M"
+   },
+   {
+    "player": "Frédéric Peiremans",
+    "club": "Twente KPN Eredivisie",
+    "fee": "€3.60M"
+   },
+   {
+    "player": "Mattias Asper",
+    "club": "AIK Allsvenskan",
+    "fee": "€2.70M"
+   },
+   {
+    "player": "Tayfun Korkut",
+    "club": "Fenerbahçe Süper Lig",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Stéphane Collet",
+    "club": "Lens Division 1",
+    "fee": "?"
+   },
+   {
+    "player": "Luiz Alberto",
+    "club": "Saint-Étienne Division 1",
+    "fee": "?"
+   },
+   {
+    "player": "Júlio César",
+    "club": "Real Madrid LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Igor Gabilondo",
+    "club": "Real Sociedad B Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Xabi Alonso",
+    "club": "R. Sociedad U19 Spain",
+    "fee": "-"
+   },
+   {
+    "player": "José Javier Barkero",
+    "club": "Toulouse Division 1",
+    "fee": "End of loan 30/12/2000"
+   },
+   {
+    "player": "Rubén Vega",
+    "club": "Albacete 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Joseba Llorente",
+    "club": "SD Eibar 2ª División",
+    "fee": "End of loan 31/12/2000"
+   },
+   {
+    "player": "Xabi Alonso",
+    "club": "SD Eibar 2ª División",
+    "fee": "End of loan 31/12/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Arif Erdem",
+    "club": "Galatasaray Süper Lig",
+    "fee": "€3.54M"
+   },
+   {
+    "player": "Ricardo Sá Pinto",
+    "club": "Sporting Primeira Liga",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Dietmar Kühbauer",
+    "club": "Wolfsburg Bundesliga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Juan Gómez",
+    "club": "Atlético 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Mutiu Adepoju",
+    "club": "Al-Ittihad Saudi Pr. League",
+    "fee": "?"
+   },
+   {
+    "player": "Mikel Antía",
+    "club": "CD Numancia LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Aitor Aldeondo",
+    "club": "Córdoba CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Rubén Vega",
+    "club": "Sevilla FC 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Sergio Francisco",
+    "club": "SD Eibar 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "José Javier Barkero",
+    "club": "SD Eibar 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "José Javier Barkero",
+    "club": "Toulouse Division 1",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Joseba Llorente",
+    "club": "SD Eibar 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Xabi Alonso",
+    "club": "SD Eibar 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Iker Sarriegi",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Valladolid": {
+  "in": [
+   {
+    "player": "Albano Bizzarri",
+    "club": "Real Madrid LaLiga",
+    "fee": "€2.10M"
+   },
+   {
+    "player": "Antonio López",
+    "club": "CD Leganés 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Dragan Ciric",
+    "club": "Barcelona LaLiga",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Fernando Sales",
+    "club": "Levante 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Jesús Sánchez",
+    "club": "Levante 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Sergio Pachón",
+    "club": "CD Leganés 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Jon Ander",
+    "club": "SD Eibar 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Pablo Ricchetti",
+    "club": "Colon Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Cuauhtémoc Blanco",
+    "club": "América Primera Invierno",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Iván Kaviedes",
+    "club": "Celta LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Fernando",
+    "club": "Real Madrid LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Raúl Ibáñez",
+    "club": "Elche CF 2ª División",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Víctor Fernández",
+    "club": "Villarreal LaLiga",
+    "fee": "€9.00M"
+   },
+   {
+    "player": "César Sánchez",
+    "club": "Real Madrid LaLiga",
+    "fee": "€6.25M"
+   },
+   {
+    "player": "Juan Vizcaíno",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Alen Peternac",
+    "club": "Real Zaragoza LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Arílson Costa",
+    "club": "América-MG Série A",
+    "fee": "?"
+   },
+   {
+    "player": "Gustavo Díaz",
+    "club": "Defensor SC Uruguay",
+    "fee": "?"
+   },
+   {
+    "player": "Jorge Brítez",
+    "club": "Braga Primeira Liga",
+    "fee": "?"
+   },
+   {
+    "player": "Manuel Tena",
+    "club": "Córdoba CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Javi Jiménez",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Shoji Jo",
+    "club": "Yokohama F. M. J1 - 1st Stage",
+    "fee": "End of loan 01/08/2000"
+   },
+   {
+    "player": "Rodrigo Fabri",
+    "club": "Real Madrid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Edwin Congo",
+    "club": "Real Madrid LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Carlos Arias",
+    "club": "Albacete 2ª División",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Zaragoza": {
+  "in": [
+   {
+    "player": "Jordi Ferrón",
+    "club": "Rayo Vallecano LaLiga",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Miguel Rebosio",
+    "club": "Sport. Cristal Peru",
+    "fee": "€2.00M"
+   },
+   {
+    "player": "Juan Esnáider",
+    "club": "Juventus Serie A",
+    "fee": "Loan fee: €1.50M"
+   },
+   {
+    "player": "Miguel Ángel Corona",
+    "club": "RM Castilla 2ª B - Grupo I",
+    "fee": "€1.20M"
+   },
+   {
+    "player": "Sergey Gurenko",
+    "club": "Roma Serie A",
+    "fee": "Loan fee: €360.0K"
+   },
+   {
+    "player": "Fernando de Ornelas",
+    "club": "Italchacao Venezuela",
+    "fee": "?"
+   },
+   {
+    "player": "Alen Peternac",
+    "club": "Real Valladolid LaLiga",
+    "fee": "?"
+   },
+   {
+    "player": "Daniel Montenegro",
+    "club": "Marseille Division 1",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "César Jiménez",
+    "club": "Dep. Aragón 2ª B - Grupo II",
+    "fee": "-"
+   },
+   {
+    "player": "Cani",
+    "club": "Dep. Aragón 2ª B - Grupo II",
+    "fee": "-"
+   }
+  ],
+  "out": [
+   {
+    "player": "Savo Milosevic",
+    "club": "Parma Serie A",
+    "fee": "€25.00M"
+   },
+   {
+    "player": "Luis Helguera",
+    "club": "Udinese Serie A",
+    "fee": "€1.25M"
+   },
+   {
+    "player": "Vladislav Radimov",
+    "club": "Levski Sofia Premier League",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Fernando de Ornelas",
+    "club": "Celtic Premiership",
+    "fee": "?"
+   },
+   {
+    "player": "Jorge Martínez",
+    "club": "Independiente Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Cani",
+    "club": "Utebo FC Spain",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Chucho Solana",
+    "club": "Retired",
+    "fee": "-"
+   }
+  ]
+ },
+ "Las Palmas": {
+  "in": [
+   {
+    "player": "Álvaro",
+    "club": "São Paulo Série A",
+    "fee": "€3.50M"
+   },
+   {
+    "player": "Baiano",
+    "club": "Santos Série A",
+    "fee": "€2.80M"
+   },
+   {
+    "player": "Gabriel Schürrer",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "€2.70M"
+   },
+   {
+    "player": "Thórdur Gudjónsson",
+    "club": "Genk Jupiler Liga",
+    "fee": "€2.40M"
+   },
+   {
+    "player": "Oktay Derelioğlu",
+    "club": "Siirtspor Süper Lig",
+    "fee": "€2.00M"
+   },
+   {
+    "player": "Edu Alonso",
+    "club": "Athletic Club LaLiga",
+    "fee": "€1.80M"
+   },
+   {
+    "player": "Souleymane Oulare",
+    "club": "Fenerbahçe Süper Lig",
+    "fee": "€511.0K"
+   },
+   {
+    "player": "Antonio Moreno",
+    "club": "CD Badajoz 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Sebastián Flores Coronel",
+    "club": "CA Talleres Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Antonio Guayre",
+    "club": "Las Palmas Atl. Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Ángel López",
+    "club": "Las Palmas Atl. Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Jorge Larena",
+    "club": "Las Palmas Atl. Spain",
+    "fee": "-"
+   },
+   {
+    "player": "Nacho González",
+    "club": "Pachuca Primera Invierno",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Pedro Vega",
+    "club": "Uni. Las Palmas 2ª B - Grupo I",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Oktay Derelioğlu",
+    "club": "Trabzonspor Süper Lig",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Álex Castro",
+    "club": "CD Tenerife 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Víctor Afonso",
+    "club": "Albacete 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Jaime Quesada",
+    "club": "Recr. Huelva 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Hernán Franco",
+    "club": "CA Talleres Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Goyo de Pablos",
+    "club": "AD Ceuta 2ª B - Grupo IV",
+    "fee": "?"
+   },
+   {
+    "player": "Juan Carlos Socorro",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Thórdur Gudjónsson",
+    "club": "Derby Premier League",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Marcos Sequeiros",
+    "club": "Uni. Las Palmas 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Luis Tevenet",
+    "club": "Sevilla FC 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Pedro Vega",
+    "club": "Granada CF 2ª B - Grupo IV",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Renaldo",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "End of loan 01/06/2000"
+   },
+   {
+    "player": "Carlos Clotet",
+    "club": "Lanús Clausura",
+    "fee": "End of loan 01/06/2000"
+   },
+   {
+    "player": "David Pirri",
+    "club": "Dep. A Coruña LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ },
+ "Valencia": {
+  "in": [
+   {
+    "player": "Pablo Aimar",
+    "club": "River Plate Clausura",
+    "fee": "€21.25M"
+   },
+   {
+    "player": "Rubén Baraja",
+    "club": "Atlético 2ª División",
+    "fee": "€10.80M"
+   },
+   {
+    "player": "John Carew",
+    "club": "Rosenborg BK Tippeligaen",
+    "fee": "€8.50M"
+   },
+   {
+    "player": "Zlatko Zahovič",
+    "club": "Olympiacos A' Ethniki",
+    "fee": "€8.00M"
+   },
+   {
+    "player": "Diego Alonso",
+    "club": "Gimnasia Clausura",
+    "fee": "€7.65M"
+   },
+   {
+    "player": "Fábio Aurélio",
+    "club": "São Paulo Série A",
+    "fee": "€6.00M"
+   },
+   {
+    "player": "Roberto Ayala",
+    "club": "AC Milan Serie A",
+    "fee": "€5.00M"
+   },
+   {
+    "player": "Vicente",
+    "club": "Levante 2ª División",
+    "fee": "€4.80M"
+   },
+   {
+    "player": "Didier Deschamps",
+    "club": "Chelsea Premier League",
+    "fee": "€3.50M"
+   },
+   {
+    "player": "Curro Torres",
+    "club": "Recr. Huelva 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Líbero Parri",
+    "club": "Villarreal 2ª División",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Daniel Fagiani",
+    "club": "Boca Juniors Clausura",
+    "fee": "End of loan 31/12/2000"
+   },
+   {
+    "player": "Dennis Șerban",
+    "club": "Villarreal 2ª División",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Claudio López",
+    "club": "Lazio Serie A",
+    "fee": "€23.00M"
+   },
+   {
+    "player": "Gerard López",
+    "club": "Barcelona LaLiga",
+    "fee": "€21.60M"
+   },
+   {
+    "player": "Javier Farinós",
+    "club": "Inter Serie A",
+    "fee": "€16.25M"
+   },
+   {
+    "player": "Óscar García",
+    "club": "Espanyol LaLiga",
+    "fee": "€3.60M"
+   },
+   {
+    "player": "Daniel Fagiani",
+    "club": "Boca Juniors Clausura",
+    "fee": "Loan fee: €400.0K"
+   },
+   {
+    "player": "Goran Vlaovic",
+    "club": "Panathinaikos A' Ethniki",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Alain Roche",
+    "club": "G. Bordeaux Division 1",
+    "fee": "?"
+   },
+   {
+    "player": "Jorge Bartual",
+    "club": "CD Tenerife 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Curro Torres",
+    "club": "CD Tenerife 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Líbero Parri",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Javi Navarro",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Gerardo García",
+    "club": "CA Osasuna LaLiga",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Daniel Fagiani",
+    "club": "Atlético 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Dennis Șerban",
+    "club": "Elche CF 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Paco Camarasa",
+    "club": "Valencia B Spain",
+    "fee": "-"
+   }
+  ]
+ },
+ "Villarreal": {
+  "in": [
+   {
+    "player": "Víctor Fernández",
+    "club": "Real Valladolid LaLiga",
+    "fee": "€9.00M"
+   },
+   {
+    "player": "Martín Palermo",
+    "club": "Boca Juniors Clausura",
+    "fee": "€7.60M"
+   },
+   {
+    "player": "Rodolfo Arruabarrena",
+    "club": "Boca Juniors Clausura",
+    "fee": "€4.20M"
+   },
+   {
+    "player": "Bruno Marioni",
+    "club": "Independiente Clausura",
+    "fee": "€3.60M"
+   },
+   {
+    "player": "Gustavo Barros Schelotto",
+    "club": "Boca Juniors Clausura",
+    "fee": "€800.0K"
+   },
+   {
+    "player": "Quique Álvarez",
+    "club": "UE Lleida 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Unai Vergara",
+    "club": "CP Mérida Spain",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Guillermo Amor",
+    "club": "Fiorentina Serie A",
+    "fee": "?"
+   },
+   {
+    "player": "Gerard Escoda",
+    "club": "UE Lleida 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Sergio Morán",
+    "club": "Premià 2ª B - Grupo III",
+    "fee": "?"
+   },
+   {
+    "player": "Bruno Marioni",
+    "club": "Independiente Clausura",
+    "fee": "End of loan 13/05/2001"
+   },
+   {
+    "player": "Raúl Caballero",
+    "club": "FC Cartagena 2ª B - Grupo III",
+    "fee": "End of loan 30/06/2000"
+   }
+  ],
+  "out": [
+   {
+    "player": "Manolo Alfaro",
+    "club": "Real Murcia 2ª División",
+    "fee": "free transfer"
+   },
+   {
+    "player": "José Manuel Roca",
+    "club": "CD Onda Spain",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Pascual Llopis",
+    "club": "Burriana 2ª B - Grupo III",
+    "fee": "free transfer"
+   },
+   {
+    "player": "Carlos Isach",
+    "club": "CD Onda Spain",
+    "fee": "?"
+   },
+   {
+    "player": "Aitor Arregui",
+    "club": "Elche CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Imanol Alguacil",
+    "club": "Real Jaén CF 2ª División",
+    "fee": "?"
+   },
+   {
+    "player": "Walter Gaitán",
+    "club": "Boca Juniors Clausura",
+    "fee": "?"
+   },
+   {
+    "player": "Carlos Vila",
+    "club": "CD Ourense 2ª B - Grupo I",
+    "fee": "?"
+   },
+   {
+    "player": "Bruno Marioni",
+    "club": "CD Tenerife 2ª División",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Bruno Marioni",
+    "club": "Independiente Clausura",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Raúl Caballero",
+    "club": "CD Onda Spain",
+    "fee": "loan transfer"
+   },
+   {
+    "player": "Líbero Parri",
+    "club": "Valencia LaLiga",
+    "fee": "End of loan 30/06/2000"
+   },
+   {
+    "player": "Dennis Șerban",
+    "club": "Valencia LaLiga",
+    "fee": "End of loan 30/06/2000"
+   }
+  ]
+ }
+}
