@@ -1,0 +1,1594 @@
+{
+ "Al Ahly": {
+  "players": [
+   {
+    "name": "Amir Abdelhamid",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ahmed Fawzi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Essam El Hadary",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ashraf Amin Defender",
+    "pos": ""
+   },
+   {
+    "name": "Samir Kamouna",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Ibrahim Said",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ahmed El Sayed",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Shady Mohamed",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hussein Amin",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Wael Gomaa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Said Abdelaziz",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Hussein Shokry",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Aboul-Magd Mostafa",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Hady Khashaba",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Samy Komsan",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hesham Hanafi",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mohamed Gouda",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Hossam Ghaly",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Isaac Lawal",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Yasser Ali",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Ahmed Abou-Mosalem",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Walid Salah Eldin",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Sunday Chibuike",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Yasser Rayan",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Sayed Abdelhafiz",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Wael Reyad",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Khaled Bebo",
+    "pos": "Second Striker"
+   },
+   {
+    "name": "Ahmed Belal",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Osama Hosny",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Robert Akaruye",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Farouk",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Alaa Ibrahim",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ali Maher",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Cherno Mansaray",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Dina Farms": {
+  "players": [
+   {
+    "name": "Wessam Ismail",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Jonas Bidé",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ashraf Abdelrashed",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ayman Ragab Defender",
+    "pos": ""
+   },
+   {
+    "name": "Hesham Ibrahim",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Sayed Hanafy",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Ali Ezz Eldin Defender",
+    "pos": ""
+   },
+   {
+    "name": "Mahmoud Hussein Defender",
+    "pos": ""
+   },
+   {
+    "name": "Hani Said",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mahmoud Abdelhamid",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Souleymane Sangaré",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Nasr Abdelfattah",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sherif Fathi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Wael Kamel",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Adel Abdelsadek",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hamad Ibrahim",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Sabry Shandi",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Farouk El Sayed",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Said Gharib",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Wafik Samir",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Farag Abdel-Moula",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ahmed Abou-Mosalem",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Abdelsalam Nagah",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Mahmoud Abdelhakim",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Gamal Hawash",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Ahmed Abdallah",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Magdy Abdelaaty",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Hassan Awad",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Abdelkarim",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Abdel-Moaty",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Ahmed Refaat",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Al Masry": {
+  "players": [
+   {
+    "name": "Emmanuel Egbo",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Essam Abdelazim",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ehab Galal",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Amr El Desouki",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Walid El Sayed Defender",
+    "pos": ""
+   },
+   {
+    "name": "El Aako",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Amr El Safti",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mahmoud El Aref",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Anwar Shaloufa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mahmoud Aboul-Dahab",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Abdallah Ragab",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Yasser El Kinany",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Ekramy Yosri",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ibrahim Hassan",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Shawky",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Walid Aboul-Ela",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mohamed Saher",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Mohamed Abdelsatar",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Seif Daoud",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Ibrahim El Masry",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Yasser Mohamed",
+    "pos": "Striker"
+   },
+   {
+    "name": "Ahmed Youssef",
+    "pos": "Striker"
+   },
+   {
+    "name": "Koshari",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mazhar Abdelrahman",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Mokawloon al-Arab": {
+  "players": [
+   {
+    "name": "Mohamed El Akabawy",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ahmed Saber",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Tarek Soliman",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mostafa Marin Defender",
+    "pos": ""
+   },
+   {
+    "name": "Khaled Nabil Defender",
+    "pos": ""
+   },
+   {
+    "name": "Hazem Fathi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ramy Hanafi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mostafa Marei",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Ouda",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ramy Adel",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Sedik",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Haytham Hussein",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Alaa Abdelghani",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Mohamed Ezz",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ali Ashour",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mamdouh Abdelhay",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Tamer Mostafa",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Khaled Yousri",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Rami Said",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Mohamed Adel",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Said Saad",
+    "pos": "Striker"
+   },
+   {
+    "name": "Ahmed Fekri",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ayman Zein",
+    "pos": "Striker"
+   },
+   {
+    "name": "Sameh Youssef",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Al Mehalla": {
+  "players": [
+   {
+    "name": "Nasser Farouk",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "El Sayed El Kasraoui",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ahmed Moaaz Defender",
+    "pos": ""
+   },
+   {
+    "name": "Ashraf El Desouki",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Emad Salama",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Wael Gomaa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed El Etrawy",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohsen El Shahat",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Karam Gaber",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Ashraf Shiha",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Baher Salah",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Bassem El Regal",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hossam Abdelaal",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Mohamed Saad",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "El Louzi",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mostafa Abdo",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hossam El Sherbini",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Tallal Aboul-Magd",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Bassiouni Mahmoud",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mahmoud Sobhi",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Khaled Eid",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Momen Abdelghafar",
+    "pos": "Striker"
+   },
+   {
+    "name": "Ramadan Ragab",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ekramy Abdelaziz",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Amir Salah",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Ismaily": {
+  "players": [
+   {
+    "name": "Abdelkader El Brazi",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mohamed Sobhy",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ibrahim Farag",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ayman Ramadan Defender",
+    "pos": ""
+   },
+   {
+    "name": "Mohamed Ali Morsi Defender",
+    "pos": ""
+   },
+   {
+    "name": "Emad El-Nahhas",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Alaa Khalifa Defender",
+    "pos": ""
+   },
+   {
+    "name": "Ayman Kamal Defender",
+    "pos": ""
+   },
+   {
+    "name": "Mohamed Younes",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Reda Seeka",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Sharaf",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Amr El Dali",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Mohamed Abdallah",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Islam El Shater",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Beshir Abdel-Samad",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Saad Abdelbaki",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ibrahim Baaror",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hamam Ibrahim",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ahmed Salem",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mohamed Homos",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Tarek Mostafa",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Sayed Moawad",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "John Utaka",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Mohamed Barakat",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Mohamed Mohsen",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ayman El Gamal",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Salah Abou-Greisha",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mamadou Keita",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Ittihad Alexandria": {
+  "players": [
+   {
+    "name": "Nader Saad",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Youssef Taher",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mohamed Ibrahim Defender",
+    "pos": ""
+   },
+   {
+    "name": "Abdelsamia Ahmed Defender",
+    "pos": ""
+   },
+   {
+    "name": "Samir Saad Defender",
+    "pos": ""
+   },
+   {
+    "name": "Essam Rabia Defender",
+    "pos": ""
+   },
+   {
+    "name": "Amr Farouk Defender",
+    "pos": ""
+   },
+   {
+    "name": "El Khatib Gomaa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hany Ahmed",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Marei",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Ibrahim",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Brahima Korbéogo",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Yasser El Shanawani",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ayman Said",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Akl Gadallah",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ismail Heikal",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Sherif Ali",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Haïdar Aboubacar",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ahmed Ragab",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Khairy",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ibrahim Karika",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Youssef Hamdi",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Wakil Salama",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ahmed Sary",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Samir",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Sharaf",
+    "pos": "Striker"
+   },
+   {
+    "name": "Reda Moawad",
+    "pos": "Striker"
+   },
+   {
+    "name": "Tamer Abdelhakim",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Koroum": {
+  "players": [
+   {
+    "name": "Ahmed El Hasafy",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Adel Arafa",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ali Salem Defender",
+    "pos": ""
+   },
+   {
+    "name": "Saleh Daabob Defender",
+    "pos": ""
+   },
+   {
+    "name": "Said Mahgoub Defender",
+    "pos": ""
+   },
+   {
+    "name": "Yasser Ayad Defender",
+    "pos": ""
+   },
+   {
+    "name": "Mostafa Abdelfattah Defender",
+    "pos": ""
+   },
+   {
+    "name": "Hassan Kondi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ahmed Gomaa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Samy Abdelhamid",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Yasser Farouk",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ayman Shokry",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Khamis Gaafar",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Hamed Said",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hamada Abdallah",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Meabad",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Essam Ali",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ibrahim Ali",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Kalawa",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Yakoub",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Emad Hamdi",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ashraf Khamis",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Abdelsalam",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Clay",
+    "pos": "Striker"
+   },
+   {
+    "name": "Ahmed Mostafa",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Mansoura": {
+  "players": [
+   {
+    "name": "Mohamed El Khawas",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Atef Khedr",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Helal Helal",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mamdouh Ibrahim",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Elsayed Amer Defender",
+    "pos": ""
+   },
+   {
+    "name": "Sherif Shehata Defender",
+    "pos": ""
+   },
+   {
+    "name": "Saber El Sherbini Defender",
+    "pos": ""
+   },
+   {
+    "name": "Ateya Saber",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Walid Aslan",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed El Hadidy",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ahmed Momtaz",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ibrahim El Wali",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Islam Abdallah",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Wael Shaaban",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Mostafa",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ahmed Mekki",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ahmed Ali",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hesham Said",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Yasser Rabia",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hamdi Abdelkader",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Omar Islam",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Ahmed Farghaly",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Reda Shehata",
+    "pos": "Right Winger"
+   },
+   {
+    "name": "Mohamed Ramadan",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Mahmoud",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ayman Moheb",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Bedeir Sherbini",
+    "pos": "Striker"
+   },
+   {
+    "name": "Amr Zaki",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Hamed Swedan",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Qanat": {
+  "players": [
+   {
+    "name": "Ibrahim Abdelgawad",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Mostafa Kamal",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ashraf Hassan Defender",
+    "pos": ""
+   },
+   {
+    "name": "Ahmed Ayoub",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Hazem Aboul-Nour Defender",
+    "pos": ""
+   },
+   {
+    "name": "Mahmoud Rizk",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Mohamed El Mahali Defender",
+    "pos": ""
+   },
+   {
+    "name": "Sherif Ghazala",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Fathi Moussa",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ali Yehia",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sita Kamara",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Fathi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hussein Salah",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Ahmed Radwan",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Ahmed Serag",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Abdelwahed El Soudany",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mahmoud Abdel-Moaty",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Fathi Hassan",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ahmed El Abo",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Thabet",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Mohamed Heshmat",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Amr Anwar",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Tarek Fahim",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Cherno Mansaray",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Ahmed El Agouz",
+    "pos": "Striker"
+   },
+   {
+    "name": "Hassan Mousa",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mostafa Marei",
+    "pos": "Striker"
+   },
+   {
+    "name": "Said Rabie",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Sohag Railways": {
+  "players": [
+   {
+    "name": "Ammar Moaaz",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Walid Ibrahim",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Bassiouny El Gamasy Defender",
+    "pos": ""
+   },
+   {
+    "name": "Alaa Abouzeid Defender",
+    "pos": ""
+   },
+   {
+    "name": "Wahid Sadek Defender",
+    "pos": ""
+   },
+   {
+    "name": "Atef Abdelrahman",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Saad",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed Samir",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ashraf Youssef",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Mostafa Farid",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Alaa Eldin Ibrahim",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hany Rashad",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Abdallah Oweis",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Gamal",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Wael Fouad",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mourad Abdelhalim",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Abdallah El Sayed",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ahmed Ali",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Daoud Nasr",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Wael El Deeb",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Ahmed Refaat",
+    "pos": "Striker"
+   },
+   {
+    "name": "Fouad Ramadan",
+    "pos": "Striker"
+   },
+   {
+    "name": "Mohamed Abdelraouf",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Emad Ayoub",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Al Tersana": {
+  "players": [
+   {
+    "name": "Mohamed Hussein",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Walid Abdelaziz",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Gharib Hafez",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Ahmed Hassan Defender",
+    "pos": ""
+   },
+   {
+    "name": "Ayman Khalil Defender",
+    "pos": ""
+   },
+   {
+    "name": "Ahmed Zaghloul",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Kamel Nour",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Haytham Ibrahim",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ahmed Samy",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Alaa Hasaballah",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Mohamed Omar",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Mostafa El Sharkawy",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ashour Haroun",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Gawish",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ali Roshdi",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Alaa Nouh",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Said Hussein",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Ayman Hafez",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mohamed Abdelwahed",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Mohamed Aboutreika",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Hossam Mabrouk",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Abu Bakar Bah",
+    "pos": "Striker"
+   },
+   {
+    "name": "Magdy El Rashidi",
+    "pos": "Striker"
+   },
+   {
+    "name": "Abdelnaser Mohamed",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Mohannad Al Boushi",
+    "pos": "Striker"
+   },
+   {
+    "name": "Stanley Okori",
+    "pos": "Striker"
+   },
+   {
+    "name": "El Sharkawy Mohamed",
+    "pos": "Striker"
+   }
+  ]
+ },
+ "Zamalek": {
+  "players": [
+   {
+    "name": "Abdelwahed El Sayed",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Oussa",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Wael El Qabbani",
+    "pos": "Sweeper"
+   },
+   {
+    "name": "Medhat Abdelhadi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Amir Azmi Megahed",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mahmoud Mahmoud",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Haytham Farouk",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Beshir El Tabei",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Sami El Sheshini",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Amr Fahim",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hossam Abdelmonem",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ahmed Saleh",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Tamer Abdelhamid",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Ayman Mashaly",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Kamouna",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Mohamed Aboul-Ela",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Ibrahim Hassan",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Elhassan Mohamed",
+    "pos": "Right Midfield"
+   },
+   {
+    "name": "Tarek El Sayed",
+    "pos": "Left Midfield"
+   },
+   {
+    "name": "Hazem Emam",
+    "pos": "Attacking Midfield"
+   },
+   {
+    "name": "Mohamed Sabry",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Khaled El Ghandour",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Walid Abdel-Latif",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Tarek El Said",
+    "pos": "Left Winger"
+   },
+   {
+    "name": "Hossam Hassan",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Osama Nabih",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Abdellatif El Doumany",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Abdelhamid Bassiouni",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Abdelhalim Ali",
+    "pos": "Centre-Forward"
+   }
+  ]
+ },
+ "Ma'aden": {
+  "players": [
+   {
+    "name": "Nader El-Sayed",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Amr Abdelsalam",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Hassan Nasr",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Adly Mahgoub",
+    "pos": "Goalkeeper"
+   },
+   {
+    "name": "Amr Abdou",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Khaled Galal",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mahmoud Bayoumi",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Ayman El Tahawy",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Hany Younes",
+    "pos": "Centre-Back"
+   },
+   {
+    "name": "Mohamed El Kout",
+    "pos": "Left-Back"
+   },
+   {
+    "name": "Sayed Mostafa",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Zamel Hilel",
+    "pos": "Right-Back"
+   },
+   {
+    "name": "Walid Mahdi",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Mohamed Aboul-Magd",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Aboul-Nasr El Deeb",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Nazih Ateya",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Wael Kondi",
+    "pos": "Defensive Midfield"
+   },
+   {
+    "name": "Mowafak El Basha",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Hany El Oukaby",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Aboul-Anean Shehata",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Reda Mostafa",
+    "pos": "Midfielder"
+   },
+   {
+    "name": "Gamal Gad",
+    "pos": "Central Midfield"
+   },
+   {
+    "name": "Peter Soul",
+    "pos": "Striker"
+   },
+   {
+    "name": "Kofta",
+    "pos": "Striker"
+   },
+   {
+    "name": "Ashraf Mamdouh",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Nabil Abouzeid",
+    "pos": "Striker"
+   },
+   {
+    "name": "Akram Abdelmaguid",
+    "pos": "Centre-Forward"
+   },
+   {
+    "name": "Saad Metwali",
+    "pos": "Striker"
+   }
+  ]
+ }
+}

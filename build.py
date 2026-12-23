@@ -1643,7 +1643,13 @@ def build_egypt_pl():
     rounds, table = d["rounds"], d["table"]
 
     clubs = [r["team"] for r in table]
-    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+    _egq = json.load(open(os.path.join(OUT, "data", "clubs_eg_squad.json")))
+    def _eglink(c):
+        if c in _egq:
+            sl = CREST.get(c) or re.sub(r"[^a-z0-9]+", "-", c.lower()).strip("-")
+            return f'<a class="cglink" href="club/eg-{sl}.html"><div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div></a>'
+        return f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>'
+    clubgrid = "".join(_eglink(c) for c in clubs)
 
     final_tbl = es_table(table)
     legend = ('<div class="legend"><span><b>1</b> Champions</span>'
@@ -1948,6 +1954,48 @@ def build_cl_club_pages():
     print("CL club pages built:", made)
 
 
+
+def build_eg_club_pages():
+    import json
+    sq = json.load(open(os.path.join(OUT, "data", "clubs_eg_squad.json")))
+    os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
+    made = 0
+    for club, d in sq.items():
+        slug = CREST.get(club) or re.sub(r"[^a-z0-9]+", "-", club.lower()).strip("-")
+        squad = d["players"]
+        rows = "".join(
+            f'<tr><td class="l">{esc(pl["name"])}</td><td class="l">{esc(pl.get("pos",""))}</td></tr>'
+            for pl in squad)
+        tbl = ('<table class="pl-tbl"><thead><tr><th class="l">Player</th><th class="l">Position</th>'
+               f'</tr></thead><tbody>{rows}</tbody></table>')
+        body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/egyptian-premier-league.html">Egyptian Premier League</a></div>
+  <div class="kicker"><div class="rule"></div><span>Egyptian Premier League &#183; 2000/01</span></div>
+  <h1>{esc(club)}</h1>
+  <div class="comp-sub">{len(squad)} players in the squad list</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="squad"><div class="no">01</div><h2>The squad</h2><div class="fill"></div>
+    <div class="meta">{len(squad)} players</div></div>
+  {tbl}
+  <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
+    <div class="meta">Not sourced yet</div></div>
+  <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet. Egyptian transfer records for that season are thin, so the page says so rather than showing an empty table.</p>
+  <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
+    <p>The squad list comes from Transfermarkt's 2000/01 squad page for this club. It is single-sourced: no second list exists for most Egyptian clubs of that season, and none has been compared yet. Shirt numbers and dates of birth are not carried here.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Egyptian Premier League 2000/01</h3><p>The table, the 14 clubs and all 182 matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../../c/egyptian-premier-league.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
+  </div>
+</div>
+"""
+        doc = page(f"{club} 2000/01 — Anno Zero", body, root="../../", active="season")
+        open(os.path.join(OUT, "c", "club", "eg-" + slug + ".html"), "w").write(doc)
+        made += 1
+    print("egypt club pages built:", made)
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages()
     print("built:", sorted(os.listdir(OUT)))
