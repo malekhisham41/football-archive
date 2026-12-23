@@ -58,7 +58,12 @@ def parse_rounds(t, want=380):
             continue
         m = ROW.match(line.rstrip())
         if m and cur is not None:
-            cur["matches"].append({"h": m.group(1).strip(), "a": m.group(4).strip(),
+            away = re.sub(r'\s*Att:.*$', '', m.group(4)).strip()
+            att = ''
+            am = re.search(r'Att:\s*([\d,]+)', line)
+            if am:
+                att = am.group(1)
+            cur["matches"].append({"h": m.group(1).strip(), "a": away, "att": att,
                                    "hs": int(m.group(2)), "as": int(m.group(3)),
                                    "date": date, "scorers": "", "ht": "", "ko": ""})
             total += 1

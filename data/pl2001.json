@@ -9,6 +9,7 @@
    {
     "h": "Charlton",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Aug 18",
@@ -19,6 +20,7 @@
    {
     "h": "Derby",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Aug 18",
@@ -29,6 +31,7 @@
    {
     "h": "Leeds",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Aug 18",
@@ -39,6 +42,7 @@
    {
     "h": "Leicester",
     "a": "Bolton",
+    "att": "",
     "hs": 0,
     "as": 5,
     "date": "Aug 18",
@@ -49,6 +53,7 @@
    {
     "h": "Liverpool",
     "a": "West Ham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Aug 18",
@@ -59,6 +64,7 @@
    {
     "h": "Middlesbrough",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 4,
     "date": "Aug 18",
@@ -69,6 +75,7 @@
    {
     "h": "Sunderland",
     "a": "Ipswich",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Aug 18",
@@ -78,7 +85,8 @@
    },
    {
     "h": "Tottenham",
-    "a": "Aston Villa                                        Att: 36,059",
+    "a": "Aston Villa",
+    "att": "36,059",
     "hs": 0,
     "as": 0,
     "date": "Aug 18",
@@ -89,6 +97,7 @@
    {
     "h": "Chelsea",
     "a": "Newcastle",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Aug 19",
@@ -99,6 +108,7 @@
    {
     "h": "Manchester U",
     "a": "Fulham",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Aug 19",
@@ -121,7 +131,8 @@
   "matches": [
    {
     "h": "Everton",
-    "a": "Tottenham                                                       Att: 29,503",
+    "a": "Tottenham",
+    "att": "29,503",
     "hs": 1,
     "as": 1,
     "date": "Aug 20",
@@ -132,6 +143,7 @@
    {
     "h": "Ipswich",
     "a": "Derby",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Aug 21",
@@ -142,6 +154,7 @@
    {
     "h": "Bolton",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Aug 21",
@@ -152,6 +165,7 @@
    {
     "h": "Arsenal",
     "a": "Leeds",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Aug 21",
@@ -162,6 +176,7 @@
    {
     "h": "Fulham",
     "a": "Sunderland",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Aug 22",
@@ -172,6 +187,7 @@
    {
     "h": "Blackburn",
     "a": "Manchester U",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Aug 22",
@@ -182,6 +198,7 @@
    {
     "h": "Newcastle",
     "a": "Leicester",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Sep 26",
@@ -192,6 +209,7 @@
    {
     "h": "Aston Villa",
     "a": "Charlton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Oct 24",
@@ -202,6 +220,7 @@
    {
     "h": "West Ham",
     "a": "Chelsea",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Oct 24",
@@ -212,6 +231,7 @@
    {
     "h": "Southampton",
     "a": "Liverpool",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Jan 9",
@@ -231,7 +251,8 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Leicester                                                        Att: 37,909",
+    "a": "Leicester",
+    "att": "37,909",
     "hs": 4,
     "as": 0,
     "date": "Aug 25",
@@ -242,6 +263,7 @@
    {
     "h": "Blackburn",
     "a": "Tottenham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Aug 25",
@@ -252,6 +274,7 @@
    {
     "h": "Everton",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Aug 25",
@@ -261,7 +284,8 @@
    },
    {
     "h": "Fulham",
-    "a": "Derby                                                            Att: 20,197",
+    "a": "Derby",
+    "att": "20,197",
     "hs": 0,
     "as": 0,
     "date": "Aug 25",
@@ -272,6 +296,7 @@
    {
     "h": "Ipswich",
     "a": "Charlton",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Aug 25",
@@ -282,6 +307,7 @@
    {
     "h": "Southampton",
     "a": "Chelsea",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Aug 25",
@@ -291,7 +317,8 @@
    },
    {
     "h": "West Ham",
-    "a": "Leeds                                                         Att: 24,517",
+    "a": "Leeds",
+    "att": "24,517",
     "hs": 0,
     "as": 0,
     "date": "Aug 25",
@@ -302,6 +329,7 @@
    {
     "h": "Aston Villa",
     "a": "Manchester U",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Aug 26",
@@ -312,6 +340,7 @@
    {
     "h": "Newcastle",
     "a": "Sunderland",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Aug 26",
@@ -322,6 +351,7 @@
    {
     "h": "Bolton",
     "a": "Liverpool",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Aug 27",
@@ -341,6 +371,7 @@
    {
     "h": "Chelsea",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Sep 8",
@@ -350,7 +381,8 @@
    },
    {
     "h": "Derby",
-    "a": "West Ham                                                       Att: 27,802",
+    "a": "West Ham",
+    "att": "27,802",
     "hs": 0,
     "as": 0,
     "date": "Sep 8",
@@ -360,7 +392,8 @@
    },
    {
     "h": "Leicester",
-    "a": "Ipswich                                               Att: 18,774",
+    "a": "Ipswich",
+    "att": "18,774",
     "hs": 1,
     "as": 1,
     "date": "Sep 8",
@@ -371,6 +404,7 @@
    {
     "h": "Manchester U",
     "a": "Everton",
+    "att": "",
     "hs": 4,
     "as": 1,
     "date": "Sep 8",
@@ -381,6 +415,7 @@
    {
     "h": "Middlesbrough",
     "a": "Newcastle",
+    "att": "",
     "hs": 1,
     "as": 4,
     "date": "Sep 8",
@@ -391,6 +426,7 @@
    {
     "h": "Sunderland",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Sep 8",
@@ -401,6 +437,7 @@
    {
     "h": "Liverpool",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Sep 8",
@@ -410,7 +447,8 @@
    },
    {
     "h": "Leeds",
-    "a": "Bolton                                                 Att: 40,153",
+    "a": "Bolton",
+    "att": "40,153",
     "hs": 0,
     "as": 0,
     "date": "Sep 8",
@@ -421,6 +459,7 @@
    {
     "h": "Tottenham",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Sep 9",
@@ -431,6 +470,7 @@
    {
     "h": "Charlton",
     "a": "Fulham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Sep 9",
@@ -450,6 +490,7 @@
    {
     "h": "Everton",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Sep 15",
@@ -460,6 +501,7 @@
    {
     "h": "Bolton",
     "a": "Southampton",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Sep 15",
@@ -470,6 +512,7 @@
    {
     "h": "Newcastle",
     "a": "Manchester U",
+    "att": "",
     "hs": 4,
     "as": 3,
     "date": "Sep 15",
@@ -479,7 +522,8 @@
    },
    {
     "h": "Derby",
-    "a": "Leicester                                                         Att: 26,863",
+    "a": "Leicester",
+    "att": "26,863",
     "hs": 2,
     "as": 3,
     "date": "Sep 15",
@@ -490,6 +534,7 @@
    {
     "h": "Fulham",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Sep 15",
@@ -500,6 +545,7 @@
    {
     "h": "Middlesbrough",
     "a": "West Ham",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Sep 15",
@@ -510,6 +556,7 @@
    {
     "h": "Ipswich",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Sep 16",
@@ -520,6 +567,7 @@
    {
     "h": "Charlton",
     "a": "Leeds",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Sep 16",
@@ -530,6 +578,7 @@
    {
     "h": "Tottenham",
     "a": "Chelsea",
+    "att": "",
     "hs": 2,
     "as": 3,
     "date": "Sep 16",
@@ -539,7 +588,8 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Sunderland                                                     Att: 31,668",
+    "a": "Sunderland",
+    "att": "31,668",
     "hs": 0,
     "as": 0,
     "date": "Sep 16",
@@ -564,6 +614,7 @@
    {
     "h": "Leicester",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Sep 17",
@@ -574,6 +625,7 @@
    {
     "h": "Blackburn",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Sep 19",
@@ -584,6 +636,7 @@
    {
     "h": "Sunderland",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Sep 19",
@@ -594,6 +647,7 @@
    {
     "h": "Southampton",
     "a": "Ipswich",
+    "att": "",
     "hs": 3,
     "as": 3,
     "date": "Oct 24",
@@ -604,6 +658,7 @@
    {
     "h": "Chelsea",
     "a": "Charlton",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 5",
@@ -614,6 +669,7 @@
    {
     "h": "West Ham",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Dec 5",
@@ -623,7 +679,8 @@
    },
    {
     "h": "Liverpool",
-    "a": "Fulham                                                           Att: 37,153",
+    "a": "Fulham",
+    "att": "37,153",
     "hs": 0,
     "as": 0,
     "date": "Dec 12",
@@ -634,6 +691,7 @@
    {
     "h": "Manchester U",
     "a": "Derby",
+    "att": "",
     "hs": 5,
     "as": 0,
     "date": "Dec 12",
@@ -643,7 +701,8 @@
    },
    {
     "h": "Arsenal",
-    "a": "Newcastle                                                       Att: 38,012",
+    "a": "Newcastle",
+    "att": "38,012",
     "hs": 1,
     "as": 3,
     "date": "Dec 18",
@@ -654,6 +713,7 @@
    {
     "h": "Leeds",
     "a": "Everton",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Dec 19",
@@ -674,6 +734,7 @@
    {
     "h": "Arsenal",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Sep 22",
@@ -684,6 +745,7 @@
    {
     "h": "Blackburn",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Sep 22",
@@ -693,7 +755,8 @@
    },
    {
     "h": "Leicester",
-    "a": "Fulham                                                           Att: 18,918",
+    "a": "Fulham",
+    "att": "18,918",
     "hs": 0,
     "as": 0,
     "date": "Sep 22",
@@ -704,6 +767,7 @@
    {
     "h": "Liverpool",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Sep 22",
@@ -714,6 +778,7 @@
    {
     "h": "Manchester U",
     "a": "Ipswich",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Sep 22",
@@ -724,6 +789,7 @@
    {
     "h": "Sunderland",
     "a": "Charlton",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Sep 22",
@@ -734,6 +800,7 @@
    {
     "h": "Chelsea",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Sep 23",
@@ -744,6 +811,7 @@
    {
     "h": "Leeds",
     "a": "Derby",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Sep 23",
@@ -754,6 +822,7 @@
    {
     "h": "West Ham",
     "a": "Newcastle",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Sep 23",
@@ -763,7 +832,8 @@
    },
    {
     "h": "Southampton",
-    "a": "Aston Villa                                      Att: 26,794",
+    "a": "Aston Villa",
+    "att": "26,794",
     "hs": 1,
     "as": 3,
     "date": "Sep 24",
@@ -783,6 +853,7 @@
    {
     "h": "Bolton",
     "a": "Sunderland",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Sep 29",
@@ -792,7 +863,8 @@
    },
    {
     "h": "Charlton",
-    "a": "Leicester                                                        Att: 20,451",
+    "a": "Leicester",
+    "att": "20,451",
     "hs": 2,
     "as": 0,
     "date": "Sep 29",
@@ -803,6 +875,7 @@
    {
     "h": "Derby",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Sep 29",
@@ -812,7 +885,8 @@
    },
    {
     "h": "Everton",
-    "a": "West Ham                                                      Att: 32,049",
+    "a": "West Ham",
+    "att": "32,049",
     "hs": 5,
     "as": 0,
     "date": "Sep 29",
@@ -823,6 +897,7 @@
    {
     "h": "Middlesbrough",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Sep 29",
@@ -833,6 +908,7 @@
    {
     "h": "Tottenham",
     "a": "Manchester U",
+    "att": "",
     "hs": 3,
     "as": 5,
     "date": "Sep 29",
@@ -843,6 +919,7 @@
    {
     "h": "Aston Villa",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Sep 30",
@@ -853,6 +930,7 @@
    {
     "h": "Fulham",
     "a": "Chelsea",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Sep 30",
@@ -863,6 +941,7 @@
    {
     "h": "Ipswich",
     "a": "Leeds",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Sep 30",
@@ -873,6 +952,7 @@
    {
     "h": "Newcastle",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Sep 30",
@@ -893,6 +973,7 @@
    {
     "h": "Liverpool",
     "a": "Leeds",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Oct 13",
@@ -903,6 +984,7 @@
    {
     "h": "Southampton",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Oct 13",
@@ -913,6 +995,7 @@
    {
     "h": "Sunderland",
     "a": "Manchester U",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Oct 13",
@@ -923,6 +1006,7 @@
    {
     "h": "Bolton",
     "a": "Newcastle",
+    "att": "",
     "hs": 0,
     "as": 4,
     "date": "Oct 13",
@@ -932,7 +1016,8 @@
    },
    {
     "h": "Charlton",
-    "a": "Middlesbrough                                     Att: 20,451",
+    "a": "Middlesbrough",
+    "att": "20,451",
     "hs": 0,
     "as": 0,
     "date": "Oct 13",
@@ -943,6 +1028,7 @@
    {
     "h": "Chelsea",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Oct 13",
@@ -952,7 +1038,8 @@
    },
    {
     "h": "Ipswich",
-    "a": "Everton                                                           Att: 22,820",
+    "a": "Everton",
+    "att": "22,820",
     "hs": 0,
     "as": 0,
     "date": "Oct 13",
@@ -963,6 +1050,7 @@
    {
     "h": "Blackburn",
     "a": "West Ham",
+    "att": "",
     "hs": 7,
     "as": 1,
     "date": "Oct 14",
@@ -973,6 +1061,7 @@
    {
     "h": "Aston Villa",
     "a": "Fulham",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Oct 14",
@@ -983,6 +1072,7 @@
    {
     "h": "Tottenham",
     "a": "Derby",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Oct 15",
@@ -1003,6 +1093,7 @@
    {
     "h": "Arsenal",
     "a": "Blackburn",
+    "att": "",
     "hs": 3,
     "as": 3,
     "date": "Oct 20",
@@ -1013,6 +1104,7 @@
    {
     "h": "Derby",
     "a": "Charlton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Oct 20",
@@ -1022,7 +1114,8 @@
    },
    {
     "h": "Everton",
-    "a": "Aston Villa                                          Att: 33,352",
+    "a": "Aston Villa",
+    "att": "33,352",
     "hs": 3,
     "as": 2,
     "date": "Oct 20",
@@ -1033,6 +1126,7 @@
    {
     "h": "Leicester",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 4,
     "date": "Oct 20",
@@ -1043,6 +1137,7 @@
    {
     "h": "Manchester U",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Oct 20",
@@ -1053,6 +1148,7 @@
    {
     "h": "West Ham",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Oct 20",
@@ -1063,6 +1159,7 @@
    {
     "h": "Fulham",
     "a": "Ipswich",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Oct 21",
@@ -1072,7 +1169,8 @@
    },
    {
     "h": "Leeds",
-    "a": "Chelsea                                                          Att: 40,171",
+    "a": "Chelsea",
+    "att": "40,171",
     "hs": 0,
     "as": 0,
     "date": "Oct 21",
@@ -1083,6 +1181,7 @@
    {
     "h": "Newcastle",
     "a": "Tottenham",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Oct 21",
@@ -1093,6 +1192,7 @@
    {
     "h": "Middlesbrough",
     "a": "Sunderland",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Oct 22",
@@ -1113,6 +1213,7 @@
    {
     "h": "Aston Villa",
     "a": "Bolton",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Oct 27",
@@ -1123,6 +1224,7 @@
    {
     "h": "Charlton",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Oct 27",
@@ -1133,6 +1235,7 @@
    {
     "h": "Everton",
     "a": "Newcastle",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Oct 27",
@@ -1143,6 +1246,7 @@
    {
     "h": "Fulham",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Oct 27",
@@ -1153,6 +1257,7 @@
    {
     "h": "Manchester U",
     "a": "Leeds",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Oct 27",
@@ -1163,6 +1268,7 @@
    {
     "h": "Sunderland",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Oct 27",
@@ -1173,6 +1279,7 @@
    {
     "h": "Tottenham",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Oct 27",
@@ -1183,6 +1290,7 @@
    {
     "h": "Derby",
     "a": "Chelsea",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Oct 28",
@@ -1192,7 +1300,8 @@
    },
    {
     "h": "Ipswich",
-    "a": "West Ham                                                      Att: 22,834",
+    "a": "West Ham",
+    "att": "22,834",
     "hs": 2,
     "as": 3,
     "date": "Oct 28",
@@ -1202,7 +1311,8 @@
    },
    {
     "h": "Blackburn",
-    "a": "Leicester                                                       Att: 21,873",
+    "a": "Leicester",
+    "att": "21,873",
     "hs": 0,
     "as": 0,
     "date": "Oct 29",
@@ -1222,6 +1332,7 @@
    {
     "h": "Leicester",
     "a": "Sunderland",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Nov 3",
@@ -1232,6 +1343,7 @@
    {
     "h": "West Ham",
     "a": "Fulham",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Nov 3",
@@ -1242,6 +1354,7 @@
    {
     "h": "Southampton",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Nov 3",
@@ -1252,6 +1365,7 @@
    {
     "h": "Newcastle",
     "a": "Aston Villa",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Nov 3",
@@ -1262,6 +1376,7 @@
    {
     "h": "Bolton",
     "a": "Everton",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Nov 3",
@@ -1271,7 +1386,8 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Derby                                                         Att: 28,117",
+    "a": "Derby",
+    "att": "28,117",
     "hs": 5,
     "as": 1,
     "date": "Nov 3",
@@ -1282,6 +1398,7 @@
    {
     "h": "Liverpool",
     "a": "Manchester U",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Nov 4",
@@ -1291,7 +1408,8 @@
    },
    {
     "h": "Leeds",
-    "a": "Tottenham                                                       Att: 40,203",
+    "a": "Tottenham",
+    "att": "40,203",
     "hs": 2,
     "as": 1,
     "date": "Nov 4",
@@ -1301,7 +1419,8 @@
    },
    {
     "h": "Arsenal",
-    "a": "Charlton                                                          Att: 38,010",
+    "a": "Charlton",
+    "att": "38,010",
     "hs": 2,
     "as": 4,
     "date": "Nov 4",
@@ -1312,6 +1431,7 @@
    {
     "h": "Chelsea",
     "a": "Ipswich",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Nov 4",
@@ -1331,7 +1451,8 @@
   "matches": [
    {
     "h": "Aston Villa",
-    "a": "Middlesbrough                                                Att: 35,424",
+    "a": "Middlesbrough",
+    "att": "35,424",
     "hs": 0,
     "as": 0,
     "date": "Nov 17",
@@ -1342,6 +1463,7 @@
    {
     "h": "Tottenham",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Nov 17",
@@ -1352,6 +1474,7 @@
    {
     "h": "Derby",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Nov 17",
@@ -1362,6 +1485,7 @@
    {
     "h": "Fulham",
     "a": "Newcastle",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Nov 17",
@@ -1372,6 +1496,7 @@
    {
     "h": "Manchester U",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Nov 17",
@@ -1382,6 +1507,7 @@
    {
     "h": "Blackburn",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Nov 17",
@@ -1391,7 +1517,8 @@
    },
    {
     "h": "Everton",
-    "a": "Chelsea                                                          Att: 30,555",
+    "a": "Chelsea",
+    "att": "30,555",
     "hs": 0,
     "as": 0,
     "date": "Nov 18",
@@ -1402,6 +1529,7 @@
    {
     "h": "Sunderland",
     "a": "Leeds",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Nov 18",
@@ -1412,6 +1540,7 @@
    {
     "h": "Ipswich",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Nov 18",
@@ -1422,6 +1551,7 @@
    {
     "h": "Charlton",
     "a": "West Ham",
+    "att": "",
     "hs": 4,
     "as": 4,
     "date": "Nov 19",
@@ -1440,7 +1570,8 @@
   "matches": [
    {
     "h": "Bolton",
-    "a": "Fulham                                                            Att: 23,848",
+    "a": "Fulham",
+    "att": "23,848",
     "hs": 0,
     "as": 0,
     "date": "Nov 24",
@@ -1450,7 +1581,8 @@
    },
    {
     "h": "Chelsea",
-    "a": "Blackburn                                                      Att: 37,978",
+    "a": "Blackburn",
+    "att": "37,978",
     "hs": 0,
     "as": 0,
     "date": "Nov 24",
@@ -1460,7 +1592,8 @@
    },
    {
     "h": "Leicester",
-    "a": "Everton                                                           Att: 21,539",
+    "a": "Everton",
+    "att": "21,539",
     "hs": 0,
     "as": 0,
     "date": "Nov 24",
@@ -1471,6 +1604,7 @@
    {
     "h": "Newcastle",
     "a": "Derby",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Nov 24",
@@ -1481,6 +1615,7 @@
    {
     "h": "Southampton",
     "a": "Charlton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Nov 24",
@@ -1491,6 +1626,7 @@
    {
     "h": "West Ham",
     "a": "Tottenham",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Nov 24",
@@ -1501,6 +1637,7 @@
    {
     "h": "Liverpool",
     "a": "Sunderland",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Nov 25",
@@ -1511,6 +1648,7 @@
    {
     "h": "Leeds",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Nov 25",
@@ -1520,7 +1658,8 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Ipswich                                                       Att: 32,586",
+    "a": "Ipswich",
+    "att": "32,586",
     "hs": 0,
     "as": 0,
     "date": "Nov 25",
@@ -1531,6 +1670,7 @@
    {
     "h": "Arsenal",
     "a": "Manchester U",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Nov 25",
@@ -1551,6 +1691,7 @@
    {
     "h": "Manchester U",
     "a": "Chelsea",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Dec 1",
@@ -1561,6 +1702,7 @@
    {
     "h": "Aston Villa",
     "a": "Leicester",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Dec 1",
@@ -1571,6 +1713,7 @@
    {
     "h": "Blackburn",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 1",
@@ -1581,6 +1724,7 @@
    {
     "h": "Charlton",
     "a": "Newcastle",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Dec 1",
@@ -1591,6 +1735,7 @@
    {
     "h": "Derby",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 1",
@@ -1601,6 +1746,7 @@
    {
     "h": "Ipswich",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Dec 1",
@@ -1611,6 +1757,7 @@
    {
     "h": "Sunderland",
     "a": "West Ham",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Dec 1",
@@ -1620,7 +1767,8 @@
    },
    {
     "h": "Fulham",
-    "a": "Leeds                                                            Att: 20,918",
+    "a": "Leeds",
+    "att": "20,918",
     "hs": 0,
     "as": 0,
     "date": "Dec 2",
@@ -1631,6 +1779,7 @@
    {
     "h": "Everton",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Dec 2",
@@ -1640,7 +1789,8 @@
    },
    {
     "h": "Tottenham",
-    "a": "Bolton                                                          Att: 32,971",
+    "a": "Bolton",
+    "att": "32,971",
     "hs": 3,
     "as": 2,
     "date": "Dec 3",
@@ -1660,6 +1810,7 @@
    {
     "h": "Charlton",
     "a": "Tottenham",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Dec 8",
@@ -1670,6 +1821,7 @@
    {
     "h": "Derby",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Dec 8",
@@ -1680,6 +1832,7 @@
    {
     "h": "Fulham",
     "a": "Everton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Dec 8",
@@ -1690,6 +1843,7 @@
    {
     "h": "Leicester",
     "a": "Southampton",
+    "att": "",
     "hs": 0,
     "as": 4,
     "date": "Dec 8",
@@ -1700,6 +1854,7 @@
    {
     "h": "Liverpool",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Dec 8",
@@ -1710,6 +1865,7 @@
    {
     "h": "Manchester U",
     "a": "West Ham",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 8",
@@ -1720,6 +1876,7 @@
    {
     "h": "Blackburn",
     "a": "Leeds",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Dec 9",
@@ -1729,7 +1886,8 @@
    },
    {
     "h": "Sunderland",
-    "a": "Chelsea                                                        Att: 48,017",
+    "a": "Chelsea",
+    "att": "48,017",
     "hs": 0,
     "as": 0,
     "date": "Dec 9",
@@ -1740,6 +1898,7 @@
    {
     "h": "Ipswich",
     "a": "Newcastle",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 9",
@@ -1750,6 +1909,7 @@
    {
     "h": "Arsenal",
     "a": "Aston Villa",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Dec 9",
@@ -1769,7 +1929,8 @@
   "matches": [
    {
     "h": "Bolton",
-    "a": "Charlton                                                          Att: 20,834",
+    "a": "Charlton",
+    "att": "20,834",
     "hs": 0,
     "as": 0,
     "date": "Dec 15",
@@ -1780,6 +1941,7 @@
    {
     "h": "Everton",
     "a": "Derby",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Dec 15",
@@ -1790,6 +1952,7 @@
    {
     "h": "Middlesbrough",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 15",
@@ -1800,6 +1963,7 @@
    {
     "h": "Newcastle",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Dec 15",
@@ -1810,6 +1974,7 @@
    {
     "h": "Southampton",
     "a": "Sunderland",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Dec 15",
@@ -1820,6 +1985,7 @@
    {
     "h": "Tottenham",
     "a": "Fulham",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Dec 15",
@@ -1830,6 +1996,7 @@
    {
     "h": "West Ham",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Dec 15",
@@ -1840,6 +2007,7 @@
    {
     "h": "Chelsea",
     "a": "Liverpool",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Dec 16",
@@ -1850,6 +2018,7 @@
    {
     "h": "Leeds",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Dec 16",
@@ -1860,6 +2029,7 @@
    {
     "h": "Aston Villa",
     "a": "Ipswich",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Dec 17",
@@ -1880,6 +2050,7 @@
    {
     "h": "Derby",
     "a": "Aston Villa",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Dec 22",
@@ -1890,6 +2061,7 @@
    {
     "h": "Leeds",
     "a": "Newcastle",
+    "att": "",
     "hs": 3,
     "as": 4,
     "date": "Dec 22",
@@ -1900,6 +2072,7 @@
    {
     "h": "Charlton",
     "a": "Blackburn",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Dec 22",
@@ -1910,6 +2083,7 @@
    {
     "h": "Tottenham",
     "a": "Ipswich",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Dec 22",
@@ -1920,6 +2094,7 @@
    {
     "h": "Manchester U",
     "a": "Southampton",
+    "att": "",
     "hs": 6,
     "as": 1,
     "date": "Dec 22",
@@ -1930,6 +2105,7 @@
    {
     "h": "Sunderland",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Dec 22",
@@ -1940,6 +2116,7 @@
    {
     "h": "Leicester",
     "a": "West Ham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Dec 22",
@@ -1950,6 +2127,7 @@
    {
     "h": "Chelsea",
     "a": "Bolton",
+    "att": "",
     "hs": 5,
     "as": 1,
     "date": "Dec 23",
@@ -1960,6 +2138,7 @@
    {
     "h": "Liverpool",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Dec 23",
@@ -1970,6 +2149,7 @@
    {
     "h": "Middlesbrough",
     "a": "Fulham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Feb 19",
@@ -1990,6 +2170,7 @@
    {
     "h": "Arsenal",
     "a": "Chelsea",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Feb 19",
@@ -2000,6 +2181,7 @@
    {
     "h": "Bolton",
     "a": "Leeds",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Feb 19",
@@ -2009,7 +2191,8 @@
    },
    {
     "h": "Fulham",
-    "a": "Charlton                                                         Att: 17,900",
+    "a": "Charlton",
+    "att": "17,900",
     "hs": 0,
     "as": 0,
     "date": "Feb 19",
@@ -2020,6 +2203,7 @@
    {
     "h": "Southampton",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Feb 19",
@@ -2030,6 +2214,7 @@
    {
     "h": "West Ham",
     "a": "Derby",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Feb 19",
@@ -2040,6 +2225,7 @@
    {
     "h": "Aston Villa",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Feb 19",
@@ -2050,6 +2236,7 @@
    {
     "h": "Blackburn",
     "a": "Sunderland",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Feb 19",
@@ -2060,6 +2247,7 @@
    {
     "h": "Everton",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Feb 19",
@@ -2070,6 +2258,7 @@
    {
     "h": "Ipswich",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Feb 19",
@@ -2080,6 +2269,7 @@
    {
     "h": "Newcastle",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Feb 19",
@@ -2099,6 +2289,7 @@
    {
     "h": "Arsenal",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Dec 29",
@@ -2109,6 +2300,7 @@
    {
     "h": "Aston Villa",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Dec 29",
@@ -2119,6 +2311,7 @@
    {
     "h": "Blackburn",
     "a": "Derby",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 29",
@@ -2128,7 +2321,8 @@
    },
    {
     "h": "Bolton",
-    "a": "Leicester                                                         Att: 23,037",
+    "a": "Leicester",
+    "att": "23,037",
     "hs": 2,
     "as": 2,
     "date": "Dec 29",
@@ -2139,6 +2333,7 @@
    {
     "h": "Everton",
     "a": "Charlton",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Dec 29",
@@ -2149,6 +2344,7 @@
    {
     "h": "Ipswich",
     "a": "Sunderland",
+    "att": "",
     "hs": 5,
     "as": 0,
     "date": "Dec 29",
@@ -2159,6 +2355,7 @@
    {
     "h": "Newcastle",
     "a": "Chelsea",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Dec 29",
@@ -2169,6 +2366,7 @@
    {
     "h": "Southampton",
     "a": "Leeds",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Dec 29",
@@ -2179,6 +2377,7 @@
    {
     "h": "West Ham",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Dec 29",
@@ -2189,6 +2388,7 @@
    {
     "h": "Fulham",
     "a": "Manchester U",
+    "att": "",
     "hs": 2,
     "as": 3,
     "date": "Dec 30",
@@ -2209,6 +2409,7 @@
    {
     "h": "Charlton",
     "a": "Ipswich",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Jan 1",
@@ -2218,7 +2419,8 @@
    },
    {
     "h": "Chelsea",
-    "a": "Southampton                                      Att: 35,156",
+    "a": "Southampton",
+    "att": "35,156",
     "hs": 2,
     "as": 4,
     "date": "Jan 1",
@@ -2229,6 +2431,7 @@
    {
     "h": "Leeds",
     "a": "West Ham",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Jan 1",
@@ -2239,6 +2442,7 @@
    {
     "h": "Liverpool",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 1",
@@ -2249,6 +2453,7 @@
    {
     "h": "Middlesbrough",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 1",
@@ -2259,6 +2464,7 @@
    {
     "h": "Sunderland",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 1",
@@ -2269,6 +2475,7 @@
    {
     "h": "Tottenham",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 1",
@@ -2279,6 +2486,7 @@
    {
     "h": "Derby",
     "a": "Fulham",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Jan 2",
@@ -2289,6 +2497,7 @@
    {
     "h": "Manchester U",
     "a": "Newcastle",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Jan 2",
@@ -2299,6 +2508,7 @@
    {
     "h": "Leicester",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Jan 23",
@@ -2318,6 +2528,7 @@
    {
     "h": "Aston Villa",
     "a": "Derby",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Jan 12",
@@ -2328,6 +2539,7 @@
    {
     "h": "Blackburn",
     "a": "Charlton",
+    "att": "",
     "hs": 4,
     "as": 1,
     "date": "Jan 12",
@@ -2338,6 +2550,7 @@
    {
     "h": "Bolton",
     "a": "Chelsea",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Jan 12",
@@ -2348,6 +2561,7 @@
    {
     "h": "Everton",
     "a": "Sunderland",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 12",
@@ -2358,6 +2572,7 @@
    {
     "h": "Fulham",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Jan 12",
@@ -2368,6 +2583,7 @@
    {
     "h": "Ipswich",
     "a": "Tottenham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Jan 12",
@@ -2378,6 +2594,7 @@
    {
     "h": "Newcastle",
     "a": "Leeds",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Jan 12",
@@ -2388,6 +2605,7 @@
    {
     "h": "West Ham",
     "a": "Leicester",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 12",
@@ -2398,6 +2616,7 @@
    {
     "h": "Arsenal",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 13",
@@ -2408,6 +2627,7 @@
    {
     "h": "Southampton",
     "a": "Manchester U",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Jan 13",
@@ -2428,6 +2648,7 @@
    {
     "h": "Derby",
     "a": "Ipswich",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Jan 19",
@@ -2437,7 +2658,8 @@
    },
    {
     "h": "Leicester",
-    "a": "Newcastle                                                      Att: 21,354",
+    "a": "Newcastle",
+    "att": "21,354",
     "hs": 0,
     "as": 0,
     "date": "Jan 19",
@@ -2448,6 +2670,7 @@
    {
     "h": "Liverpool",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 19",
@@ -2458,6 +2681,7 @@
    {
     "h": "Manchester U",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Jan 19",
@@ -2468,6 +2692,7 @@
    {
     "h": "Middlesbrough",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 19",
@@ -2478,6 +2703,7 @@
    {
     "h": "Sunderland",
     "a": "Fulham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 19",
@@ -2488,6 +2714,7 @@
    {
     "h": "Tottenham",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 19",
@@ -2498,6 +2725,7 @@
    {
     "h": "Chelsea",
     "a": "West Ham",
+    "att": "",
     "hs": 5,
     "as": 1,
     "date": "Jan 20",
@@ -2508,6 +2736,7 @@
    {
     "h": "Leeds",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Jan 20",
@@ -2518,6 +2747,7 @@
    {
     "h": "Charlton",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Jan 21",
@@ -2537,6 +2767,7 @@
    {
     "h": "Charlton",
     "a": "Derby",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 29",
@@ -2547,6 +2778,7 @@
    {
     "h": "Sunderland",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Jan 29",
@@ -2557,6 +2789,7 @@
    {
     "h": "Bolton",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 4,
     "date": "Jan 29",
@@ -2567,6 +2800,7 @@
    {
     "h": "Blackburn",
     "a": "Arsenal",
+    "att": "",
     "hs": 2,
     "as": 3,
     "date": "Jan 30",
@@ -2577,6 +2811,7 @@
    {
     "h": "Tottenham",
     "a": "Newcastle",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Jan 30",
@@ -2586,7 +2821,8 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Everton                                                          Att: 32,460",
+    "a": "Everton",
+    "att": "32,460",
     "hs": 0,
     "as": 0,
     "date": "Jan 30",
@@ -2597,6 +2833,7 @@
    {
     "h": "Southampton",
     "a": "West Ham",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Jan 30",
@@ -2607,6 +2844,7 @@
    {
     "h": "Ipswich",
     "a": "Fulham",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 30",
@@ -2617,6 +2855,7 @@
    {
     "h": "Liverpool",
     "a": "Leicester",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Jan 30",
@@ -2627,6 +2866,7 @@
    {
     "h": "Chelsea",
     "a": "Leeds",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Jan 30",
@@ -2646,6 +2886,7 @@
    {
     "h": "Arsenal",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Feb 2",
@@ -2656,6 +2897,7 @@
    {
     "h": "Everton",
     "a": "Ipswich",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Feb 2",
@@ -2665,7 +2907,8 @@
    },
    {
     "h": "Fulham",
-    "a": "Aston Villa                                         Att: 20,041",
+    "a": "Aston Villa",
+    "att": "20,041",
     "hs": 0,
     "as": 0,
     "date": "Feb 2",
@@ -2676,6 +2919,7 @@
    {
     "h": "Leicester",
     "a": "Chelsea",
+    "att": "",
     "hs": 2,
     "as": 3,
     "date": "Feb 2",
@@ -2686,6 +2930,7 @@
    {
     "h": "Manchester U",
     "a": "Sunderland",
+    "att": "",
     "hs": 4,
     "as": 1,
     "date": "Feb 2",
@@ -2696,6 +2941,7 @@
    {
     "h": "Newcastle",
     "a": "Bolton",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Feb 2",
@@ -2706,6 +2952,7 @@
    {
     "h": "West Ham",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Feb 2",
@@ -2716,6 +2963,7 @@
    {
     "h": "Derby",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Feb 2",
@@ -2726,6 +2974,7 @@
    {
     "h": "Leeds",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 4,
     "date": "Feb 3",
@@ -2735,7 +2984,8 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Charlton                                                      Att: 24,189",
+    "a": "Charlton",
+    "att": "24,189",
     "hs": 0,
     "as": 0,
     "date": "Feb 3",
@@ -2755,6 +3005,7 @@
    {
     "h": "Aston Villa",
     "a": "Chelsea",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Feb 9",
@@ -2765,6 +3016,7 @@
    {
     "h": "Bolton",
     "a": "West Ham",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Feb 9",
@@ -2775,6 +3027,7 @@
    {
     "h": "Derby",
     "a": "Sunderland",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Feb 9",
@@ -2785,6 +3038,7 @@
    {
     "h": "Fulham",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Feb 9",
@@ -2795,6 +3049,7 @@
    {
     "h": "Ipswich",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 6,
     "date": "Feb 9",
@@ -2805,6 +3060,7 @@
    {
     "h": "Middlesbrough",
     "a": "Leeds",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Feb 9",
@@ -2815,6 +3071,7 @@
    {
     "h": "Newcastle",
     "a": "Southampton",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Feb 9",
@@ -2825,6 +3082,7 @@
    {
     "h": "Tottenham",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Feb 9",
@@ -2835,6 +3093,7 @@
    {
     "h": "Charlton",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Feb 10",
@@ -2845,6 +3104,7 @@
    {
     "h": "Everton",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Feb 10",
@@ -2865,6 +3125,7 @@
    {
     "h": "Manchester U",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Feb 23",
@@ -2875,6 +3136,7 @@
    {
     "h": "Arsenal",
     "a": "Fulham",
+    "att": "",
     "hs": 4,
     "as": 1,
     "date": "Feb 23",
@@ -2885,6 +3147,7 @@
    {
     "h": "West Ham",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Feb 23",
@@ -2895,6 +3158,7 @@
    {
     "h": "Southampton",
     "a": "Bolton",
+    "att": "",
     "hs": 0,
     "as": 0,
     "date": "Feb 23",
@@ -2905,6 +3169,7 @@
    {
     "h": "Liverpool",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Feb 23",
@@ -2915,6 +3180,7 @@
    {
     "h": "Leicester",
     "a": "Derby",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Feb 23",
@@ -2925,6 +3191,7 @@
    {
     "h": "Sunderland",
     "a": "Newcastle",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Feb 24",
@@ -2934,7 +3201,8 @@
    },
    {
     "h": "Leeds",
-    "a": "Charlton                                                          Att: 39,374",
+    "a": "Charlton",
+    "att": "39,374",
     "hs": 0,
     "as": 0,
     "date": "Feb 24",
@@ -2945,6 +3213,7 @@
    {
     "h": "Blackburn",
     "a": "Ipswich",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 13",
@@ -2955,6 +3224,7 @@
    {
     "h": "Chelsea",
     "a": "Tottenham",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Mar 13",
@@ -2974,6 +3244,7 @@
    {
     "h": "Tottenham",
     "a": "Sunderland",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 2",
@@ -2984,6 +3255,7 @@
    {
     "h": "Middlesbrough",
     "a": "Leicester",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Mar 2",
@@ -2994,6 +3266,7 @@
    {
     "h": "Bolton",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Mar 2",
@@ -3004,6 +3277,7 @@
    {
     "h": "Charlton",
     "a": "Chelsea",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 2",
@@ -3014,6 +3288,7 @@
    {
     "h": "Fulham",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Mar 2",
@@ -3024,6 +3299,7 @@
    {
     "h": "Ipswich",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Mar 2",
@@ -3034,6 +3310,7 @@
    {
     "h": "Aston Villa",
     "a": "West Ham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 2",
@@ -3044,6 +3321,7 @@
    {
     "h": "Newcastle",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Mar 2",
@@ -3054,6 +3332,7 @@
    {
     "h": "Everton",
     "a": "Leeds",
+    "att": "",
     "hs": 0,
     "as": 0,
     "date": "Mar 3",
@@ -3064,6 +3343,7 @@
    {
     "h": "Derby",
     "a": "Manchester U",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Mar 3",
@@ -3084,6 +3364,7 @@
    {
     "h": "Arsenal",
     "a": "Derby",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Mar 5",
@@ -3094,6 +3375,7 @@
    {
     "h": "Sunderland",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Mar 5",
@@ -3104,6 +3386,7 @@
    {
     "h": "Blackburn",
     "a": "Aston Villa",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Mar 5",
@@ -3114,6 +3397,7 @@
    {
     "h": "Leeds",
     "a": "Ipswich",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Mar 6",
@@ -3124,6 +3408,7 @@
    {
     "h": "Chelsea",
     "a": "Fulham",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Mar 6",
@@ -3134,6 +3419,7 @@
    {
     "h": "West Ham",
     "a": "Everton",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Mar 6",
@@ -3144,6 +3430,7 @@
    {
     "h": "Southampton",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Mar 6",
@@ -3154,6 +3441,7 @@
    {
     "h": "Liverpool",
     "a": "Newcastle",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Mar 6",
@@ -3164,6 +3452,7 @@
    {
     "h": "Manchester U",
     "a": "Tottenham",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Mar 6",
@@ -3174,6 +3463,7 @@
    {
     "h": "Leicester",
     "a": "Charlton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Mar 9",
@@ -3194,6 +3484,7 @@
    {
     "h": "Middlesbrough",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Mar 16",
@@ -3204,6 +3495,7 @@
    {
     "h": "Newcastle",
     "a": "Ipswich",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Mar 16",
@@ -3214,6 +3506,7 @@
    {
     "h": "West Ham",
     "a": "Manchester U",
+    "att": "",
     "hs": 3,
     "as": 5,
     "date": "Mar 16",
@@ -3224,6 +3517,7 @@
    {
     "h": "Everton",
     "a": "Fulham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 16",
@@ -3234,6 +3528,7 @@
    {
     "h": "Chelsea",
     "a": "Sunderland",
+    "att": "",
     "hs": 4,
     "as": 0,
     "date": "Mar 16",
@@ -3244,6 +3539,7 @@
    {
     "h": "Bolton",
     "a": "Derby",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Mar 16",
@@ -3254,6 +3550,7 @@
    {
     "h": "Southampton",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Mar 16",
@@ -3264,6 +3561,7 @@
    {
     "h": "Leeds",
     "a": "Blackburn",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Mar 17",
@@ -3274,6 +3572,7 @@
    {
     "h": "Aston Villa",
     "a": "Arsenal",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Mar 17",
@@ -3284,6 +3583,7 @@
    {
     "h": "Tottenham",
     "a": "Charlton",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Mar 18",
@@ -3305,6 +3605,7 @@
    {
     "h": "Charlton",
     "a": "Bolton",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Mar 23",
@@ -3315,6 +3616,7 @@
    {
     "h": "Manchester U",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Mar 23",
@@ -3325,6 +3627,7 @@
    {
     "h": "Sunderland",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Mar 23",
@@ -3335,6 +3638,7 @@
    {
     "h": "Derby",
     "a": "Everton",
+    "att": "",
     "hs": 3,
     "as": 4,
     "date": "Mar 23",
@@ -3344,7 +3648,8 @@
    },
    {
     "h": "Ipswich",
-    "a": "Aston Villa                                          Att: 25,247",
+    "a": "Aston Villa",
+    "att": "25,247",
     "hs": 0,
     "as": 0,
     "date": "Mar 23",
@@ -3355,6 +3660,7 @@
    {
     "h": "Leicester",
     "a": "Leeds",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Mar 23",
@@ -3365,6 +3671,7 @@
    {
     "h": "Fulham",
     "a": "Tottenham",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Mar 24",
@@ -3375,6 +3682,7 @@
    {
     "h": "Liverpool",
     "a": "Chelsea",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Mar 24",
@@ -3385,6 +3693,7 @@
    {
     "h": "Blackburn",
     "a": "Newcastle",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Apr 23",
@@ -3395,6 +3704,7 @@
    {
     "h": "Arsenal",
     "a": "West Ham",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 24",
@@ -3414,6 +3724,7 @@
    {
     "h": "Newcastle",
     "a": "Everton",
+    "att": "",
     "hs": 6,
     "as": 2,
     "date": "Mar 29",
@@ -3424,6 +3735,7 @@
    {
     "h": "Middlesbrough",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Mar 30",
@@ -3434,6 +3746,7 @@
    {
     "h": "Chelsea",
     "a": "Derby",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 30",
@@ -3444,6 +3757,7 @@
    {
     "h": "Bolton",
     "a": "Aston Villa",
+    "att": "",
     "hs": 3,
     "as": 2,
     "date": "Mar 30",
@@ -3454,6 +3768,7 @@
    {
     "h": "Arsenal",
     "a": "Sunderland",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Mar 30",
@@ -3464,6 +3779,7 @@
    {
     "h": "Leicester",
     "a": "Blackburn",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Mar 30",
@@ -3474,6 +3790,7 @@
    {
     "h": "Southampton",
     "a": "Fulham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Mar 30",
@@ -3484,6 +3801,7 @@
    {
     "h": "Liverpool",
     "a": "Charlton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Mar 30",
@@ -3494,6 +3812,7 @@
    {
     "h": "West Ham",
     "a": "Ipswich",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Mar 30",
@@ -3504,6 +3823,7 @@
    {
     "h": "Leeds",
     "a": "Manchester U",
+    "att": "",
     "hs": 3,
     "as": 4,
     "date": "Mar 30",
@@ -3524,6 +3844,7 @@
    {
     "h": "Manchester U",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Jan 22",
@@ -3534,6 +3855,7 @@
    {
     "h": "Blackburn",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 1",
@@ -3544,6 +3866,7 @@
    {
     "h": "Charlton",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Apr 1",
@@ -3554,6 +3877,7 @@
    {
     "h": "Derby",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 1",
@@ -3564,6 +3888,7 @@
    {
     "h": "Everton",
     "a": "Bolton",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Apr 1",
@@ -3574,6 +3899,7 @@
    {
     "h": "Fulham",
     "a": "West Ham",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 1",
@@ -3583,7 +3909,8 @@
    },
    {
     "h": "Ipswich",
-    "a": "Chelsea                                                          Att: 28,053",
+    "a": "Chelsea",
+    "att": "28,053",
     "hs": 0,
     "as": 0,
     "date": "Apr 1",
@@ -3594,6 +3921,7 @@
    {
     "h": "Sunderland",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 1",
@@ -3604,6 +3932,7 @@
    {
     "h": "Tottenham",
     "a": "Leeds",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 1",
@@ -3614,6 +3943,7 @@
    {
     "h": "Aston Villa",
     "a": "Newcastle",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Apr 2",
@@ -3635,6 +3965,7 @@
    {
     "h": "Arsenal",
     "a": "Tottenham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 6",
@@ -3645,6 +3976,7 @@
    {
     "h": "Bolton",
     "a": "Ipswich",
+    "att": "",
     "hs": 4,
     "as": 1,
     "date": "Apr 6",
@@ -3655,6 +3987,7 @@
    {
     "h": "Chelsea",
     "a": "Everton",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Apr 6",
@@ -3665,6 +3998,7 @@
    {
     "h": "Middlesbrough",
     "a": "Aston Villa",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 6",
@@ -3675,6 +4009,7 @@
    {
     "h": "Southampton",
     "a": "Derby",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 6",
@@ -3685,6 +4020,7 @@
    {
     "h": "West Ham",
     "a": "Charlton",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 6",
@@ -3695,6 +4031,7 @@
    {
     "h": "Leicester",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 6",
@@ -3705,6 +4042,7 @@
    {
     "h": "Leeds",
     "a": "Sunderland",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 7",
@@ -3715,6 +4053,7 @@
    {
     "h": "Newcastle",
     "a": "Fulham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Apr 8",
@@ -3724,7 +4063,8 @@
    },
    {
     "h": "Liverpool",
-    "a": "Blackburn                                                        Att: 40,663",
+    "a": "Blackburn",
+    "att": "40,663",
     "hs": 4,
     "as": 3,
     "date": "May 8",
@@ -3746,7 +4086,8 @@
   "matches": [
    {
     "h": "Blackburn",
-    "a": "Chelsea                                                        Att: 25,441",
+    "a": "Chelsea",
+    "att": "25,441",
     "hs": 0,
     "as": 0,
     "date": "Apr 10",
@@ -3757,6 +4098,7 @@
    {
     "h": "Charlton",
     "a": "Southampton",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Apr 13",
@@ -3767,6 +4109,7 @@
    {
     "h": "Everton",
     "a": "Leicester",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Apr 13",
@@ -3777,6 +4120,7 @@
    {
     "h": "Derby",
     "a": "Newcastle",
+    "att": "",
     "hs": 2,
     "as": 3,
     "date": "Apr 13",
@@ -3786,7 +4130,8 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Leeds                                                            Att: 40,039",
+    "a": "Leeds",
+    "att": "40,039",
     "hs": 0,
     "as": 1,
     "date": "Apr 13",
@@ -3797,6 +4142,7 @@
    {
     "h": "Tottenham",
     "a": "West Ham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Apr 13",
@@ -3807,6 +4153,7 @@
    {
     "h": "Sunderland",
     "a": "Liverpool",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 13",
@@ -3817,6 +4164,7 @@
    {
     "h": "Fulham",
     "a": "Bolton",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Apr 23",
@@ -3827,6 +4175,7 @@
    {
     "h": "Ipswich",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Apr 24",
@@ -3837,6 +4186,7 @@
    {
     "h": "Manchester U",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "May 8",
@@ -3856,6 +4206,7 @@
    {
     "h": "Chelsea",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 3,
     "date": "Apr 20",
@@ -3866,6 +4217,7 @@
    {
     "h": "Leicester",
     "a": "Aston Villa",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Apr 20",
@@ -3876,6 +4228,7 @@
    {
     "h": "Leeds",
     "a": "Fulham",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 20",
@@ -3886,6 +4239,7 @@
    {
     "h": "Bolton",
     "a": "Tottenham",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Apr 20",
@@ -3896,6 +4250,7 @@
    {
     "h": "Newcastle",
     "a": "Charlton",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Apr 20",
@@ -3906,6 +4261,7 @@
    {
     "h": "Liverpool",
     "a": "Derby",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 20",
@@ -3916,6 +4272,7 @@
    {
     "h": "Middlesbrough",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Apr 20",
@@ -3926,6 +4283,7 @@
    {
     "h": "West Ham",
     "a": "Sunderland",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Apr 20",
@@ -3936,6 +4294,7 @@
    {
     "h": "Southampton",
     "a": "Everton",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 20",
@@ -3946,6 +4305,7 @@
    {
     "h": "Arsenal",
     "a": "Ipswich",
+    "att": "",
     "hs": 2,
     "as": 0,
     "date": "Apr 21",
@@ -3966,6 +4326,7 @@
    {
     "h": "Aston Villa",
     "a": "Southampton",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 27",
@@ -3976,6 +4337,7 @@
    {
     "h": "Charlton",
     "a": "Sunderland",
+    "att": "",
     "hs": 2,
     "as": 2,
     "date": "Apr 27",
@@ -3986,6 +4348,7 @@
    {
     "h": "Derby",
     "a": "Leeds",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 27",
@@ -3995,7 +4358,8 @@
    },
    {
     "h": "Fulham",
-    "a": "Leicester                                                        Att: 21,106",
+    "a": "Leicester",
+    "att": "21,106",
     "hs": 0,
     "as": 0,
     "date": "Apr 27",
@@ -4006,6 +4370,7 @@
    {
     "h": "Ipswich",
     "a": "Manchester U",
+    "att": "",
     "hs": 0,
     "as": 1,
     "date": "Apr 27",
@@ -4016,6 +4381,7 @@
    {
     "h": "Middlesbrough",
     "a": "Chelsea",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Apr 27",
@@ -4026,6 +4392,7 @@
    {
     "h": "Newcastle",
     "a": "West Ham",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Apr 27",
@@ -4036,6 +4403,7 @@
    {
     "h": "Tottenham",
     "a": "Liverpool",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Apr 27",
@@ -4046,6 +4414,7 @@
    {
     "h": "Everton",
     "a": "Blackburn",
+    "att": "",
     "hs": 1,
     "as": 2,
     "date": "Apr 28",
@@ -4056,6 +4425,7 @@
    {
     "h": "Bolton",
     "a": "Arsenal",
+    "att": "",
     "hs": 0,
     "as": 2,
     "date": "Apr 29",
@@ -4076,6 +4446,7 @@
    {
     "h": "Blackburn",
     "a": "Fulham",
+    "att": "",
     "hs": 3,
     "as": 0,
     "date": "Apr 29",
@@ -4086,6 +4457,7 @@
    {
     "h": "Chelsea",
     "a": "Aston Villa",
+    "att": "",
     "hs": 1,
     "as": 3,
     "date": "Apr 29",
@@ -4096,6 +4468,7 @@
    {
     "h": "Leeds",
     "a": "Middlesbrough",
+    "att": "",
     "hs": 1,
     "as": 0,
     "date": "Apr 29",
@@ -4106,6 +4479,7 @@
    {
     "h": "Leicester",
     "a": "Tottenham",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 29",
@@ -4116,6 +4490,7 @@
    {
     "h": "West Ham",
     "a": "Bolton",
+    "att": "",
     "hs": 2,
     "as": 1,
     "date": "Apr 29",
@@ -4125,7 +4500,8 @@
    },
    {
     "h": "Manchester U",
-    "a": "Charlton                                                     Att: 67,571",
+    "a": "Charlton",
+    "att": "67,571",
     "hs": 0,
     "as": 0,
     "date": "Apr 29",
@@ -4136,6 +4512,7 @@
    {
     "h": "Southampton",
     "a": "Newcastle",
+    "att": "",
     "hs": 3,
     "as": 1,
     "date": "Apr 29",
@@ -4146,6 +4523,7 @@
    {
     "h": "Sunderland",
     "a": "Derby",
+    "att": "",
     "hs": 1,
     "as": 1,
     "date": "Apr 29",
@@ -4156,6 +4534,7 @@
    {
     "h": "Liverpool",
     "a": "Ipswich",
+    "att": "",
     "hs": 5,
     "as": 0,
     "date": "Apr 29",
@@ -4166,6 +4545,7 @@
    {
     "h": "Arsenal",
     "a": "Everton",
+    "att": "",
     "hs": 4,
     "as": 3,
     "date": "Apr 29",
