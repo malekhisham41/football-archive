@@ -1968,7 +1968,7 @@ def build_cl_club_pages():
     <div class="meta">{t_in_n} in &#183; {t_out_n} out</div></div>
   {tr_html}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
-    <p>The squad list for this club comes from Transfermarkt's 2000/01 squad page. It is single-sourced for now: the FootballSquads archive does not cover this club's league for 2000/01, so no second list has been compared against it yet. Shirt numbers and dates of birth are not carried here.</p></div>
+    <p>The squad list and the transfer lists for this club come from Transfermarkt's 2000/01 pages. Both are single-sourced: the FootballSquads archive does not cover this club's league for 2000/01, so no second list has been compared against them yet. Shirt numbers and dates of birth are not carried here.</p></div>
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>Champions League 2000/01</h3><p>The two group stages, the knockouts and the final.</p></div>
     <div class="lock"><b>Next</b><a href="../../c/champions-league.html" style="color:var(--brass)">Back to the competition &#8594;</a></div>
@@ -2012,7 +2012,7 @@ def build_eg_club_pages():
     <div class="meta">{t_in_n} in &#183; {t_out_n} out</div></div>
   {tr_html}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
-    <p>The squad list comes from Transfermarkt's 2000/01 squad page for this club. It is single-sourced: no second list exists for most Egyptian clubs of that season, and none has been compared yet. Shirt numbers and dates of birth are not carried here.</p></div>
+    <p>The squad list and the transfer lists come from Transfermarkt's 2000/01 pages for this club. Both are single-sourced: no second list for most Egyptian clubs of that season exists to compare against, and none has been run yet. Shirt numbers and dates of birth are not carried here.</p></div>
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>Egyptian Premier League 2000/01</h3><p>The table, the 14 clubs and all 182 matches.</p></div>
     <div class="lock"><b>Next</b><a href="../../c/egyptian-premier-league.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
