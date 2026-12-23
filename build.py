@@ -1171,17 +1171,17 @@ def build_champions_league():
     <div class="meta">Group stage entrants</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
-  <div class="sec-head"><div class="no">03</div><h2>The first group stage</h2><div class="fill"></div>
+  <div class="sec-head" id="group1"><div class="no">03</div><h2>The first group stage</h2><div class="fill"></div>
     <div class="meta">8 groups · 96 matches</div></div>
   <p class="lede">Eight groups of four, home and away, six matchdays each. The top two in every group went into the second group stage; the third-placed teams dropped into the UEFA Cup.</p>
   {g1html}
 
-  <div class="sec-head"><div class="no">04</div><h2>The second group stage</h2><div class="fill"></div>
+  <div class="sec-head" id="group2"><div class="no">04</div><h2>The second group stage</h2><div class="fill"></div>
     <div class="meta">4 groups · 48 matches</div></div>
   <p class="lede">The sixteen survivors were drawn into four new groups. No one was eliminated here outright except by finishing bottom; the top two went to the quarter-finals. Real Madrid, Bayern, Leeds and Valencia came through.</p>
   {g2html}
 
-  <div class="sec-head"><div class="no">05</div><h2>The knockout rounds</h2><div class="fill"></div>
+  <div class="sec-head" id="knockout"><div class="no">05</div><h2>The knockout rounds</h2><div class="fill"></div>
     <div class="meta">Quarter-finals · semi-finals</div></div>
   {two_legged(qf, 'Quarter-finals')}
   {two_legged(sf, 'Semi-finals')}
