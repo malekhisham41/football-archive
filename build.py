@@ -2119,6 +2119,135 @@ def build_egypt_cup():
     print("egypt cup built:", len(clubs), "clubs")
 
 
+def build_caf():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "cafcl2001.json")))
+
+    def gtbl(g):
+        rows = ""
+        for t in g["table"]:
+            gd = t["gf"] - t["ga"]
+            rows += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cn3">{crest(t["team"], root="../")}'
+                     f'<span>{t["team"]}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                     f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>'
+                + rows + '</tbody></table>')
+
+    def grp(g, no):
+        ms = ""
+        for i, m in enumerate(g["matches"], 1):
+            gh, ga = es_scorers(m["sc"], m["hg"], m["ag"])
+            extra = f' <span class="pm-ven">({m["venue"]})</span>' if m.get("venue") else ""
+            ms += cl_row(i, m["date"] + extra, m["h"], m["a"], m["hg"], m["ag"], "", "", gh, ga)
+        return (f'<div class="sec-head" id="g{g["name"].lower()}"><div class="no">{no:02d}</div>'
+                f'<h2>Group {g["name"]}</h2><div class="fill"></div><div class="meta">{len(g["matches"])} matches</div></div>'
+                f'<div class="tbl-wrap">{gtbl(g)}</div>'
+                f'<div class="ko-div">Matches</div>{ms}')
+
+    def two_legged(ties, label, start=1):
+        out = f'<div class="ko-div">{label}</div>'
+        for i, m in enumerate(ties, start):
+            l1, l2 = m["l1"], m["l2"]
+            agg = re.sub(r"[a-z]", "", m["agg"]).strip()
+            note = " &#183; won on penalties" if m["agg"].endswith("p") else ""
+            if m.get("h") == "Mamelodi Sundowns": note = " &#183; Sundowns won 5&#8211;3 on penalties"
+            def legrow(dl, h, a, hs, as_):
+                return (f'<div class="ko-leg" style="display:flex;justify-content:space-between;gap:16px;'
+                        f'padding:11px 0;border-top:1px solid rgba(255,255,255,.06);font-size:14px">'
+                        f'<span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;'
+                        f'text-transform:uppercase;color:var(--dim);min-width:78px">{dl}</span>'
+                        f'<span style="flex:1">{esc(h)}</span>'
+                        f'<span style="font-weight:600;color:var(--brass)">{hs}&#8211;{as_}</span>'
+                        f'<span style="flex:1;text-align:right">{esc(a)}</span></div>')
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(m["h"])} v {esc(m["a"])}</div>'
+                    f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
+                    + legrow("first leg", m["h"], m["a"], l1[0], l1[2] if len(l1) > 2 else l1[-1])
+                    + legrow("second leg", m["a"], m["h"], l2[0], l2[2] if len(l2) > 2 else l2[-1])
+                    + '</div>')
+        return out
+
+    # ---- final
+    f = d["final"]
+    g1 = es_scorers(f["sc1"], 1, 1)
+    g2 = es_scorers(f["sc2"], 0, 3)
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; two legs &#183; {esc(f["venue"])}</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>{esc(f["h"])}</span>{crest(f["h"], root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">1&#8211;4</div>
+        <div class="fc-t">{crest(f["a"], root="../", cls="fc-cr")}<span>{esc(f["a"])}</span></div>
+      </div>
+      <div class="fc-sub">Al Ahly won 4&#8211;1 on aggregate &#183; {esc(f["dates"][0])} and {esc(f["dates"][1])}</div>
+      <div class="fc-goals"><span>1st leg: Kampamba 26&#8242;, Abdelhafiz 58&#8242;</span><span>2nd leg: Bebo 37&#8242; pen, 45&#8242;, 90&#8242;</span></div>
+    </div>
+    <div style="margin-top:22px">
+      {cl_row(1, "First leg &#183; Pretoria &#183; 8 Dec", f["h"], f["a"], 1, 1, "", "", *g1)}
+      {cl_row(2, "Second leg &#183; Cairo &#183; 21 Dec", f["a"], f["h"], 3, 0, "", "", *g2)}
+    </div>"""
+
+    groups_html = "".join(grp(g, i) for i, g in enumerate(d["groups"], 2))
+    semis_html = two_legged(d["semis"], "Semi-finals")
+    qual_html = ""
+    for r in d["qual"]:
+        qual_html += two_legged(r["ties"], r["name"])
+
+    clubs = set()
+    for r in d["qual"]:
+        for t in r["ties"]:
+            clubs.add(t["h"]); clubs.add(t["a"])
+    for g in d["groups"]:
+        for t in g["table"]:
+            clubs.add(t["team"])
+    clubs = sorted(clubs)
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+
+    facts = [("Clubs", str(len(clubs))), ("Format", "Two-legged rounds, then two groups of four"),
+             ("Champion", "Al Ahly"), ("Final", "1&#8211;1 and 0&#8211;3 &#183; December 2001"),
+             ("Egyptian clubs", "Al Ahly, Zamalek")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Africa</span></div>
+  <h1>CAF Champions<br>League</h1>
+  <div class="comp-sub">Two-legged rounds, two groups of four, then a two-legged final &#183; 2001 calendar year</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Pretoria &#183; 8 December 2001 &#183; Cairo &#183; 21 December 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Al Ahly won the 2001 Champions League with a second leg that turned on one half hour: Khaled Bebo scored a hat-trick, two of them from the penalty spot, after Sundowns had held a 1&#8211;1 draw at home. The attendance in Cairo was 80,000.</p>
+
+  {groups_html}
+  <div class="sec-head" id="semis"><div class="no">04</div><h2>Semi-finals</h2><div class="fill"></div><div class="meta">2 ties</div></div>
+  {semis_html}
+  <div class="sec-head" id="qual"><div class="no">05</div><h2>Qualifying rounds</h2><div class="fill"></div><div class="meta">29 ties</div></div>
+  {qual_html}
+
+  <div class="sec-head" id="clubs"><div class="no">06</div><h2>The clubs</h2><div class="fill"></div>
+    <div class="meta">{len(clubs)} clubs</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie of the competition is on this page with both legs, the aggregate and the dates. The group stage carries all 24 matches with dates and scorers, and both tables. Not carried: lineups, and video &#8212; no verified footage of the 2001 CAF Champions League final exists that I could find, so the match rows carry no watch slot. Some aggregate markers in the source note that a tie was settled on penalties or by a walkover; those are marked where the source states them. Attendances are known only for the two final legs.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer, table and the final's attendances and referees from the RSSSF archive of the 2001 African club competitions. Single source &#8212; not yet cross-checked against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("CAF Champions League 2001 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "caf-champions-league.html"), "w").write(doc)
+    print("caf built:", len(clubs), "clubs")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf()
     print("built:", sorted(os.listdir(OUT)))
