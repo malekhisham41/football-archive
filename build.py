@@ -1788,7 +1788,7 @@ def build_club_pages():
     <div class="meta">{len(outs)} listed</div></div>
   {trows(outs, "out")}
   <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
-    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Premier League. The transfer lists come from the club's Wikipedia 2000/01 season article. Lineups, appearances and goals are not carried here yet, and neither is a second source for every transfer line.</p></div>
+    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Premier League. The transfer lists come from the club's Wikipedia 2000/01 season article. Both are single-sourced for now: a second source for the squad and for each transfer line is still to be run, and this page will say so until it has been. Lineups, appearances and goals are not carried yet.</p></div>
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>Premier League 2000/01</h3><p>The table, the 20 clubs and all 380 matches.</p></div>
     <div class="lock"><b>Next</b><a href="../../c/premier-league.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
