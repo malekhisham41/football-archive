@@ -1123,7 +1123,7 @@ def build_champions_league():
     g2html = "".join(cl_group(g, i) for i, g in enumerate(g2, 1))
 
     def two_legged(rows, label):
-        out = ""
+        out = f'<div class="ko-div">{label}</div>'
         for i, m in enumerate(rows, 1):
             h, a = clname(m["h"]), clname(m["a"])
             l1, l2 = m["l1"], m["l2"]

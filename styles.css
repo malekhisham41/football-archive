@@ -777,3 +777,9 @@ details.pm.nowatch{padding-bottom:4px}
   .fc-sc{font-size:24px}
   .fc-goals{gap:18px;font-size:7px}
 }
+
+/* ---------- CL knockout sub-headings ---------- */
+.ko-div{margin:38px 0 6px;font-family:'JetBrains Mono',monospace;font-size:11px;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+  display:flex;align-items:center;gap:16px}
+.ko-div:after{content:"";flex:1;height:1px;background:rgba(255,255,255,.10)}
