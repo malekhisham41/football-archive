@@ -1102,8 +1102,8 @@ def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
     ht = ""
     if hht != "" and aht != "":
         ht = f'<span class="pm-htk">HT</span> {hht}&#8211;{aht}'
-    gh_html = cl_goals(hg, 'h') or '<span class="g">No goals</span>'
-    ga_html = cl_goals(ag, 'a') or '<span class="g">No goals</span>'
+    gh_html = cl_goals(hg, 'h') or ('<span class="g">No goals</span>' if str(hs) == '0' else '<span class="g">Scorers not in the source</span>')
+    ga_html = cl_goals(ag, 'a') or ('<span class="g">No goals</span>' if str(as_) == '0' else '<span class="g">Scorers not in the source</span>')
     detail = f"""<div class="pm-more">
             <div class="pm-gh"><span class="gt">{h}</span>{gh_html}</div>
             <div class="pm-ht">{d}{(" &#183; " if d and ht else "")}{ht}</div>
