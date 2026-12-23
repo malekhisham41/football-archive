@@ -1,0 +1,630 @@
+{
+ "cwc": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Preliminary Round (Feb 18 and Mar 4)",
+   "ties": [
+    {
+     "h": "Gazelle",
+     "a": "Sporting (Praia Cruz)",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mhlume United",
+     "a": "Mogoditshane Fighters",
+     "l1": "0-3",
+     "l2": "0-0",
+     "agg": "0-3",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mukura Victory Sport",
+     "a": "Atlético (Bujumbura)",
+     "l1": "1-0",
+     "l2": "0-3",
+     "agg": "1-3",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "US Stade Tamponnaise",
+     "a": "Lesotho Defence Force",
+     "l1": "5-0",
+     "l2": "0-2",
+     "agg": "5-2x",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AO Evizo",
+     "a": "Deportivo Unidad",
+     "l1": "1-0",
+     "l2": "5-1",
+     "agg": "6-1x",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "meta": "First Round (Apr 1 and Apr 15)",
+   "ties": [
+    {
+     "h": "Port Autonome",
+     "a": "Club Africain",
+     "l1": "1-1y",
+     "l2": "0-1a",
+     "agg": "1-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Gazelle",
+     "a": "AS Saint Luc (Kananga)",
+     "l1": "0-1v",
+     "l2": "2-2d",
+     "agg": "2-3",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Olympique FC",
+     "a": "Stade Abidjan",
+     "l1": "0-2",
+     "l2": "0-4b",
+     "agg": "0-6",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cercle Olympique Bamako",
+     "a": "Inter (Luanda)",
+     "l1": "0-3",
+     "l2": "0-8b",
+     "agg": "0-11",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FAR Rabat",
+     "a": "Al Hilal (Benghazi)",
+     "l1": "2-0y",
+     "l2": "0-1",
+     "agg": "2-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AO Evizo",
+     "a": "Okwahu United",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Steve Biko (Bakau)",
+     "a": "CR Béni-Thour",
+     "l1": "1-0x",
+     "l2": "0-2a",
+     "agg": "1-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Vita Club Mokanda",
+     "a": "Niger Tornadoes",
+     "l1": "1-0",
+     "l2": "0-1b",
+     "agg": "1-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Atlético (Bujumbura)",
+     "a": "Kumbo Strikers",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Matchedje",
+     "a": "Ethiopian Bunna",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mathare United",
+     "a": "Ismaily",
+     "l1": "1-1y",
+     "l2": "1-2",
+     "agg": "2-3",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Djivan",
+     "a": "Simba SC",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al Hilal (Omdurman)",
+     "a": "Zamalek",
+     "l1": "0-1w",
+     "l2": "0-1b",
+     "agg": "0-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Nkana FC",
+     "a": "Military Police",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mogoditshane Fighters",
+     "a": "Sunshine SC",
+     "l1": "3-2y",
+     "l2": "1-2",
+     "agg": "4-4*",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "US Stade Tamponnaise",
+     "a": "Kaizer Chiefs",
+     "l1": "1-1y",
+     "l2": "1-2c",
+     "agg": "2-3",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Second Round",
+   "meta": "Second Round (May 13 and 27)",
+   "ties": [
+    {
+     "h": "Club Africain",
+     "a": "AS Saint Luc (Kananga)",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Abidjan",
+     "a": "Inter (Luanda)",
+     "l1": "1-0y",
+     "l2": "0-1z",
+     "agg": "1-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FAR Rabat",
+     "a": "AO Evizo",
+     "l1": "3-1",
+     "l2": "0-2",
+     "agg": "3-3*",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "CR Béni-Thour",
+     "a": "Niger Tornadoes",
+     "l1": "1-0x",
+     "l2": "0-2",
+     "agg": "1-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Kumbo Strikers",
+     "a": "Ethiopian Bunna",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Simba SC",
+     "l1": "2-0x",
+     "l2": "0-1a",
+     "agg": "2-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zamalek",
+     "a": "Nkana FC",
+     "l1": "2-0y",
+     "l2": "2-2z",
+     "agg": "4-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sunshine SC",
+     "a": "Kaizer Chiefs",
+     "l1": "0-2y",
+     "l2": "0-3",
+     "agg": "0-5",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Quarterfinals",
+   "meta": "Quarterfinals (Sep 9 and 23)",
+   "ties": [
+    {
+     "h": "Zamalek",
+     "a": "Club Africain",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3x",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Kaizer Chiefs",
+     "a": "Ismaily",
+     "l1": "0-0",
+     "l2": "1-1",
+     "agg": "*1-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Niger Tornadoes",
+     "a": "Inter (Luanda)",
+     "l1": "1-0",
+     "l2": "0-4",
+     "agg": "1-4",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AO Evizo",
+     "a": "Kumbo Strikers",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3y",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "meta": "Semifinals (Oct 14 and 28)",
+   "ties": [
+    {
+     "h": "Kaizer Chiefs",
+     "a": "Club Africain",
+     "l1": "2-0",
+     "l2": "1-0",
+     "agg": "3-0y",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Inter (Luanda)",
+     "a": "Kumbo Strikers",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0x",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "meta": "Final (Nov 17 and Dec 1)",
+   "ties": [
+    {
+     "h": "Inter (Luanda)",
+     "a": "Kaizer Chiefs",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "sc1": "Nsele Esengo 27; Luke Jukulile 20",
+     "sc2": ""
+    }
+   ]
+  }
+ ],
+ "cafcup": [
+  {
+   "name": "First Round",
+   "meta": "First Round (Apr 1 and Apr 15)",
+   "ties": [
+    {
+     "h": "Manchester",
+     "a": "AS Aviação",
+     "l1": "1-0x",
+     "l2": "1-4a",
+     "agg": "2-4",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al Mahalla",
+     "a": "ASC Ndiambour",
+     "l1": "2-1x",
+     "l2": "0-2",
+     "agg": "2-3",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MO Constantine",
+     "a": "Al Merreikh (Port Sudan",
+     "l1": "1-1",
+     "l2": "2-0",
+     "agg": "3-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Katsina United",
+     "a": "Simba FC",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ajax Cape Town",
+     "a": "Kampala City Council",
+     "l1": "2-0y",
+     "l2": "1-1b",
+     "agg": "3-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "SM Sanga Balende",
+     "a": "Deportivo Mongomo",
+     "l1": "abandoned",
+     "l2": "",
+     "agg": "abandoned",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Jirama Antsirabe",
+     "a": "Ferroviário (Maputo)",
+     "l1": "0-3x",
+     "l2": "2-3b",
+     "agg": "2-6",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zanaco (Ndola)",
+     "a": "Green Mamba",
+     "l1": "1-1x",
+     "l2": "0-0",
+     "agg": "1-1*",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mtibwa Sugar",
+     "a": "Mebrat Hail",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Oserian Fastac",
+     "a": "Arabica FC (Kirunda)",
+     "l1": "2-1",
+     "l2": "3-1b",
+     "agg": "5-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC 105 (Libreville)",
+     "a": "Cotonsport de Garoua",
+     "l1": "3-2",
+     "l2": "0-2",
+     "agg": "3-4",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Second Round",
+   "meta": "Second Round (May 13 and 27)",
+   "ties": [
+    {
+     "h": "Goldfields",
+     "a": "AS Aviação",
+     "l1": "1-0y",
+     "l2": "2-2",
+     "agg": "3-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "WA Casablanca",
+     "a": "ASC Ndiambour",
+     "l1": "1-1",
+     "l2": "2-0z",
+     "agg": "3-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MO Constantine",
+     "a": "Africa Sports",
+     "l1": "1-0x",
+     "l2": "0-1",
+     "agg": "1-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Katsina United",
+     "a": "Ajax Cape Town",
+     "l1": "walkover",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cotonsport de Garoua",
+     "a": "SM Sanga Balende",
+     "l1": "2-0",
+     "l2": "2-2",
+     "agg": "4-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ferroviário (Maputo)",
+     "a": "Green Mamba",
+     "l1": "2-0",
+     "l2": "2-0",
+     "agg": "4-0",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "JS Kabylie",
+     "a": "Mebrat Hail",
+     "l1": "2-0x",
+     "l2": "0-1z",
+     "agg": "2-1",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Etoile du Sahel",
+     "a": "Oserian Fastac",
+     "l1": "2-0",
+     "l2": "2-4z",
+     "agg": "4-4",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Quarterfinals",
+   "meta": "Quarterfinals (Sep 9 and 23)",
+   "ties": [
+    {
+     "h": "Etoile du Sahel",
+     "a": "Ajax Cape Town",
+     "l1": "2-0",
+     "l2": "1-0",
+     "agg": "3-0x",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ferroviário (Maputo)",
+     "a": "Cotonsport de Garoua",
+     "l1": "2-2",
+     "l2": "0-1",
+     "agg": "2-3",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Goldfields",
+     "a": "Africa Sports",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "WA Casablanca",
+     "a": "JS Kabylie",
+     "l1": "0-2",
+     "l2": "0-1",
+     "agg": "0-3",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "meta": "Semifinals (Oct 14 and 28)",
+   "ties": [
+    {
+     "h": "Etoile du Sahel",
+     "a": "Cotonsport de Garoua",
+     "l1": "3-1",
+     "l2": "0-1",
+     "agg": "3-2x",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Africa Sports",
+     "a": "JS Kabylie",
+     "l1": "3-1",
+     "l2": "0-2",
+     "agg": "3-3*",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "meta": "Final (Nov 10 and 23)",
+   "ties": [
+    {
+     "h": "Etoile du Sahel",
+     "a": "JS Kabylie",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*",
+     "sc1": "Abdelkader Keita 14, 73; Hakim Bourit 42 Zafour 28; 2nd leg in Alger",
+     "sc2": ""
+    }
+   ]
+  }
+ ]
+}

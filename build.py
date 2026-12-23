@@ -8,6 +8,22 @@ OUT = "/workspace/site"
 
 def esc(t): return html.escape(t, quote=False)
 
+def _legrow(dl, h, a, hs, as_, sc=""):
+    row = (f'<div class="ko-leg" style="display:flex;justify-content:space-between;gap:16px;padding:11px 0;'
+           f'border-top:1px solid rgba(255,255,255,.06);font-size:14px">'
+           f'<span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;'
+           f'text-transform:uppercase;color:var(--dim);min-width:78px">{dl}</span>'
+           f'<span style="flex:1">{esc(h)}</span>'
+           f'<span style="font-weight:600;color:var(--brass)">{hs}&#8211;{as_}</span>'
+           f'<span style="flex:1;text-align:right">{esc(a)}</span></div>')
+    if sc:
+        row += f'<div style="font-size:11.5px;color:var(--dim);padding:0 0 10px;line-height:1.5">{esc(sc)}</div>'
+    return row
+
+def _sc2(s):
+    nums = re.findall(r'\d+', s or "")
+    return (nums[0], nums[1]) if len(nums) >= 2 else ("", "")
+
 def _v(fn):
     try:
         return hashlib.md5(open(os.path.join(OUT, fn), "rb").read()).hexdigest()[:8]
@@ -297,13 +313,16 @@ COMPS = [
    note="Built: every tie of the 2001 competition, both group tables, and the two-legged final."),
 
  dict(id="caf-cup", name="CAF Cup", short="CAF Cup", region="Africa", group="African",
-   format="Two-legged knockout", status="mapped", facts=[],
-   intro="Africa's second club competition, for league runners-up.", note="Mapped, not built."),
+   format="Two-legged knockout", status="open",
+   facts=[("Champion","JS Kabylie"),("Final","2&#8211;2 on away goals v Etoile du Sahel")],
+   intro="Africa's second club competition, for league runners-up; JS Kabylie won it in 2001.",
+   note="Built: every tie from the first round to the final."),
 
  dict(id="caf-super-cup", name="CAF Super Cup", short="CAF Super Cup", region="Africa", group="African",
-   format="One match", status="mapped", facts=[],
+   format="One match", status="open",
+   facts=[("Winner","Al Ahly"),("Score","4&#8211;1 v Kaizer Chiefs")],
    intro="The African season opener between the Champions League and Cup Winners' Cup holders.",
-   note="Mapped, not built."),
+   note="Built: the match in Cairo, with scorers and attendance."),
 
  dict(id="arab-cup", name="Arab Cup", short="Arab Cup", region="Arab world", group="Local · Egypt and Africa",
    format="Preliminary rounds · August 2000", status="mapped", facts=[],
@@ -2156,19 +2175,11 @@ def build_caf():
             agg = re.sub(r"[a-z]", "", m["agg"]).strip()
             note = " &#183; won on penalties" if m["agg"].endswith("p") else ""
             if m.get("h") == "Mamelodi Sundowns": note = " &#183; Sundowns won 5&#8211;3 on penalties"
-            def legrow(dl, h, a, hs, as_):
-                return (f'<div class="ko-leg" style="display:flex;justify-content:space-between;gap:16px;'
-                        f'padding:11px 0;border-top:1px solid rgba(255,255,255,.06);font-size:14px">'
-                        f'<span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;'
-                        f'text-transform:uppercase;color:var(--dim);min-width:78px">{dl}</span>'
-                        f'<span style="flex:1">{esc(h)}</span>'
-                        f'<span style="font-weight:600;color:var(--brass)">{hs}&#8211;{as_}</span>'
-                        f'<span style="flex:1;text-align:right">{esc(a)}</span></div>')
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(m["h"])} v {esc(m["a"])}</div>'
                     f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
-                    + legrow("first leg", m["h"], m["a"], l1[0], l1[2] if len(l1) > 2 else l1[-1])
-                    + legrow("second leg", m["a"], m["h"], l2[0], l2[2] if len(l2) > 2 else l2[-1])
+                    + _legrow("first leg", m["h"], m["a"], l1[0], l1[2] if len(l1) > 2 else l1[-1])
+                    + _legrow("second leg", m["a"], m["h"], l2[0], l2[2] if len(l2) > 2 else l2[-1])
                     + '</div>')
         return out
 
@@ -2282,8 +2293,8 @@ def build_uefa_cup():
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(t["h"])} v {esc(t["a"])}</div>'
                     f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
-                    + legrow("first leg", t["h"], t["a"], t["l1"][0], t["l1"][-1], t["sc1"])
-                    + legrow("second leg", t["a"], t["h"], t["l2"][0], t["l2"][-1], t["sc2"])
+                    + _legrow("first leg", t["h"], t["a"], t["l1"][0], t["l1"][-1], t["sc1"])
+                    + _legrow("second leg", t["a"], t["h"], t["l2"][0], t["l2"][-1], t["sc2"])
                     + '</div>')
         return out
 
@@ -2542,6 +2553,145 @@ def build_league_cup():
     print("league cup built:", len(clubs), "clubs,", total + 1, "matches")
 
 
+def _africa_ko_page(key, comp_title, champion, final_note, facts_extra, out_name, intro, missing):
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "africa-extra-2001.json")))[key]
+    rounds = {r["name"]: r for r in d}
+    order = [("Preliminary Round", "Preliminary round"), ("First Round", "First round"),
+             ("Second Round", "Second round"), ("Quarterfinals", "Quarter-finals"),
+             ("Semifinals", "Semi-finals")]
+
+    def legrow(dl, h, a, hs, as_):
+        return (f'<div style="display:flex;justify-content:space-between;gap:14px;padding:10px 0;'
+                f'border-top:1px solid rgba(255,255,255,.06);font-size:14px">'
+                f'<span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;'
+                f'color:var(--dim);min-width:72px">{dl}</span>'
+                f'<span style="flex:1">{esc(h)}</span>'
+                f'<span style="font-weight:600;color:var(--brass)">{hs}&#8211;{as_}</span>'
+                f'<span style="flex:1;text-align:right">{esc(a)}</span></div>')
+
+    parts = ""
+    total = 0
+    for i, (name, label) in enumerate(order, 2):
+        r = rounds.get(name)
+        if not r: continue
+        total += len(r["ties"])
+        out = ""
+        for j, t in enumerate(r["ties"], 1):
+            if t["l1"] in ("walkover", "abandoned"):
+                agg = t["l1"]
+                out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{j:02d}</div>'
+                        f'<div class="ko-t">{esc(t["h"])} v {esc(t["a"])}</div>'
+                        f'<div class="ko-agg">{agg}</div></div></div>')
+                continue
+            agg = re.sub(r"[a-z*]", "", t["agg"]).strip()
+            note = " &#183; away goals" if "*" in t["agg"] else ""
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{j:02d}</div>'
+                    f'<div class="ko-t">{esc(t["h"])} v {esc(t["a"])}</div>'
+                    f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
+                    + _legrow("first leg", t["h"], t["a"], *_sc2(t["l1"]))
+                    + _legrow("second leg", t["a"], t["h"], *_sc2(t["l2"]))
+                    + '</div>')
+        parts += (f'<div class="sec-head" id="r{i}"><div class="no">{i:02d}</div><h2>{label}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(r["ties"])} ties</div></div>{out}')
+
+    fin = rounds["Final"]["ties"][0]
+    total += 1
+    clubs = set()
+    for r in d:
+        for t in r["ties"]: clubs.add(t["h"]); clubs.add(t["a"])
+    clubs = sorted(c for c in clubs if c)
+    facts = [("Clubs", str(len(clubs))), ("Ties", str(total)), ("Champion", champion), ("Final", final_note)] + facts_extra
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Africa</span></div>
+  <h1>{comp_title}</h1>
+  <div class="comp-sub">Two-legged knockout across the 2001 calendar year</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">{esc(rounds["Final"]["meta"])}</div></div>
+  <div class="ko-pair"><div class="ko-head"><div class="ko-n">01</div>
+    <div class="ko-t">{esc(fin["h"])} v {esc(fin["a"])}</div>
+    <div class="ko-agg">{re.sub(r"[a-z*]", "", fin["agg"]).strip()} on aggregate</div></div>
+    {_legrow("first leg", fin["h"], fin["a"], *_sc2(fin["l1"]))}
+    {_legrow("second leg", fin["a"], fin["h"], *_sc2(fin["l2"]))}</div>
+  <p class="lede" style="margin-top:26px">{intro}</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div><p>{missing}</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date and aggregate from the RSSSF archive of the 2001 African club competitions. Single source &#8212; not yet cross-checked against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page(comp_title.replace("<br>", " ") + " 2001 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
+    print(out_name, "built:", len(clubs), "clubs,", total, "ties")
+
+
+def build_africa_cups():
+    _africa_ko_page(
+        "cwc", "Cup Winners&#8217;<br>Cup", "Kaizer Chiefs",
+        "2&#8211;1 on aggregate v Inter (Luanda)", [], "cup-winners-cup",
+        "Kaizer Chiefs won the last Cup Winners' Cup, drawing 1&#8211;1 in Luanda and winning the home leg 1&#8211;0 in December 2001. Zamalek were Egypt's entrant and went out in the quarter-final to Ndiambour of Senegal.",
+        "Every tie from the preliminary round to the final, both legs and the aggregate. Not carried: lineups, attendances and video. Ties the source records as walkovers or abandonments (Gazelle&#8211;Sporting, SM Sanga Balende&#8211;Deportivo Mongomo) are shown as the source gives them.")
+    _africa_ko_page(
+        "cafcup", "CAF<br>Cup", "JS Kabylie",
+        "2&#8211;2 on away goals v Etoile du Sahel", [], "caf-cup",
+        "JS Kabylie took the 2001 CAF Cup on away goals after a 2&#8211;2 aggregate against Etoile du Sahel: beaten 2&#8211;1 in Sousse, they won the return in Alger 1&#8211;0.",
+        "Every tie from the first round to the final, both legs and the aggregate. Not carried: lineups, attendances and video. One first-round tie (SM Sanga Balende&#8211;Deportivo Mongomo) was abandoned and awarded, and the page says so rather than inventing a score.")
+
+
+def build_caf_super_cup():
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Africa</span></div>
+  <h1>CAF<br>Super Cup</h1>
+  <div class="comp-sub">One match &#183; Cairo &#183; 15 March 2002</div>
+  <div class="facts-row">
+    <div class="fact"><div class="k">Champion</div><div class="v">Al Ahly</div></div>
+    <div class="fact"><div class="k">Score</div><div class="v">4&#8211;1</div></div>
+    <div class="fact"><div class="k">Opponent</div><div class="v">Kaizer Chiefs</div></div>
+    <div class="fact"><div class="k">Attendance</div><div class="v">80,000</div></div>
+    <div class="fact"><div class="k">Referee</div><div class="v">Shelmani (Libya)</div></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The match</h2><div class="fill"></div>
+    <div class="meta">Cairo &#183; 15 March 2002</div></div>
+  <div class="final-card">
+    <div class="fc-k">CAF Super Cup &#183; Cairo &#183; 15 March 2002 &#183; att. 80,000</div>
+    <div class="fc-line">
+      <div class="fc-t"><span>Al Ahly</span>{crest("Al Ahly", root="../", cls="fc-cr")}</div>
+      <div class="fc-sc">4&#8211;1</div>
+      <div class="fc-t">{crest("Kaizer Chiefs", root="../", cls="fc-cr")}<span>Kaizer Chiefs</span></div>
+    </div>
+    <div class="fc-sub">Played in March 2002 between the 2001 Champions League and Cup Winners' Cup winners</div>
+    <div class="fc-goals"><span>Bebo 7&#8242;, Ghaly 30&#8242;, El-Hadary 65&#8242;, Abdelhafiz 69&#8242;</span><span>Nzama 20&#8242;</span></div>
+  </div>
+  <p class="lede" style="margin-top:26px">Al Ahly beat Kaizer Chiefs 4&#8211;1 in Cairo, four different scorers, in the Super Cup that opened the 2002 African season &#8212; a tie that belongs to the 2000/01 season page because the two clubs won their continental titles in 2001.</p>
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>One match, and it is here with its scorers, attendance and referee. Not carried: lineups beyond the source's list, and video &#8212; no checked footage of this match exists. The source gives the competition as a single final, so there are no rounds to show.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Score, scorers, attendance and referee from the RSSSF archive of the 2001 African club competitions.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("CAF Super Cup 2001 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "caf-super-cup.html"), "w").write(doc)
+    print("caf super cup built")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup()
     print("built:", sorted(os.listdir(OUT)))
