@@ -289,8 +289,10 @@ COMPS = [
    note="Built: every tie and match from the preliminary round to the final."),
 
  dict(id="supercopa", name="Supercopa de España", short="Supercopa", region="Spain", group="Domestic · Spain",
-   format="Two legs", status="mapped", facts=[],
-   intro="The Spanish season opener between the league champions and the cup winners.", note="Mapped, not built."),
+   format="Two legs", status="open",
+   facts=[("Winner","Deportivo La Coru&#241;a"),("Aggregate","2&#8211;0 v Espanyol")],
+   intro="The Spanish season opener between the league champions and the cup winners; Deportivo won it in August 2000.",
+   note="Built: both legs with venues, attendances and referees."),
 
  dict(id="egypt-cup", name="Egypt Cup", short="Egypt Cup", region="Egypt", group="Domestic · Egypt",
    format="Knockout · 27 matches", status="open",
@@ -2780,6 +2782,55 @@ def build_copa_del_rey():
     print("copa built:", len(clubs), "clubs,", total, "matches")
 
 
+def build_supercopa():
+    legs = [("First leg", "20 August 2000", "Ol&#237;mpic Llu&#237;s Companys, Barcelona", "Espanyol", "Deportivo La Coru&#241;a", 0, 0, "16,800", "Ansu&#225;tegui Roca"),
+            ("Second leg", "27 August 2000", "Riazor, A Coru&#241;a", "Deportivo La Coru&#241;a", "Espanyol", 2, 0, "28,000", "Mejuto Gonz&#225;lez")]
+    rows = "".join(_legrow(l[0], l[3], l[4], l[5], l[6]) +
+                   f'<div style="font-size:11.5px;color:var(--dim);padding:0 0 12px;line-height:1.5">{l[1]} &#183; {l[2]} &#183; att. {l[7]} &#183; ref. {l[8]}</div>'
+                   for l in legs)
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Spain</span></div>
+  <h1>Supercopa<br>de Espa&#241;a</h1>
+  <div class="comp-sub">Two legs &#183; 20 and 27 August 2000</div>
+  <div class="facts-row">
+    <div class="fact"><div class="k">Winner</div><div class="v">Deportivo La Coru&#241;a</div></div>
+    <div class="fact"><div class="k">Aggregate</div><div class="v">2&#8211;0</div></div>
+    <div class="fact"><div class="k">Opponent</div><div class="v">Espanyol</div></div>
+    <div class="fact"><div class="k">First leg</div><div class="v">Barcelona &#183; 16,800</div></div>
+    <div class="fact"><div class="k">Second leg</div><div class="v">A Coru&#241;a &#183; 28,000</div></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The two legs</h2><div class="fill"></div>
+    <div class="meta">August 2000</div></div>
+  <div class="final-card">
+    <div class="fc-k">Supercopa de Espa&#241;a &#183; two legs</div>
+    <div class="fc-line">
+      <div class="fc-t"><span>Espanyol</span>{crest("Espanyol", root="../", cls="fc-cr")}</div>
+      <div class="fc-sc">0&#8211;2</div>
+      <div class="fc-t">{crest("Deportivo La Coru&#241;a", root="../", cls="fc-cr")}<span>Deportivo</span></div>
+    </div>
+    <div class="fc-sub">Deportivo La Coru&#241;a won 2&#8211;0 on aggregate</div>
+  </div>
+  <div style="margin-top:20px">{rows}</div>
+  <p class="lede" style="margin-top:26px">Deportivo, league champions in 2000, beat cup winners Espanyol over two legs: a goalless first leg in Barcelona, then two without reply at the Riazor a week later.</p>
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Both legs with dates, venues, attendances and referees. Not carried: the scorers of the second leg (the sources checked give the scoreline without a goal list), lineups, and video &#8212; no checked footage of either leg exists.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Dates, venues, attendances, referees and the aggregate from the Wikipedia article on the 2000 Supercopa de Espa&#241;a. Single source.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Supercopa de España 2000 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "supercopa.html"), "w").write(doc)
+    print("supercopa built")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa()
     print("built:", sorted(os.listdir(OUT)))
