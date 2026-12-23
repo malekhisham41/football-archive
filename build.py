@@ -573,7 +573,7 @@ def match_rows(ms):
         out += f"""<div class="match">
         <div class="d">{d}</div>
         <div class="t"><a href="{url}" target="_blank" rel="noopener">{m}</a></div>
-        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Tap to see</span></button>
         <div class="c">{comp}</div>
         <div class="b {cls}">{kind}{' · '+dur if dur not in ('—','') else ''}</div>
         <a class="go" href="{url}" target="_blank" rel="noopener">Watch &#8599;</a>
@@ -747,7 +747,7 @@ REVEAL_JS = """
         s.classList.toggle('on', on);
         const v = s.dataset.score;
         s.querySelector('.v').textContent = '—';
-        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Result';
+        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Tap to see';
         if (on && v) s.querySelector('.v').textContent = v;
       });
     }
@@ -808,7 +808,7 @@ document.addEventListener('click', e => {
     const on = btn.classList.toggle('on');
     const v = btn.dataset.score || '';
     btn.querySelector('.v').textContent = on ? (v || '—') : '—';
-    btn.querySelector('.k').textContent = on ? (v ? 'Result' : 'not verified') : 'Result';
+    btn.querySelector('.k').textContent = on ? (v ? 'Result' : 'not verified') : 'Tap to see';
     const pm = btn.closest('.pm'); if (pm) pm.classList.toggle('on', on);
     return;
   }
@@ -822,7 +822,7 @@ document.addEventListener('click', e => {
       s.classList.toggle('on', on);
       const v = s.dataset.score || '';
       s.querySelector('.v').textContent = on ? (v || '—') : '—';
-      s.querySelector('.k').textContent = on ? (v ? 'Result' : 'not verified') : 'Result';
+      s.querySelector('.k').textContent = on ? (v ? 'Result' : 'not verified') : 'Tap to see';
     });
     return;
   }
@@ -831,10 +831,39 @@ document.addEventListener('click', e => {
     const g = tb.closest('.covgroup');
     const on = g.classList.toggle('revealed');
     tb.textContent = on ? 'Cover it again' : tb.dataset.label;
+    const body = g.querySelector('tbody[data-sortable]');
+    if (body) {
+      const rows = [...body.querySelectorAll('tr')];
+      rows.sort((a, b) => on ? (+a.dataset.pos - +b.dataset.pos) : a.dataset.name.localeCompare(b.dataset.name));
+      rows.forEach(r => body.appendChild(r));
+    }
   }
 });
 </script>
 """
+
+PL_CLUBS = [
+ ("Arsenal","Highbury","38,419"),
+ ("Aston Villa","Villa Park","42,573"),
+ ("Bradford City","Valley Parade","25,136"),
+ ("Charlton Athletic","The Valley","20,043"),
+ ("Chelsea","Stamford Bridge","42,055"),
+ ("Coventry City","Highfield Road","23,489"),
+ ("Derby County","Pride Park","33,597"),
+ ("Everton","Goodison Park","40,569"),
+ ("Ipswich Town","Portman Road","30,300"),
+ ("Leeds United","Elland Road","40,242"),
+ ("Leicester City","Filbert Street","22,000"),
+ ("Liverpool","Anfield","45,522"),
+ ("Manchester City","Maine Road","35,150"),
+ ("Manchester United","Old Trafford","68,174"),
+ ("Middlesbrough","Riverside Stadium","35,049"),
+ ("Newcastle United","St James' Park","52,387"),
+ ("Southampton","The Dell","15,200"),
+ ("Sunderland","Stadium of Light","49,000"),
+ ("Tottenham Hotspur","White Hart Lane","36,240"),
+ ("West Ham United","Boleyn Ground","35,647"),
+]
 
 def _fd(d):
     if not d: return ""
@@ -853,7 +882,7 @@ def build_premier_league():
             sc = m["scorers"].replace("&", "&amp;")
             ms += f"""<div class="pm">
           <div class="h">{m['h']}</div>
-          <button class="score" type="button" data-score="{m['hs']}–{m['as']}"><span class="v">—</span><span class="k">Result</span></button>
+          <button class="score" type="button" data-score="{m['hs']}–{m['as']}"><span class="v">—</span><span class="k">Tap to see</span></button>
           <div class="a">{m['a']}</div>
           <div class="sc">{sc if sc else 'No scorers recorded'}</div>
         </div>"""
@@ -863,10 +892,10 @@ def build_premier_league():
       </details>"""
     # table
     trows = ""
-    for pos, club, flag, w, d, l, gf, ga, pts in PL_TABLE:
+    for pos, club, flag, w, d, l, gf, ga, pts in sorted(PL_TABLE, key=lambda r: r[1]):
         cls = "rel" if flag == "R" else ""
         gd = gf - ga
-        trows += f"""<tr class="{cls}"><td class="pos">{pos}</td><td class="l">{club}</td>
+        trows += f"""<tr class="{cls}" data-pos="{pos}" data-name="{club}"><td class="pos cov">{pos}</td><td class="l">{club}</td>
           <td class="cov">38</td><td class="cov">{w}</td><td class="cov">{d}</td><td class="cov">{l}</td>
           <td class="cov">{gf}</td><td class="cov">{ga}</td><td class="cov">{gd:+d}</td><td class="cov pts">{pts}</td></tr>"""
     # scorers
@@ -876,6 +905,11 @@ def build_premier_league():
           <div><div class="p">{name}</div><div class="c">{club}</div></div>
           <div class="g cov">{goals}</div></div>"""
     story = "".join(f"<p>{p}</p>" for p in PL_STORY)
+    cg = ""
+    for i, (club, ground, cap) in enumerate(PL_CLUBS, 1):
+        cg += f"""<div class="cg"><div class="no">{i:02d}</div>
+          <div class="n">{club}</div>
+          <div class="g">{ground}<b>{cap}</b></div></div>"""
 
     body = f"""
 <section class="comp-head">
@@ -892,31 +926,36 @@ def build_premier_league():
   </div>
 </section>
 <div class="wrap">
-  <div class="sec-head"><div class="no">01</div><h2>The 38 rounds</h2><div class="fill"></div>
+  <div class="sec-head"><div class="no">01</div><h2>The 20 clubs</h2><div class="fill"></div>
+    <div class="meta">Grounds as they stood</div></div>
+  <div class="clubgrid">{cg}</div>
+
+  <div class="sec-head"><div class="no">02</div><h2>The 38 rounds</h2><div class="fill"></div>
     <div class="meta">380 matches · scores covered</div></div>
   <p class="lede">Every match of the season, in the order it was played. The score is covered until you tap it, and the scorers come with it — so a season read from August forward does not spoil itself.</p>
   <div class="rounds">{rout}</div>
   <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
     <span class="reveal-note">380 scores and their scorers at once. Nothing here is hidden permanently — it is an archive, the cover is only the default.</span></div>
 
-  <div class="sec-head"><div class="no">02</div><h2>The final table</h2><div class="fill"></div>
+  <div class="sec-head"><div class="no">03</div><h2>The final table</h2><div class="fill"></div>
     <div class="meta">38 games each · goal difference</div></div>
   <div class="covgroup">
     <table class="pl-tbl">
       <thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead>
-      <tbody>{trows}</tbody>
+      <tbody data-sortable="1">{trows}</tbody>
     </table>
     <button class="reveal-tbl" type="button" data-label="Reveal the table">Reveal the table</button>
+    <p class="reveal-note" style="margin-top:14px">Clubs sit in alphabetical order, with the champion and every position covered, until you reveal the table.</p>
   </div>
 
-  <div class="sec-head"><div class="no">03</div><h2>The scorers</h2><div class="fill"></div>
+  <div class="sec-head"><div class="no">04</div><h2>The scorers</h2><div class="fill"></div>
     <div class="meta">League goals only</div></div>
   <div class="covgroup">
     <div class="scorers">{srows}</div>
     <button class="reveal-tbl" type="button" data-label="Reveal the scorers">Reveal the scorers</button>
   </div>
 
-  <div class="sec-head"><div class="no">04</div><h2>What the season was</h2><div class="fill"></div>
+  <div class="sec-head"><div class="no">05</div><h2>What the season was</h2><div class="fill"></div>
     <div class="meta">Spoils the ending</div></div>
   <details class="story">
     <summary>Read the season</summary>

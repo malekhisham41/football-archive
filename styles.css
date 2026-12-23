@@ -548,3 +548,48 @@ details.story[open]>summary{margin-bottom:26px}
   .pl-tbl td.l{font-size:12.5px}
   .story-body p{font-size:13.5px}
 }
+
+/* ---------- club grid (competition opener) ---------- */
+.clubgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--hair);
+  border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);margin-top:4px}
+.clubgrid .cg{background:var(--ink);padding:18px 16px 16px;min-height:104px;display:flex;
+  flex-direction:column;justify-content:space-between;transition:background .2s}
+.clubgrid .cg:hover{background:var(--ink-3)}
+.clubgrid .cg .no{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.18em;color:var(--faint)}
+.clubgrid .cg .n{font-family:'Archivo',sans-serif;font-weight:600;font-size:16px;letter-spacing:-.02em;
+  line-height:1.15;color:var(--paper);margin-top:12px}
+.clubgrid .cg .g{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.12em;
+  text-transform:uppercase;color:rgba(242,236,225,.38);margin-top:8px;line-height:1.7}
+.clubgrid .cg .g b{color:rgba(242,236,225,.62);font-weight:400;display:block}
+@media (max-width:760px){
+  .clubgrid{grid-template-columns:1fr 1fr}
+  .clubgrid .cg{padding:14px 12px;min-height:92px}
+  .clubgrid .cg .n{font-size:13.5px;margin-top:8px}
+  .clubgrid .cg .g{font-size:7px}
+}
+
+/* ---------- covered things look tappable ---------- */
+.score{border:1px dashed rgba(198,161,91,.42);background:rgba(198,161,91,.055);position:relative;
+  padding-right:18px}
+.score .v{filter:blur(4px);opacity:.55;color:rgba(242,236,225,.85)}
+.score .k{color:rgba(198,161,91,.80);font-size:6.5px;letter-spacing:.16em}
+.score:after{content:"\203A";position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  font-family:'JetBrains Mono',monospace;font-size:11px;line-height:1;color:rgba(198,161,91,.75)}
+.score:hover{border-style:solid;border-color:var(--brass);background:rgba(198,161,91,.14)}
+.score:hover:after{color:var(--brass)}
+.score.on{border-style:solid;border-color:var(--brass-dim);background:rgba(198,161,91,.07);padding-right:10px}
+.score.on:after{display:none}
+.score.on .v{filter:none;opacity:1}
+.reveal-tbl{border:1px dashed rgba(198,161,91,.45);color:var(--paper);background:rgba(198,161,91,.055);
+  padding-right:26px;position:relative}
+.reveal-tbl:after{content:"\203A";position:absolute;right:14px;top:50%;transform:translateY(-50%);
+  font-size:12px;line-height:1;color:rgba(198,161,91,.75)}
+.reveal-tbl:hover{border-style:solid;border-color:var(--brass);background:rgba(198,161,91,.13);color:var(--paper)}
+.covgroup .cov{cursor:pointer}
+.reveal-all{border-color:rgba(198,161,91,.45);color:var(--paper)}
+
+/* match rows: keep the matchup compact, and keep the reveal chip on one line */
+.pm{max-width:880px;margin:0 auto;padding:12px 0}
+.pm .score{min-width:96px;white-space:nowrap;padding:6px 20px 5px 10px}
+.score .k{white-space:nowrap}
+@media (max-width:760px){.pm{max-width:100%}.pm .score{min-width:78px;padding:5px 16px 4px 7px}}

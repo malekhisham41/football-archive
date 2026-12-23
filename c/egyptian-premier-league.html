@@ -44,14 +44,14 @@
       <div class="match">
         <div class="d">15 Sep</div>
         <div class="t"><a href="https://www.youtube.com/watch?v=ufR1FFDzVJU" target="_blank" rel="noopener">El Koroum v Zamalek</a></div>
-        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Tap to see</span></button>
         <div class="c">Egyptian Premier League</div>
         <div class="b ">Highlights · Ahmed Shobeir · 11:29</div>
         <a class="go" href="https://www.youtube.com/watch?v=ufR1FFDzVJU" target="_blank" rel="noopener">Watch &#8599;</a>
       </div><div class="match">
         <div class="d">21 Sep</div>
         <div class="t"><a href="https://www.youtube.com/watch?v=0eUEi6ElrCg" target="_blank" rel="noopener">Zamalek v El Tersana</a></div>
-        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Tap to see</span></button>
         <div class="c">Egyptian Premier League</div>
         <div class="b ">Highlights · 8:23</div>
         <a class="go" href="https://www.youtube.com/watch?v=0eUEi6ElrCg" target="_blank" rel="noopener">Watch &#8599;</a>
@@ -88,7 +88,7 @@
         s.classList.toggle('on', on);
         const v = s.dataset.score;
         s.querySelector('.v').textContent = '—';
-        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Result';
+        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Tap to see';
         if (on && v) s.querySelector('.v').textContent = v;
       });
     }

@@ -44,7 +44,7 @@
       <div class="match">
         <div class="d">13 Aug</div>
         <div class="t"><a href="https://www.youtube.com/watch?v=187yUNoTcGw" target="_blank" rel="noopener">Chelsea v Manchester United</a></div>
-        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Result</span></button>
+        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Tap to see</span></button>
         <div class="c">Charity Shield · Wembley</div>
         <div class="b full">Full match · 1:48</div>
         <a class="go" href="https://www.youtube.com/watch?v=187yUNoTcGw" target="_blank" rel="noopener">Watch &#8599;</a>
@@ -81,7 +81,7 @@
         s.classList.toggle('on', on);
         const v = s.dataset.score;
         s.querySelector('.v').textContent = '—';
-        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Result';
+        s.querySelector('.k').textContent = on ? (v ? '' : 'not verified') : 'Tap to see';
         if (on && v) s.querySelector('.v').textContent = v;
       });
     }
