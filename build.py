@@ -1724,6 +1724,8 @@ def _clean_transfers(rows, side):
         club = ((r.get("from") if side == "in" else r.get("to")) or "").strip()
         if not club:
             continue
+        if re.search(r"\d{4}", club):
+            continue
         fee = re.sub(r"\[\d+\]", "", (r.get("fee") or "")).strip()
         date = re.sub(r"\[\d+\]", "", (r.get("date") or "")).strip()
         out.append({"player": pl, "club": club, "fee": fee, "date": date,
