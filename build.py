@@ -258,7 +258,7 @@ COMPS = [
    format="Knockout with replays, first round to the final", status="open",
    facts=[("Winner","Liverpool"),("Final","2&#8211;1 v Arsenal")],
    intro="The 2000/01 FA Cup ran from November to May; Liverpool won it in Cardiff.",
-   note="Built: all 159 matches including replays, first round to the final."),
+   note="Built: every match including replays, first round to the final."),
 
  dict(id="league-cup", name="League Cup", short="League Cup", region="England", group="Domestic · England",
    format="Knockout", status="mapped",
@@ -2413,7 +2413,7 @@ def build_fa_cup():
   <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
   <div class="kicker"><div class="rule"></div><span>England</span></div>
   <h1>FA<br>Cup</h1>
-  <div class="comp-sub">159 matches &#183; first round to the final &#183; November 2000 &#8212; May 2001</div>
+  <div class="comp-sub">{total + 1} matches &#183; first round to the final &#183; November 2000 &#8212; May 2001</div>
   <div class="facts-row">{facts_html}</div>
 </section>
 <div class="wrap">
