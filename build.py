@@ -1523,7 +1523,13 @@ def build_la_liga():
     rounds, table = d["rounds"], d["table"]
 
     clubs = sorted(r["team"] for r in table)
-    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+    _esq = json.load(open(os.path.join(OUT, "data", "clubs_es_squad.json")))
+    def _cglink(c):
+        sl = CREST.get(c)
+        if sl and c in _esq:
+            return f'<a class="cglink" href="club/es-{sl}.html"><div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div></a>'
+        return f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>'
+    clubgrid = "".join(_cglink(c) for c in clubs)
 
     def note_for(t):
         for r in table:
@@ -1795,6 +1801,50 @@ def build_club_pages():
     print("club pages built:", made)
 
 
+
+def build_es_club_pages():
+    import json
+    sq = json.load(open(os.path.join(OUT, "data", "clubs_es_squad.json")))
+    os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
+    made = 0
+    for club, d in sq.items():
+        slug = CREST.get(club) or d["slug"]
+        squad = d["squad"]
+        squad_rows = "".join(
+            f'<tr><td class="pos">{pl["no"]}</td><td class="l">{esc(pl["name"])}</td>'
+            f'<td>{pl["pos"]}</td><td>{esc(pl["dob"])}</td><td class="l">{esc(pl["birth"])}</td>'
+            f'<td class="l">{esc(pl["prev"])}</td></tr>' for pl in squad)
+        squad_tbl = ('<table class="pl-tbl"><thead><tr><th>No</th><th class="l">Player</th><th>Pos</th>'
+                     '<th>Born</th><th class="l">Birthplace</th><th class="l">Previous club</th></tr></thead>'
+                     f'<tbody>{squad_rows}</tbody></table>')
+        body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/la-liga.html">La Liga</a></div>
+  <div class="kicker"><div class="rule"></div><span>La Liga &#183; 2000/01</span></div>
+  <h1>{esc(club)}</h1>
+  <div class="comp-sub">{len(squad)} players in the squad list</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="squad"><div class="no">01</div><h2>The squad</h2><div class="fill"></div>
+    <div class="meta">{len(squad)} players</div></div>
+  {squad_tbl}
+  <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals and departures</h2><div class="fill"></div>
+    <div class="meta">Not sourced yet</div></div>
+  <p class="lede">No transfer list for this club's 2000/01 season has been sourced yet. Spanish club season articles on Wikipedia are far thinner than the English ones, so rather than guess or leave an empty table, this page says so and stops.</p>
+  <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
+    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Spanish league. Not carried: transfer lists, lineups, appearances and goals.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>La Liga 2000/01</h3><p>The table, the 20 clubs and all 380 matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../../c/la-liga.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
+  </div>
+</div>
+"""
+        doc = page(f"{club} 2000/01 — Anno Zero", body, root="../../", active="season")
+        open(os.path.join(OUT, "c", "club", "es-" + slug + ".html"), "w").write(doc)
+        made += 1
+    print("la liga club pages built:", made)
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages()
     print("built:", sorted(os.listdir(OUT)))

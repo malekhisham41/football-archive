@@ -1,0 +1,4945 @@
+{
+ "Alavés": {
+  "slug": "alaves",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Martin Herrera",
+    "pos": "G",
+    "dob": "13-09-70",
+    "birth": "Rio Puerto",
+    "prev": "FerroCarril Oeste"
+   },
+   {
+    "no": "2",
+    "name": "Cosmin Contra",
+    "pos": "D",
+    "dob": "15-12-75",
+    "birth": "Timisoara",
+    "prev": "Steaua Bucharest"
+   },
+   {
+    "no": "3",
+    "name": "Ibón Begoña",
+    "pos": "D",
+    "dob": "17-11-73",
+    "birth": "Bilbao",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "4",
+    "name": "Dan Eggen",
+    "pos": "D",
+    "dob": "13-01-70",
+    "birth": "Oslo",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "5",
+    "name": "Antonio Karmona",
+    "pos": "D",
+    "dob": "24-03-68",
+    "birth": "Bermeo",
+    "prev": "Eibar"
+   },
+   {
+    "no": "6",
+    "name": "óscar Téllez",
+    "pos": "D",
+    "dob": "02-04-75",
+    "birth": "Madrid",
+    "prev": "Villarreal"
+   },
+   {
+    "no": "7",
+    "name": "Delfi Geli",
+    "pos": "D",
+    "dob": "22-04-69",
+    "birth": "Salt",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "9",
+    "name": "Javi Moreno",
+    "pos": "F",
+    "dob": "10-09-74",
+    "birth": "Silla",
+    "prev": "Yeclano"
+   },
+   {
+    "no": "10",
+    "name": "Pablo",
+    "pos": "M",
+    "dob": "21-05-70",
+    "birth": "Vitoria",
+    "prev": "Levante"
+   },
+   {
+    "no": "11",
+    "name": "Magno",
+    "pos": "F",
+    "dob": "26-02-74",
+    "birth": "Curitiba",
+    "prev": "Groningen"
+   },
+   {
+    "no": "14",
+    "name": "Jordi Cruyff",
+    "pos": "M",
+    "dob": "09-02-74",
+    "birth": "Amsterdam",
+    "prev": "Manchester U"
+   },
+   {
+    "no": "15",
+    "name": "Iván Tomic",
+    "pos": "M",
+    "dob": "05-01-76",
+    "birth": "Belgrade",
+    "prev": "Roma"
+   },
+   {
+    "no": "16",
+    "name": "Hermes Desio",
+    "pos": "M",
+    "dob": "20-01-70",
+    "birth": "Rosario",
+    "prev": "Salamanca"
+   },
+   {
+    "no": "17",
+    "name": "Raúl Gañan",
+    "pos": "D",
+    "dob": "22-12-74",
+    "birth": "Bilbao",
+    "prev": "Barakaldo"
+   },
+   {
+    "no": "18",
+    "name": "Martin Astudillo",
+    "pos": "F",
+    "dob": "10-07-77",
+    "birth": "Mendoza",
+    "prev": "Gimnasia de Jujuy"
+   },
+   {
+    "no": "19",
+    "name": "Iván Alonso",
+    "pos": "F",
+    "dob": "10-04-79",
+    "birth": "Montevideo",
+    "prev": "River Plate [URU]"
+   },
+   {
+    "no": "20",
+    "name": "Jorge Azkoitia",
+    "pos": "M",
+    "dob": "27-07-74",
+    "birth": "Bilbao",
+    "prev": "Sestao"
+   },
+   {
+    "no": "21",
+    "name": "Mario",
+    "pos": "M",
+    "dob": "22-05-80",
+    "birth": "Málaga",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "23",
+    "name": "Jurica Vucko",
+    "pos": "F",
+    "dob": "08-10-76",
+    "birth": "Split",
+    "prev": "Hajduk Split"
+   },
+   {
+    "no": "24",
+    "name": "Pablo Brandan",
+    "pos": "D",
+    "dob": "05-03-83",
+    "birth": "Merlo",
+    "prev": "Huracan"
+   },
+   {
+    "no": "25",
+    "name": "Kike",
+    "pos": "G",
+    "dob": "20-01-71",
+    "birth": "Barakaldo",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "26",
+    "name": "Nacho Zaragoza",
+    "pos": "M",
+    "dob": "27-02-79",
+    "birth": "Alicante",
+    "prev": "Real Murcia"
+   },
+   {
+    "no": "27",
+    "name": "Asier Salcedo",
+    "pos": "M",
+    "dob": "04-09-80",
+    "birth": "Vitoria",
+    "prev": "Alavés B"
+   },
+   {
+    "no": "28",
+    "name": "Josu Sarriegi",
+    "pos": "D",
+    "dob": "10-01-79",
+    "birth": "Lazcano",
+    "prev": "Beasaín"
+   },
+   {
+    "no": "30",
+    "name": "Juan Epitié",
+    "pos": "M",
+    "dob": "12-10-76",
+    "birth": "Manresa",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "32",
+    "name": "José Javier Etxarri",
+    "pos": "D",
+    "dob": "12-05-78",
+    "birth": "Estella",
+    "prev": "Alavés B"
+   },
+   {
+    "no": "22",
+    "name": "Josete",
+    "pos": "D",
+    "dob": "12-03-70",
+    "birth": "Huesca",
+    "prev": "Lleida"
+   },
+   {
+    "no": "8",
+    "name": "Vlatko Djolonga",
+    "pos": "D",
+    "dob": "30-09-76",
+    "birth": "Split",
+    "prev": "Hajduk Split"
+   }
+  ]
+ },
+ "Athletic Bilbao": {
+  "slug": "abilbao",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Iñaki Lafuente",
+    "pos": "G",
+    "dob": "24-01-76",
+    "birth": "Barakaldo",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "3",
+    "name": "óskar Vales",
+    "pos": "D",
+    "dob": "13-09-74",
+    "birth": "Bilbao",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "4",
+    "name": "Rafael Alkorta",
+    "pos": "D",
+    "dob": "16-09-68",
+    "birth": "Bilbao",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "5",
+    "name": "Felipe Gurendez",
+    "pos": "M",
+    "dob": "18-11-75",
+    "birth": "Vitoria",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "6",
+    "name": "Josu Urrutia",
+    "pos": "M",
+    "dob": "10-04-68",
+    "birth": "Bilbao",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "7",
+    "name": "Andoni Imaz",
+    "pos": "M",
+    "dob": "05-09-71",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad"
+   },
+   {
+    "no": "8",
+    "name": "Julen Guerrero",
+    "pos": "F",
+    "dob": "07-01-74",
+    "birth": "Portugalete",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "9",
+    "name": "Santiago Ezquerro",
+    "pos": "F",
+    "dob": "14-12-76",
+    "birth": "Calahorra",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "10",
+    "name": "Aitor Larrazabal",
+    "pos": "D",
+    "dob": "21-06-71",
+    "birth": "Bilbao",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "11",
+    "name": "José María Lacruz",
+    "pos": "D",
+    "dob": "25-04-78",
+    "birth": "Pamplona",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "12",
+    "name": "Carlos García",
+    "pos": "D",
+    "dob": "13-08-70",
+    "birth": "Durango",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "13",
+    "name": "Imanol Etxeberría",
+    "pos": "G",
+    "dob": "27-03-73",
+    "birth": "Guipuzcoa",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "14",
+    "name": "Roberto Rios",
+    "pos": "D",
+    "dob": "08-10-71",
+    "birth": "Bilbao",
+    "prev": "Betis"
+   },
+   {
+    "no": "15",
+    "name": "Carlos Merino",
+    "pos": "M",
+    "dob": "15-03-80",
+    "birth": "Bilbao",
+    "prev": "Nottingham F"
+   },
+   {
+    "no": "16",
+    "name": "Francisco Yeste",
+    "pos": "M",
+    "dob": "06-12-79",
+    "birth": "Bilbao",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "17",
+    "name": "Joseba Etxeberría",
+    "pos": "F",
+    "dob": "05-09-77",
+    "birth": "Elgoibar",
+    "prev": "Real Sociedad"
+   },
+   {
+    "no": "18",
+    "name": "Bittor Alkiza",
+    "pos": "M",
+    "dob": "26-10-70",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad"
+   },
+   {
+    "no": "19",
+    "name": "Mikel Lasa",
+    "pos": "D",
+    "dob": "09-09-71",
+    "birth": "Legorreta",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "20",
+    "name": "Ismael Urzaiz",
+    "pos": "F",
+    "dob": "07-10-71",
+    "birth": "Tudela",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "21",
+    "name": "Iñigo Larrainzar",
+    "pos": "D",
+    "dob": "05-06-71",
+    "birth": "Pamplona",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "22",
+    "name": "Javi González",
+    "pos": "M",
+    "dob": "22-03-74",
+    "birth": "Barakaldo",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "23",
+    "name": "Tiko",
+    "pos": "M",
+    "dob": "15-09-76",
+    "birth": "Pamplona",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "24",
+    "name": "Pablo Orbaiz",
+    "pos": "D",
+    "dob": "06-02-79",
+    "birth": "Pamplona",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "25",
+    "name": "Daniel Aranzubia",
+    "pos": "G",
+    "dob": "18-09-79",
+    "birth": "Logroño",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "27",
+    "name": "Asier Del Horno",
+    "pos": "D",
+    "dob": "19-01-81",
+    "birth": "Barakaldo",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "30",
+    "name": "Igor Cuesta",
+    "pos": "D",
+    "dob": "12-11-78",
+    "birth": "Portugalete",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "35",
+    "name": "David Asensio",
+    "pos": "F",
+    "dob": "31-05-80",
+    "birth": "Usurbil",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "36",
+    "name": "David Karanka",
+    "pos": "F",
+    "dob": "24-04-78",
+    "birth": "Vitoria",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "37",
+    "name": "David Cuéllar",
+    "pos": "M",
+    "dob": "01-11-79",
+    "birth": "Pamplona",
+    "prev": "Athletic Bilbao B"
+   },
+   {
+    "no": "38",
+    "name": "Unai Expósito",
+    "pos": "D",
+    "dob": "23-01-80",
+    "birth": "Barakaldo",
+    "prev": "Athletic Bilbao B"
+   }
+  ]
+ },
+ "Barcelona": {
+  "slug": "barce",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Richard Dutruel",
+    "pos": "G",
+    "dob": "24-12-72",
+    "birth": "Thonon-le-Bains",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "2",
+    "name": "Michael Reiziger",
+    "pos": "D",
+    "dob": "03-05-73",
+    "birth": "Amstelveev",
+    "prev": "Milan"
+   },
+   {
+    "no": "3",
+    "name": "Frank De Boer",
+    "pos": "D",
+    "dob": "15-05-70",
+    "birth": "Hoorn",
+    "prev": "Ajax"
+   },
+   {
+    "no": "4",
+    "name": "Josep Guardiola",
+    "pos": "M",
+    "dob": "18-01-71",
+    "birth": "Palmarés",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "5",
+    "name": "Abelardo Fernández",
+    "pos": "D",
+    "dob": "19-03-70",
+    "birth": "Gijón",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "6",
+    "name": "Iván de la Peña",
+    "pos": "M",
+    "dob": "06-05-76",
+    "birth": "Santander",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "7",
+    "name": "Alfonso Peréz",
+    "pos": "F",
+    "dob": "26-09-72",
+    "birth": "Madrid",
+    "prev": "Betis"
+   },
+   {
+    "no": "8",
+    "name": "Philip Cocu",
+    "pos": "M",
+    "dob": "29-10-70",
+    "birth": "Eindhoven",
+    "prev": "PSV Eindhoven"
+   },
+   {
+    "no": "9",
+    "name": "Patrick Kluivert",
+    "pos": "F",
+    "dob": "01-09-76",
+    "birth": "Amsterdam",
+    "prev": "Milan"
+   },
+   {
+    "no": "10",
+    "name": "Rivaldo",
+    "pos": "M",
+    "dob": "19-04-72",
+    "birth": "Recife",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "11",
+    "name": "Marc Overmars",
+    "pos": "M",
+    "dob": "29-03-73",
+    "birth": "Ernst",
+    "prev": "Arsenal"
+   },
+   {
+    "no": "12",
+    "name": "Sergi Barjuán",
+    "pos": "D",
+    "dob": "28-12-71",
+    "birth": "Les Franqueses",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "14",
+    "name": "Gerard",
+    "pos": "M",
+    "dob": "12-03-77",
+    "birth": "Barcelona",
+    "prev": "Valencia"
+   },
+   {
+    "no": "15",
+    "name": "Marcelo",
+    "pos": "D",
+    "dob": "16-10-81",
+    "birth": "Calore",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "16",
+    "name": "Xavi",
+    "pos": "M",
+    "dob": "25-01-80",
+    "birth": "Barcelona",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "17",
+    "name": "Emmanuel Petit",
+    "pos": "M",
+    "dob": "22-09-70",
+    "birth": "Dieppe",
+    "prev": "Arsenal"
+   },
+   {
+    "no": "18",
+    "name": "Gabri",
+    "pos": "M",
+    "dob": "10-02-79",
+    "birth": "Sallent",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "19",
+    "name": "Dani",
+    "pos": "F",
+    "dob": "22-12-74",
+    "birth": "Barcelona",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "20",
+    "name": "Simão Sabrosa",
+    "pos": "F",
+    "dob": "31-10-79",
+    "birth": "Constantim",
+    "prev": "Sporting CP"
+   },
+   {
+    "no": "21",
+    "name": "Luis Enrique",
+    "pos": "M",
+    "dob": "08-05-70",
+    "birth": "Gijón",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "23",
+    "name": "Boudewijn Zenden",
+    "pos": "M",
+    "dob": "15-08-76",
+    "birth": "Maastricht",
+    "prev": "PSV"
+   },
+   {
+    "no": "24",
+    "name": "Carles Puyol",
+    "pos": "D",
+    "dob": "13-04-78",
+    "birth": "Lleida",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "25",
+    "name": "Francesco Arnau",
+    "pos": "G",
+    "dob": "23-03-75",
+    "birth": "Les Planes",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "26",
+    "name": "Iván Javier Cuadrado",
+    "pos": "D",
+    "dob": "21-02-79",
+    "birth": "Salamanca",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "27",
+    "name": "Thiago Motta",
+    "pos": "M",
+    "dob": "28-08-82",
+    "birth": "San Bernardo",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "28",
+    "name": "Sergio Santamaría",
+    "pos": "F",
+    "dob": "16-07-80",
+    "birth": "Málaga",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "29",
+    "name": "Nano",
+    "pos": "F",
+    "dob": "20-04-82",
+    "birth": "La Coruña",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "30",
+    "name": "David Bermudo",
+    "pos": "D",
+    "dob": "14-01-79",
+    "birth": "S.Coloma de Gramanet",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "32",
+    "name": "Fernando Navarro",
+    "pos": "D",
+    "dob": "25-06-82",
+    "birth": "Barcelona",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "34",
+    "name": "Roberto Trashorras",
+    "pos": "M",
+    "dob": "28-02-81",
+    "birth": "Rabade",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "35",
+    "name": "José Manuel Reina",
+    "pos": "G",
+    "dob": "31-08-82",
+    "birth": "Madrid",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "36",
+    "name": "Victor Valdés",
+    "pos": "G",
+    "dob": "14-01-82",
+    "birth": "Barcelona",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "37",
+    "name": "Dani Tortolero",
+    "pos": "D",
+    "dob": "06-09-81",
+    "birth": "Esplugues de Llobregat",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "15",
+    "name": "Jari Litmanen",
+    "pos": "F",
+    "dob": "20-02-71",
+    "birth": "Lahti",
+    "prev": "Liverpool"
+   },
+   {
+    "no": "33",
+    "name": "Mikel Arteta",
+    "pos": "M",
+    "dob": "26-03-82",
+    "birth": "San Sebastián",
+    "prev": "Paris St-Germain"
+   }
+  ]
+ },
+ "Celta Vigo": {
+  "slug": "celta",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Pablo Cavallero",
+    "pos": "G",
+    "dob": "13-04-74",
+    "birth": "Lomas de Zamora",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "2",
+    "name": "Juan Velasco",
+    "pos": "D",
+    "dob": "17-05-77",
+    "birth": "Seville",
+    "prev": "Sevilla"
+   },
+   {
+    "no": "3",
+    "name": "Rafael Berges",
+    "pos": "D",
+    "dob": "21-01-71",
+    "birth": "Córdoba",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "4",
+    "name": "Fernando Cáceres",
+    "pos": "D",
+    "dob": "07-02-69",
+    "birth": "San Isidrio",
+    "prev": "Valencia"
+   },
+   {
+    "no": "5",
+    "name": "Everton Giovanella",
+    "pos": "M",
+    "dob": "13-09-70",
+    "birth": "Caixas do Sul",
+    "prev": "Salamanca"
+   },
+   {
+    "no": "6",
+    "name": "Tomás",
+    "pos": "M",
+    "dob": "25-11-70",
+    "birth": "Ponferrada",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "7",
+    "name": "Vagner",
+    "pos": "M",
+    "dob": "19-03-73",
+    "birth": "Bauru",
+    "prev": "São Paulo"
+   },
+   {
+    "no": "8",
+    "name": "Valeri Karpin",
+    "pos": "M",
+    "dob": "02-02-69",
+    "birth": "Tallin",
+    "prev": "Valencia"
+   },
+   {
+    "no": "9",
+    "name": "Pablo Couñago",
+    "pos": "F",
+    "dob": "09-08-79",
+    "birth": "Pontevedra",
+    "prev": "Celta B"
+   },
+   {
+    "no": "10",
+    "name": "Alexander Mostovoi",
+    "pos": "F",
+    "dob": "22-08-68",
+    "birth": "St Petersburg",
+    "prev": "Strasbourg"
+   },
+   {
+    "no": "11",
+    "name": "Gustavo López",
+    "pos": "M",
+    "dob": "13-04-73",
+    "birth": "Valentin Alsina",
+    "prev": "Zaragoza"
+   },
+   {
+    "no": "12",
+    "name": "Juan José Jayo",
+    "pos": "M",
+    "dob": "20-01-73",
+    "birth": "Lima",
+    "prev": "Unión (Santa Fe)"
+   },
+   {
+    "no": "13",
+    "name": "José Manuel Pinto",
+    "pos": "G",
+    "dob": "08-11-75",
+    "birth": "Cádiz",
+    "prev": "Betis"
+   },
+   {
+    "no": "14",
+    "name": "Juanfran",
+    "pos": "D",
+    "dob": "15-07-76",
+    "birth": "Valencia",
+    "prev": "Valencia"
+   },
+   {
+    "no": "15",
+    "name": "Doriva",
+    "pos": "M",
+    "dob": "28-05-72",
+    "birth": "São Paulo",
+    "prev": "Sampdoria"
+   },
+   {
+    "no": "16",
+    "name": "Francisco Noguerol",
+    "pos": "D",
+    "dob": "09-07-76",
+    "birth": "Ourense",
+    "prev": "Celta B"
+   },
+   {
+    "no": "17",
+    "name": "Benni McCarthy",
+    "pos": "F",
+    "dob": "11-12-77",
+    "birth": "Ciudad de Cabo",
+    "prev": "Ajax"
+   },
+   {
+    "no": "18",
+    "name": "Pablo Coira",
+    "pos": "D",
+    "dob": "18-10-79",
+    "birth": "Pontevedra",
+    "prev": "Compostela"
+   },
+   {
+    "no": "19",
+    "name": "Goran Djorovic",
+    "pos": "M",
+    "dob": "11-11-71",
+    "birth": "Pristina",
+    "prev": "Crvena Zvezda"
+   },
+   {
+    "no": "20",
+    "name": "Jesuli",
+    "pos": "F",
+    "dob": "24-01-78",
+    "birth": "Sevilla",
+    "prev": "Sevilla"
+   },
+   {
+    "no": "21",
+    "name": "Sergio Fernández",
+    "pos": "D",
+    "dob": "23-05-77",
+    "birth": "Avilés",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "22",
+    "name": "Edú",
+    "pos": "M",
+    "dob": "10-01-79",
+    "birth": "São Paulo",
+    "prev": "São Paulo"
+   },
+   {
+    "no": "23",
+    "name": "Yago",
+    "pos": "D",
+    "dob": "19-08-79",
+    "birth": "Abidjan",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "24",
+    "name": "Catanha",
+    "pos": "F",
+    "dob": "06-03-72",
+    "birth": "Recife",
+    "prev": "Málaga"
+   },
+   {
+    "no": "25",
+    "name": "Eduardo Berizzo",
+    "pos": "D",
+    "dob": "13-10-69",
+    "birth": "Cruz Alta",
+    "prev": "Marseille"
+   },
+   {
+    "no": "26",
+    "name": "Roberto",
+    "pos": "G",
+    "dob": "25-01-79",
+    "birth": "Chantada",
+    "prev": "Celta B"
+   },
+   {
+    "no": "27",
+    "name": "Jonathan",
+    "pos": "M",
+    "dob": "28-02-82",
+    "birth": "Moaña",
+    "prev": "Celta B"
+   },
+   {
+    "no": "28",
+    "name": "Jorge",
+    "pos": "M",
+    "dob": "",
+    "birth": "",
+    "prev": "Celta B"
+   },
+   {
+    "no": "29",
+    "name": "Borja Oubiña",
+    "pos": "M",
+    "dob": "17-05-82",
+    "birth": "Vigo",
+    "prev": "Celta B"
+   },
+   {
+    "no": "30",
+    "name": "Óscar",
+    "pos": "F",
+    "dob": "",
+    "birth": "",
+    "prev": "Celta B"
+   },
+   {
+    "no": "25",
+    "name": "Pablo Cavallero",
+    "pos": "G",
+    "dob": "13-04-74",
+    "birth": "Lomas de Zamora",
+    "prev": "Re-Registered (1)"
+   },
+   {
+    "no": "12",
+    "name": "Manolo",
+    "pos": "M",
+    "dob": "25-01-76",
+    "birth": "Gijón",
+    "prev": "De-Registered"
+   }
+  ]
+ },
+ "Deportivo La Coruña": {
+  "slug": "lacoruna",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Jacques Songo'o",
+    "pos": "G",
+    "dob": "17-03-64",
+    "birth": "Sakbayenne",
+    "prev": "Metz"
+   },
+   {
+    "no": "2",
+    "name": "Manuel Pablo",
+    "pos": "D",
+    "dob": "25-01-76",
+    "birth": "Arucas",
+    "prev": "Las Palmas"
+   },
+   {
+    "no": "3",
+    "name": "Enrique Romero",
+    "pos": "D",
+    "dob": "23-06-71",
+    "birth": "Jerez de la Frontera",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "4",
+    "name": "Noureddine Naybet",
+    "pos": "D",
+    "dob": "10-02-70",
+    "birth": "Casablanca",
+    "prev": "Sporting CP"
+   },
+   {
+    "no": "5",
+    "name": "César Martin",
+    "pos": "D",
+    "dob": "02-04-77",
+    "birth": "Oviedo",
+    "prev": "Oviedo"
+   },
+   {
+    "no": "6",
+    "name": "Mauro Silva",
+    "pos": "M",
+    "dob": "12-01-68",
+    "birth": "São Bernardo",
+    "prev": "Bragantino"
+   },
+   {
+    "no": "7",
+    "name": "Roy Makaay",
+    "pos": "F",
+    "dob": "09-03-75",
+    "birth": "Wijchen",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "8",
+    "name": "Djalminha",
+    "pos": "M",
+    "dob": "09-12-70",
+    "birth": "Santos",
+    "prev": "Palmeiras"
+   },
+   {
+    "no": "9",
+    "name": "Diego Tristán",
+    "pos": "F",
+    "dob": "05-01-76",
+    "birth": "La Algaba",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "10",
+    "name": "Fran",
+    "pos": "M",
+    "dob": "14-07-69",
+    "birth": "Carreira-Riveira",
+    "prev": "Deportivo B"
+   },
+   {
+    "no": "11",
+    "name": "José Turu Flores",
+    "pos": "F",
+    "dob": "16-05-71",
+    "birth": "Buenos Aires",
+    "prev": "Las Palmas"
+   },
+   {
+    "no": "12",
+    "name": "Lionel Scaloni",
+    "pos": "M",
+    "dob": "16-05-78",
+    "birth": "Rosario",
+    "prev": "Estudiantes (LP)"
+   },
+   {
+    "no": "13",
+    "name": "José Molina",
+    "pos": "G",
+    "dob": "08-08-70",
+    "birth": "Valencia",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "14",
+    "name": "Emerson",
+    "pos": "M",
+    "dob": "12-04-72",
+    "birth": "Rio de Janeiro",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "15",
+    "name": "Juan Capdevila",
+    "pos": "D",
+    "dob": "02-03-78",
+    "birth": "Tarrega",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "16",
+    "name": "César Sampaio",
+    "pos": "M",
+    "dob": "30-03-68",
+    "birth": "São Paulo",
+    "prev": "Palmeiras"
+   },
+   {
+    "no": "17",
+    "name": "Walter Pandiani",
+    "pos": "F",
+    "dob": "27-04-76",
+    "birth": "Montevideo",
+    "prev": "Peñarol"
+   },
+   {
+    "no": "18",
+    "name": "Victor Sánchez",
+    "pos": "F",
+    "dob": "23-02-76",
+    "birth": "Madrid",
+    "prev": "Racing Santander"
+   },
+   {
+    "no": "19",
+    "name": "Salaheddine Bassir",
+    "pos": "F",
+    "dob": "05-09-72",
+    "birth": "Casablanca",
+    "prev": "Lille"
+   },
+   {
+    "no": "20",
+    "name": "Donato",
+    "pos": "M",
+    "dob": "30-12-62",
+    "birth": "Rio de Janeiro",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "21",
+    "name": "Juan Carlos Valerón",
+    "pos": "M",
+    "dob": "17-06-75",
+    "birth": "Las Palmas",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "22",
+    "name": "Hélder",
+    "pos": "D",
+    "dob": "21-03-71",
+    "birth": "Luanda",
+    "prev": "Benfica"
+   },
+   {
+    "no": "23",
+    "name": "Aldo Duscher",
+    "pos": "M",
+    "dob": "29-03-79",
+    "birth": "Esquel",
+    "prev": "Sporting CP"
+   },
+   {
+    "no": "24",
+    "name": "Slavisa Jokanovic",
+    "pos": "M",
+    "dob": "16-08-68",
+    "birth": "Novi Sad",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "25",
+    "name": "Fernando",
+    "pos": "M",
+    "dob": "12-09-71",
+    "birth": "Madrid",
+    "prev": "Betis"
+   },
+   {
+    "no": "26",
+    "name": "Dani Mallo",
+    "pos": "G",
+    "dob": "25-01-79",
+    "birth": "La Coruña",
+    "prev": "Deportivo B"
+   },
+   {
+    "no": "43",
+    "name": "Petr Kouba",
+    "pos": "G",
+    "dob": "28-01-69",
+    "birth": "Prague",
+    "prev": "Viktoria Zizkov"
+   },
+   {
+    "no": "19",
+    "name": "Luis Miguel Ramis",
+    "pos": "D",
+    "dob": "25-07-70",
+    "birth": "Tarragona",
+    "prev": "Racing Santander"
+   }
+  ]
+ },
+ "Espanyol": {
+  "slug": "espanyol",
+  "squad": [
+   {
+    "no": "1",
+    "name": "José Luis Mora",
+    "pos": "G",
+    "dob": "12-07-73",
+    "birth": "Aranjuez",
+    "prev": "Oviedo"
+   },
+   {
+    "no": "2",
+    "name": "Cristóbal",
+    "pos": "D",
+    "dob": "21-08-67",
+    "birth": "Priego",
+    "prev": "Oviedo"
+   },
+   {
+    "no": "3",
+    "name": "Pablo Rotchen",
+    "pos": "D",
+    "dob": "23-04-73",
+    "birth": "Buenos Aires",
+    "prev": "Independiente"
+   },
+   {
+    "no": "4",
+    "name": "Nando",
+    "pos": "D",
+    "dob": "30-10-67",
+    "birth": "Seville",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "6",
+    "name": "óscar García",
+    "pos": "M",
+    "dob": "26-04-73",
+    "birth": "Sabadell",
+    "prev": "Valencia"
+   },
+   {
+    "no": "7",
+    "name": "Toni Velamazán",
+    "pos": "M",
+    "dob": "22-01-77",
+    "birth": "Barcelona",
+    "prev": "Extremadura"
+   },
+   {
+    "no": "8",
+    "name": "Sergio Gonzalez",
+    "pos": "M",
+    "dob": "10-11-76",
+    "birth": "Barcelona",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "9",
+    "name": "Manuel Serrano",
+    "pos": "F",
+    "dob": "10-09-72",
+    "birth": "Barcelona",
+    "prev": "Alavés"
+   },
+   {
+    "no": "10",
+    "name": "Miguel Angel Benítez",
+    "pos": "F",
+    "dob": "19-05-70",
+    "birth": "Asunción",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "11",
+    "name": "Martín Posse",
+    "pos": "F",
+    "dob": "20-08-75",
+    "birth": "San Justo",
+    "prev": "Velez Sarsfeld"
+   },
+   {
+    "no": "12",
+    "name": "Délio César Toledo",
+    "pos": "D",
+    "dob": "10-02-76",
+    "birth": "Cecilio Báez",
+    "prev": "Udinese"
+   },
+   {
+    "no": "13",
+    "name": "Alfredo Argensó",
+    "pos": "G",
+    "dob": "04-11-74",
+    "birth": "Barcelona",
+    "prev": "Badajoz"
+   },
+   {
+    "no": "15",
+    "name": "Constantin Galca",
+    "pos": "M",
+    "dob": "08-03-72",
+    "birth": "Bucharest",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "16",
+    "name": "Antoni Soldevilla",
+    "pos": "D",
+    "dob": "19-12-78",
+    "birth": "Barcelona",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "17",
+    "name": "Nan Ribera",
+    "pos": "M",
+    "dob": "22-04-75",
+    "birth": "Girona",
+    "prev": "Figueres"
+   },
+   {
+    "no": "18",
+    "name": "Mauro Navas",
+    "pos": "D",
+    "dob": "20-10-74",
+    "birth": "Buenos Aires",
+    "prev": "Udinese"
+   },
+   {
+    "no": "19",
+    "name": "Moisés García Arteaga",
+    "pos": "M",
+    "dob": "01-09-69",
+    "birth": "Cádiz",
+    "prev": "Cádiz"
+   },
+   {
+    "no": "20",
+    "name": "Angel Morales",
+    "pos": "M",
+    "dob": "13-07-75",
+    "birth": "Barcelona",
+    "prev": "Alavés"
+   },
+   {
+    "no": "23",
+    "name": "Raúl Tamudo",
+    "pos": "F",
+    "dob": "19-10-77",
+    "birth": "Santa Coloma",
+    "prev": "Lleida"
+   },
+   {
+    "no": "24",
+    "name": "Roger García",
+    "pos": "M",
+    "dob": "15-12-76",
+    "birth": "Sabadell",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "25",
+    "name": "Akinori Nishizawa",
+    "pos": "F",
+    "dob": "18-06-76",
+    "birth": "Shizuoka",
+    "prev": "Cerezo Osaka"
+   },
+   {
+    "no": "26",
+    "name": "Salvador Balbuena",
+    "pos": "G",
+    "dob": "03-02-78",
+    "birth": "Teruel",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "27",
+    "name": "David García",
+    "pos": "D",
+    "dob": "16-01-81",
+    "birth": "Manresa",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "28",
+    "name": "Iván Díaz",
+    "pos": "M",
+    "dob": "10-07-78",
+    "birth": "Sabadell",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "29",
+    "name": "Bruno Saltor",
+    "pos": "M",
+    "dob": "01-10-81",
+    "birth": "Barcelona",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "30",
+    "name": "Alberto Lopo",
+    "pos": "M",
+    "dob": "05-05-80",
+    "birth": "Barcelona",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "31",
+    "name": "Gerard",
+    "pos": "D",
+    "dob": "08-10-78",
+    "birth": "Manlleu",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "32",
+    "name": "Javi López",
+    "pos": "M",
+    "dob": "19-11-81",
+    "birth": "Málaga",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "33",
+    "name": "Arnal",
+    "pos": "F",
+    "dob": "21-11-80",
+    "birth": "Girona",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "34",
+    "name": "Manolo Pérez",
+    "pos": "M",
+    "dob": "31-08-76",
+    "birth": "Barcelona",
+    "prev": "Espanyol B"
+   },
+   {
+    "no": "35",
+    "name": "Jordi Lardin",
+    "pos": "F",
+    "dob": "04-06-73",
+    "birth": "Manresa",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "21",
+    "name": "David Aganzo",
+    "pos": "F",
+    "dob": "10-01-81",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "5",
+    "name": "Mauricio Pochettino",
+    "pos": "D",
+    "dob": "12-03-72",
+    "birth": "Murphy",
+    "prev": "Paris St-Germain"
+   },
+   {
+    "no": "14",
+    "name": "Enrique De Lucas",
+    "pos": "M",
+    "dob": "17-08-78",
+    "birth": "Hospitalet de Llobregat",
+    "prev": "Paris St-Germain (On Loan)"
+   },
+   {
+    "no": "22",
+    "name": "Manel",
+    "pos": "F",
+    "dob": "03-11-73",
+    "birth": "Barcelona",
+    "prev": "Sporting Gijón (On Loan)"
+   }
+  ]
+ },
+ "Las Palmas": {
+  "slug": "laspalmas",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Zeljko Cicovic",
+    "pos": "G",
+    "dob": "16-09-70",
+    "birth": "Belgrade",
+    "prev": "Rad Belgrade"
+   },
+   {
+    "no": "3",
+    "name": "Ramón",
+    "pos": "D",
+    "dob": "25-11-74",
+    "birth": "Malagón",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "4",
+    "name": "Koldo Sarasúa",
+    "pos": "D",
+    "dob": "18-03-72",
+    "birth": "Barakaldo",
+    "prev": "Eibar"
+   },
+   {
+    "no": "5",
+    "name": "Paqui",
+    "pos": "D",
+    "dob": "06-12-70",
+    "birth": "Alicante",
+    "prev": "Hércules"
+   },
+   {
+    "no": "6",
+    "name": "Josico",
+    "pos": "M",
+    "dob": "06-01-75",
+    "birth": "Hellin",
+    "prev": "Albacete"
+   },
+   {
+    "no": "7",
+    "name": "José Eloy",
+    "pos": "F",
+    "dob": "14-06-71",
+    "birth": "Hellin",
+    "prev": "Levante"
+   },
+   {
+    "no": "8",
+    "name": "Paquito",
+    "pos": "M",
+    "dob": "12-08-69",
+    "birth": "Granda",
+    "prev": "Maspalomas"
+   },
+   {
+    "no": "9",
+    "name": "Orlando Suarez",
+    "pos": "F",
+    "dob": "21-11-72",
+    "birth": "Las Palmas",
+    "prev": "Las Palmas B"
+   },
+   {
+    "no": "11",
+    "name": "Mario Hector Turdó",
+    "pos": "F",
+    "dob": "01-01-79",
+    "birth": "Rosario",
+    "prev": "Rennes"
+   },
+   {
+    "no": "12",
+    "name": "Gabriel Schürrer",
+    "pos": "D",
+    "dob": "16-08-71",
+    "birth": "Buenos Aires",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "13",
+    "name": "Francisco Amador",
+    "pos": "G",
+    "dob": "13-12-68",
+    "birth": "Madrid",
+    "prev": "Extremadura"
+   },
+   {
+    "no": "14",
+    "name": "Alvaro",
+    "pos": "D",
+    "dob": "11-01-77",
+    "birth": "Mariópolis",
+    "prev": "São Paulo"
+   },
+   {
+    "no": "15",
+    "name": "Antonio Moreno",
+    "pos": "M",
+    "dob": "26-09-74",
+    "birth": "Badajoz",
+    "prev": "Badajoz"
+   },
+   {
+    "no": "16",
+    "name": "Pablo Lago",
+    "pos": "M",
+    "dob": "31-08-74",
+    "birth": "Gijón",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "17",
+    "name": "Robert Jarni",
+    "pos": "D",
+    "dob": "26-10-68",
+    "birth": "Cakovec",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "18",
+    "name": "Vinny Samways",
+    "pos": "M",
+    "dob": "27-10-68",
+    "birth": "Bethnal Green",
+    "prev": "Everton"
+   },
+   {
+    "no": "19",
+    "name": "Souleymane Oulare",
+    "pos": "F",
+    "dob": "16-10-72",
+    "birth": "Conakry",
+    "prev": "Fenerbahçe"
+   },
+   {
+    "no": "20",
+    "name": "Baiano",
+    "pos": "D",
+    "dob": "28-06-78",
+    "birth": "Capim Grosso",
+    "prev": "Santos"
+   },
+   {
+    "no": "21",
+    "name": "Edu Alonso",
+    "pos": "D",
+    "dob": "30-05-74",
+    "birth": "Bilbao",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "22",
+    "name": "Tomás Olías",
+    "pos": "D",
+    "dob": "04-02-69",
+    "birth": "Madrid",
+    "prev": "Betis"
+   },
+   {
+    "no": "23",
+    "name": "Jaime Ramón Molina",
+    "pos": "D",
+    "dob": "15-03-69",
+    "birth": "Estepona",
+    "prev": "Mérida"
+   },
+   {
+    "no": "25",
+    "name": "Nacho Gonzalez",
+    "pos": "G",
+    "dob": "17-12-71",
+    "birth": "Sarandi",
+    "prev": "Pachuca"
+   },
+   {
+    "no": "26",
+    "name": "Rubén Castro",
+    "pos": "M",
+    "dob": "27-06-81",
+    "birth": "Las Palmas",
+    "prev": "Las Palmas B"
+   },
+   {
+    "no": "27",
+    "name": "Jorge Larena",
+    "pos": "M",
+    "dob": "29-09-81",
+    "birth": "Las Palmas",
+    "prev": "Las Palmas B"
+   },
+   {
+    "no": "29",
+    "name": "Ángel",
+    "pos": "F",
+    "dob": "10-03-81",
+    "birth": "Santa Lucia de Tirajana",
+    "prev": "Las Palmas B"
+   },
+   {
+    "no": "30",
+    "name": "José Antonio Guayre",
+    "pos": "F",
+    "dob": "10-03-80",
+    "birth": "Las Palmas",
+    "prev": "Las Palmas B"
+   },
+   {
+    "no": "32",
+    "name": "Andrés Alberto",
+    "pos": "M",
+    "dob": "08-03-77",
+    "birth": "Las Palmas",
+    "prev": "Universidad Las Palmas"
+   },
+   {
+    "no": "11",
+    "name": "Oktay Dereliouglu",
+    "pos": "F",
+    "dob": "17-12-75",
+    "birth": "Istanbul",
+    "prev": "Trabzonspor"
+   },
+   {
+    "no": "26",
+    "name": "Jaime Ramón Molina",
+    "pos": "D",
+    "dob": "15-03-69",
+    "birth": "Estepona",
+    "prev": ""
+   },
+   {
+    "no": "2",
+    "name": "Alex Castro",
+    "pos": "D",
+    "dob": "20-12-74",
+    "birth": "Las Palmas",
+    "prev": "Tenerife (On Loan)"
+   },
+   {
+    "no": "10",
+    "name": "Thordur Gudjonsson",
+    "pos": "M",
+    "dob": "14-10-73",
+    "birth": "Akranes",
+    "prev": "Derby Co (On Loan)"
+   }
+  ]
+ },
+ "Málaga": {
+  "slug": "malaga",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Rafa",
+    "pos": "G",
+    "dob": "25-10-70",
+    "birth": "Avilés",
+    "prev": "Oviedo"
+   },
+   {
+    "no": "2",
+    "name": "Roberto Rojas",
+    "pos": "D",
+    "dob": "17-11-74",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "3",
+    "name": "Francisco Bravo",
+    "pos": "D",
+    "dob": "06-04-74",
+    "birth": "Málaga",
+    "prev": "Atlético Malagueno"
+   },
+   {
+    "no": "4",
+    "name": "Martin Rivas",
+    "pos": "D",
+    "dob": "17-02-77",
+    "birth": "Montevideo",
+    "prev": "Internazionale"
+   },
+   {
+    "no": "5",
+    "name": "Miguel Angel Roteta",
+    "pos": "D",
+    "dob": "16-01-70",
+    "birth": "San Sebastián",
+    "prev": "Jaén"
+   },
+   {
+    "no": "6",
+    "name": "Raúl Iznata",
+    "pos": "D",
+    "dob": "21-09-77",
+    "birth": "Pamplona",
+    "prev": "Torremolinos"
+   },
+   {
+    "no": "7",
+    "name": "José María Movilla",
+    "pos": "M",
+    "dob": "08-02-75",
+    "birth": "Madrid",
+    "prev": "Ourense"
+   },
+   {
+    "no": "8",
+    "name": "Francisco Manuel Ruano",
+    "pos": "M",
+    "dob": "16-07-74",
+    "birth": "Barcelona",
+    "prev": "Mérida"
+   },
+   {
+    "no": "9",
+    "name": "Darío Silva",
+    "pos": "F",
+    "dob": "02-11-72",
+    "birth": "Treinta y Tres",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "10",
+    "name": "Basti",
+    "pos": "F",
+    "dob": "21-06-74",
+    "birth": "Málaga",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "11",
+    "name": "Kiki Musampa",
+    "pos": "M",
+    "dob": "20-07-77",
+    "birth": "Kinshasa",
+    "prev": "Bordeaux"
+   },
+   {
+    "no": "12",
+    "name": "Vicente Valcarce",
+    "pos": "D",
+    "dob": "19-10-74",
+    "birth": "Lanzarote",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "13",
+    "name": "Pedro Contreras",
+    "pos": "G",
+    "dob": "07-01-72",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "14",
+    "name": "Edgar",
+    "pos": "F",
+    "dob": "07-08-77",
+    "birth": "Luanda",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "15",
+    "name": "Ismael",
+    "pos": "F",
+    "dob": "21-03-75",
+    "birth": "Pamplona",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "16",
+    "name": "Joaquin Agostinho",
+    "pos": "M",
+    "dob": "15-10-75",
+    "birth": "Paçis de Ferreira",
+    "prev": "Las Palmas"
+   },
+   {
+    "no": "18",
+    "name": "Francisco Rufete",
+    "pos": "M",
+    "dob": "20-11-76",
+    "birth": "Benejucar",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "19",
+    "name": "Fernando Sanz",
+    "pos": "D",
+    "dob": "04-01-74",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "20",
+    "name": "Ariel Silvio Zárate",
+    "pos": "M",
+    "dob": "13-07-73",
+    "birth": "Buenos Aires",
+    "prev": "Cádiz"
+   },
+   {
+    "no": "21",
+    "name": "Txomin Larrainzar",
+    "pos": "D",
+    "dob": "08-09-69",
+    "birth": "Pamplona",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "22",
+    "name": "Gonzalo De Los Santos",
+    "pos": "M",
+    "dob": "16-10-68",
+    "birth": "Salto",
+    "prev": "Mérida"
+   },
+   {
+    "no": "23",
+    "name": "Sandro",
+    "pos": "M",
+    "dob": "14-10-74",
+    "birth": "Las Galletas",
+    "prev": "Las Palmas"
+   },
+   {
+    "no": "24",
+    "name": "Manuel Canabal",
+    "pos": "F",
+    "dob": "30-11-74",
+    "birth": "Forcarei",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "25",
+    "name": "Julio César Dely Valdés",
+    "pos": "F",
+    "dob": "12-03-67",
+    "birth": "Colón",
+    "prev": "Oviedo"
+   },
+   {
+    "no": "26",
+    "name": "Josemi",
+    "pos": "D",
+    "dob": "15-11-79",
+    "birth": "Torremolinos",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "27",
+    "name": "Juanito",
+    "pos": "M",
+    "dob": "17-02-80",
+    "birth": "Málaga",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "28",
+    "name": "Juanma",
+    "pos": "F",
+    "dob": "29-05-81",
+    "birth": "Don Benito",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "29",
+    "name": "Andrés Pato",
+    "pos": "D",
+    "dob": "27-05-80",
+    "birth": "Puerto Real",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "31",
+    "name": "Juan Catalayud",
+    "pos": "G",
+    "dob": "21-12-79",
+    "birth": "Málaga",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "33",
+    "name": "Francisco Lara",
+    "pos": "G",
+    "dob": "26-03-80",
+    "birth": "Archidona",
+    "prev": "Málaga B"
+   },
+   {
+    "no": "17",
+    "name": "Awule Quaye",
+    "pos": "M",
+    "dob": "24-08-80",
+    "birth": "Accra",
+    "prev": "Hearts of Oak (On Loan)"
+   }
+  ]
+ },
+ "Mallorca": {
+  "slug": "mallorca",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Germán Burgos",
+    "pos": "G",
+    "dob": "16-04-69",
+    "birth": "Mar de Plata",
+    "prev": "River Plate"
+   },
+   {
+    "no": "2",
+    "name": "Armando Alvarez",
+    "pos": "D",
+    "dob": "18-07-70",
+    "birth": "Colmar",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "3",
+    "name": "Miquel Soler",
+    "pos": "D",
+    "dob": "13-03-65",
+    "birth": "Girona",
+    "prev": "Zaragoza"
+   },
+   {
+    "no": "5",
+    "name": "Fernando Niño",
+    "pos": "D",
+    "dob": "16-09-74",
+    "birth": "Cádiz",
+    "prev": "Xerez"
+   },
+   {
+    "no": "6",
+    "name": "Gustavo Lionel Siviero",
+    "pos": "D",
+    "dob": "13-09-69",
+    "birth": "Laguna Pavia",
+    "prev": "Lanús"
+   },
+   {
+    "no": "7",
+    "name": "Luis Carreras",
+    "pos": "D",
+    "dob": "24-09-72",
+    "birth": "Sant Pol de Mar",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "8",
+    "name": "Carlos Domínguez",
+    "pos": "F",
+    "dob": "18-09-76",
+    "birth": "Seville",
+    "prev": "Sevilla"
+   },
+   {
+    "no": "9",
+    "name": "Samuel Eto'o",
+    "pos": "F",
+    "dob": "10-03-81",
+    "birth": "Nkon",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "10",
+    "name": "Ariel Ibagaza",
+    "pos": "M",
+    "dob": "27-10-76",
+    "birth": "Buenos Aires",
+    "prev": "Lanús"
+   },
+   {
+    "no": "13",
+    "name": "Miki",
+    "pos": "G",
+    "dob": "20-12-75",
+    "birth": "Palma de Mallorca",
+    "prev": "Mallorca B"
+   },
+   {
+    "no": "14",
+    "name": "Javier Olaizola",
+    "pos": "D",
+    "dob": "28-11-69",
+    "birth": "San Sebastián",
+    "prev": "Eibar"
+   },
+   {
+    "no": "15",
+    "name": "Paco Soler",
+    "pos": "M",
+    "dob": "05-03-70",
+    "birth": "Palma de Mallorca",
+    "prev": "Mallorca B"
+   },
+   {
+    "no": "17",
+    "name": "Finidi George",
+    "pos": "M",
+    "dob": "15-04-71",
+    "birth": "Puthovcourt",
+    "prev": "Betis"
+   },
+   {
+    "no": "18",
+    "name": "Marcos Martin",
+    "pos": "M",
+    "dob": "17-09-68",
+    "birth": "Palma de Mallorca",
+    "prev": "Merida"
+   },
+   {
+    "no": "19",
+    "name": "Albert Luque",
+    "pos": "F",
+    "dob": "11-03-78",
+    "birth": "Barcelona",
+    "prev": "Málaga"
+   },
+   {
+    "no": "20",
+    "name": "Miguel Angel Nadal",
+    "pos": "D",
+    "dob": "28-07-66",
+    "birth": "Manacor",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "22",
+    "name": "Leo Biagini",
+    "pos": "F",
+    "dob": "13-04-77",
+    "birth": "Arroyo Seco",
+    "prev": "Mérida"
+   },
+   {
+    "no": "23",
+    "name": "Vicente Engonga",
+    "pos": "M",
+    "dob": "20-10-65",
+    "birth": "Barcelona",
+    "prev": "Valencia"
+   },
+   {
+    "no": "25",
+    "name": "Leo Franco",
+    "pos": "G",
+    "dob": "20-05-77",
+    "birth": "San Nicolas",
+    "prev": "Merida"
+   },
+   {
+    "no": "26",
+    "name": "Julian Robles",
+    "pos": "M",
+    "dob": "28-03-81",
+    "birth": "Palma de Mallorca",
+    "prev": "Mallorca B"
+   },
+   {
+    "no": "27",
+    "name": "Guiza",
+    "pos": "F",
+    "dob": "17-08-80",
+    "birth": "Jerez de la Frontera",
+    "prev": "Mallorca B"
+   },
+   {
+    "no": "28",
+    "name": "Alvaro Novo",
+    "pos": "M",
+    "dob": "16-05-78",
+    "birth": "Córdoba",
+    "prev": "Carabanchel"
+   },
+   {
+    "no": "29",
+    "name": "Romerito",
+    "pos": "M",
+    "dob": "20-02-77",
+    "birth": "Seville",
+    "prev": "Xerez"
+   },
+   {
+    "no": "30",
+    "name": "Jorge Cordero",
+    "pos": "D",
+    "dob": "04-06-77",
+    "birth": "Cartagena",
+    "prev": "Castellón"
+   },
+   {
+    "no": "31",
+    "name": "Albert Riera",
+    "pos": "M",
+    "dob": "15-04-82",
+    "birth": "Manacor",
+    "prev": "Mallorca B"
+   },
+   {
+    "no": "34",
+    "name": "José Luis Perera",
+    "pos": "F",
+    "dob": "12-04-80",
+    "birth": "Olivenza",
+    "prev": "Mallorca B"
+   },
+   {
+    "no": "12",
+    "name": "Ardijan Djokaj",
+    "pos": "M",
+    "dob": "23-05-79",
+    "birth": "Podgorica",
+    "prev": "Lleida (On Loan)"
+   },
+   {
+    "no": "1",
+    "name": "Carlos Angel Roa",
+    "pos": "G",
+    "dob": "15-08-69",
+    "birth": "Santa Fe",
+    "prev": "De-Registered"
+   },
+   {
+    "no": "11",
+    "name": "Jovan Stankovic",
+    "pos": "M",
+    "dob": "04-03-71",
+    "birth": "Belgrade",
+    "prev": "Marseille (On Loan)"
+   },
+   {
+    "no": "21",
+    "name": "Josemi",
+    "pos": "F",
+    "dob": "28-01-76",
+    "birth": "Palma de Mallorca",
+    "prev": "Lleida"
+   }
+  ]
+ },
+ "Numancia": {
+  "slug": "numancia",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Alvaro Nuñez",
+    "pos": "G",
+    "dob": "11-05-73",
+    "birth": "Rivera",
+    "prev": "Atlético Rentista"
+   },
+   {
+    "no": "2",
+    "name": "Txomin Nagore",
+    "pos": "M",
+    "dob": "26-08-74",
+    "birth": "Navarra",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "3",
+    "name": "Miguel Angel Soria",
+    "pos": "D",
+    "dob": "26-03-74",
+    "birth": "Valencia",
+    "prev": "Valencia"
+   },
+   {
+    "no": "4",
+    "name": "Diego Jaume",
+    "pos": "D",
+    "dob": "09-10-73",
+    "birth": "Montevideo",
+    "prev": "Nacional"
+   },
+   {
+    "no": "5",
+    "name": "Juan Ramon Muñiz",
+    "pos": "D",
+    "dob": "02-11-68",
+    "birth": "Gijón",
+    "prev": "Rayo Vallecano"
+   },
+   {
+    "no": "6",
+    "name": "Gustavo",
+    "pos": "D",
+    "dob": "19-12-75",
+    "birth": "Madrid",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "7",
+    "name": "Iñaki",
+    "pos": "M",
+    "dob": "26-02-72",
+    "birth": "Logroño",
+    "prev": "Villarreal"
+   },
+   {
+    "no": "8",
+    "name": "Iván Pérez",
+    "pos": "F",
+    "dob": "29-01-76",
+    "birth": "Madrid",
+    "prev": "Deporitvo La Coruña"
+   },
+   {
+    "no": "9",
+    "name": "Rubén Navarro",
+    "pos": "F",
+    "dob": "06-06-78",
+    "birth": "Sallent",
+    "prev": "Valencia"
+   },
+   {
+    "no": "10",
+    "name": "Laurentiu Dumitru Rosu",
+    "pos": "M",
+    "dob": "26-10-75",
+    "birth": "Iasi",
+    "prev": "Steaua Bucharest"
+   },
+   {
+    "no": "11",
+    "name": "Octavio",
+    "pos": "D",
+    "dob": "19-08-70",
+    "birth": "Castellón",
+    "prev": "Numancia B"
+   },
+   {
+    "no": "12",
+    "name": "José Antonio Culebras",
+    "pos": "D",
+    "dob": "16-01-79",
+    "birth": "Puertollano",
+    "prev": "Toledo"
+   },
+   {
+    "no": "13",
+    "name": "Míkel Antía",
+    "pos": "D",
+    "dob": "13-02-73",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad"
+   },
+   {
+    "no": "15",
+    "name": "Rafael Clavero",
+    "pos": "D",
+    "dob": "10-01-77",
+    "birth": "Córdoba",
+    "prev": "Mérida"
+   },
+   {
+    "no": "16",
+    "name": "Manel",
+    "pos": "M",
+    "dob": "07-01-71",
+    "birth": "Avilés",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "17",
+    "name": "Claudio Javier Marini",
+    "pos": "M",
+    "dob": "15-05-72",
+    "birth": "Quilmes",
+    "prev": "Colón (Santa Fe)"
+   },
+   {
+    "no": "18",
+    "name": "José Manuel",
+    "pos": "M",
+    "dob": "29-11-73",
+    "birth": "Gijón",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "19",
+    "name": "David Pirri",
+    "pos": "M",
+    "dob": "12-02-74",
+    "birth": "Sabadell",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "20",
+    "name": "Pacheta",
+    "pos": "M",
+    "dob": "23-03-68",
+    "birth": "Salas de los Infantes",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "22",
+    "name": "Caco Morán",
+    "pos": "M",
+    "dob": "30-04-73",
+    "birth": "Gijón",
+    "prev": "Extremadura"
+   },
+   {
+    "no": "23",
+    "name": "Curro Montoya",
+    "pos": "D",
+    "dob": "13-02-77",
+    "birth": "Alicante",
+    "prev": "Valencia B"
+   },
+   {
+    "no": "24",
+    "name": "Pedro Rafael Ojeda",
+    "pos": "F",
+    "dob": "15-11-72",
+    "birth": "San Luis",
+    "prev": "Racing Club"
+   },
+   {
+    "no": "25",
+    "name": "Raúl Rodríguez",
+    "pos": "G",
+    "dob": "29-11-73",
+    "birth": "Madrid",
+    "prev": "Leganés"
+   },
+   {
+    "no": "26",
+    "name": "Bachi",
+    "pos": "M",
+    "dob": "",
+    "birth": "",
+    "prev": "Numancia B"
+   },
+   {
+    "no": "27",
+    "name": "Alfonso",
+    "pos": "",
+    "dob": "",
+    "birth": "",
+    "prev": "Numancia B"
+   },
+   {
+    "no": "8",
+    "name": "Tito",
+    "pos": "M",
+    "dob": "15-07-71",
+    "birth": "Benidorm",
+    "prev": "Jaén (On Loan)"
+   },
+   {
+    "no": "14",
+    "name": "Chispa Delgado",
+    "pos": "F",
+    "dob": "30-09-75",
+    "birth": "",
+    "prev": "Elche (On Loan)"
+   },
+   {
+    "no": "21",
+    "name": "Constantin Barbu",
+    "pos": "F",
+    "dob": "16-05-71",
+    "birth": "Galati",
+    "prev": "Rapid Bucharest"
+   }
+  ]
+ },
+ "Osasuna": {
+  "slug": "osasuna",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Ricardo Sanzol",
+    "pos": "G",
+    "dob": "08-04-76",
+    "birth": "Pamplona",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "2",
+    "name": "José Manuel Yanguas",
+    "pos": "D",
+    "dob": "20-06-72",
+    "birth": "Tudela",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "3",
+    "name": "Iban Pérez",
+    "pos": "D",
+    "dob": "19-10-74",
+    "birth": "Pamplona",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "4",
+    "name": "José Manuel Mateo",
+    "pos": "D",
+    "dob": "23-01-75",
+    "birth": "Pamplona",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "5",
+    "name": "Aitor Ocio",
+    "pos": "D",
+    "dob": "28-11-76",
+    "birth": "Vitoria",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "6",
+    "name": "Gerardo",
+    "pos": "M",
+    "dob": "07-12-74",
+    "birth": "Sevilla",
+    "prev": "Valencia"
+   },
+   {
+    "no": "7",
+    "name": "César Cruchaga",
+    "pos": "D",
+    "dob": "26-01-74",
+    "birth": "Pamplona",
+    "prev": "Gavá"
+   },
+   {
+    "no": "8",
+    "name": "César Palacios",
+    "pos": "M",
+    "dob": "19-10-74",
+    "birth": "Pamplona",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "9",
+    "name": "José Ángel Ziganda",
+    "pos": "F",
+    "dob": "01-10-66",
+    "birth": "Larrainzar",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "10",
+    "name": "Ángel Luis",
+    "pos": "M",
+    "dob": "21-09-73",
+    "birth": "Santa Cruz",
+    "prev": "Sevilla"
+   },
+   {
+    "no": "11",
+    "name": "Mariano Andrés Armentano",
+    "pos": "F",
+    "dob": "12-07-74",
+    "birth": "Buenos Aires",
+    "prev": "Elche"
+   },
+   {
+    "no": "12",
+    "name": "Josema",
+    "pos": "M",
+    "dob": "16-01-69",
+    "birth": "San Sebastián",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "13",
+    "name": "Hristo Vidakovic",
+    "pos": "D",
+    "dob": "05-01-69",
+    "birth": "Sekovici",
+    "prev": "Betis"
+   },
+   {
+    "no": "14",
+    "name": "Oscar Arpón",
+    "pos": "D",
+    "dob": "09-04-75",
+    "birth": "Calahorra",
+    "prev": "Betis"
+   },
+   {
+    "no": "15",
+    "name": "Ángel Rodríguez",
+    "pos": "M",
+    "dob": "02-01-72",
+    "birth": "León",
+    "prev": "Sevilla"
+   },
+   {
+    "no": "16",
+    "name": "Pipa Gancedo",
+    "pos": "M",
+    "dob": "23-01-71",
+    "birth": "Buenos Aires",
+    "prev": "River Plate"
+   },
+   {
+    "no": "17",
+    "name": "Miroslaw Trzeciak",
+    "pos": "F",
+    "dob": "11-04-68",
+    "birth": "Koszalin",
+    "prev": "LKS Lodz"
+   },
+   {
+    "no": "18",
+    "name": "Sabino",
+    "pos": "F",
+    "dob": "14-02-78",
+    "birth": "Badajoz",
+    "prev": "Badajoz"
+   },
+   {
+    "no": "19",
+    "name": "Alfonso",
+    "pos": "M",
+    "dob": "24-11-73",
+    "birth": "El Aiyun",
+    "prev": "Alavés"
+   },
+   {
+    "no": "20",
+    "name": "Iván Rosado",
+    "pos": "F",
+    "dob": "23-04-74",
+    "birth": "Huelva",
+    "prev": "Rayo Vallecano"
+   },
+   {
+    "no": "21",
+    "name": "Carlos Llorens",
+    "pos": "D",
+    "dob": "01-09-69",
+    "birth": "Valencia",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "22",
+    "name": "Àlex Fernández",
+    "pos": "M",
+    "dob": "14-02-74",
+    "birth": "Girona",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "23",
+    "name": "Leandro Sena",
+    "pos": "M",
+    "dob": "08-06-76",
+    "birth": "São João da Barra",
+    "prev": "Mérida"
+   },
+   {
+    "no": "24",
+    "name": "Angel Lekunberri",
+    "pos": "M",
+    "dob": "21-01-70",
+    "birth": "Pamplona",
+    "prev": "Compostela"
+   },
+   {
+    "no": "25",
+    "name": "Nuno",
+    "pos": "G",
+    "dob": "25-01-74",
+    "birth": "São Tome e Principe",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "26",
+    "name": "Juan Elía",
+    "pos": "G",
+    "dob": "24-01-79",
+    "birth": "Pamplona",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "27",
+    "name": "Francisco Javier Jusué",
+    "pos": "D",
+    "dob": "30-11-79",
+    "birth": "Valtierra",
+    "prev": "Osasuna B"
+   },
+   {
+    "no": "16",
+    "name": "Aitor Fresán",
+    "pos": "D",
+    "dob": "18-03-76",
+    "birth": "Pamplona",
+    "prev": "Albacete"
+   },
+   {
+    "no": "16",
+    "name": "Sergei Shustikov",
+    "pos": "M",
+    "dob": "30-09-70",
+    "birth": "Moscow",
+    "prev": "Torpedo Moscow"
+   },
+   {
+    "no": "23",
+    "name": "Moha",
+    "pos": "M",
+    "dob": "12-09-77",
+    "birth": "Tagurit",
+    "prev": "Levante (On Loan)"
+   },
+   {
+    "no": "6",
+    "name": "Alfredo Sánchez",
+    "pos": "M",
+    "dob": "03-12-72",
+    "birth": "Madrid",
+    "prev": "De-Registered"
+   }
+  ]
+ },
+ "Oviedo": {
+  "slug": "oviedo",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Esteban Andrés",
+    "pos": "G",
+    "dob": "27-06-75",
+    "birth": "Avilés",
+    "prev": "Avilés"
+   },
+   {
+    "no": "3",
+    "name": "Franck Rabarivony",
+    "pos": "D",
+    "dob": "15-10-70",
+    "birth": "Tours",
+    "prev": "Auxerre"
+   },
+   {
+    "no": "6",
+    "name": "Sergio Boris González",
+    "pos": "D",
+    "dob": "26-05-80",
+    "birth": "Avilés",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "7",
+    "name": "Viktor Onopko",
+    "pos": "D",
+    "dob": "14-10-69",
+    "birth": "Lugansk",
+    "prev": "Spartak Moscow"
+   },
+   {
+    "no": "8",
+    "name": "Djordje Tomic",
+    "pos": "M",
+    "dob": "11-11-72",
+    "birth": "Zemun",
+    "prev": "Partizan Belgrade"
+   },
+   {
+    "no": "9",
+    "name": "Oli",
+    "pos": "F",
+    "dob": "02-04-72",
+    "birth": "Oviedo",
+    "prev": "Betis"
+   },
+   {
+    "no": "11",
+    "name": "Roberto Losada",
+    "pos": "F",
+    "dob": "25-10-76",
+    "birth": "Vigo",
+    "prev": "Toledo"
+   },
+   {
+    "no": "12",
+    "name": "Juan Antonio González",
+    "pos": "F",
+    "dob": "27-05-72",
+    "birth": "Montevideo",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "13",
+    "name": "Frédéric Danjou",
+    "pos": "D",
+    "dob": "28-09-74",
+    "birth": "Clamart",
+    "prev": "Auxerre"
+   },
+   {
+    "no": "14",
+    "name": "Milan Martinovic",
+    "pos": "D",
+    "dob": "06-08-79",
+    "birth": "Belgrade",
+    "prev": "Rad Belgrade"
+   },
+   {
+    "no": "15",
+    "name": "Jaime",
+    "pos": "M",
+    "dob": "02-02-77",
+    "birth": "Oviedo",
+    "prev": "Avilés"
+   },
+   {
+    "no": "16",
+    "name": "Daniel Amieva",
+    "pos": "M",
+    "dob": "24-03-76",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "17",
+    "name": "Veljko Paunovic",
+    "pos": "M",
+    "dob": "21-08-77",
+    "birth": "Strumica",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "19",
+    "name": "Iván Anía",
+    "pos": "M",
+    "dob": "24-10-77",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "20",
+    "name": "Idrissa Keita",
+    "pos": "M",
+    "dob": "10-04-77",
+    "birth": "Abidjan",
+    "prev": "Levante"
+   },
+   {
+    "no": "21",
+    "name": "Rubén",
+    "pos": "F",
+    "dob": "18-11-75",
+    "birth": "Gijón",
+    "prev": "Eibar"
+   },
+   {
+    "no": "23",
+    "name": "Ivo",
+    "pos": "M",
+    "dob": "15-04-78",
+    "birth": "Barcelona",
+    "prev": "Atlético Madrid B"
+   },
+   {
+    "no": "24",
+    "name": "Joyce Renato Moreno",
+    "pos": "D",
+    "dob": "29-11-74",
+    "birth": "Panamá",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "25",
+    "name": "Juan Carlos Unzué",
+    "pos": "G",
+    "dob": "22-04-67",
+    "birth": "Pamplona",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "26",
+    "name": "Gaspar Gálvez",
+    "pos": "D",
+    "dob": "07-07-79",
+    "birth": "Córdoba",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "27",
+    "name": "Pedro Dorronsoro",
+    "pos": "G",
+    "dob": "12-05-77",
+    "birth": "Torrelavega",
+    "prev": "Torrelavega"
+   },
+   {
+    "no": "28",
+    "name": "Pablo Suárez",
+    "pos": "D",
+    "dob": "31-03-79",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "29",
+    "name": "Oliver",
+    "pos": "M",
+    "dob": "26-02-79",
+    "birth": "Barcelona",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "30",
+    "name": "Geni",
+    "pos": "F",
+    "dob": "04-02-80",
+    "birth": "Gijón",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "31",
+    "name": "Oscar Pérez",
+    "pos": "M",
+    "dob": "27-08-81",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "32",
+    "name": "Rubén Reyes",
+    "pos": "M",
+    "dob": "05-01-79",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "33",
+    "name": "Raúl García Lozano",
+    "pos": "M",
+    "dob": "11-09-80",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "34",
+    "name": "Helio",
+    "pos": "D",
+    "dob": "31-03-79",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "36",
+    "name": "José Jorge Saavedra",
+    "pos": "D",
+    "dob": "16-02-78",
+    "birth": "Oviedo",
+    "prev": "Oviedo B"
+   },
+   {
+    "no": "5",
+    "name": "Ricardo Bango",
+    "pos": "D",
+    "dob": "18-09-68",
+    "birth": "Gijón",
+    "prev": "Celaya"
+   },
+   {
+    "no": "17",
+    "name": "Óscar Álvarez",
+    "pos": "D",
+    "dob": "09-06-77",
+    "birth": "Barcelona",
+    "prev": "Lleida (On Loan)"
+   },
+   {
+    "no": "18",
+    "name": "Gert Claessens",
+    "pos": "M",
+    "dob": "21-02-72",
+    "birth": "Tongeren",
+    "prev": "Vitesse Arnhem"
+   },
+   {
+    "no": "22",
+    "name": "Peter Møller",
+    "pos": "F",
+    "dob": "23-03-72",
+    "birth": "Gistrup",
+    "prev": "Fulham (On Loan)"
+   },
+   {
+    "no": "4",
+    "name": "Albert Nadj",
+    "pos": "D",
+    "dob": "29-10-74",
+    "birth": "Zemun",
+    "prev": "Elche (On Loan)"
+   },
+   {
+    "no": "26",
+    "name": "Fábio Pinto",
+    "pos": "F",
+    "dob": "09-10-80",
+    "birth": "Itajaí",
+    "prev": "Internacional"
+   },
+   {
+    "no": "31",
+    "name": "Iván Pinel",
+    "pos": "G",
+    "dob": "14-01-79",
+    "birth": "Mieres",
+    "prev": ""
+   },
+   {
+    "no": "18",
+    "name": "Stan Collymore",
+    "pos": "F",
+    "dob": "22-01-71",
+    "birth": "Stone",
+    "prev": "Retired"
+   }
+  ]
+ },
+ "Racing Santander": {
+  "slug": "racing",
+  "squad": [
+   {
+    "no": "1",
+    "name": "José Maria Ceballos",
+    "pos": "G",
+    "dob": "07-09-68",
+    "birth": "Pamanes",
+    "prev": "Rayo Cantabria"
+   },
+   {
+    "no": "2",
+    "name": "Javier Pineda Cabo",
+    "pos": "D",
+    "dob": "26-11-73",
+    "birth": "Santander",
+    "prev": "Nástic"
+   },
+   {
+    "no": "3",
+    "name": "Marcelo Espina",
+    "pos": "M",
+    "dob": "28-04-67",
+    "birth": "Buenos Aires",
+    "prev": "Colo-Colo"
+   },
+   {
+    "no": "4",
+    "name": "Claudio David Arzeno",
+    "pos": "D",
+    "dob": "16-10-70",
+    "birth": "Buenos Aires",
+    "prev": "Independiente"
+   },
+   {
+    "no": "5",
+    "name": "Olof Mellberg",
+    "pos": "D",
+    "dob": "03-09-77",
+    "birth": "Amncharad",
+    "prev": "AIK"
+   },
+   {
+    "no": "6",
+    "name": "Ismael Ruiz",
+    "pos": "M",
+    "dob": "07-02-77",
+    "birth": "Santander",
+    "prev": "Racing B"
+   },
+   {
+    "no": "7",
+    "name": "Javier Manjarín",
+    "pos": "F",
+    "dob": "31-12-69",
+    "birth": "Gijón",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "8",
+    "name": "Mario Regueiro",
+    "pos": "M",
+    "dob": "14-09-78",
+    "birth": "Montevideo",
+    "prev": "Nacional [URU]"
+   },
+   {
+    "no": "9",
+    "name": "Sigurd Rushfeldt",
+    "pos": "F",
+    "dob": "11-12-72",
+    "birth": "Tromsø",
+    "prev": "Rosenborg"
+   },
+   {
+    "no": "10",
+    "name": "Ángel Manuel Vivar Dorado",
+    "pos": "M",
+    "dob": "12-02-74",
+    "birth": "Madrid",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "11",
+    "name": "Federico Magallanes",
+    "pos": "M",
+    "dob": "22-08-76",
+    "birth": "Montevideo",
+    "prev": "Defensor"
+   },
+   {
+    "no": "12",
+    "name": "Javier Mazzoni",
+    "pos": "F",
+    "dob": "02-04-72",
+    "birth": "Capital Federal",
+    "prev": "Lausanne"
+   },
+   {
+    "no": "13",
+    "name": "Erwin Lemmens",
+    "pos": "G",
+    "dob": "12-05-76",
+    "birth": "Brussels",
+    "prev": "Beveren"
+   },
+   {
+    "no": "14",
+    "name": "Fernando Morán",
+    "pos": "M",
+    "dob": "27-04-76",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "15",
+    "name": "Txema",
+    "pos": "D",
+    "dob": "29-04-71",
+    "birth": "Bilbao",
+    "prev": "Lleida"
+   },
+   {
+    "no": "16",
+    "name": "Júlio Alvarez",
+    "pos": "M",
+    "dob": "01-05-81",
+    "birth": "Caracas",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "17",
+    "name": "Leider Preciado",
+    "pos": "F",
+    "dob": "26-02-77",
+    "birth": "Tumaco",
+    "prev": "Unión (Santa Fe)"
+   },
+   {
+    "no": "18",
+    "name": "Gonzalo Colsa",
+    "pos": "M",
+    "dob": "02-04-79",
+    "birth": "Santander",
+    "prev": "Racing B"
+   },
+   {
+    "no": "19",
+    "name": "Luis Miguel Ramis",
+    "pos": "D",
+    "dob": "25-07-70",
+    "birth": "Tarragona",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "20",
+    "name": "Neru",
+    "pos": "D",
+    "dob": "20-01-74",
+    "birth": "Laredo",
+    "prev": "Racing B"
+   },
+   {
+    "no": "21",
+    "name": "José Amavisca",
+    "pos": "M",
+    "dob": "19-06-71",
+    "birth": "Laredo",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "22",
+    "name": "Sietes",
+    "pos": "D",
+    "dob": "18-02-74",
+    "birth": "Asturias",
+    "prev": "Valencia"
+   },
+   {
+    "no": "23",
+    "name": "Jaime",
+    "pos": "M",
+    "dob": "20-03-73",
+    "birth": "Madrid",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "24",
+    "name": "Washington Tais",
+    "pos": "D",
+    "dob": "21-12-72",
+    "birth": "Montevideo",
+    "prev": "Peñarol"
+   },
+   {
+    "no": "25",
+    "name": "Juanma",
+    "pos": "D",
+    "dob": "17-01-77",
+    "birth": "Huelva",
+    "prev": "Salamanca"
+   },
+   {
+    "no": "26",
+    "name": "Mora",
+    "pos": "D",
+    "dob": "14-07-79",
+    "birth": "Santander",
+    "prev": "Racing B"
+   },
+   {
+    "no": "27",
+    "name": "Medhi Nafti",
+    "pos": "M",
+    "dob": "28-11-78",
+    "birth": "Toulouse",
+    "prev": "Toulouse"
+   },
+   {
+    "no": "28",
+    "name": "Nacho Rodríguez",
+    "pos": "F",
+    "dob": "06-11-82",
+    "birth": "Laredo",
+    "prev": "Racing B"
+   },
+   {
+    "no": "29",
+    "name": "Pablo Casar",
+    "pos": "D",
+    "dob": "17-09-78",
+    "birth": "Cabezon de la Sal",
+    "prev": "Racing B"
+   },
+   {
+    "no": "30",
+    "name": "Dani Roiz",
+    "pos": "G",
+    "dob": "24-06-80",
+    "birth": "Santander",
+    "prev": "Racing B"
+   },
+   {
+    "no": "31",
+    "name": "Francisco Borja",
+    "pos": "G",
+    "dob": "24-12-77",
+    "birth": "Santander",
+    "prev": "Racing B"
+   },
+   {
+    "no": "32",
+    "name": "Dani Cobo",
+    "pos": "M",
+    "dob": "07-06-77",
+    "birth": "Santander",
+    "prev": "Racing B"
+   },
+   {
+    "no": "33",
+    "name": "Ruben Sánchez",
+    "pos": "M",
+    "dob": "",
+    "birth": "",
+    "prev": "Racing B"
+   },
+   {
+    "no": "35",
+    "name": "Juan Pablo Cardenas",
+    "pos": "D",
+    "dob": "28-05-78",
+    "birth": "Buenos Aires",
+    "prev": "Unión (Santa Fe)"
+   },
+   {
+    "no": "11",
+    "name": "Vladimir Beschastnykh",
+    "pos": "F",
+    "dob": "01-04-74",
+    "birth": "Moscow",
+    "prev": "De-Registered"
+   },
+   {
+    "no": "19",
+    "name": "Carlos Estevez",
+    "pos": "F",
+    "dob": "02-06-77",
+    "birth": "Capital Federal",
+    "prev": "Racing Club"
+   },
+   {
+    "no": "8",
+    "name": "David Billabona",
+    "pos": "M",
+    "dob": "12-05-69",
+    "birth": "Irún",
+    "prev": "De-Registered"
+   }
+  ]
+ },
+ "Rayo Vallecano": {
+  "slug": "rayo",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Kasey Keller",
+    "pos": "G",
+    "dob": "27-11-69",
+    "birth": "Washington",
+    "prev": "Leicester C"
+   },
+   {
+    "no": "2",
+    "name": "Jesus Diego Cota",
+    "pos": "D",
+    "dob": "28-07-67",
+    "birth": "Madrid",
+    "prev": "Rayo B"
+   },
+   {
+    "no": "3",
+    "name": "Mingo",
+    "pos": "D",
+    "dob": "10-06-77",
+    "birth": "Hostalric",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "4",
+    "name": "Ramón De Quintana",
+    "pos": "D",
+    "dob": "06-02-72",
+    "birth": "Girona",
+    "prev": "Mérida"
+   },
+   {
+    "no": "5",
+    "name": "Urbano",
+    "pos": "D",
+    "dob": "05-02-75",
+    "birth": "Gijón",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "6",
+    "name": "Angel Luis Alcazar",
+    "pos": "D",
+    "dob": "16-04-67",
+    "birth": "Madrid",
+    "prev": "Sporting Gijón"
+   },
+   {
+    "no": "7",
+    "name": "Iván Iglesias",
+    "pos": "M",
+    "dob": "16-12-71",
+    "birth": "Gijón",
+    "prev": "Oviedo"
+   },
+   {
+    "no": "8",
+    "name": "Míchel",
+    "pos": "M",
+    "dob": "30-10-75",
+    "birth": "Madrid",
+    "prev": "Rayo B"
+   },
+   {
+    "no": "9",
+    "name": "José Maria Quevedo",
+    "pos": "M",
+    "dob": "01-06-69",
+    "birth": "Cádiz",
+    "prev": "Sevilla"
+   },
+   {
+    "no": "10",
+    "name": "Gustavo Bartelt",
+    "pos": "F",
+    "dob": "02-09-74",
+    "birth": "Buenos Aires",
+    "prev": "Roma"
+   },
+   {
+    "no": "11",
+    "name": "Elvir Bolic",
+    "pos": "F",
+    "dob": "10-12-71",
+    "birth": "Zenica",
+    "prev": "Fenerbahçe"
+   },
+   {
+    "no": "12",
+    "name": "David Clotet",
+    "pos": "D",
+    "dob": "01-12-72",
+    "birth": "Granollers",
+    "prev": "Logroñés"
+   },
+   {
+    "no": "13",
+    "name": "Julen Lopetegui",
+    "pos": "G",
+    "dob": "20-08-66",
+    "birth": "Asteasu",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "14",
+    "name": "Luis Cembranos",
+    "pos": "M",
+    "dob": "06-06-72",
+    "birth": "Lucerne",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "15",
+    "name": "Francisco Ferreira",
+    "pos": "D",
+    "dob": "22-05-67",
+    "birth": "Colmeneiro",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "16",
+    "name": "Glaucio",
+    "pos": "F",
+    "dob": "11-11-75",
+    "birth": "São Paulo",
+    "prev": "América de Rio"
+   },
+   {
+    "no": "18",
+    "name": "Sergio Ballesteros",
+    "pos": "D",
+    "dob": "04-09-75",
+    "birth": "Valencia",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "19",
+    "name": "Mauro",
+    "pos": "M",
+    "dob": "21-05-71",
+    "birth": "Pontevedra",
+    "prev": "Compostela"
+   },
+   {
+    "no": "20",
+    "name": "Gerhard Poschner",
+    "pos": "M",
+    "dob": "23-09-69",
+    "birth": "Mettersdorf",
+    "prev": "Venezia"
+   },
+   {
+    "no": "21",
+    "name": "Bolo",
+    "pos": "F",
+    "dob": "05-03-74",
+    "birth": "Bilbao",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "22",
+    "name": "Pablo Sanz",
+    "pos": "D",
+    "dob": "30-08-73",
+    "birth": "Barcelona",
+    "prev": "Barcelona B"
+   },
+   {
+    "no": "23",
+    "name": "Josep Setvalls",
+    "pos": "M",
+    "dob": "20-08-74",
+    "birth": "Navarcles",
+    "prev": "Lleida"
+   },
+   {
+    "no": "24",
+    "name": "Helder",
+    "pos": "M",
+    "dob": "18-08-72",
+    "birth": "Torres Vedras",
+    "prev": "Paris St-Germain"
+   },
+   {
+    "no": "25",
+    "name": "Segura",
+    "pos": "G",
+    "dob": "01-02-78",
+    "birth": "Madrid",
+    "prev": "Rayo B"
+   },
+   {
+    "no": "26",
+    "name": "Iván Romero",
+    "pos": "D",
+    "dob": "21-07-80",
+    "birth": "Madrid",
+    "prev": "Rayo B"
+   },
+   {
+    "no": "27",
+    "name": "Dani Bouzas",
+    "pos": "F",
+    "dob": "21-01-74",
+    "birth": "Arteixo",
+    "prev": "Albacete"
+   },
+   {
+    "no": "28",
+    "name": "Pedro Hontecillas",
+    "pos": "D",
+    "dob": "13-01-82",
+    "birth": "Madrid",
+    "prev": "Rayo B"
+   },
+   {
+    "no": "29",
+    "name": "Dupi",
+    "pos": "M",
+    "dob": "01-06-78",
+    "birth": "Segovia",
+    "prev": "Rayo B"
+   }
+  ]
+ },
+ "Real Madrid": {
+  "slug": "rmadrid",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Bodo Illgner",
+    "pos": "G",
+    "dob": "07-04-67",
+    "birth": "Koblenz",
+    "prev": "Köln"
+   },
+   {
+    "no": "2",
+    "name": "Michel Salgado",
+    "pos": "D",
+    "dob": "22-10-75",
+    "birth": "As Neves",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "3",
+    "name": "Roberto Carlos",
+    "pos": "D",
+    "dob": "10-04-73",
+    "birth": "Garca",
+    "prev": "Internazionale"
+   },
+   {
+    "no": "4",
+    "name": "Fernando Hierro",
+    "pos": "D",
+    "dob": "23-03-68",
+    "birth": "Velez",
+    "prev": "Valladolid"
+   },
+   {
+    "no": "5",
+    "name": "Manuel Sanchís",
+    "pos": "D",
+    "dob": "23-05-65",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "6",
+    "name": "Iván Helguera",
+    "pos": "D",
+    "dob": "28-03-75",
+    "birth": "Santander",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "7",
+    "name": "Raúl",
+    "pos": "F",
+    "dob": "27-06-77",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "8",
+    "name": "Steve McManaman",
+    "pos": "M",
+    "dob": "11-02-72",
+    "birth": "Liverpool",
+    "prev": "Liverpool"
+   },
+   {
+    "no": "9",
+    "name": "Fernando Morientes",
+    "pos": "F",
+    "dob": "05-04-76",
+    "birth": "Caceres",
+    "prev": "Zaragoza"
+   },
+   {
+    "no": "10",
+    "name": "Luis Figo",
+    "pos": "M",
+    "dob": "04-11-72",
+    "birth": "Lisbon",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "11",
+    "name": "Savio",
+    "pos": "M",
+    "dob": "09-01-74",
+    "birth": "Sao Torquato",
+    "prev": "Flamengo"
+   },
+   {
+    "no": "12",
+    "name": "Ivan Campo",
+    "pos": "M",
+    "dob": "21-02-74",
+    "birth": "San Sebastián",
+    "prev": "Mallorca"
+   },
+   {
+    "no": "13",
+    "name": "César Sanchez",
+    "pos": "G",
+    "dob": "02-09-71",
+    "birth": "Coria",
+    "prev": "Valladolid"
+   },
+   {
+    "no": "14",
+    "name": "Guti",
+    "pos": "M",
+    "dob": "31-10-76",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "15",
+    "name": "Geremi",
+    "pos": "M",
+    "dob": "20-12-78",
+    "birth": "Bafoussam",
+    "prev": "Gençlerbirliği"
+   },
+   {
+    "no": "16",
+    "name": "Flavio Conceiçao",
+    "pos": "M",
+    "dob": "12-06-74",
+    "birth": "Santa Maria da Serra",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "17",
+    "name": "Pedro Munitis",
+    "pos": "F",
+    "dob": "19-06-75",
+    "birth": "Santander",
+    "prev": "Racing Santander"
+   },
+   {
+    "no": "18",
+    "name": "Aitor Karanka",
+    "pos": "D",
+    "dob": "18-09-73",
+    "birth": "Vitoria",
+    "prev": "Athletic Bilbao"
+   },
+   {
+    "no": "19",
+    "name": "Tote",
+    "pos": "F",
+    "dob": "23-11-78",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "20",
+    "name": "Albert Celades",
+    "pos": "M",
+    "dob": "29-09-75",
+    "birth": "Andorre le Vieille",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "21",
+    "name": "Jorge Solari",
+    "pos": "M",
+    "dob": "07-10-76",
+    "birth": "Rosario",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "22",
+    "name": "Alvaro",
+    "pos": "M",
+    "dob": "10-12-76",
+    "birth": "Salamanca",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "24",
+    "name": "Claude Makelele",
+    "pos": "M",
+    "dob": "18-02-73",
+    "birth": "Kinshasa",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "25",
+    "name": "Iker Casillas",
+    "pos": "G",
+    "dob": "20-05-81",
+    "birth": "San Sebastián",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "26",
+    "name": "Alberto Rivera",
+    "pos": "M",
+    "dob": "19-02-78",
+    "birth": "Puertollano",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "27",
+    "name": "Carlos Sánchez",
+    "pos": "G",
+    "dob": "19-01-78",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "28",
+    "name": "Leo Bermejo",
+    "pos": "D",
+    "dob": "24-08-79",
+    "birth": "Badalona",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "29",
+    "name": "Andrés Del Campo Santos",
+    "pos": "F",
+    "dob": "19-01-80",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "30",
+    "name": "Sergio Sestelo",
+    "pos": "M",
+    "dob": "19-08-78",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "31",
+    "name": "José Manuel Meca",
+    "pos": "F",
+    "dob": "19-01-78",
+    "birth": "Águilas",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "32",
+    "name": "Manu",
+    "pos": "M",
+    "dob": "25-01-78",
+    "birth": "Málaga",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "34",
+    "name": "Francisco Pavón",
+    "pos": "D",
+    "dob": "09-01-80",
+    "birth": "Madrid",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "36",
+    "name": "Rubén González",
+    "pos": "D",
+    "dob": "29-01-82",
+    "birth": "Santiago de Compostela",
+    "prev": "Lermona"
+   },
+   {
+    "no": "37",
+    "name": "Conrado Zafra",
+    "pos": "M",
+    "dob": "03-01-78",
+    "birth": "Carrascosa del Campo",
+    "prev": "Real Madrid B"
+   },
+   {
+    "no": "26",
+    "name": "Perica Ognjanovic",
+    "pos": "F",
+    "dob": "24-02-77",
+    "birth": "Smederevska",
+    "prev": "De-Registered"
+   },
+   {
+    "no": "23",
+    "name": "Julio César",
+    "pos": "D",
+    "dob": "17-11-78",
+    "birth": "São Luis",
+    "prev": "Real Sociedad (On Loan)"
+   },
+   {
+    "no": "29",
+    "name": "Miguel Angel Corona",
+    "pos": "M",
+    "dob": "12-02-81",
+    "birth": "Talavera",
+    "prev": "Zaragoza"
+   }
+  ]
+ },
+ "Real Sociedad": {
+  "slug": "sociedad",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Alberto",
+    "pos": "G",
+    "dob": "20-05-69",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "2",
+    "name": "Miguel Angel Fuentes",
+    "pos": "D",
+    "dob": "06-08-64",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "3",
+    "name": "Agustín Aranzábal",
+    "pos": "D",
+    "dob": "15-03-73",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "4",
+    "name": "Sergio Corino",
+    "pos": "D",
+    "dob": "10-10-74",
+    "birth": "Vizcaya",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "5",
+    "name": "Loren",
+    "pos": "D",
+    "dob": "07-10-66",
+    "birth": "Membrillos",
+    "prev": "Burgos"
+   },
+   {
+    "no": "6",
+    "name": "José Antonio Pikabea",
+    "pos": "D",
+    "dob": "26-09-70",
+    "birth": "Hondarribia",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "7",
+    "name": "Georgi Demetradze",
+    "pos": "F",
+    "dob": "26-09-76",
+    "birth": "Tbilisi",
+    "prev": "Dinamo Kiev"
+   },
+   {
+    "no": "8",
+    "name": "José Félix Guerrero",
+    "pos": "M",
+    "dob": "23-08-75",
+    "birth": "Portugalete",
+    "prev": "Racing Santander"
+   },
+   {
+    "no": "9",
+    "name": "Oscar De Paula",
+    "pos": "F",
+    "dob": "31-05-75",
+    "birth": "Durango",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "10",
+    "name": "Francisco De Pedro",
+    "pos": "M",
+    "dob": "04-08-73",
+    "birth": "Logroño",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "11",
+    "name": "Mikel Aranburu",
+    "pos": "M",
+    "dob": "18-02-79",
+    "birth": "Azpeitia",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "12",
+    "name": "Luiz Alberto",
+    "pos": "D",
+    "dob": "01-12-77",
+    "birth": "Rio de Janeiro",
+    "prev": "Saint-Etienne"
+   },
+   {
+    "no": "13",
+    "name": "Mattias Asper",
+    "pos": "G",
+    "dob": "20-03-74",
+    "birth": "Solvesborg",
+    "prev": "AIK"
+   },
+   {
+    "no": "14",
+    "name": "Aitor López Rekarte",
+    "pos": "D",
+    "dob": "18-08-75",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "15",
+    "name": "Tayfun Korkut",
+    "pos": "M",
+    "dob": "02-04-74",
+    "birth": "Stuttgart",
+    "prev": "Fenerbahce"
+   },
+   {
+    "no": "16",
+    "name": "Joseba Llorente",
+    "pos": "F",
+    "dob": "24-11-79",
+    "birth": "Hondarribia",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "17",
+    "name": "Julio César",
+    "pos": "D",
+    "dob": "17-11-78",
+    "birth": "São Luis",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "18",
+    "name": "Iñigo Idiákez",
+    "pos": "M",
+    "dob": "08-11-73",
+    "birth": "San Sebastián",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "19",
+    "name": "Dmitri Khokhlov",
+    "pos": "M",
+    "dob": "22-12-75",
+    "birth": "Moscow",
+    "prev": "PSV Eindhoven"
+   },
+   {
+    "no": "20",
+    "name": "Stéphane Collet",
+    "pos": "M",
+    "dob": "13-06-72",
+    "birth": "Diego Suarez",
+    "prev": "Lens"
+   },
+   {
+    "no": "21",
+    "name": "Frédéric Peiremans",
+    "pos": "M",
+    "dob": "03-09-73",
+    "birth": "Nivelles",
+    "prev": "FC Twente"
+   },
+   {
+    "no": "22",
+    "name": "Edgaras Jankauskas",
+    "pos": "F",
+    "dob": "12-03-75",
+    "birth": "Vilnius",
+    "prev": "Club Brugge"
+   },
+   {
+    "no": "23",
+    "name": "Zuhaitz Gurrutxaga",
+    "pos": "D",
+    "dob": "23-11-80",
+    "birth": "Elgoibar",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "24",
+    "name": "Igor Jauregi",
+    "pos": "D",
+    "dob": "29-04-74",
+    "birth": "Tolosa",
+    "prev": "Eibar"
+   },
+   {
+    "no": "26",
+    "name": "Igor Gabilondo",
+    "pos": "M",
+    "dob": "10-02-79",
+    "birth": "Donostia",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "28",
+    "name": "Xabi Alonso",
+    "pos": "M",
+    "dob": "25-11-81",
+    "birth": "Tolosa",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "29",
+    "name": "Alberto Alejandro",
+    "pos": "F",
+    "dob": "24-10-79",
+    "birth": "Zumárraga",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "30",
+    "name": "Mikel Alonso",
+    "pos": "M",
+    "dob": "16-05-80",
+    "birth": "Tolosa",
+    "prev": "Real Sociedad B"
+   },
+   {
+    "no": "7",
+    "name": "Arif Erdem",
+    "pos": "F",
+    "dob": "02-01-72",
+    "birth": "Istanbul",
+    "prev": "Galatasaray"
+   },
+   {
+    "no": "17",
+    "name": "Rubén Vega",
+    "pos": "F",
+    "dob": "24-07-77",
+    "birth": "León",
+    "prev": "Sevilla (On Loan)"
+   },
+   {
+    "no": "12",
+    "name": "Míkel Antía",
+    "pos": "D",
+    "dob": "13-02-73",
+    "birth": "San Sebastián",
+    "prev": "Numancia"
+   },
+   {
+    "no": "25",
+    "name": "Iker Álvarez",
+    "pos": "G",
+    "dob": "11-05-77",
+    "birth": "San Sebastián",
+    "prev": "Beasain (On Loan)"
+   },
+   {
+    "no": "27",
+    "name": "Sergio Francisco",
+    "pos": "F",
+    "dob": "19-03-79",
+    "birth": "Irún",
+    "prev": "Eibar"
+   },
+   {
+    "no": "29",
+    "name": "Joseba Llorente",
+    "pos": "F",
+    "dob": "24-11-79",
+    "birth": "Hondarribia",
+    "prev": "Re-Registered (16)"
+   }
+  ]
+ },
+ "Valencia": {
+  "slug": "valencia",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Santiago Cañizares",
+    "pos": "G",
+    "dob": "18-12-69",
+    "birth": "Puertollano",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "2",
+    "name": "Mauricio Pellegrino",
+    "pos": "D",
+    "dob": "05-10-71",
+    "birth": "Leones",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "3",
+    "name": "Joachim Björklund",
+    "pos": "D",
+    "dob": "12-02-71",
+    "birth": "Växjö",
+    "prev": "Rangers"
+   },
+   {
+    "no": "4",
+    "name": "Didier Deschamps",
+    "pos": "M",
+    "dob": "15-10-68",
+    "birth": "Bayonne",
+    "prev": "Chelsea"
+   },
+   {
+    "no": "5",
+    "name": "Miroslav Djukic",
+    "pos": "D",
+    "dob": "19-02-66",
+    "birth": "Stitar Sabac",
+    "prev": "Deportivo La Coruña"
+   },
+   {
+    "no": "6",
+    "name": "Gaizka Mendieta",
+    "pos": "M",
+    "dob": "27-03-74",
+    "birth": "Bilbao",
+    "prev": "Castellón"
+   },
+   {
+    "no": "7",
+    "name": "John Carew",
+    "pos": "F",
+    "dob": "05-09-79",
+    "birth": "Loerenskog",
+    "prev": "Rosenborg"
+   },
+   {
+    "no": "8",
+    "name": "Zlatko Zahovic",
+    "pos": "M",
+    "dob": "01-02-71",
+    "birth": "Kovinar",
+    "prev": "Olympiakos"
+   },
+   {
+    "no": "9",
+    "name": "Diego Martín Alonso",
+    "pos": "F",
+    "dob": "16-04-75",
+    "birth": "Montevideo",
+    "prev": "Gimnasia y Esgrima"
+   },
+   {
+    "no": "10",
+    "name": "Miguel Angulo",
+    "pos": "M",
+    "dob": "23-06-77",
+    "birth": "Oviedo",
+    "prev": "Villarreal"
+   },
+   {
+    "no": "11",
+    "name": "Adrian Ilie",
+    "pos": "F",
+    "dob": "22-04-74",
+    "birth": "Craiova",
+    "prev": "Galatasaray"
+   },
+   {
+    "no": "12",
+    "name": "Roberto Ayala",
+    "pos": "D",
+    "dob": "12-04-73",
+    "birth": "Parana",
+    "prev": "Milan"
+   },
+   {
+    "no": "14",
+    "name": "Vicente",
+    "pos": "M",
+    "dob": "16-07-81",
+    "birth": "Valencia",
+    "prev": "Levante"
+   },
+   {
+    "no": "15",
+    "name": "Amedeo Carboni",
+    "pos": "D",
+    "dob": "06-04-65",
+    "birth": "Arezzo",
+    "prev": "Roma"
+   },
+   {
+    "no": "16",
+    "name": "Fabio Aurelio",
+    "pos": "D",
+    "dob": "24-09-79",
+    "birth": "São Carlos",
+    "prev": "São Paulo"
+   },
+   {
+    "no": "17",
+    "name": "Juan Sánchez",
+    "pos": "F",
+    "dob": "15-02-72",
+    "birth": "Aldaya",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "18",
+    "name": "Kily González",
+    "pos": "M",
+    "dob": "04-08-74",
+    "birth": "Rosario",
+    "prev": "Zaragoza"
+   },
+   {
+    "no": "19",
+    "name": "Rubén Baraja",
+    "pos": "M",
+    "dob": "11-07-75",
+    "birth": "Valladolid",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "20",
+    "name": "Jocelyn Angloma",
+    "pos": "D",
+    "dob": "07-08-65",
+    "birth": "Abymes",
+    "prev": "Internazionale"
+   },
+   {
+    "no": "21",
+    "name": "Luis Milla",
+    "pos": "M",
+    "dob": "12-03-66",
+    "birth": "Teruel",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "22",
+    "name": "Pablo Aimar",
+    "pos": "M",
+    "dob": "03-11-79",
+    "birth": "Rio Cuarto",
+    "prev": "River Plate"
+   },
+   {
+    "no": "23",
+    "name": "David Albelda",
+    "pos": "M",
+    "dob": "01-09-77",
+    "birth": "Alzira",
+    "prev": "Valencia B"
+   },
+   {
+    "no": "25",
+    "name": "Andrés Palop",
+    "pos": "G",
+    "dob": "22-10-73",
+    "birth": "Valencia",
+    "prev": "Villarreal"
+   },
+   {
+    "no": "29",
+    "name": "Jonathan",
+    "pos": "G",
+    "dob": "16-04-81",
+    "birth": "Langreo",
+    "prev": "Valencia B"
+   },
+   {
+    "no": "30",
+    "name": "Manuel Cabezas",
+    "pos": "D",
+    "dob": "06-02-78",
+    "birth": "Valencia",
+    "prev": "Valencia B"
+   },
+   {
+    "no": "31",
+    "name": "Miguel Albiol",
+    "pos": "M",
+    "dob": "02-09-81",
+    "birth": "Valencia",
+    "prev": "Valencia B"
+   },
+   {
+    "no": "37",
+    "name": "Alex Pascual",
+    "pos": "M",
+    "dob": "21-05-77",
+    "birth": "Muro de Alcoi",
+    "prev": "Hércules"
+   },
+   {
+    "no": "38",
+    "name": "José Braulio",
+    "pos": "M",
+    "dob": "08-04-78",
+    "birth": "Valencia",
+    "prev": "Valencia B"
+   },
+   {
+    "no": "27",
+    "name": "Curro Montoya",
+    "pos": "D",
+    "dob": "13-02-77",
+    "birth": "Alicante",
+    "prev": "Numancia"
+   },
+   {
+    "no": "16",
+    "name": "Angel Roberto Amarilla",
+    "pos": "D",
+    "dob": "27-07-81",
+    "birth": "Eusebio",
+    "prev": "Getafe (On Loan)"
+   },
+   {
+    "no": "13",
+    "name": "Jorge Bartual",
+    "pos": "G",
+    "dob": "18-08-71",
+    "birth": "Valencia",
+    "prev": "Tenerife"
+   },
+   {
+    "no": "22",
+    "name": "Libero Parri",
+    "pos": "M",
+    "dob": "18-01-82",
+    "birth": "Burjasot",
+    "prev": "Elche (On Loan)"
+   },
+   {
+    "no": "24",
+    "name": "Gerardo",
+    "pos": "M",
+    "dob": "07-12-74",
+    "birth": "Sevilla",
+    "prev": "Osasuna (On Loan)"
+   }
+  ]
+ },
+ "Valladolid": {
+  "slug": "vallad",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Ricardo",
+    "pos": "G",
+    "dob": "30-12-71",
+    "birth": "Madrid",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "2",
+    "name": "Gabriel Heinze",
+    "pos": "D",
+    "dob": "19-04-78",
+    "birth": "Crespo",
+    "prev": "Newell's Old Boys"
+   },
+   {
+    "no": "3",
+    "name": "Alberto Marcos",
+    "pos": "D",
+    "dob": "15-02-74",
+    "birth": "Camarma",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "4",
+    "name": "Pablo Javier Richetti",
+    "pos": "M",
+    "dob": "02-01-77",
+    "birth": "Buenos Aires",
+    "prev": "Colon (Santa Fé)"
+   },
+   {
+    "no": "5",
+    "name": "José Antonio Garcia Calvo",
+    "pos": "D",
+    "dob": "01-04-75",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "6",
+    "name": "José Luis Santamaría",
+    "pos": "D",
+    "dob": "14-01-73",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "7",
+    "name": "Dragan Ciric",
+    "pos": "M",
+    "dob": "15-09-74",
+    "birth": "Belgrade",
+    "prev": "Barcelona"
+   },
+   {
+    "no": "8",
+    "name": "Javier Torres Gómez",
+    "pos": "D",
+    "dob": "09-01-70",
+    "birth": "Madrid",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "9",
+    "name": "Ivan Kaviedes",
+    "pos": "F",
+    "dob": "24-10-77",
+    "birth": "Pichincha",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "10",
+    "name": "Eusebio",
+    "pos": "M",
+    "dob": "13-04-64",
+    "birth": "La Seca",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "11",
+    "name": "Cuauhtemoc Blanco",
+    "pos": "F",
+    "dob": "17-01-73",
+    "birth": "Mexico City",
+    "prev": "América"
+   },
+   {
+    "no": "12",
+    "name": "Luis Márquez",
+    "pos": "M",
+    "dob": "01-11-71",
+    "birth": "Seville",
+    "prev": "Betis"
+   },
+   {
+    "no": "13",
+    "name": "Jon Ander López",
+    "pos": "G",
+    "dob": "06-09-76",
+    "birth": "Barakaldo",
+    "prev": "Eibar"
+   },
+   {
+    "no": "14",
+    "name": "Chema",
+    "pos": "M",
+    "dob": "09-05-76",
+    "birth": "Pamplona",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "15",
+    "name": "Antonio López",
+    "pos": "M",
+    "dob": "12-05-80",
+    "birth": "Madrid",
+    "prev": "Leganés"
+   },
+   {
+    "no": "16",
+    "name": "Jesús Sánchez",
+    "pos": "M",
+    "dob": "26-11-74",
+    "birth": "Coria del Rio",
+    "prev": "Levante"
+   },
+   {
+    "no": "17",
+    "name": "Juan Manuel Peña",
+    "pos": "D",
+    "dob": "17-01-73",
+    "birth": "La Paz",
+    "prev": "Independiente"
+   },
+   {
+    "no": "18",
+    "name": "Jesús Angel Turiel",
+    "pos": "M",
+    "dob": "06-10-73",
+    "birth": "Málaga",
+    "prev": "Valladolid B"
+   },
+   {
+    "no": "19",
+    "name": "Alberto",
+    "pos": "F",
+    "dob": "25-02-67",
+    "birth": "Madrid",
+    "prev": "Racing Santander"
+   },
+   {
+    "no": "20",
+    "name": "Harold Lozano",
+    "pos": "M",
+    "dob": "30-03-72",
+    "birth": "Cali",
+    "prev": "América de Cali"
+   },
+   {
+    "no": "21",
+    "name": "José Luis Caminero",
+    "pos": "M",
+    "dob": "08-11-67",
+    "birth": "Madrid",
+    "prev": "Atlético Madrid"
+   },
+   {
+    "no": "22",
+    "name": "Fernando Sales",
+    "pos": "M",
+    "dob": "12-09-77",
+    "birth": "Seville",
+    "prev": "Levante"
+   },
+   {
+    "no": "23",
+    "name": "Valentín Pachón",
+    "pos": "F",
+    "dob": "05-02-77",
+    "birth": "Madrid",
+    "prev": "Leganés"
+   },
+   {
+    "no": "24",
+    "name": "Fernando Fernández",
+    "pos": "M",
+    "dob": "02-06-74",
+    "birth": "Málaga",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "25",
+    "name": "Albano Bizzarri",
+    "pos": "G",
+    "dob": "09-11-77",
+    "birth": "Etruria",
+    "prev": "Real Madrid"
+   },
+   {
+    "no": "26",
+    "name": "Javi Jiménez",
+    "pos": "M",
+    "dob": "30-04-76",
+    "birth": "Madrid",
+    "prev": "Elche"
+   },
+   {
+    "no": "28",
+    "name": "Javi Baraja",
+    "pos": "D",
+    "dob": "24-08-80",
+    "birth": "Valladolid",
+    "prev": "Valladolid B"
+   },
+   {
+    "no": "29",
+    "name": "Matías",
+    "pos": "D",
+    "dob": "25-12-79",
+    "birth": "Málaga",
+    "prev": "Valladolid B"
+   },
+   {
+    "no": "30",
+    "name": "Pablo",
+    "pos": "M",
+    "dob": "13-10-80",
+    "birth": "Ferrol",
+    "prev": "Valladolid B"
+   },
+   {
+    "no": "31",
+    "name": "Rubén Pérez",
+    "pos": "F",
+    "dob": "24-02-80",
+    "birth": "Valladolid",
+    "prev": "Valladolid B"
+   },
+   {
+    "no": "32",
+    "name": "Tariq",
+    "pos": "F",
+    "dob": "21-06-80",
+    "birth": "Sharjah",
+    "prev": "Valladolid B"
+   },
+   {
+    "no": "33",
+    "name": "Julio José Iglesias",
+    "pos": "G",
+    "dob": "26-09-72",
+    "birth": "Avilés",
+    "prev": "Albacete"
+   }
+  ]
+ },
+ "Villarreal": {
+  "slug": "villar",
+  "squad": [
+   {
+    "no": "1",
+    "name": "Javier López Vallejo",
+    "pos": "G",
+    "dob": "22-09-75",
+    "birth": "Pamplona",
+    "prev": "Osasuna"
+   },
+   {
+    "no": "3",
+    "name": "Rodolfo Arruabarrena",
+    "pos": "D",
+    "dob": "20-07-75",
+    "birth": "Buenos Aires",
+    "prev": "Boca Juniors"
+   },
+   {
+    "no": "4",
+    "name": "José Ignacio Berruet",
+    "pos": "D",
+    "dob": "23-04-73",
+    "birth": "Irún",
+    "prev": "Alavés"
+   },
+   {
+    "no": "5",
+    "name": "Quique Medina",
+    "pos": "D",
+    "dob": "13-12-75",
+    "birth": "Mattenborn",
+    "prev": "Espanyol"
+   },
+   {
+    "no": "6",
+    "name": "Francisco Xavier Gracia",
+    "pos": "M",
+    "dob": "01-05-70",
+    "birth": "Pamplona",
+    "prev": "Real Sociedad"
+   },
+   {
+    "no": "7",
+    "name": "Gerard Escoda",
+    "pos": "M",
+    "dob": "26-05-72",
+    "birth": "Reus",
+    "prev": "Lleida"
+   },
+   {
+    "no": "8",
+    "name": "Gheorghe Craioveanu",
+    "pos": "F",
+    "dob": "14-02-68",
+    "birth": "Craiova",
+    "prev": "Real Sociedad"
+   },
+   {
+    "no": "9",
+    "name": "Moisés",
+    "pos": "F",
+    "dob": "10-07-71",
+    "birth": "Seville",
+    "prev": "Celta Vigo"
+   },
+   {
+    "no": "10",
+    "name": "Diego Cagna",
+    "pos": "M",
+    "dob": "19-04-70",
+    "birth": "Capital Federal",
+    "prev": "Boca Juniors"
+   },
+   {
+    "no": "12",
+    "name": "Jaime",
+    "pos": "M",
+    "dob": "09-01-73",
+    "birth": "Madrid",
+    "prev": "Leganés"
+   },
+   {
+    "no": "13",
+    "name": "Jesús Unanua",
+    "pos": "G",
+    "dob": "23-06-69",
+    "birth": "Pamplona",
+    "prev": "Leganes"
+   },
+   {
+    "no": "14",
+    "name": "Jesús Galván",
+    "pos": "D",
+    "dob": "04-10-74",
+    "birth": "Seville",
+    "prev": "Recreativo"
+   },
+   {
+    "no": "15",
+    "name": "Igor Tasevski",
+    "pos": "D",
+    "dob": "25-07-72",
+    "birth": "Belgrade",
+    "prev": "Partizan Belgrade"
+   },
+   {
+    "no": "16",
+    "name": "Quiche Álvarez",
+    "pos": "D",
+    "dob": "20-07-75",
+    "birth": "Vigo",
+    "prev": "Lleida"
+   },
+   {
+    "no": "17",
+    "name": "Guillermo Amor",
+    "pos": "M",
+    "dob": "04-12-67",
+    "birth": "Benidorm",
+    "prev": "Fiorentina"
+   },
+   {
+    "no": "18",
+    "name": "Jorge López",
+    "pos": "M",
+    "dob": "19-09-78",
+    "birth": "Logroño",
+    "prev": "Logroñes"
+   },
+   {
+    "no": "19",
+    "name": "Gustavo Barros Schelotto",
+    "pos": "M",
+    "dob": "04-05-73",
+    "birth": "La Plata",
+    "prev": "Boca Juniors"
+   },
+   {
+    "no": "20",
+    "name": "Xavi Roca",
+    "pos": "D",
+    "dob": "19-01-74",
+    "birth": "Barcelona",
+    "prev": "Toledo"
+   },
+   {
+    "no": "21",
+    "name": "Víctor Manuel",
+    "pos": "F",
+    "dob": "17-04-74",
+    "birth": "Mérida",
+    "prev": "Valladolid"
+   },
+   {
+    "no": "22",
+    "name": "Javier Calleja",
+    "pos": "M",
+    "dob": "12-05-78",
+    "birth": "Madrid",
+    "prev": "Villarreal B"
+   },
+   {
+    "no": "23",
+    "name": "Martín Palermo",
+    "pos": "F",
+    "dob": "07-11-73",
+    "birth": "La Plata",
+    "prev": "Boca Juniors"
+   },
+   {
+    "no": "24",
+    "name": "Unai",
+    "pos": "D",
+    "dob": "20-01-77",
+    "birth": "Portugalete",
+    "prev": "Mérida"
+   },
+   {
+    "no": "25",
+    "name": "Gerikoitz Basauri",
+    "pos": "G",
+    "dob": "03-08-74",
+    "birth": "Elorrio",
+    "prev": "Lemona"
+   },
+   {
+    "no": "26",
+    "name": "José Manuel Roca",
+    "pos": "G",
+    "dob": "28-02-76",
+    "birth": "Orihuela",
+    "prev": "Onda"
+   },
+   {
+    "no": "27",
+    "name": "Pablo Box",
+    "pos": "M",
+    "dob": "19-09-78",
+    "birth": "Blanca",
+    "prev": "Onda"
+   },
+   {
+    "no": "28",
+    "name": "Sergio Morán",
+    "pos": "G",
+    "dob": "",
+    "birth": "Barcelona",
+    "prev": "Onda"
+   },
+   {
+    "no": "29",
+    "name": "Xavi Gracia",
+    "pos": "M",
+    "dob": "05-11-77",
+    "birth": "Lleida",
+    "prev": "Onda"
+   },
+   {
+    "no": "19",
+    "name": "Walter Gaitan",
+    "pos": "M",
+    "dob": "13-03-77",
+    "birth": "La Rioja",
+    "prev": "Boca Juniors (On Loan)"
+   },
+   {
+    "no": "11",
+    "name": "Bruno Marioni",
+    "pos": "F",
+    "dob": "15-06-75",
+    "birth": "Buenos Aires",
+    "prev": "Tenerife"
+   }
+  ]
+ }
+}
