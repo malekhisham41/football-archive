@@ -887,6 +887,9 @@ document.addEventListener('toggle', e => {
 
 window.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('details.rnd[open] .gw-stand').forEach(plRenderStand);
+  // a watch link inside a match row must open the video, not expand the row
+  document.querySelectorAll('details.pm summary a').forEach(a =>
+    a.addEventListener('click', e => e.stopPropagation()));
 });
 </script>
 """
@@ -1019,16 +1022,27 @@ def build_premier_league():
             ht_chip = ""
             if m['ht']:
                 ht_chip = '<span class="pm-htk">HT</span> ' + m['ht'].replace("-", "\u2013")
-            ms += f"""<div class="pm">
-          <div class="pm-n">{i:02d}</div>
-          <div class="pm-h"><span class="pm-tn">{fullname(m['h'])}</span>{crest(fullname(m['h']), cls='pm-cr')}</div>
-          <div class="pm-sc">{score_v}</div>
-          <div class="pm-a">{crest(fullname(m['a']), cls='pm-cr')}<span class="pm-tn">{fullname(m['a'])}</span></div>
-          <div class="pm-w">{slots}</div>
-          <div class="pm-gh">{goal_lines(hg, 'h')}</div>
-          <div class="pm-ht">{ht_chip}</div>
-          <div class="pm-ga">{goal_lines(ag, 'a')}</div>
-        </div>"""
+            detail = ""
+            if not hg and not ag:
+                detail = '<div class="pm-more"><div class="pm-gh"></div><div class="pm-ht">' + ht_chip + \
+                         '</div><div class="pm-ga"><span class="none">Goalless</span></div></div>'
+            else:
+                detail = f"""<div class="pm-more">
+            <div class="pm-gh">{goal_lines(hg, 'h')}</div>
+            <div class="pm-ht">{ht_chip}</div>
+            <div class="pm-ga">{goal_lines(ag, 'a')}</div>
+          </div>"""
+            ms += f"""<details class="pm">
+          <summary>
+            <div class="pm-n">{i:02d}</div>
+            <div class="pm-h"><span class="pm-tn">{fullname(m['h'])}</span>{crest(fullname(m['h']), cls='pm-cr')}</div>
+            <div class="pm-sc">{score_v}</div>
+            <div class="pm-a">{crest(fullname(m['a']), cls='pm-cr')}<span class="pm-tn">{fullname(m['a'])}</span></div>
+            <div class="pm-caret">&#9656;</div>
+            <div class="pm-w">{slots}</div>
+          </summary>
+          {detail}
+        </details>"""
         op = " open" if r["round"] == 1 else ""
         rid = ' id="gw1"' if r["round"] == 1 else ""
         rout += f"""<details class="rnd"{op}{rid}><summary><span class="rn">Gameweek {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
@@ -1086,7 +1100,7 @@ def build_premier_league():
 
   <div class="sec-head"><div class="no">03</div><h2>The 38 rounds</h2><div class="fill"></div>
     <div class="meta">380 matches · every result</div></div>
-  <p class="lede">Every match of the season in the order it was played: the score, the half-time score, and the scorers listed under the team they scored for.</p>
+  <p class="lede">Every match of the season in the order it was played, with the score between the clubs. Tap any match for the half-time score and who scored.</p>
   <div class="rounds">{rout}</div>
 
   <div class="sec-head"><div class="no">04</div><h2>The scorers</h2><div class="fill"></div>
