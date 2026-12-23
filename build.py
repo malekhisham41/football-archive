@@ -208,11 +208,11 @@ COMPS = [
    matches=[m for m in MATCHES if m[1].startswith("Premier League")]),
 
  dict(id="la-liga", name="La Liga", short="La Liga",
-   region="Spain", group="Domestic · Spain", format="20 clubs · 38 rounds · Sep — Jun",
-   status="mapped",
-   facts=[("Clubs","20"),("Rounds","38"),("Champions 1999/2000","Deportivo La Coruña")],
-   intro="The Spanish league in 2000/01 began on 9 September, with Deportivo arriving as champions and Real Madrid arriving as champions of Europe.",
-   note="Mapped, not built. The opening rounds are known; the page opens when the fixture map for the season is done."),
+   region="Spain", group="Domestic · Spain", format="20 clubs · 38 rounds · 380 matches",
+   status="open",
+   facts=[("Clubs","20"),("Rounds","38"),("Matches","380"),("Champions","Real Madrid · 80 pts"),("Relegated","Oviedo, Racing, Numancia")],
+   intro="Real Madrid won the 2000/01 Spanish league with 80 points, eight clear of Deportivo. All 380 matches are on the page, round by round, with the table as it stood after each one.",
+   note="Complete: all 380 matches with dates, scores and scorers, the final table, and the table after every round. Not carried: lineups, attendance, minutes played, and video — none verified for this season yet."),
 
  dict(id="egyptian-premier-league", name="Egyptian Premier League", short="Egyptian PL",
    region="Egypt", group="Domestic · Egypt", format="14 clubs · 26 rounds · 182 matches",
@@ -1340,6 +1340,154 @@ def build_premier_league():
     doc = page("Premier League 2000/01 — Anno Zero", body + data_js + PL_JS, root="../", active="season")
     open(os.path.join(OUT, "c", "premier-league.html"), "w").write(doc)
 
+
+# ---------------- La Liga 2000/01 ----------------
+ES_CREST = {
+ "Real Madrid":"real-madrid","Deportivo La Coruña":"deportivo","Mallorca":"mallorca","Barcelona":"barcelona",
+ "Valencia":"valencia","Celta Vigo":"celta","Villarreal":"villarreal","Málaga":"malaga","Espanyol":"espanyol",
+ "Alavés":"alaves","Las Palmas":"las-palmas","Athletic Bilbao":"athletic","Real Sociedad":"sociedad",
+ "Rayo Vallecano":"rayo","Osasuna":"osasuna","Valladolid":"valladolid","Zaragoza":"zaragoza","Oviedo":"oviedo",
+ "Racing Santander":"racing","Numancia":"numancia",
+}
+CREST.update(ES_CREST)
+
+def es_scorers(seg):
+    """'Rivaldo 30, 36; Dario Silva 75' -> ([{'n','m'}], [{'n','m'}])"""
+    seg = (seg or "").strip()
+    if not seg: return [], []
+    sides = seg.split(";")
+    out = []
+    for side in sides[:2]:
+        players, cur = [], None
+        for tok in side.split(","):
+            tok = tok.strip()
+            if not tok: continue
+            m = re.match(r"^(.*?)\s+(\d+)\s*(pen|og)?$", tok)
+            if m and m.group(1).strip():
+                cur = {"n": m.group(1).strip(), "m": [(int(m.group(2)), m.group(3) or "")]}
+                players.append(cur)
+            else:
+                m2 = re.match(r"^(\d+)\s*(pen|og)?$", tok)
+                if m2 and cur:
+                    cur["m"].append((int(m2.group(1)), m2.group(2) or ""))
+        out.append(players)
+    while len(out) < 2: out.append([])
+    return out[0], out[1]
+
+def es_notes(note):
+    n = re.sub(r"\[[^\]]*\]", "", note or "").strip()
+    n = n.replace("Qualifiying", "qualifying")
+    return n
+
+def es_table(rows, cls="pl-tbl"):
+    out = (f'<table class="{cls}"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th>'
+           '<th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>')
+    for i, r in enumerate(rows, 1):
+        gd = r["gf"] - r["ga"]
+        out += (f'<tr><td class="pos">{i}</td><td class="l"><span class="cnm">{crest(r["team"])}{r["team"]}</span></td>'
+                f'<td>{r["p"]}</td><td>{r["w"]}</td><td>{r["d"]}</td><td>{r["l"]}</td>'
+                f'<td>{r["gf"]}</td><td>{r["ga"]}</td><td>{gd:+d}</td><td class="pts">{r["pts"]}</td></tr>')
+    return out + "</tbody></table>"
+
+def es_standings(played):
+    st = {}
+    for m in played:
+        for t in (m["h"], m["a"]):
+            st.setdefault(t, {"team": t, "p": 0, "w": 0, "d": 0, "l": 0, "gf": 0, "ga": 0, "pts": 0})
+        h, a = st[m["h"]], st[m["a"]]
+        h["p"] += 1; a["p"] += 1
+        h["gf"] += m["hg"]; h["ga"] += m["ag"]
+        a["gf"] += m["ag"]; a["ga"] += m["hg"]
+        if m["hg"] > m["ag"]: h["w"] += 1; a["l"] += 1; h["pts"] += 3
+        elif m["hg"] < m["ag"]: a["w"] += 1; h["l"] += 1; a["pts"] += 3
+        else: h["d"] += 1; a["d"] += 1; h["pts"] += 1; a["pts"] += 1
+    return sorted(st.values(), key=lambda r: (-r["pts"], -(r["gf"] - r["ga"]), -r["gf"], r["team"]))
+
+def build_la_liga():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "es2001.json")))
+    rounds, table = d["rounds"], d["table"]
+
+    clubs = sorted(r["team"] for r in table)
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+
+    def note_for(t):
+        for r in table:
+            if r["team"] == t: return es_notes(r.get("note", ""))
+        return ""
+
+    final_tbl = es_table(table)
+    legend = ('<div class="legend"><span><b>1&#8211;4</b> Champions League</span>'
+              '<span><b>5&#8211;6</b> UEFA Cup</span><span><b>18&#8211;20</b> Relegated</span></div>')
+
+    played, rhtml = [], ""
+    for r in rounds:
+        for m in r["matches"]:
+            played.append(m)
+        rows_html, last_d = "", None
+        for i, m in enumerate(r["matches"], 1):
+            if m["d"] != last_d:
+                rows_html += f'<div class="md-div"><span>{m["d"]}</span></div>'
+                last_d = m["d"]
+            hg, ag = es_scorers(m["sc"])
+            rows_html += cl_row(i, m["d"], m["h"], m["a"], m["hg"], m["ag"], "", "", hg, ag)
+        dates = [m["d"] for m in r["matches"] if m["d"]]
+        span = dates[0] if len(set(dates)) == 1 else (f"{dates[0]} &#8211; {dates[-1]}" if dates else "")
+        rhtml += f"""<details class="rnd" id="r{r['n']}">
+        <summary><span class="rn">Round {r['n']}</span><span class="rd">{span}</span><span class="rc">10 matches</span></summary>
+          <div class="gw-body">{rows_html}
+            <div class="nowatch-note">No verified video for these ten matches yet.</div>
+            <div class="tbl-after"><div class="k">The table after round {r['n']}</div>{es_table(es_standings(played))}</div>
+          </div>
+        </details>"""
+
+    facts = [("Clubs", "20"), ("Rounds", "38"), ("Matches", "380"),
+             ("Champions", "Real Madrid · 80 pts"), ("Relegated", "Oviedo, Racing, Numancia")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic · Spain</span></div>
+  <h1>La<br>Liga</h1>
+  <div class="comp-sub">20 clubs · 38 rounds · 380 matches · 9 September 2000 — 17 June 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="table"><div class="no">01</div><h2>The final table</h2><div class="fill"></div>
+    <div class="meta">Real Madrid · 80 points</div></div>
+  {final_tbl}
+  {legend}
+  <p class="lede" style="margin-top:26px">Real Madrid won it with 80 points, eight clear of Deportivo, and the title was settled with two rounds to spare. Mallorca finished third, matching the best finish in their history. At the other end Oviedo, Racing Santander and Numancia went down.</p>
+
+  <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 20 clubs</h2><div class="fill"></div>
+    <div class="meta">Every club of the season</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+
+  <div class="sec-head" id="rounds"><div class="no">03</div><h2>The 38 rounds</h2><div class="fill"></div>
+    <div class="meta">Every match · the table after each round</div></div>
+  <p class="lede">Open a round for its ten fixtures, the scorers behind each score, and the table as it stood when that round finished.</p>
+  {rhtml}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 380 matches of the 2000/01 Primera División are on this page with their dates, scores and goalscorers, and every round carries the table as it stood afterwards. Not carried: lineups, attendance, minutes played, and video — no verified match video for this season's La Liga has been found yet. Espanyol v Real Sociedad in round 4 was abandoned at half-time (1-2) in torrential rain and completed on 18 October, only the second half played; the page shows the completed result.</p></div>
+
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer and the final table from the RSSSF archive of the Spanish 2000/01 season, prepared by José Vicente Tejedor Carnicero. Club crests from each club's Wikipedia infobox.</p></div>
+
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("La Liga 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "la-liga.html"), "w").write(doc)
+    print("la liga built:", len(clubs), "clubs,", len(rounds), "rounds")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga()
     print("built:", sorted(os.listdir(OUT)))

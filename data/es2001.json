@@ -1,0 +1,3476 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Sep 9",
+     "h": "Barcelona",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Rivaldo 30, 36; Dario Silva 75"
+    },
+    {
+     "d": "Sep 9",
+     "h": "Deportivo La Coruña",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Victor 52pen, Walter Pandiani 90"
+    },
+    {
+     "d": "Sep 9",
+     "h": "Real Madrid",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Raul 78, Luis Figo 85; Gaizka Mendieta 76pen"
+    },
+    {
+     "d": "Sep 9",
+     "h": "Real Sociedad",
+     "a": "Racing Santander",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Inigo Idiakez 50, Edgaras Jankauskas 77pen; Vladimir Bestchastnykh 84, Fernando Moran 90"
+    },
+    {
+     "d": "Sep 9",
+     "h": "Zaragoza",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Toro Acuna 70; Constantin Galca 88pen, Manuel Serrano 90"
+    },
+    {
+     "d": "Sep 10",
+     "h": "Las Palmas",
+     "a": "Alavés",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Delfi Geli 1, Javi Moreno 60, 65"
+    },
+    {
+     "d": "Sep 10",
+     "h": "Numancia",
+     "a": "Oviedo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Chispa Delgado 86"
+    },
+    {
+     "d": "Sep 10",
+     "h": "Osasuna",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Catanha 80, Manolo 84"
+    },
+    {
+     "d": "Sep 10",
+     "h": "Mallorca",
+     "a": "Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ariel Ibagaza 5; Jesus Angel Turiel 73"
+    },
+    {
+     "d": "Sep 10",
+     "h": "Villarreal",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 5,
+     "sc": "Victor 48; Luis Cembranos 24, 55, Jose Maria Quevedo 28, Bolo 45pen, Helder Domingos 87"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 16",
+     "h": "Athletic Bilbao",
+     "a": "Barcelona",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Larrazabal 43pen, 65pen, Francisco Yeste 90; Patrick Kluivert 25"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Málaga",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Jose Maria Movilla 33, 58, Agostinho 48; Raul 16, Albert Celades 60, Guti 80"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Racing Santander",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Juan Carlos Valeron 35, Manuel Pablo 58, Fran 84"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Valencia",
+     "a": "Mallorca",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Gaizka Mendieta 30, 50, Vicente 63, Juan Sanchez 69"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Valladolid",
+     "a": "Numancia",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ivan Kaviedes 13, 89"
+    },
+    {
+     "d": "Sep 17",
+     "h": "Alavés",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Victor 69"
+    },
+    {
+     "d": "Sep 17",
+     "h": "Celta Vigo",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Gustavo Lopez 33, Catanha, 36, Alexander Mostovoi 37, Jesuli 85; Francisco de Pedro 80pen"
+    },
+    {
+     "d": "Sep 17",
+     "h": "Espanyol",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Manel 88; Constantin Galca 55og, Ivan Rosado 90"
+    },
+    {
+     "d": "Sep 17",
+     "h": "Rayo Vallecano",
+     "a": "Zaragoza",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "Oviedo",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Roberto Losada 61, Frederic Danjou 90; Robert Jarni 38pen, Pablo Lago 71"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Sep 23",
+     "h": "Barcelona",
+     "a": "Racing Santander",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Patrick Kluivert 33, 58, Marc Overmars 90; Marcelo Espina 61"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Las Palmas",
+     "a": "Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Sergio Pachon 45; Eloy Jimenez 51"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Madrid",
+     "a": "Athletic Bilbao",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Guti 17, 47, Roberto Carlos 36, Pedro Munitis 65; Santi Ezquerro 90"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Sociedad",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Edgaras Jankauskas 5; Walter Pandiani 58"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Zaragoza",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Paulo Jamelli 42, Yordi 59; Javi Moreno 22, Hermes Desio 39"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Numancia",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Juan Sanchez 76, 83, Vicente 85"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Villarreal",
+     "a": "Oviedo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Rodolfo Arruabarrena 12"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Celta Vigo",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Catanha 20"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Osasuna",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Sabino Sanchez 13, Mariano Armentano 79; Jose Maria Quevedo 34, Jon Perez Bolo 61pen"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Mallorca",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Dely Valdes 53"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Sep 30",
+     "h": "Racing Santander",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Alavés",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Javi Moreno 29pen, Ivan Alonso 90"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Athletic Bilbao",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ismael Urzaiz 42, 62; Vicente Engonga 36"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Deportivo La Coruña",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Donato 66, Diego Tristan 76"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Málaga",
+     "a": "Numancia",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Manuel Canabal 22; Jose Pacheta 8, Pedro Ojeda 27, Jose Manuel 90"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Rayo Vallecano",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Ramon De Quintana 15, Mauro 87, Michel 90"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Oviedo",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Robert Losada 16, Ivan Ania 41; Pablo 82"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Valencia",
+     "a": "Las Palmas",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Juan Sanchez 22, 60, Zlatko Zahovic 25, John Carew 64, Vicente 90; Toddi 83"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Valladolid",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 18",
+     "h": "Espanyol",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Oct 14",
+     "h": "Espanyol",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 14",
+     "h": "Las Palmas",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Oulare 77, Orlando Suarez 82; Vicente Valcarce 60"
+    },
+    {
+     "d": "Oct 14",
+     "h": "Real Madrid",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Raul 19, Fernando Hierro 45pen, Guti 87"
+    },
+    {
+     "d": "Oct 14",
+     "h": "Real Sociedad",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 6,
+     "sc": "Rivaldo 3, 31pen, Alfonso 17, 22, Luis Enrique 36, Simao Sabrosa 41"
+    },
+    {
+     "d": "Oct 14",
+     "h": "Villarreal",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Moises Garcia 65; Juan Sanchez 59"
+    },
+    {
+     "d": "Oct 15",
+     "h": "Numancia",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 15",
+     "h": "Osasuna",
+     "a": "Oviedo",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 15",
+     "h": "Mallorca",
+     "a": "Racing Santander",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Alberto Luque 53, Carlos Dominguez 85; Sigurd Rushfeldt 44"
+    },
+    {
+     "d": "Oct 15",
+     "h": "Zaragoza",
+     "a": "Valladolid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 15",
+     "h": "Celta Vigo",
+     "a": "Alavés",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Valery Karpin 5; Javi Moreno 3"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Oct 21",
+     "h": "Barcelona",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Luis Enrique 27, Simao Sabrosa 80"
+    },
+    {
+     "d": "Oct 21",
+     "h": "Deportivo La Coruña",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Juan Carlos Valeron 78; Alberto Luque 85"
+    },
+    {
+     "d": "Oct 21",
+     "h": "Valencia",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Gaizka Mendieta 84"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Rayo Vallecano",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Michel 10, 65, 71, Glaucio 20; Igor Jauregui 24"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Oviedo",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Roberto Losada 15, Oli 42pen, 90; Everton Giovanella 71"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Alavés",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ivan Alonso 74"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Valladolid",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ivan Kaviedes 37pen; Cesar Cruchaga 45"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Málaga",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Dely Valdes 24, 29; Gheorghe Craioveanu 75"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Athletic Bilbao",
+     "a": "Las Palmas",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Gayre 9, Alvaro 60, Josico 90"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Racing Santander",
+     "a": "Numancia",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Leider Preciado 23, 37, Jose Emilio Amavisca 60pen, 90pen; Pedro Ojeda 13, Jose Manuel 77"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Oct 28",
+     "h": "Las Palmas",
+     "a": "Racing Santander",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Souleyman Oulare 28, 82pen; Jose Emilio Amavisca 57pen"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Numancia",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Ruben Navarro 60; Donato 15, Fernando 30"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Mallorca",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Samuel Etoo 12, Ariel Ibagaza 52"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Zaragoza",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Daniel Montenegro 57; Dario Silva 48"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Villarreal",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 29",
+     "h": "Celta Vigo",
+     "a": "Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Valery Karpin 34, Edu 77; Dragan Ciric 90"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Espanyol",
+     "a": "Oviedo",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Sergio Gonzalez 19, Raul Tamudo 59"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Osasuna",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Jose Manuel Mateo 6; Cesar Cruchaga 18og, John Carew 85"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Rayo Vallecano",
+     "a": "Alavés",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Javi Moreno 5"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Real Sociedad",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Edgaras Jankauskas 78; Guti 13, Fernando Hierro 42pen, Luis Figo 46, Savio 62"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Oct 31",
+     "h": "Deportivo La Coruña",
+     "a": "Las Palmas",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Diego Tristan 31, 46, 59, Makaay 79"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Real Madrid",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Ibagaza 55, Carlos 90"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Alavés",
+     "a": "Real Sociedad",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Juaregui 55"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Athletic Bilbao",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Javi Gonzalet 47; Jamelli 22, Lacruz 82og"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Málaga",
+     "a": "Osasuna",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Zarate 1, Dely Valdes 37, Edgar 88; Sabino 20"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Oviedo",
+     "a": "Rayo Vallecano",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Tomic 37, Oli 44, Ivan Ania 62, Ruben 90; Bolo 29"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Valladolid",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Alberto 55; Toni Velamazan 5"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Racing Santander",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Jaime 35, Preciado 40, Ismael 80; Cagna 53"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Valencia",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Carew 66"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Barcelona",
+     "a": "Numancia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Rivaldo 47pen; Ruben Navarro 89"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Nov 4",
+     "h": "Celta Vigo",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Alexander Mostovoi 56"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Espanyol",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Manuel Serrano 78"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Las Palmas",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Rivaldo 46"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Numancia",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Laurentiu Rosu 8, 16, 64; Raul 15"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Villarreal",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Victor 41, 83, Moises Garcia 90; Djalminha 10, Walter Pandiani 68"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Alavés",
+     "a": "Oviedo",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Javi Moreno 25pen, Delfi Geli 36, Jurico Vucko 85, Jordi Cruyff 90"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Osasuna",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mariano Armentano 71; Aitor Larrazabal 18pen"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Real Sociedad",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Miguel Angel Nadal 90"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Zaragoza",
+     "a": "Racing Santander",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Daniel Montenegro 39, Paulo Jamelli 58"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Rayo Vallecano",
+     "a": "Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Josep Setvalls 45, Elvir Bolic 85; Gabriel Heinze 68"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Nov 11",
+     "h": "Deportivo La Coruña",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Diego Tristan 42, 58"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Athletic Bilbao",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Joseba Etxeberria 35, Jose Maria Lacruz 51; Tomas Hervas 37"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Barcelona",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Philip Cocu 21; Victor 1, 58"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Málaga",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Racing Santander",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Real Madrid",
+     "a": "Las Palmas",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Fernando Hierro 7pen, 49, Guti 15, Raul 75, Savio 86; Guayre 34"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Mallorca",
+     "a": "Numancia",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Finidi George 39, Alberto Luque 45; Ruben Navarro 68"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Oviedo",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Oli 57"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Valencia",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Gaizka Mendieta 62, Diego Alonso 90; Elvir Bolic 23, Michel 53"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Valladolid",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Alberto 47, Dragan Ciric 74; Javi Moreno 59"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Nov 18",
+     "h": "Alavés",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ivan Alonso 67; John Carew 80"
+    },
+    {
+     "d": "Nov 18",
+     "h": "Las Palmas",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Orlando Suarez 87"
+    },
+    {
+     "d": "Nov 18",
+     "h": "Osasuna",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Cesar Cruchaga 17; Lionel Scaloni 1"
+    },
+    {
+     "d": "Nov 18",
+     "h": "Villarreal",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Guillermo Amor 67og"
+    },
+    {
+     "d": "Nov 19",
+     "h": "Celta Vigo",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Gustavo Lopez 5; Fernando Caceres 89og"
+    },
+    {
+     "d": "Nov 19",
+     "h": "Espanyol",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mauricio Pochettino 12, Sergio 88; Joseba Etxebarria 67"
+    },
+    {
+     "d": "Nov 19",
+     "h": "Rayo Vallecano",
+     "a": "Málaga",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Jon Perez Bolo 3, Elvir Bolic 37, Francisco Bravo 79og, Gustavo Bartelt 89; Ariel Zarate 24, Joaquin Agostinho 90"
+    },
+    {
+     "d": "Nov 19",
+     "h": "Oviedo",
+     "a": "Valladolid",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Oli 39, Ruben Reyes 54, Roberto Losada 75, Peter Moeller 86; Sergio Pachon 85"
+    },
+    {
+     "d": "Nov 19",
+     "h": "Real Sociedad",
+     "a": "Numancia",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Oscar de Paula 3, Inigo Idiakez 19, Edgaras Jankauskas 31, 84; Pedro Ojeda 54"
+    },
+    {
+     "d": "Nov 19",
+     "h": "Zaragoza",
+     "a": "Barcelona",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Marco Lanna 43, Paulo Jamelli 52, Jose Ignacio 61; Gerard 89"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Nov 25",
+     "h": "Mallorca",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Marcos 56, Alvaro Novo 63; Bruno Mariano 11"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Athletic Bilbao",
+     "a": "Rayo Vallecano",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Ismael Urzaiz 5, Sergio Ballesteros 11og, Julen Guerrero 36, 87; Jose Maria Quevedo 15, 64"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Barcelona",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Patrick Kluivert 68, Sergi 90"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Deportivo La Coruña",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Djalminha 77"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Málaga",
+     "a": "Alavés",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Dario Silva 15, Dely Valdes 45, 81; Ibon Begona 87"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Numancia",
+     "a": "Las Palmas",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Jorge 48"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Racing Santander",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Sigurd Rushfeldt 78; Moises Arteaga 33pen, Raul Tamudo 53"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Valladolid",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Jesus Sanchez 4, Jose Antonio Garcia Calvo 41; Oscar de Paula 90"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Valencia",
+     "a": "Oviedo",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Gaizka Mendieta 51pen, Kily Gonzalez 64"
+    },
+    {
+     "d": "Jan 24",
+     "h": "Real Madrid",
+     "a": "Zaragoza",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Michel Salgado 50, Raul 56, Roberto Carlos 77"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Dec 2",
+     "h": "Celta Vigo",
+     "a": "Barcelona",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Catanha 8, 14, 27; Frank de Boer 18, Patrick Kluivert 50, 62"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Espanyol",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Fernando 48, Roy Makaay 55"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Osasuna",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Oscar Arpon 20, Ivan Campo 67og; Raul 38, Fernando Morientes 57, Ivan Helguera 90"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Rayo Vallecano",
+     "a": "Racing Santander",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Michel 19, Elvir Bolic 52, Mauro Garcia 81, Olof Mellberg 90og; Jaime Sanchez 7"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Valladolid",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 3",
+     "h": "Alavés",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Cosmin Contra 49, Javi Moreno 54pen; Roberto Rios 27"
+    },
+    {
+     "d": "Dec 3",
+     "h": "Oviedo",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Oli 10, Viktor Onopko 88, Dordje Tomic 90; Dario Silva 3, Francisco Bravo 31"
+    },
+    {
+     "d": "Dec 3",
+     "h": "Real Sociedad",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Edgaras Jankauskas 80pen; Guayre 75"
+    },
+    {
+     "d": "Dec 3",
+     "h": "Zaragoza",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Paulo Jamelli 4; Alberto Luque 50"
+    },
+    {
+     "d": "Dec 3",
+     "h": "Villarreal",
+     "a": "Numancia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Dec 9",
+     "h": "Las Palmas",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 5,
+     "sc": "Guayre 57; Bruno Mariano 33, 67 Jorge Lopez 41, 48, Javier Gracia 90"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Numancia",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ruben Navarro 4; Juanele 45"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Valencia",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 0,
+     "sc": "John Carew 68, Juan Sanchez 87"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Athletic Bilbao",
+     "a": "Oviedo",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Francisco Yeste 48, 57, Javi Gonzalez 64, Julen Guerrero 89"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Barcelona",
+     "a": "Espanyol",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Rivaldo 14, 57pen, Xavi 44, Luis Enrique 62; Martin Posse 53, Moises Arteaga 88"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Deportivo La Coruña",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Roy Makaay 35; Elvir Bolic 71"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Málaga",
+     "a": "Valladolid",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Dario Silva 1, 49, Kizito Musampa 80; Fernando Sales 88"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Racing Santander",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Washington Tais 81, Jose Amavisca 89; Javi Moreno 69"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Real Madrid",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Ivan Helguera 11, Luis Figo 34, Roberto Carlos 60"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Mallorca",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Miguel Angel Nadal 55; Ivan Rosado 26"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Dec 16",
+     "h": "Alavés",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Javi Moreno 22, 26pen, Ivan Alonso 72; Victor 17"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Espanyol",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Mauricio Pochettino 22; Fernando Morientes 5, Luis Figo 13"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Rayo Vallecano",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Elvir Bolic 5, Pablo Sanz 73pen; Gerard 9, Frank de Boer 66"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Sociedad",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Unai Bergara 21, Jorge Lopez 88"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Zaragoza",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Jose Ignacio 66, Juan Eduardo Esnaider 73, Yordi 81; Tomas Olias 70pen"
+    },
+    {
+     "d": "Dec 17",
+     "h": "Celta Vigo",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Catanha 14, Goran Djorovic 77; Ariel Ibagaza 24, Javier Olaizola 89"
+    },
+    {
+     "d": "Dec 17",
+     "h": "Osasuna",
+     "a": "Numancia",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Mariano Armentano 64, Sabino Sanchez 90"
+    },
+    {
+     "d": "Dec 17",
+     "h": "Oviedo",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ivan Tomic 35"
+    },
+    {
+     "d": "Dec 17",
+     "h": "Valencia",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 0,
+     "sc": "John Carew 42, Ruben Baraja 72"
+    },
+    {
+     "d": "Dec 17",
+     "h": "Valladolid",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Dec 19",
+     "h": "Real Madrid",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Luis Figo 9, Ivan Helguera 13, Raul 73; Michel 64"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Athletic Bilbao",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Josu Urrutia 14; John Carew 85"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Barcelona",
+     "a": "Alavés",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Rivaldo 3, 61, Patrick Kluivert 69; Javi Moreno 76pen, Magno Mocelin 78"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Deportivo La Coruña",
+     "a": "Oviedo",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Djalminha 10, 80, Roy Makaay 51"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Las Palmas",
+     "a": "Osasuna",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Guayre 69, Pablo Lago 82, Paqui 90; Cesar Cruchaga 79, Ivan Rosado 84pen"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Málaga",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Txomin Larrainzar 27, Jose Maria Movilla 41pen, Agostinho 68"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Numancia",
+     "a": "Celta Vigo",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Caco Moran 6, 67pen, Pedro Ojeda 26, Jose Manuel 59; Doriva 28, Catanha 50"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Racing Santander",
+     "a": "Valladolid",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Jose Emilio Amavisca 36, Mazzoni 39; Antonio Lopez 21, Jesus 70"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Mallorca",
+     "a": "Espanyol",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Marcos 21, Fernando Nino 58, Samuel Etoo 72; Raul Tamudo 13, Martin Posse 35"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Villarreal",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Quique Alvarez 16; Jose Ignacio 87"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "matches": [
+    {
+     "d": "Jan 6",
+     "h": "Málaga",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Dely Valdes 16, 40; Francisco Yeste 47"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Valencia",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 0,
+     "sc": "John Carew 44"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Valladolid",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Valentin Pachon 75, 87, Eusebio Sacristan 79; Walter Pandiani 82"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Alavés",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Oscar Tellez 45; Raul 13, Antonio Karmona 54og, Guti 89"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Espanyol",
+     "a": "Numancia",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Juan Ramon Muniz 20og, Raul Tamudo 43"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Celta Vigo",
+     "a": "Las Palmas",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Souleyman Oulare 12"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Osasuna",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mariano Armentano 42"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Real Sociedad",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Edgaras Jankauskas 35; Toro Acuna 81"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Rayo Vallecano",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Ramon de Quintana 33, Jose Maria Quevedo 42; Ariel Ibagaza 4, Samuel Etoo 62"
+    },
+    {
+     "d": "Jan 7",
+     "h": "Oviedo",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Viktor Onopko 64, Ivan Ania 68; Patrick Kluivert 8, 57, Rivaldo 11"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Jan 13",
+     "h": "Barcelona",
+     "a": "Valladolid",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Patrick Kluivert 52, Pep Guardiola 89, Rivaldo 90; Jose Luis Caminero 55"
+    },
+    {
+     "d": "Jan 13",
+     "h": "Deportivo La Coruña",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Walter Pandiani 89, Roy Makaay 90"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Real Sociedad",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Joseba Etxeberria 38, 79"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Racing Santander",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Manuel Canabal 12"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Real Madrid",
+     "a": "Oviedo",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Luis Figo 15, Fernando Morientes 56, Pedro Munitis 70, Steve McManaman 88"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Mallorca",
+     "a": "Alavés",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Marcos 28, Ariel Ibagaza 70, 72, Alvaro Novo 83; Ivan Tomic 61, Javi Moreno 87, 89"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Numancia",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Gerhard Poschner 4, Luis Cembranos 81"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Las Palmas",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Unai 34"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Villarreal",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Unai 34, Moises Garcia 68"
+    },
+    {
+     "d": "Jan 14",
+     "h": "Zaragoza",
+     "a": "Osasuna",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Cesar Jimenez 9, Jose Ignacio 17, Juanele 24, Juan Eduardo Esnaider 58pen; Alfredo 30, Ivan Rosado 35"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Jan 20",
+     "h": "Valencia",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Frank de Boer 7"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Alavés",
+     "a": "Numancia",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Caco Moran 28, Pacheta 85"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Athletic Bilbao",
+     "a": "Racing Santander",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Julen Guerrero 45, Ismael Urzaiz 57, 77; Jose Emilio Amavisca 80"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Celta Vigo",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Catanha 18; Martin Vellisca 25"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Espanyol",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Martin Posse 23, Raul Tamudo 59; Gica Craioveanu 88"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Málaga",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Dario Silva 11; Roy Makaay 32, Lionel Scaloni 84, 90"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Osasuna",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Edgaras Jankauskas 78og; Inigo Idiakez 56pen"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Rayo Vallecano",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Jon Perez Bolo 39; Pablo Lago 28"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Oviedo",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Peter Moller 80; Samuel Etoo 17"
+    },
+    {
+     "d": "Jan 21",
+     "h": "Valladolid",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Jose Luis Caminero 4, Fernando Fernandez 75; Roberto Carlos 45, Fernando Morientes 53"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "Jan 27",
+     "h": "Athletic Bilbao",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Inigo Larrainzar 8, Aitor Larrazabal 73pen; Roy Makaay 36, 39"
+    },
+    {
+     "d": "Jan 27",
+     "h": "Espanyol",
+     "a": "Zaragoza",
+     "hg": 5,
+     "ag": 0,
+     "sc": "Sergio Gonzalez 15, Toni Velamazan 20, 63, Roger Garcia 22, Oscar Garcia 85"
+    },
+    {
+     "d": "Jan 27",
+     "h": "Málaga",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 28",
+     "h": "Alavés",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Javi Moreno 78"
+    },
+    {
+     "d": "Jan 28",
+     "h": "Celta Vigo",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Alexander Mostovoi 51"
+    },
+    {
+     "d": "Jan 28",
+     "h": "Racing Santander",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Claudio Arzano 45; Joseba Llorente 36, Julio Cesar 39, Dmitri Khokhlov 78, Oscar de Paula 88"
+    },
+    {
+     "d": "Jan 28",
+     "h": "Rayo Vallecano",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Gica Craioveanu 87"
+    },
+    {
+     "d": "Jan 28",
+     "h": "Oviedo",
+     "a": "Numancia",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Geni 38, Ivan Ania 52, Oli 81"
+    },
+    {
+     "d": "Jan 28",
+     "h": "Valencia",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Raul 82"
+    },
+    {
+     "d": "Jan 28",
+     "h": "Valladolid",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Fernando Fernandez 22, 38pen"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "matches": [
+    {
+     "d": "Feb 3",
+     "h": "Barcelona",
+     "a": "Athletic Bilbao",
+     "hg": 7,
+     "ag": 0,
+     "sc": "Luis Enrique 6, 25, 32, Philip Cocu 26, 45, Abelardo 31, Marc Overmars 67"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Deportivo La Coruña",
+     "a": "Racing Santander",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Roy Makaay 4, 33; Gonzalo Colsa 31"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Las Palmas",
+     "a": "Oviedo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 4",
+     "h": "Numancia",
+     "a": "Valladolid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 4",
+     "h": "Osasuna",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Jose Manuel Mateo 64; Jose Manuel Mateo 9og, Toni Velamazan 33, 40"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Real Madrid",
+     "a": "Málaga",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Guti 16, Raul 39, 42, Ivan Helguera 76; Miguel Roteta 26, Dely Valdes 30, Dario Silva 74"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Mallorca",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 4",
+     "h": "Real Sociedad",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Dimitri Kholkhov 19, Edgaras Jankauskas 72; Loren 74og, Alexander Mostovoi 90"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Zaragoza",
+     "a": "Rayo Vallecano",
+     "hg": 6,
+     "ag": 1,
+     "sc": "Paulo Jamelli 23, Juan Eduardo Esnaider 33, Juanele 46, Marco Lanna 51, Toro Acuna 66, Xavier Aguado 87; Luis Cembranos 63pen"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Villarreal",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Victor 14, Gica Craioveanu 90"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "Feb 10",
+     "h": "Athletic Bilbao",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Bittor Alkiza 4"
+    },
+    {
+     "d": "Feb 10",
+     "h": "Deportivo La Coruña",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Diego Tristan 5, 43, 62, Donato 28; Francisco De Pedro 68"
+    },
+    {
+     "d": "Feb 10",
+     "h": "Espanyol",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Catanha 90"
+    },
+    {
+     "d": "Feb 10",
+     "h": "Rayo Vallecano",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Jusue 24og, Luis Cembranos 90; Alfonso Vera 64"
+    },
+    {
+     "d": "Feb 10",
+     "h": "Valencia",
+     "a": "Numancia",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Juan Sanchez 17, Gaizka Mendieta 41pen, Diego Alonso 81"
+    },
+    {
+     "d": "Feb 11",
+     "h": "Alavés",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jordi Cruyff 18"
+    },
+    {
+     "d": "Feb 11",
+     "h": "Málaga",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Rafa 31og"
+    },
+    {
+     "d": "Feb 11",
+     "h": "Oviedo",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Djordje Tomic 45pen; Martin Palermo 60, Unai Bergara 63, Jorge Lopez 71"
+    },
+    {
+     "d": "Feb 11",
+     "h": "Valladolid",
+     "a": "Las Palmas",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jose Luis Caminero 48"
+    },
+    {
+     "d": "Feb 11",
+     "h": "Racing Santander",
+     "a": "Barcelona",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Mario Regueiro 36, Luis Ramis 48, Claudio Arzeno 52, Javier Mazzoni 74"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "Feb 17",
+     "h": "Barcelona",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Rivaldo 15pen, Luis Enrique 35; Djalminha 7, Victor 72, 90"
+    },
+    {
+     "d": "Feb 17",
+     "h": "Las Palmas",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Juan Sanchez 17, Pablo Aimar 88"
+    },
+    {
+     "d": "Feb 17",
+     "h": "Real Madrid",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Raul 46"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Celta Vigo",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Juanfran 33; Sergio Ballesteros 29"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Numancia",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Ivan Perez 44, Caco Moran 57pen, Ruben Navarro 88pen; Ariel Zarate 52, Movilla 60pen"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Osasuna",
+     "a": "Alavés",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Magno Mocelin 68"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Mallorca",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Carlos Dominguez 32"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Real Sociedad",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Sergio Gonzalez 30og, Oscar de Paula 77pen; Delio Toledo 36"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Zaragoza",
+     "a": "Oviedo",
+     "hg": 5,
+     "ag": 2,
+     "sc": "Jose Ignacio 7, Juan Eduardo Esnaider 24pen, 45, Martin Vellisca 39, Toro Acuna 61; Frederic Danjou 33, Jaime Fernandez 70"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Villarreal",
+     "a": "Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Victor 37pen, Jaime Ramos 80; Alberto Lopez 88"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "Feb 24",
+     "h": "Deportivo La Coruña",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Djalminha 51pen, Diego Tristan 84; Helder 6og, Luis Figo 45pen"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Alavés",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Javi Moreno 32, Tomas 70og; Alexander Mostovoi 76, Edu 89"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Athletic Bilbao",
+     "a": "Numancia",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Joseba Etxeberria 40, Javi Gonzalez 48, Ismael Urzaiz 78;Jose Manuel 58"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Barcelona",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Patrick Kluivert 39, 61, Xavi 78"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Málaga",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Dely Valdes 71, Txomin Larrainzar 90; Robert Jarni 16"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Racing Santander",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Javier Mazzoni 18, Gonzalo Colsa 45; Marcos 41"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Rayo Vallecano",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Jon Perez Bolo 53; Toni Velamazan 23"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Oviedo",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Oli 14, Djordje Tomic 45pen; Alex Fernandez 52, 68pen, Ivan Rosado 70"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Valencia",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 1,
+     "sc": "John Carew 18, 47, 84; Quique Alvarez 35"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Valladolid",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Jose Luis Caminero 21, Eusebio Sacristan 79"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "Mar 3",
+     "h": "Mallorca",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Samuel Etoo 3, Alberto Luque 64; Roy Makaay 79"
+    },
+    {
+     "d": "Mar 3",
+     "h": "Real Sociedad",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Joseba Llorente 42, Oscar de Paula 72"
+    },
+    {
+     "d": "Mar 3",
+     "h": "Real Madrid",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Raul 7, 36; Rivaldo 35, 70"
+    },
+    {
+     "d": "Mar 3",
+     "h": "Zaragoza",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Juan Eduardo Esnaider 6; Gaizka Mendieta 72pen"
+    },
+    {
+     "d": "Mar 4",
+     "h": "Celta Vigo",
+     "a": "Oviedo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Catanha 60"
+    },
+    {
+     "d": "Mar 4",
+     "h": "Espanyol",
+     "a": "Alavés",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "Numancia",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Luis Miguel Ramis 15og"
+    },
+    {
+     "d": "Mar 4",
+     "h": "Osasuna",
+     "a": "Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ivan Rosado 59, 63; Jose Antonio Garcia Calvo 89"
+    },
+    {
+     "d": "Mar 4",
+     "h": "Las Palmas",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "Villarreal",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Rodolfo Arruabarrena 66; Dario Silva 45, 83"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "Mar 10",
+     "h": "Athletic Bilbao",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ismael Urzaiz 80; Martin Palermo 20"
+    },
+    {
+     "d": "Mar 10",
+     "h": "Deportivo La Coruña",
+     "a": "Numancia",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Walter Pandiani 50, 60, Diego Tristan 58, 90; Diego Jaume 64"
+    },
+    {
+     "d": "Mar 10",
+     "h": "Valencia",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Kily Gonzalez 78"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Alavés",
+     "a": "Rayo Vallecano",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Javi Moreno 45, Ivan Tomic 47, Ibon Begona 50, Cosmin Contra 90; Michel 22, Elvir Bolic 83"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Barcelona",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Rivaldo 74pen; Rivaldo 52og"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Málaga",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Dely Valdes 23, Sandro 47"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Racing Santander",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Gonzalo Colsa 48, Javier Mazzoni 59; Alvaro 89"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Real Madrid",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Fernando Morientes 14, 36, Raul 82, Steve McManaman 87"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Oviedo",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Oli 22, Djordje Tomic 59; Sergio Gonzalez 49, Raul Tamudo 63"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Valladolid",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Fernando Fernandez 1pen; Gustavo Lopez 64, Catanha 69"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "matches": [
+    {
+     "d": "Mar 17",
+     "h": "Las Palmas",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Josico 4, Alvaro 45"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Espanyol",
+     "a": "Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Raul Tamudo 80"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Numancia",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ruben Navarro 63; Patrick Kluivert 32"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Osasuna",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Alex Fernandez 35, Leonel Gancedo 69, Ivan Rosado 75; Francisco Rufete 22, Dely Valdes 33, Ariel Zarate 90"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Rayo Vallecano",
+     "a": "Oviedo",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Frederic Danjou 5, Oli 65"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Mallorca",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Alberto Luque 39"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Real Sociedad",
+     "a": "Alavés",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Oscar de Paula 42; Cosmin Contra 59"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Zaragoza",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Jamelli 19, Juan Eduardo Esnaider 29; Tiko 23, Ismael Urzaiz 74"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Villarreal",
+     "a": "Racing Santander",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Diego Cagna 11, Jorge Lopez 39, Martin Palermo 54, Gica Craioveanu 75; Federico Magallanes 76, Javier Mazzoni 90"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Celta Vigo",
+     "a": "Valencia",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Valery Karpin 50pen, 59pen, 65; Juan Sanchez 30, Vagner 89og"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "matches": [
+    {
+     "d": "Mar 31",
+     "h": "Deportivo La Coruña",
+     "a": "Villarreal",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Djalminha 20, Diego Tristan 42, 85, Roy Makaay 89; Victor 67pen, Javier Gracia 90"
+    },
+    {
+     "d": "Mar 31",
+     "h": "Málaga",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Dely Valdes 45; Jesuli 14, Alexander Mostovoi 35pen, Catanha 59, 67"
+    },
+    {
+     "d": "Mar 31",
+     "h": "Real Madrid",
+     "a": "Numancia",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Luis Figo 28"
+    },
+    {
+     "d": "Mar 31",
+     "h": "Valencia",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Raul Tamudo 52"
+    },
+    {
+     "d": "Apr 1",
+     "h": "Racing Santander",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Javier Mazzoni 25, Regueiro 89; Juan Eduardo Esnaider 35"
+    },
+    {
+     "d": "Apr 1",
+     "h": "Mallorca",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Samuel Etoo 25; Loren 68"
+    },
+    {
+     "d": "Apr 1",
+     "h": "Oviedo",
+     "a": "Alavés",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Viktor Onopko 29, Oli 39, 75; Ivan Alonso 27, 53, Cosmin Contra 81pen"
+    },
+    {
+     "d": "Apr 1",
+     "h": "Valladolid",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Jose Luis Caminero 38; Ivan Iglesias 33, Sergio Ballesteros 57, Elvir Bolic 90"
+    },
+    {
+     "d": "Apr 1",
+     "h": "Barcelona",
+     "a": "Las Palmas",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Gabri 15, Marc Overmars 44, Rivaldo 72, Dani 75; Guayre 8"
+    },
+    {
+     "d": "Apr 1",
+     "h": "Athletic Bilbao",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Ivan Rosado 90"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "matches": [
+    {
+     "d": "Apr 7",
+     "h": "Rayo Vallecano",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Luis Cembranos 77; Fabian Ayala 43, Kily Gonzalez 49, Vicente 73, Juan Sanchez 85"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Alavés",
+     "a": "Valladolid",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Dan Eggen 2, Ivan Alonso 16, Jurica Vucko 75, 88; Eusebio Sacristan 57, Alberto 89"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Celta Vigo",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Catanha 44, Vagner 68; Francisco Yeste 88"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Espanyol",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Pablo Rotchen 45; Francisco Rufete 62pen, Dario Silva 74"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Numancia",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Ariel Ibagaza 65, Luis Carreras 90"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Osasuna",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Leonel Gancedo 18; Javier Mazzoni 30"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Real Sociedad",
+     "a": "Oviedo",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Edgaras Jankauskas 56, 83, Tayfun Korkut 60"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Villarreal",
+     "a": "Barcelona",
+     "hg": 4,
+     "ag": 4,
+     "sc": "Victor 11, 20, Javier Calleja 18, Jorge Lopez 66; Patrick Kluivert 38, 54, 90, Rivaldo 61"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Las Palmas",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Guti 58"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Zaragoza",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Paulo Jamelli 42, Juan Eduardo Esnaider 82; Nourredine Naybet 86"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "matches": [
+    {
+     "d": "Apr 14",
+     "h": "Barcelona",
+     "a": "Zaragoza",
+     "hg": 4,
+     "ag": 4,
+     "sc": "Marc Overmars 53, Patrick Kluivert 78, 81, Rivaldo 90; Juan Eduardo Esnaider 9, 80, Paulo Jamelli 44, Jose Ignacio 73"
+    },
+    {
+     "d": "Apr 14",
+     "h": "Deportivo La Coruña",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Roy Makaay 51, Fernando 87; Ivan Rosado 25"
+    },
+    {
+     "d": "Apr 14",
+     "h": "Real Madrid",
+     "a": "Villarreal",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Guti 21, 50, 59, Roberto Carlos 54"
+    },
+    {
+     "d": "Apr 14",
+     "h": "Valencia",
+     "a": "Alavés",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Vicente 15; Ivan Alonso 7, Dan Eggen 74"
+    },
+    {
+     "d": "Apr 15",
+     "h": "Athletic Bilbao",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Raul Tamudo 43"
+    },
+    {
+     "d": "Apr 15",
+     "h": "Málaga",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Dario Silva 5; Michel 21"
+    },
+    {
+     "d": "Apr 15",
+     "h": "Numancia",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Ruben Navarro 23, Pacheta 73, Laurentiu Rosu 78; Javier de Pedro 18, Dmitri Khoklov 60, Oscar de Paula 65"
+    },
+    {
+     "d": "Apr 15",
+     "h": "Racing Santander",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Marcelo Espina 17, Mario Regueiro 43, Jose Emilio Amavisca 45"
+    },
+    {
+     "d": "Apr 15",
+     "h": "Mallorca",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Gustavo Siviero 36, Carlos Dominguez 90; Guayre 45"
+    },
+    {
+     "d": "Apr 15",
+     "h": "Valladolid",
+     "a": "Oviedo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Valentin Pachon 77"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "matches": [
+    {
+     "d": "Apr 21",
+     "h": "Celta Vigo",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Goran Djorovic 58, Alexander Mostovoi 69; Juan Carlos Valeron 54"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Alavés",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Oscar Tellez 61; Txomin Larrainzar 24, Rufete 48"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Espanyol",
+     "a": "Racing Santander",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Roger 24, 72, Manuel Serrano 61"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Las Palmas",
+     "a": "Numancia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Eloy 57; Laurentiu Rosu 26"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Osasuna",
+     "a": "Barcelona",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Ivan Rosado 17, 86, Alex Fernandez 28; Marc Overmars 20"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Rayo Vallecano",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Luis Cembranos 90pen; Santiago Ezquerro 21, Tiko 90"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Oviedo",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 22",
+     "h": "Real Sociedad",
+     "a": "Valladolid",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Igor Gabilondo 28, 34, Tayfun Korkut 62; Valentin Pachon 90"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Zaragoza",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Juanele 28, Paulo Jamelli 61; Raul 17, 33, Savio 68"
+    },
+    {
+     "d": "Apr 22",
+     "h": "Villarreal",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Martin Palermo 31, Victor 37; Luis Carreras 52, Daniel Guiza 72"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "matches": [
+    {
+     "d": "Apr 28",
+     "h": "Real Madrid",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Raul 51; Alex Fernandez 37"
+    },
+    {
+     "d": "Apr 28",
+     "h": "Valencia",
+     "a": "Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Juan Sanchez 64"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Athletic Bilbao",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Santiago Ezquerro 65, Francisco Yeste 71"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Barcelona",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Gabri 30; Alexander Mostovoi 5"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Deportivo La Coruña",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Fran 20"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Las Palmas",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Alvaro 41, Mario Turdo 81; Francisco De Pedro 63"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Málaga",
+     "a": "Oviedo",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Dario Silva 28, Manuel Canabal 78; Juan Gonzalez 25, Veljko Paunovic 85"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Numancia",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Nagore 77; Gheorghe Craioveanu 48, Jorge Lopez 75, Moises Garcia 85"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Racing Santander",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Claudio Arzeno 26; Jon Perez Bolo 20"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Mallorca",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Albert Luque 7, 38; Paulo Jamelli 90"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "matches": [
+    {
+     "d": "May 5",
+     "h": "Celta Vigo",
+     "a": "Real Madrid",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Juanfran 9, Gustavo Lopez 25, Jesuli 90"
+    },
+    {
+     "d": "May 5",
+     "h": "Espanyol",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 5",
+     "h": "Real Sociedad",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Agustin Aranzabal 75pen; Zlatko Zahovic 67, Pablo Aimar 83"
+    },
+    {
+     "d": "May 6",
+     "h": "Alavés",
+     "a": "Racing Santander",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Jordi Cruyff 16, Javi Moreno 36, 74, Ivan Alonso 57, Raul Ganan 66; Fernando Moran 61"
+    },
+    {
+     "d": "May 6",
+     "h": "Osasuna",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mariano Armentano 65"
+    },
+    {
+     "d": "May 6",
+     "h": "Rayo Vallecano",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Jon Perez Bolo 61; Juan Carlos Valeron 72"
+    },
+    {
+     "d": "May 6",
+     "h": "Oviedo",
+     "a": "Athletic Bilbao",
+     "hg": 5,
+     "ag": 0,
+     "sc": "Veljko Paunovic 11, 54, Oli 21, 49, Frederic Danjou 26"
+    },
+    {
+     "d": "May 6",
+     "h": "Zaragoza",
+     "a": "Numancia",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Yordi 8, 24, Xavi Aguado 50; Jose Manuel 76"
+    },
+    {
+     "d": "May 6",
+     "h": "Valladolid",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 6",
+     "h": "Villarreal",
+     "a": "Las Palmas",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Victor 33, Jorge Lopez 49; Gabriel Schurrer 52"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "matches": [
+    {
+     "d": "May 11",
+     "h": "Deportivo La Coruña",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Diego Tristan 45pen, 54pen; Javi Moreno 15pen"
+    },
+    {
+     "d": "May 12",
+     "h": "Villarreal",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Victor 26; Aitor Lopez Rekarte 24, Tayfun Korkut 52, Inigo Idiakez 56"
+    },
+    {
+     "d": "May 13",
+     "h": "Las Palmas",
+     "a": "Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Orlando 67, 74; Paulo Jamelli 34"
+    },
+    {
+     "d": "May 13",
+     "h": "Barcelona",
+     "a": "Rayo Vallecano",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Luis Enrique 6, 68, Rivaldo 51, Marc Overmars 75, Emmanuel Petit 90; Michel 17"
+    },
+    {
+     "d": "May 13",
+     "h": "Real Madrid",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Luis Figo 25, Raul 46; Pablo Rotchen 50, Constantin Galca 66pen"
+    },
+    {
+     "d": "May 13",
+     "h": "Racing Santander",
+     "a": "Oviedo",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Fernando Magallanes 4, 90"
+    },
+    {
+     "d": "May 13",
+     "h": "Athletic Bilbao",
+     "a": "Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Felipe Gurendez 31; Fernando 45"
+    },
+    {
+     "d": "May 13",
+     "h": "Málaga",
+     "a": "Valencia",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Dely Valdes 22, 39, 77pen"
+    },
+    {
+     "d": "May 13",
+     "h": "Numancia",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Pedro Ojeda 6"
+    },
+    {
+     "d": "May 13",
+     "h": "Mallorca",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Finidi George 48, 90"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "matches": [
+    {
+     "d": "May 18",
+     "h": "Valencia",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Zlatko Zahovic 90pen"
+    },
+    {
+     "d": "May 19",
+     "h": "Alavés",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Marc Overmars 18"
+    },
+    {
+     "d": "May 20",
+     "h": "Celta Vigo",
+     "a": "Numancia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Gustavo Lopez 75pen; Laurentiu Rosu 66"
+    },
+    {
+     "d": "May 20",
+     "h": "Real Sociedad",
+     "a": "Málaga",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Inigo Idiakez 3, Oscar de Paula 34, Dimitri Khokhlov 48, Tayfun Korkut 90"
+    },
+    {
+     "d": "May 20",
+     "h": "Valladolid",
+     "a": "Racing Santander",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Txema 17og; Sigurd Rushfeldt 88"
+    },
+    {
+     "d": "May 20",
+     "h": "Espanyol",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Alberto Luque 18"
+    },
+    {
+     "d": "May 20",
+     "h": "Osasuna",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Ivan Rosado 3, Gerardo 59pen, 66; Guayre 15, Nacho Gonzalez 53pen, 79pen"
+    },
+    {
+     "d": "May 20",
+     "h": "Oviedo",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Jaime 54, Veljko Paunovic 72; Diego Tristan 17, 22, 65"
+    },
+    {
+     "d": "May 20",
+     "h": "Zaragoza",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 20",
+     "h": "Rayo Vallecano",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Guti 39"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "matches": [
+    {
+     "d": "May 26",
+     "h": "Las Palmas",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Eduardo Berizzo 52"
+    },
+    {
+     "d": "May 26",
+     "h": "Real Madrid",
+     "a": "Alavés",
+     "hg": 5,
+     "ag": 0,
+     "sc": "Raul 22, 81, Guti 23, Fernando Hierro 52, Ivan Helguera 67"
+    },
+    {
+     "d": "May 27",
+     "h": "Athletic Bilbao",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Ismael Urzaiz 77; Kiko Musampa 29, Sandro 85, Joaquin Agostinho 88"
+    },
+    {
+     "d": "May 27",
+     "h": "Numancia",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Txomin Nagore 45pen, Laurentiu Rosu 64; Raul Tamudo 4"
+    },
+    {
+     "d": "May 27",
+     "h": "Racing Santander",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Javier Mazzoni 49; Gaizka Mendieta 90"
+    },
+    {
+     "d": "May 27",
+     "h": "Villarreal",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Escoda 23, Martin Palermo 64"
+    },
+    {
+     "d": "May 27",
+     "h": "Mallorca",
+     "a": "Rayo Vallecano",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Samuel Eto'o 2, 37, Finidi George 35, Riera 90"
+    },
+    {
+     "d": "May 27",
+     "h": "Zaragoza",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Gary Sundgren 24; Oscar de Paula 31"
+    },
+    {
+     "d": "May 27",
+     "h": "Barcelona",
+     "a": "Oviedo",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Jaime Fernandez 47"
+    },
+    {
+     "d": "May 27",
+     "h": "Deportivo La Coruña",
+     "a": "Valladolid",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Roy Makaay 76; Ivan Kaviedes 44, Fernando Sales 64"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "matches": [
+    {
+     "d": "Jun 10",
+     "h": "Alavés",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 4,
+     "sc": "Antonio Karmona 5, Jorge Azkoitia 59; Miguel Angel Nadal 6, Finidi George 47, Leonardo Biagini 73, Samuel Eto'o 83"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Athletic Bilbao",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Ismael Urzaiz 74; Edgaras Jankauskas 30, Javier De Pedro 40, Inigo Idiakez 86pen"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Celta Vigo",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Alexander Mostovoi 81pen"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Espanyol",
+     "a": "Las Palmas",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Moises Arteaga 1, Raul Tamudo 32, Martin Posse 36; Gabriel Schurrer 30, Orlando Suarez 87"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Málaga",
+     "a": "Racing Santander",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Kiko Musampa 26, Francisco Rufete 64; Javier Manjarin 74"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Osasuna",
+     "a": "Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jusue 70"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Rayo Vallecano",
+     "a": "Numancia",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Luis Cembranos 38, 83; Laurentiu Rosu 24"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Oviedo",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Jaime Fernandez 11; Santiago Solari 27"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Valencia",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Roy Makaay 69"
+    },
+    {
+     "d": "Jun 10",
+     "h": "Valladolid",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Ivan Kaviedes 60, Jesus Angel Turiel 62; Pep Guardiola 2, Marc Overmars 81"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "matches": [
+    {
+     "d": "Jun 16",
+     "h": "Numancia",
+     "a": "Alavés",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Diego Jaume 18, Ivan Perez 77; Javi Moreno 75"
+    },
+    {
+     "d": "Jun 16",
+     "h": "Las Palmas",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Orlando 29"
+    },
+    {
+     "d": "Jun 16",
+     "h": "Racing Santander",
+     "a": "Athletic Bilbao",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Mario Regueiro 50, 66, Javier Mazzoni 60"
+    },
+    {
+     "d": "Jun 16",
+     "h": "Villarreal",
+     "a": "Espanyol",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Gerard Escoda 7, Javi Gracia 40, Mauro Navas 49og, Martin Palermo 89"
+    },
+    {
+     "d": "Jun 17",
+     "h": "Barcelona",
+     "a": "Valencia",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Rivaldo 4, 44, 89; Ruben Baraja 26, 48"
+    },
+    {
+     "d": "Jun 17",
+     "h": "Deportivo La Coruña",
+     "a": "Málaga",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Djalminha 8, 48, Roy Makaay 58, Victor 79"
+    },
+    {
+     "d": "Jun 17",
+     "h": "Real Madrid",
+     "a": "Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Raul 24, 86; Ivan Kaviedes 77"
+    },
+    {
+     "d": "Jun 17",
+     "h": "Mallorca",
+     "a": "Oviedo",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Vicente Engonga 37pen, Samuel Etoo 58, Ariel Ibagaza 64, Novo 90; Oli 59, Ivan Ania 77"
+    },
+    {
+     "d": "Jun 17",
+     "h": "Real Sociedad",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Ivan Rosado 40"
+    },
+    {
+     "d": "Jun 17",
+     "h": "Zaragoza",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Paulo Jamelli 60; Catanha 52"
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Real Madrid",
+   "p": 38,
+   "w": 24,
+   "d": 8,
+   "l": 6,
+   "gf": 81,
+   "ga": 40,
+   "pts": 80,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Deportivo La Coruña",
+   "p": 38,
+   "w": 22,
+   "d": 7,
+   "l": 9,
+   "gf": 73,
+   "ga": 44,
+   "pts": 73,
+   "note": "Champions' League"
+  },
+  {
+   "pos": 3,
+   "team": "Mallorca",
+   "p": 38,
+   "w": 20,
+   "d": 11,
+   "l": 7,
+   "gf": 61,
+   "ga": 43,
+   "pts": 71,
+   "note": "CL Qualifiying"
+  },
+  {
+   "pos": 4,
+   "team": "Barcelona",
+   "p": 38,
+   "w": 17,
+   "d": 12,
+   "l": 9,
+   "gf": 80,
+   "ga": 57,
+   "pts": 63,
+   "note": "[2 2 0 0 4-2 6]  CL Qualifying"
+  },
+  {
+   "pos": 5,
+   "team": "Valencia",
+   "p": 38,
+   "w": 18,
+   "d": 9,
+   "l": 11,
+   "gf": 55,
+   "ga": 34,
+   "pts": 63,
+   "note": "[2 0 0 2 2-4 0]  UEFA Cup"
+  },
+  {
+   "pos": 6,
+   "team": "Celta Vigo",
+   "p": 38,
+   "w": 16,
+   "d": 11,
+   "l": 11,
+   "gf": 51,
+   "ga": 49,
+   "pts": 59,
+   "note": "UEFA Cup"
+  },
+  {
+   "pos": 7,
+   "team": "Villarreal",
+   "p": 38,
+   "w": 16,
+   "d": 9,
+   "l": 13,
+   "gf": 58,
+   "ga": 52,
+   "pts": 57,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "Málaga",
+   "p": 38,
+   "w": 16,
+   "d": 8,
+   "l": 14,
+   "gf": 60,
+   "ga": 61,
+   "pts": 56,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "Espanyol",
+   "p": 38,
+   "w": 14,
+   "d": 8,
+   "l": 16,
+   "gf": 46,
+   "ga": 44,
+   "pts": 50,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Alavés",
+   "p": 38,
+   "w": 14,
+   "d": 7,
+   "l": 17,
+   "gf": 58,
+   "ga": 59,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Las Palmas",
+   "p": 38,
+   "w": 13,
+   "d": 7,
+   "l": 18,
+   "gf": 42,
+   "ga": 62,
+   "pts": 46,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Athletic Bilbao",
+   "p": 38,
+   "w": 11,
+   "d": 10,
+   "l": 17,
+   "gf": 44,
+   "ga": 60,
+   "pts": 43,
+   "note": "[4 3 0 1 9-6 9]"
+  },
+  {
+   "pos": 13,
+   "team": "Real Sociedad",
+   "p": 38,
+   "w": 11,
+   "d": 10,
+   "l": 17,
+   "gf": 52,
+   "ga": 68,
+   "pts": 43,
+   "note": "[4 2 0 2 6-7 6]"
+  },
+  {
+   "pos": 14,
+   "team": "Rayo Vallecano",
+   "p": 38,
+   "w": 10,
+   "d": 13,
+   "l": 15,
+   "gf": 56,
+   "ga": 68,
+   "pts": 43,
+   "note": "[4 1 0 3 7-9 3]"
+  },
+  {
+   "pos": 15,
+   "team": "Osasuna",
+   "p": 38,
+   "w": 10,
+   "d": 12,
+   "l": 16,
+   "gf": 43,
+   "ga": 54,
+   "pts": 42,
+   "note": "[4 2 1 1 6-6 7]"
+  },
+  {
+   "pos": 16,
+   "team": "Valladolid",
+   "p": 38,
+   "w": 9,
+   "d": 15,
+   "l": 14,
+   "gf": 42,
+   "ga": 50,
+   "pts": 42,
+   "note": "[4 1 2 1 4-3 5]"
+  },
+  {
+   "pos": 17,
+   "team": "Zaragoza",
+   "p": 38,
+   "w": 9,
+   "d": 15,
+   "l": 14,
+   "gf": 54,
+   "ga": 57,
+   "pts": 42,
+   "note": "[4 1 1 2 4-5 4]"
+  },
+  {
+   "pos": 18,
+   "team": "Oviedo",
+   "p": 38,
+   "w": 11,
+   "d": 8,
+   "l": 19,
+   "gf": 51,
+   "ga": 67,
+   "pts": 41,
+   "note": "Relegated"
+  },
+  {
+   "pos": 19,
+   "team": "Racing Santander",
+   "p": 38,
+   "w": 10,
+   "d": 9,
+   "l": 19,
+   "gf": 48,
+   "ga": 62,
+   "pts": 39,
+   "note": "[2 1 0 1 4-3 3]  Relegated"
+  },
+  {
+   "pos": 20,
+   "team": "Numancia",
+   "p": 38,
+   "w": 10,
+   "d": 9,
+   "l": 19,
+   "gf": 40,
+   "ga": 64,
+   "pts": 39,
+   "note": "[2 1 0 1 3-4 3]  Relegated"
+  }
+ ]
+}
