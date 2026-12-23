@@ -525,7 +525,7 @@ def club_blocks():
         out += f"""
       <div class="club-block" id="{c['anchor']}">
         <div class="club-top">
-          <div class="left"><div class="idx">{c['no']}</div><h3>{c['name']}</h3></div>
+          <div class="left"><div class="idx">{c['no']}</div>{crest(c['name'], root="")}<h3>{c['name']}</h3></div>
           <div class="facts">{facts}</div>
         </div>
         <div class="club-body">
@@ -919,6 +919,22 @@ def _fd(d):
     p = d.split()
     return f"{p[1]} {p[0]}" if len(p) == 2 else d
 
+CREST = {
+ "Arsenal":"arsenal","Aston Villa":"aston-villa","Bradford City":"bradford","Charlton Athletic":"charlton",
+ "Chelsea":"chelsea","Coventry City":"coventry","Derby County":"derby","Everton":"everton",
+ "Ipswich Town":"ipswich","Leeds United":"leeds","Leicester City":"leicester","Liverpool":"liverpool",
+ "Manchester City":"man-city","Manchester United":"man-utd","Middlesbrough":"middlesbrough",
+ "Newcastle United":"newcastle","Southampton":"southampton","Sunderland":"sunderland",
+ "Tottenham Hotspur":"tottenham","West Ham United":"west-ham",
+ "Real Madrid":"real-madrid","Zamalek":"zamalek",
+}
+
+def crest(club, root="../", cls="crest"):
+    slug = CREST.get(club)
+    if not slug:
+        return ""
+    return f'<img class="{cls}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
+
 def _pl_links():
     full, hi = {}, {}
     short = {"Manchester United":"Man Utd","Manchester City":"Man City"}
@@ -974,7 +990,7 @@ def build_premier_league():
     for pos, club, flag, w, d, l, gf, ga, pts in PL_TABLE:
         cls = "rel" if flag == "R" else ""
         gd = gf - ga
-        trows += f"""<tr class="{cls}"><td class="pos">{pos}</td><td class="l">{club}</td>
+        trows += f"""<tr class="{cls}"><td class="pos">{pos}</td><td class="l"><span class="cnm">{crest(club)}{club}</span></td>
           <td>38</td><td>{w}</td><td>{d}</td><td>{l}</td>
           <td>{gf}</td><td>{ga}</td><td>{gd:+d}</td><td class="pts">{pts}</td></tr>"""
     # scorers
@@ -987,7 +1003,7 @@ def build_premier_league():
     cg = ""
     for i, (club, ground, cap) in enumerate(PL_CLUBS, 1):
         cg += f"""<div class="cg"><div class="no">{i:02d}</div>
-          <div class="n">{club}</div>
+          <div class="cn2">{crest(club)}<div class="n">{club}</div></div>
           <div class="g">{ground}<b>{cap}</b></div></div>"""
 
     body = f"""
@@ -1006,21 +1022,21 @@ def build_premier_league():
   </div>
 </section>
 <div class="wrap">
-  <div class="sec-head"><div class="no">01</div><h2>The 20 clubs</h2><div class="fill"></div>
-    <div class="meta">Grounds as they stood</div></div>
-  <div class="clubgrid">{cg}</div>
-
-  <div class="sec-head"><div class="no">02</div><h2>The 38 rounds</h2><div class="fill"></div>
-    <div class="meta">380 matches · scores covered</div></div>
-  <p class="lede">Every match of the season, in the order it was played, with the score, the half-time score and the scorers on the line.</p>
-  <div class="rounds">{rout}</div>
-
-  <div class="sec-head"><div class="no">03</div><h2>The final table</h2><div class="fill"></div>
-    <div class="meta">38 games each · goal difference</div></div>
+  <div class="sec-head"><div class="no">01</div><h2>The final table</h2><div class="fill"></div>
+    <div class="meta">After gameweek 38 · the end of the season</div></div>
   <table class="pl-tbl">
     <thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead>
     <tbody>{trows}</tbody>
   </table>
+
+  <div class="sec-head"><div class="no">02</div><h2>The 20 clubs</h2><div class="fill"></div>
+    <div class="meta">Grounds as they stood</div></div>
+  <div class="clubgrid">{cg}</div>
+
+  <div class="sec-head"><div class="no">03</div><h2>The 38 rounds</h2><div class="fill"></div>
+    <div class="meta">380 matches · scores covered</div></div>
+  <p class="lede">Every match of the season, in the order it was played, with the score, the half-time score and the scorers on the line.</p>
+  <div class="rounds">{rout}</div>
 
   <div class="sec-head"><div class="no">04</div><h2>The scorers</h2><div class="fill"></div>
     <div class="meta">League goals only</div></div>
