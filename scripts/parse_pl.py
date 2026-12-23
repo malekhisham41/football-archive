@@ -72,7 +72,7 @@ def parse_rounds(t, want=380):
             if txt.endswith(')'):
                 txt = txt[:-1]
             joined = (cur["matches"][-1]["scorers"] + " " + txt.replace('(pen)', 'pen')).strip()
-            joined = re.sub(r'\s+-\s+', '; ', joined)
+            joined = re.sub(r',?\s+-\s+', '; ', joined)
             cur["matches"][-1]["scorers"] = joined
     out = []
     for n in sorted(rounds):
