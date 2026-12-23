@@ -845,6 +845,54 @@ document.addEventListener('click', e => {
     }
   }
 });
+
+function plTableAfter(n) {
+  const st = {};
+  PLDATA.teams.forEach(t => st[t] = {p:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});
+  PLDATA.rounds.forEach(r => {
+    if (r.n > n) return;
+    r.matches.forEach(([h,a,hs,as]) => {
+      const H = st[h], A = st[a];
+      H.p++; A.p++; H.gf += hs; H.ga += as; A.gf += as; A.ga += hs;
+      if (hs > as) { H.w++; A.l++; H.pts += 3; }
+      else if (hs < as) { A.w++; H.l++; A.pts += 3; }
+      else { H.d++; A.d++; H.pts++; A.pts++; }
+    });
+  });
+  const rows = Object.keys(st).map(t => Object.assign({t: t, gd: st[t].gf - st[t].ga}, st[t]));
+  rows.sort((x,y) => y.pts - x.pts || y.gd - x.gd || y.gf - x.gf || x.t.localeCompare(y.t));
+  rows.forEach((r,i) => r.pos = i + 1);
+  return rows;
+}
+
+function plRenderStand(host) {
+  if (host.dataset.done) return;
+  const n = +host.dataset.r;
+  const rows = plTableAfter(n);
+  const alpha = rows.slice().sort((x,y) => x.t.localeCompare(y.t));
+  let h = '<div class="covgroup"><table class="pl-tbl gw"><thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead><tbody data-sortable="1">';
+  alpha.forEach(r => {
+    const gd = r.gd > 0 ? '+' + r.gd : r.gd;
+    h += '<tr data-pos="' + r.pos + '" data-name="' + r.t + '"><td class="pos cov">' + r.pos + '</td><td class="l">' + r.t + '</td>'
+      + '<td class="cov">' + r.p + '</td><td class="cov">' + r.w + '</td><td class="cov">' + r.d + '</td><td class="cov">' + r.l + '</td>'
+      + '<td class="cov">' + r.gf + '</td><td class="cov">' + r.ga + '</td><td class="cov">' + gd + '</td><td class="cov pts">' + r.pts + '</td></tr>';
+  });
+  h += '</tbody></table><button class="reveal-tbl" type="button" data-label="Reveal the table">Reveal the table</button></div>';
+  host.innerHTML = h;
+  host.dataset.done = '1';
+}
+
+document.addEventListener('toggle', e => {
+  const d = e.target;
+  if (d && d.matches && d.matches('details.rnd') && d.open) {
+    const host = d.querySelector('.gw-stand');
+    if (host) plRenderStand(host);
+  }
+}, true);
+
+window.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('details.rnd[open] .gw-stand').forEach(plRenderStand);
+});
 </script>
 """
 
@@ -876,26 +924,55 @@ def _fd(d):
     p = d.split()
     return f"{p[1]} {p[0]}" if len(p) == 2 else d
 
+def _pl_links():
+    full, hi = {}, {}
+    short = {"Manchester United":"Man Utd","Manchester City":"Man City"}
+    for d, comp, m, kind, dur, url, cls in MATCHES:
+        if comp != "Premier League":
+            continue
+        h, a = [x.strip() for x in m.split(" v ")]
+        h, a = short.get(h, h), short.get(a, a)
+        if kind.lower().startswith("full match"):
+            full[(h, a)] = (url, kind, dur)
+        else:
+            hi[(h, a)] = (url, kind, dur)
+    return full, hi
+
 def build_premier_league():
     import json
     rounds = json.load(open(os.path.join(OUT, "data", "pl2000.json")))
     # rounds
+    full, hi = _pl_links()
     rout = ""
     for r in rounds:
         ds = " — ".join(_fd(d) for d in r["dates"]) if r["dates"] else ""
         ms = ""
-        for m in r["matches"]:
+        for i, m in enumerate(r["matches"], 1):
             sc = m["scorers"].replace("&", "&amp;")
+            f = full.get((m["h"], m["a"]))
+            hgl = hi.get((m["h"], m["a"]))
+            slots = ""
+            slots += (f'<a class="wl on" href="{f[0]}" target="_blank" rel="noopener">Full match &#8599;</a>'
+                      if f else '<span class="wl off">No full match yet</span>')
+            slots += (f'<a class="wl on" href="{hgl[0]}" target="_blank" rel="noopener">Highlights &#8599;</a>'
+                      if hgl else '<span class="wl off">No highlights yet</span>')
+            score_v = str(m['hs']) + "\u2013" + str(m['as'])
+            ht_line = ("<b>Half-time " + m['ht'] + "</b>" + (" \u00b7 " if sc else "")) if m['ht'] else ""
+            sc_line = sc if sc else ("No scorers recorded" if not m['ht'] else "")
             ms += f"""<div class="pm">
+          <div class="n">{i:02d}</div>
           <div class="h">{m['h']}</div>
-          <button class="score" type="button" data-score="{m['hs']}–{m['as']}"><span class="v">—</span><span class="k">Tap to see</span></button>
+          <button class="score" type="button" data-score="{score_v}"><span class="v">—</span><span class="k">Tap to see</span></button>
           <div class="a">{m['a']}</div>
-          <div class="sc">{('<b>Half-time ' + m['ht'] + '</b>' + (' · ' if sc else '')) if m['ht'] else ''}{sc if sc else ('No scorers recorded' if not m['ht'] else '')}</div>
+          <div class="sc">{ht_line}{sc_line}</div>
+          <div class="watch">{slots}</div>
         </div>"""
         op = " open" if r["round"] == 1 else ""
         rid = ' id="gw1"' if r["round"] == 1 else ""
-        rout += f"""<details class="rnd"{op}{rid}><summary><span class="rn">Round {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
-        {ms}
+        rout += f"""<details class="rnd"{op}{rid}><summary><span class="rn">Gameweek {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
+        <div class="gw-body">{ms}
+          <div class="gw-stand" data-r="{r['round']}"><div class="stand-k">Table after gameweek {r['round']}</div></div>
+        </div>
       </details>"""
     # table
     trows = ""
@@ -980,7 +1057,11 @@ def build_premier_league():
   </div>
 </div>
 """
-    doc = page("Premier League 2000/01 — Anno Zero", body + PL_JS, root="../", active="season")
+    import json as _json
+    payload = {"teams": sorted({m["h"] for r in rounds for m in r["matches"]}),
+               "rounds": [{"n": r["round"], "matches": [[m["h"], m["a"], m["hs"], m["as"]] for m in r["matches"]]} for r in rounds]}
+    data_js = "<script>const PLDATA = " + _json.dumps(payload, ensure_ascii=False) + ";</script>"
+    doc = page("Premier League 2000/01 — Anno Zero", body + data_js + PL_JS, root="../", active="season")
     open(os.path.join(OUT, "c", "premier-league.html"), "w").write(doc)
 
 if __name__ == "__main__":
