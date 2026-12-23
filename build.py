@@ -975,18 +975,18 @@ def build_premier_league():
       </details>"""
     # table
     trows = ""
-    for pos, club, flag, w, d, l, gf, ga, pts in sorted(PL_TABLE, key=lambda r: r[1]):
+    for pos, club, flag, w, d, l, gf, ga, pts in PL_TABLE:
         cls = "rel" if flag == "R" else ""
         gd = gf - ga
-        trows += f"""<tr class="{cls}" data-pos="{pos}" data-name="{club}"><td class="pos cov">{pos}</td><td class="l">{club}</td>
-          <td class="cov">38</td><td class="cov">{w}</td><td class="cov">{d}</td><td class="cov">{l}</td>
-          <td class="cov">{gf}</td><td class="cov">{ga}</td><td class="cov">{gd:+d}</td><td class="cov pts">{pts}</td></tr>"""
+        trows += f"""<tr class="{cls}"><td class="pos">{pos}</td><td class="l">{club}</td>
+          <td>38</td><td>{w}</td><td>{d}</td><td>{l}</td>
+          <td>{gf}</td><td>{ga}</td><td>{gd:+d}</td><td class="pts">{pts}</td></tr>"""
     # scorers
     srows = ""
     for rank, name, club, goals in PL_SCORERS:
         srows += f"""<div class="scorer-row"><div class="n">{rank}</div>
           <div><div class="p">{name}</div><div class="c">{club}</div></div>
-          <div class="g cov">{goals}</div></div>"""
+          <div class="g">{goals}</div></div>"""
     story = "".join(f"<p>{p}</p>" for p in PL_STORY)
     cg = ""
     for i, (club, ground, cap) in enumerate(PL_CLUBS, 1):
@@ -1006,7 +1006,7 @@ def build_premier_league():
     <div class="fact"><div class="k">Matches</div><div class="v">380, all present</div></div>
     <div class="fact"><div class="k">Opened</div><div class="v">19 August 2000</div></div>
     <div class="fact"><div class="k">Final day</div><div class="v">19 May 2001</div></div>
-    <div class="fact"><div class="k">Champions</div><div class="v">Covered — see the table</div></div>
+    <div class="fact"><div class="k">Champions</div><div class="v">Manchester United</div></div>
   </div>
 </section>
 <div class="wrap">
@@ -1023,21 +1023,14 @@ def build_premier_league():
 
   <div class="sec-head"><div class="no">03</div><h2>The final table</h2><div class="fill"></div>
     <div class="meta">38 games each · goal difference</div></div>
-  <div class="covgroup">
-    <table class="pl-tbl">
-      <thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead>
-      <tbody data-sortable="1">{trows}</tbody>
-    </table>
-    <button class="reveal-tbl" type="button" data-label="Reveal the table">Reveal the table</button>
-    <p class="reveal-note" style="margin-top:14px">Clubs sit in alphabetical order, with the champion and every position covered, until you reveal the table.</p>
-  </div>
+  <table class="pl-tbl">
+    <thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead>
+    <tbody>{trows}</tbody>
+  </table>
 
   <div class="sec-head"><div class="no">04</div><h2>The scorers</h2><div class="fill"></div>
     <div class="meta">League goals only</div></div>
-  <div class="covgroup">
-    <div class="scorers">{srows}</div>
-    <button class="reveal-tbl" type="button" data-label="Reveal the scorers">Reveal the scorers</button>
-  </div>
+  <div class="scorers">{srows}</div>
 
   <div class="sec-head"><div class="no">05</div><h2>What the season was</h2><div class="fill"></div>
     <div class="meta">Spoils the ending</div></div>
