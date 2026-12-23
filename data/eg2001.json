@@ -1,0 +1,1760 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Sep 15",
+     "h": "Al Mehalla",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Hamama Ibrahim 3, Mamadou Keita 29, Ayman Al-Gamal 90"
+    },
+    {
+     "d": "Sep 15",
+     "h": "Koroum",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Oussama Nabih 50, 79"
+    },
+    {
+     "d": "Sep 15",
+     "h": "Dina Farms",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 15",
+     "h": "Mokawloon al-Arab",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ali Ashour 43"
+    },
+    {
+     "d": "Sep 15",
+     "h": "Al Tersana",
+     "a": "Ittihad Alexandria",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Mohamed Abou-Treika 45, Mohannad Al-Boushi 50"
+    },
+    {
+     "d": "Sep 15",
+     "h": "Sohag Railways",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 15",
+     "h": "Ma'aden",
+     "a": "Al Masry",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Ashraf Mamdouh 78, Hani Younes 87; Seif Dawood 23, Amrou Al-Dousouqi 83"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 20",
+     "h": "Al Ahly",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Walid Salaheddine 61"
+    },
+    {
+     "d": "Sep 20",
+     "h": "Ismaily",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Saeed Saad 34, Ridha Sika 71, Ibrahim Baarour 79"
+    },
+    {
+     "d": "Sep 20",
+     "h": "Mokawloon al-Arab",
+     "a": "Al Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Hossam Abdulal 88"
+    },
+    {
+     "d": "Sep 20",
+     "h": "Al Masry",
+     "a": "Sohag Railways",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 20",
+     "h": "Ittihad Alexandria",
+     "a": "Ma'aden",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 20",
+     "h": "Mansoura",
+     "a": "Dina Farms",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 21",
+     "h": "Zamalek",
+     "a": "Al Tersana",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Tareq Al-Saeed 45pen, 50, Abdulhamid Bassiouni 90"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Sep 28",
+     "h": "Zamalek",
+     "a": "Ma'aden",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Tareq Al-Saeed 17, Ibrahim Hassan 90; Ashraf Mamdouh 78"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Al Tersana",
+     "a": "Ismaily",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Mohannad Al-Boushi 15, 48, 67; Mohamed Barakat 17pen, Imad Al-Nahas 40, Hamam Ibrahim 75"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Al Mehalla",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Hadi Khashaba 23, Ibrahim Saeed 31"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Qanat",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Tcherno 86pen, 90pen"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Ittihad Alexandria",
+     "a": "Sohag Railways",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ayman Saeed 35pen"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Al Masry",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ahmed Abdulmonhem 90"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Koroum",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ashraf Khamis 46; Ahmed Fekri 55"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Oct 13",
+     "h": "Al Masry",
+     "a": "Qanat",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Yasser Mohamed 39, 64, Mohamed Abdulsattar 72; Hassan Moussa 79"
+    },
+    {
+     "d": "Oct 13",
+     "h": "Mansoura",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ahmed Metwalli 62pen; Ramadan Ragab 77"
+    },
+    {
+     "d": "Oct 13",
+     "h": "Ittihad Alexandria",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Yasser Al-Shanawani 89; Hassan Awad 45, 79"
+    },
+    {
+     "d": "Oct 15",
+     "h": "Mokawloon al-Arab",
+     "a": "Al Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mamdouh Abdulhay 66"
+    },
+    {
+     "d": "Oct 17",
+     "h": "Al Ahly",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Ali Maher 52, 60, Ibrahim Saeed 89; Ayman Shukri 59pen"
+    },
+    {
+     "d": "Oct 18",
+     "h": "Zamalek",
+     "a": "Sohag Railways",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Tareq Al-Saeed 20, Walid Salah Abdullatif 56"
+    },
+    {
+     "d": "Oct 19",
+     "h": "Ma'aden",
+     "a": "Ismaily",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Nabil Abou-Zeid 33, Hani Al-Safi 55, Ashraf Mahmoud 60pen, 72; Mamadou Keita 51"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Oct 20",
+     "h": "Al Mehalla",
+     "a": "Al Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 20",
+     "h": "Qanat",
+     "a": "Ittihad Alexandria",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Amr Anwar 81, Camara Kina 86pen; Mohamed Samir 43, Yasser Al-Shanawani 71"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Ma'aden",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Asharaf Mamdouh 32; Ali Ashour 36"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Al Tersana",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 6,
+     "sc": "Ala'a Ibrahim 4, Ali Maher 11, Sayyed Abdulhafiz 16, 37, 55, Hisham Hanafi 90"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Koroum",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mohamed Klay 82; Mohamed Ramadan 36"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Dina Farms",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Ahmed Abdullah 90; Walid Salah Abdullatif 32, Hossam Hassan 47"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Sohag Railways",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Wael Fouad 36"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Oct 27",
+     "h": "Al Masry",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Yasser Mohamed 5, 15, 76; Mohamed Mo'aber 76"
+    },
+    {
+     "d": "Oct 27",
+     "h": "Ittihad Alexandria",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mohamed Sabri 61; Ramadan Ragab 77"
+    },
+    {
+     "d": "Oct 27",
+     "h": "Mansoura",
+     "a": "Al Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Saber Al-Sharbini 90"
+    },
+    {
+     "d": "Oct 31",
+     "h": "Al Ahly",
+     "a": "Ma'aden",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ali Maher 26, Ibrahim Saeed 61; Abou Al-Aynain Shahata 20"
+    },
+    {
+     "d": "Nov 2",
+     "h": "Zamalek",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Tareq Al-Saeed 75"
+    },
+    {
+     "d": "Oct 29?",
+     "h": "Ismaily",
+     "a": "Dina Farms",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Mamadou Keita 33, John Ottaka 92"
+    },
+    {
+     "d": "Oct 30?",
+     "h": "Mokawloon al-Arab",
+     "a": "Sohag Railways",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Ahmed Fekri Al-Saghir 17, Saeed Saad 45, Ali Ashour 72"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Nov 5",
+     "h": "Al Masry",
+     "a": "Ittihad Alexandria",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ahmed Koshari 35, Mahmoud Abou Al-Dhab 45"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Al Tersana",
+     "a": "Koroum",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Abdulnasser Mohamed 25, Sharqawi Mohamed 83"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Ma'aden",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Abdulfattah 64"
+    },
+    {
+     "d": "Nov 6",
+     "h": "Mansoura",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Ibrahim Hassan 24"
+    },
+    {
+     "d": "Nov 6",
+     "h": "Sohag Railways",
+     "a": "Qanat",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Saeed Rabih 19"
+    },
+    {
+     "d": "Nov 6",
+     "h": "Dina Farms",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Sayyed Gharib 64; Mohamed Seddiq 88"
+    },
+    {
+     "d": "Dec 29",
+     "h": "Al Ahly",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Nov 10",
+     "h": "Al Tersana",
+     "a": "Al Masry",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Mohamed Abou-Tarikah 30, Mustapha Al-Sherqawi 80; Mahmoud Abou Al-Dahab 69, 93"
+    },
+    {
+     "d": "Nov 10",
+     "h": "Koroum",
+     "a": "Ma'aden",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Hani Younes 24og, Hamada Abdullah 59; Nabil Abou-Zeid 3, 82pen"
+    },
+    {
+     "d": "Nov 10",
+     "h": "Al Mehalla",
+     "a": "Sohag Railways",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Ramadan Ragab 10, Ashraf Shiha 56; Mohamed Gamal 30pen, Mustapha Farid 88"
+    },
+    {
+     "d": "Nov 10",
+     "h": "Qanat",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Sidi Camara 86pen"
+    },
+    {
+     "d": "Nov 11",
+     "h": "Ismaily",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Barakat 92pen"
+    },
+    {
+     "d": "Nov 11",
+     "h": "Ittihad Alexandria",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Samir 49"
+    },
+    {
+     "d": "Nov 16",
+     "h": "Zamalek",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Haytham Farouq 4; Khaled Bibo 18"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Nov 18",
+     "h": "Mansoura",
+     "a": "Al Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Saber Al-Sharbini 45; Yasser Mohamed 28"
+    },
+    {
+     "d": "Nov 18",
+     "h": "Dina Farms",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Hamad Ibrahim 92pen"
+    },
+    {
+     "d": "Nov 18",
+     "h": "Ma'aden",
+     "a": "Al Tersana",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Mohamed Kofta 21, Nabil Abou-Zeid 66, 74"
+    },
+    {
+     "d": "Nov 18",
+     "h": "Sohag Railways",
+     "a": "Koroum",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 18",
+     "h": "Ismaily",
+     "a": "Qanat",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 22",
+     "h": "Al Ahly",
+     "a": "Ittihad Alexandria",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mohamed Jouda 15, Ala'a Ibrahim 51; Ridha Moawwad 73"
+    },
+    {
+     "d": "Dec 30",
+     "h": "Zamalek",
+     "a": "Mokawloon al-Arab",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Walid Salah Abdullatif 38, 42, Hossam Hassan 62; Ahmed Fekri 50"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Nov 21",
+     "h": "Al Tersana",
+     "a": "Sohag Railways",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Mohammad Al-Boushi 5, 55, Mohamed Sherqawi 35, 54, Ala'a Nouh 76; Wael Fouad 85"
+    },
+    {
+     "d": "Nov 24",
+     "h": "Mansoura",
+     "a": "Ma'aden",
+     "hg": 3,
+     "ag": 4,
+     "sc": "Saber Al-Sharbini, Yasser Rabih, Ahmed Farghali; Abou Al-Ainain Shahata, Ashraf Mamdouh, Hani Younes, Mowaffaq Al-Basha"
+    },
+    {
+     "d": "Nov 24",
+     "h": "Koroum",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Hassan Awwad 68; Wael Kamel 80og"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Al Mehalla",
+     "a": "Qanat",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "Al Masry",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Amrou Al-Dsouqi 11; Hisham Hanafi 52"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Ittihad Alexandria",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mowaffaq Salama 5, Mohamed Ibrahim 87; Ahmed Fekri Al-Saghir 68"
+    },
+    {
+     "d": "Dec 19",
+     "h": "Zamalek",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Abdulhamid Bassiouni 75, Hossam Abdulmonhem 85; Islam Al-Shater 58"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Nov 30",
+     "h": "Al Mehalla",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 30",
+     "h": "Qanat",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Al-Mahali 56"
+    },
+    {
+     "d": "Dec 1",
+     "h": "Al Ahly",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ahmed Al-Sayyed 20, Yasser Rayyan 93; Ahmed Farghali 52"
+    },
+    {
+     "d": "Dec 1",
+     "h": "Sohag Railways",
+     "a": "Ma'aden",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 1",
+     "h": "Mokawloon al-Arab",
+     "a": "Al Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 1",
+     "h": "Dina Farms",
+     "a": "Al Tersana",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 4",
+     "h": "Ismaily",
+     "a": "Ittihad Alexandria",
+     "hg": 1,
+     "ag": 0,
+     "sc": "John Ottaka 19"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Dec 7",
+     "h": "Zamalek",
+     "a": "Ittihad Alexandria",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Abdullatif Al-Doumani 62, Tareq Al-Saeed 64, 65, Ibrahim Hassan 77; Ibrahima Olalo 27"
+    },
+    {
+     "d": "Dec 8",
+     "h": "Al Ahly",
+     "a": "Sohag Railways",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ali Maher 12, 41"
+    },
+    {
+     "d": "Dec 8",
+     "h": "Ma'aden",
+     "a": "Dina Farms",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 8",
+     "h": "Koroum",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ahmed Salem 46pen; Ramadan Ragab 60"
+    },
+    {
+     "d": "Dec 8",
+     "h": "Al Masry",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 8",
+     "h": "Mansoura",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Ridha Shahata 85; Mohamed Ezz 15, Ayman Zein 62"
+    },
+    {
+     "d": "Dec 8",
+     "h": "Al Tersana",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mohannad Al-Boushi 90; Sidi Camara 75"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Dec 15",
+     "h": "Zamalek",
+     "a": "Al Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Abdulhalim Ali 71; Ahmed \"Koshari\" Abdulmonhem 79"
+    },
+    {
+     "d": "Dec 15",
+     "h": "Ismaily",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": "John Ottaka 8, 70pen"
+    },
+    {
+     "d": "Dec 15",
+     "h": "Al Mehalla",
+     "a": "Al Tersana",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ramadan Ragab 33; Mohamed Abou-Tarikah 69"
+    },
+    {
+     "d": "Dec 15",
+     "h": "Ittihad Alexandria",
+     "a": "Koroum",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Qanat",
+     "a": "Ma'aden",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mahmoud Rizq 45"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Sohag Railways",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Wael Fouad 19; Sayyed Gharib 2"
+    },
+    {
+     "d": "Dec 17",
+     "h": "Mokawloon al-Arab",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Ibrahim Saeed 10, Khaled Bibo 46"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Dec 23",
+     "h": "Al Ahly",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ibrahim Saeed 24pen"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Ismaily",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mohamed Barakat 18; Mahmoud Sobhi 58"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Mansoura",
+     "a": "Sohag Railways",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ahmed Farghali 90"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Al Masry",
+     "a": "Ma'aden",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Mazhar Abdulrahman 14, Abdullah Ragab 39, Ahmed \"Koshari\" Abdulmonhem 74; Akram Abdulmajid 92"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Ittihad Alexandria",
+     "a": "Al Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ibrahima Karbiogo 27"
+    },
+    {
+     "d": "Dec 24",
+     "h": "Zamalek",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Oussama Nabih 35, Walid Salah Abdullatif 75, Tareq Al-Saeed 81"
+    },
+    {
+     "d": "Dec 24",
+     "h": "Mokawloon al-Arab",
+     "a": "Qanat",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mohamed Adel 11, Ahmed Radwan 58og; Cherno Mansaray (81"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Jan 3",
+     "h": "Al Tersana",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Emmanuel Ijik 76; Ibrahim Hassan 18, Oussama Nabih 56, Tareq Al-Saeed 89pen"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Sohag Railways",
+     "a": "Al Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 3",
+     "h": "Ma'aden",
+     "a": "Ittihad Alexandria",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Peter Kardigo 48, 80, Wakil Salama 90; Mohamed Al-Qott 30, Nabil Abou-Zeid 50, Akram Abdulmajid 89"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Koroum",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Yasser Farouq 24; Mamadou Keita 44"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Al Mehalla",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Saad 47"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Qanat",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Cherno Mansarai 71; Yasser Rayyan 32"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Dina Farms",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 5,
+     "sc": "Sharif Fathi 45; Mohamed Mahmoud 10, 20, 81, Ridha Moawwadh 79, Ahmed Farghali 83"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Jan 18",
+     "h": "Al Ahly",
+     "a": "Al Mehalla",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ibrahim Saeed 30pen, Samir Kammouna 61pen; Ashraf Shiha 72pen"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Ismaily",
+     "a": "Al Tersana",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Hamam Ibrahim 10, Mohamed Barakat 35pen; Stanley Okori 46"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Mansoura",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Hamed Suwaydan 79"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Mokawloon al-Arab",
+     "a": "Koroum",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 18",
+     "h": "Ittihad Alexandria",
+     "a": "Sohag Railways",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Mohamed Sharq 16, Ibrahim Barkiogo 40, Mohamed Ibrahim 73; Issam Al-Sayyed 79"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Al Masry",
+     "a": "Dina Farms",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Mohamed Shawqi 37, Amrou Al-Dousouqi 45"
+    },
+    {
+     "d": "Jan 19",
+     "h": "Zamalek",
+     "a": "Ma'aden",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Tareq Al-Saeed 7pen, Hossam Abdulmonhem 67, Hossam Hassan 93; Saad Metwalli 27"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Feb 5",
+     "h": "Koroum",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Ala'a Ibrahim 23, Samir Kammouna 67"
+    },
+    {
+     "d": "Feb 5",
+     "h": "Qanat",
+     "a": "Al Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mahmoud Rizq 28; Ahmed Abdulmonhem 9"
+    },
+    {
+     "d": "Feb 5",
+     "h": "Al Mehalla",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 5",
+     "h": "Dina Farms",
+     "a": "Ittihad Alexandria",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Sayyed Hanafi 89; Mohamed Khairi 55, Ibrahim Barkiogo 63"
+    },
+    {
+     "d": "Feb 5",
+     "h": "Al Tersana",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Stanley Okori 52, 87; Ayman Zein 42, Ahmed Fekri Al-Saghir 75"
+    },
+    {
+     "d": "Feb 6",
+     "h": "Ismaily",
+     "a": "Ma'aden",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Mohamed Abdulfattah 48"
+    },
+    {
+     "d": "Feb 6",
+     "h": "Sohag Railways",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Walid Abdullatif 27, Hossam Abdulmonhem 58"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Feb 9",
+     "h": "Al Masry",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Anwar Shloufa 89; Hossam Abdulal 36"
+    },
+    {
+     "d": "Feb 9",
+     "h": "Ittihad Alexandria",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Ridha Moawwadh 90; Ibrahim Rabih 20, 50, Camara Seita 85pen"
+    },
+    {
+     "d": "Feb 9",
+     "h": "Al Ahly",
+     "a": "Al Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Sayyed Abdulhafiz 23"
+    },
+    {
+     "d": "Feb 9",
+     "h": "Mansoura",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ahmed Mumtaz 49"
+    },
+    {
+     "d": "Feb 10",
+     "h": "Mokawloon al-Arab",
+     "a": "Ma'aden",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Ali Ashour 10, Amrou Adbeh 57og, Haytham Hussein 65pen; Mohamed Bayyoumi 40"
+    },
+    {
+     "d": "Feb 10",
+     "h": "Ismaily",
+     "a": "Sohag Railways",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Imad Al-Nahhas 12, Hamam Ibrahim 79, Mohamed Barakat 90; Imad Ayyoub 89"
+    },
+    {
+     "d": "Apr 17",
+     "h": "Zamalek",
+     "a": "Dina Farms",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Tareq Al-Saeed 85pen; Magdi Abdulati 7, Hamad Ibrahim 61pen"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Feb 14",
+     "h": "Al Tersana",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Mohamed Abou-Tarikah 44, Mohannad Al-Boushi 60; Atiyya Jaber 68, Mohamed Mahmoud 89"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Koroum",
+     "a": "Al Masry",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Mohamed Klay 80; Mazhar Abdulrahman 22, 72pen, Ahmed Abdulmonhem 32"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Al Mehalla",
+     "a": "Ittihad Alexandria",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Ridha Moawwadh 15"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Sohag Railways",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Ahmed Rifa'at 41"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Dina Farms",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Mohamed Salah Abou-Greyshah 23, Mohamed Barakat 83pen"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Ma'aden",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 15",
+     "h": "Qanat",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Ahmed Mahmoud 43, Mohamed Fathi 73; Medhat Adulhadi 1, Hossam Abdulmonhem 37"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "Feb 18",
+     "h": "Mokawloon al-Arab",
+     "a": "Dina Farms",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Tamer Mustapha 54, Ali Ashour 59, 74; Jamal Hawwash 21"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Ismaily",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 0,
+     "sc": "John Ottaka 44"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Al Mehalla",
+     "a": "Ma'aden",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ekrami Abdulaziz 75"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Ittihad Alexandria",
+     "a": "Al Masry",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Ahmed Abdulmonhem 36"
+    },
+    {
+     "d": "Feb 19",
+     "h": "Qanat",
+     "a": "Sohag Railways",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Mohamed Al-Mahali 78"
+    },
+    {
+     "d": "Feb 19",
+     "h": "Koroum",
+     "a": "Al Tersana",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Yasser Farouq 84, Mohamed Moeid 89; Ali Rushdi 39pen, Mohamed Omar 81"
+    },
+    {
+     "d": "Feb 19",
+     "h": "Zamalek",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Walid Salah Abdullatif 66, Tareq Al-Saeed 85pen"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "matches": [
+    {
+     "d": "Mar 2",
+     "h": "Al Ahly",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Ala'a Ibrahim 27; Hossam Hassan 4, 80; Medhat Abdulhadi 50"
+    },
+    {
+     "d": "Mar 2",
+     "h": "Mansoura",
+     "a": "Ittihad Alexandria",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Saber Al-Sharbini 45, 67"
+    },
+    {
+     "d": "Mar 2",
+     "h": "Ma'aden",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Abou Al-Aynain Shahata 47"
+    },
+    {
+     "d": "Mar 2",
+     "h": "Dina Farms",
+     "a": "Qanat",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Cherno Mansarai 25"
+    },
+    {
+     "d": "Mar 2",
+     "h": "Al Masry",
+     "a": "Al Tersana",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Mohamed Shawqi 41, Walid Al-Sayyed 51, Mazhar Abdulrahman 61"
+    },
+    {
+     "d": "Mar 2",
+     "h": "Mokawloon al-Arab",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ahmed Fekri Al-Saghir 27; Mohamed Barakat 94"
+    },
+    {
+     "d": "Mar 2",
+     "h": "Sohag Railways",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Wael Fouad 87pen; Talal Abou Al-Majd 61, Ekrami Abdulaziz 68, 90"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "Mar 15",
+     "h": "Koroum",
+     "a": "Sohag Railways",
+     "hg": 2,
+     "ag": 1,
+     "sc": "asser Farouq 11, Ashraf Khamis 57; Wael Fouad 65"
+    },
+    {
+     "d": "Mar 16",
+     "h": "Qanat",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Al Masry",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Atiyya Saber 43"
+    },
+    {
+     "d": "Mar 16",
+     "h": "Al Tersana",
+     "a": "Ma'aden",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ali Rushdi 2, Mohamed Abou-Tarikah 42; Nabil Abou-Zeid 90"
+    },
+    {
+     "d": "Mar 16",
+     "h": "Al Mehalla",
+     "a": "Dina Farms",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Zamalek",
+     "a": "Mokawloon al-Arab",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Tareq Al-Saeed 11, 37pen, Walid Salah Abdullatif 17; Ahmed Fekri Al-Saghir 40"
+    },
+    {
+     "d": "Mar 16",
+     "h": "Ittihad Alexandria",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Thamer Abdulhamid 53; Samir Kammouna 5pen, Ali Maher 79"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "Apr 8",
+     "h": "Ma'aden",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ashraf Mamdouh 8, Abou Al-Aynain Shahata 31"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Dina Farms",
+     "a": "Koroum",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Wael Kamel 51, Hamad Ibrahim 80; Ayman Shukri 92"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Mokawloon al-Arab",
+     "a": "Ittihad Alexandria",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ali Ashour 19"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Sohag Railways",
+     "a": "Al Tersana",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Mohamed Abou-Tarikah 15, Mohamed Abdulwahed 74, 76"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Qanat",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Hussein Salah 68"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Al Ahly",
+     "a": "Al Masry",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Mohamed Shawqi 70"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Ismaily",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 1,
+     "sc": "John Ottaka 19: Hazem Emam 20"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "Apr 20",
+     "h": "Mansoura",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Khaled Bibo 9"
+    },
+    {
+     "d": "Apr 20",
+     "h": "Ittihad Alexandria",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Al Masry",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Ma'aden",
+     "a": "Sohag Railways",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 21",
+     "h": "Koroum",
+     "a": "Qanat",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Hassan Kondi 70; Mohamed Al-Mahali 16, Mohamed Saeed 75"
+    },
+    {
+     "d": "Apr 21",
+     "h": "Al Tersana",
+     "a": "Dina Farms",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mohannad Al-Boushi 42, 71; Wafiq Samir 41"
+    },
+    {
+     "d": "Apr 21",
+     "h": "Zamalek",
+     "a": "Al Mehalla",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Hossam Hassan 60, Mohamed Sabry 75pen; Mahmoud Sobhi 87"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "Apr 29",
+     "h": "Sohag Railways",
+     "a": "Al Ahly",
+     "hg": 3,
+     "ag": 4,
+     "sc": "Imad Ayyoub 50, 55, 90; Walid Salaheddine 28, 30, Hussein Shukri 36, Ala'a Ibrahim 88"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Ismaily",
+     "a": "Al Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 29",
+     "h": "Ittihad Alexandria",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Wakil Salama 8; Mohamed Sabry 21, Mohamed Aboulila 63, Walid Salah Abdullatif 82"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Mokawloon al-Arab",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Yasser Rabih 6"
+    },
+    {
+     "d": "Apr 30",
+     "h": "Al Mehalla",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Ekrami Abdulaziz 4"
+    },
+    {
+     "d": "Apr 30",
+     "h": "Qanat",
+     "a": "Al Tersana",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Hassan Moussa 26, Cherno Mansarai 49, 75"
+    },
+    {
+     "d": "Apr 30",
+     "h": "Dina Farms",
+     "a": "Ma'aden",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Wael Kamel 43, Sabri Shandi 50; Nabil Abou-Zeid 18"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "May 15",
+     "h": "Al Ahly",
+     "a": "Mokawloon al-Arab",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Sayyed Abdulhafiz 39pen, Ala'a Ibrahim 72, 79"
+    },
+    {
+     "d": "May 15",
+     "h": "Mansoura",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Bedeir Al-Sharbini 68, Ayman Mohebb 78"
+    },
+    {
+     "d": "May 15",
+     "h": "Dina Farms",
+     "a": "Sohag Railways",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Jamal Hawwash 16, 59, 78, Wael Kamel 22, Sayyed Hanafi 80; Imad Ayyoub 15"
+    },
+    {
+     "d": "May 15",
+     "h": "Ma'aden",
+     "a": "Qanat",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 15",
+     "h": "Koroum",
+     "a": "Ittihad Alexandria",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ali Shalabi 24; Tamer Abdulhamid 76"
+    },
+    {
+     "d": "May 15",
+     "h": "Al Tersana",
+     "a": "Al Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mohamed Mansour 66; Saeed Abdulhadi 14"
+    },
+    {
+     "d": "May 16",
+     "h": "Al Masry",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Hazem Emam 3, Hossam Hassan 14"
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Zamalek",
+   "p": 26,
+   "w": 20,
+   "d": 5,
+   "l": 1,
+   "gf": 54,
+   "ga": 18,
+   "pts": 65,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Al Ahly",
+   "p": 26,
+   "w": 17,
+   "d": 6,
+   "l": 3,
+   "gf": 42,
+   "ga": 17,
+   "pts": 57,
+   "note": ""
+  },
+  {
+   "pos": 3,
+   "team": "Al Masry",
+   "p": 26,
+   "w": 11,
+   "d": 13,
+   "l": 2,
+   "gf": 36,
+   "ga": 17,
+   "pts": 46,
+   "note": ""
+  },
+  {
+   "pos": 4,
+   "team": "Ismaily",
+   "p": 26,
+   "w": 11,
+   "d": 10,
+   "l": 5,
+   "gf": 32,
+   "ga": 19,
+   "pts": 43,
+   "note": ""
+  },
+  {
+   "pos": 5,
+   "team": "Qanat",
+   "p": 26,
+   "w": 11,
+   "d": 9,
+   "l": 6,
+   "gf": 26,
+   "ga": 18,
+   "pts": 42,
+   "note": ""
+  },
+  {
+   "pos": 6,
+   "team": "Mansoura",
+   "p": 26,
+   "w": 10,
+   "d": 6,
+   "l": 10,
+   "gf": 27,
+   "ga": 25,
+   "pts": 36,
+   "note": ""
+  },
+  {
+   "pos": 7,
+   "team": "Ma'aden",
+   "p": 26,
+   "w": 8,
+   "d": 9,
+   "l": 9,
+   "gf": 35,
+   "ga": 32,
+   "pts": 33,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "Mokawloon al-Arab",
+   "p": 26,
+   "w": 8,
+   "d": 8,
+   "l": 10,
+   "gf": 26,
+   "ga": 29,
+   "pts": 32,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "Ittihad Alexandria",
+   "p": 26,
+   "w": 8,
+   "d": 5,
+   "l": 13,
+   "gf": 27,
+   "ga": 40,
+   "pts": 29,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Al Mehalla",
+   "p": 26,
+   "w": 5,
+   "d": 13,
+   "l": 8,
+   "gf": 18,
+   "ga": 23,
+   "pts": 28,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Al Tersana",
+   "p": 26,
+   "w": 6,
+   "d": 9,
+   "l": 11,
+   "gf": 33,
+   "ga": 45,
+   "pts": 27,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Dina Farms",
+   "p": 26,
+   "w": 6,
+   "d": 7,
+   "l": 13,
+   "gf": 23,
+   "ga": 35,
+   "pts": 25,
+   "note": "Relegated"
+  },
+  {
+   "pos": 13,
+   "team": "Koroum",
+   "p": 26,
+   "w": 1,
+   "d": 10,
+   "l": 15,
+   "gf": 18,
+   "ga": 42,
+   "pts": 13,
+   "note": "Relegated"
+  },
+  {
+   "pos": 14,
+   "team": "Sohag Railways",
+   "p": 26,
+   "w": 2,
+   "d": 6,
+   "l": 18,
+   "gf": 14,
+   "ga": 51,
+   "pts": 12,
+   "note": "Relegated"
+  }
+ ]
+}

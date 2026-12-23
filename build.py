@@ -217,9 +217,9 @@ COMPS = [
  dict(id="egyptian-premier-league", name="Egyptian Premier League", short="Egyptian PL",
    region="Egypt", group="Domestic · Egypt", format="14 clubs · 26 rounds · 182 matches",
    status="open",
-   facts=[("Clubs","14"),("Matches","182"),("Opened","15 September 2000"),("Champions 1999/2000","Al Ahly · 60 pts")],
-   intro="Fourteen clubs, 182 matches, and a season that opened on 15 September 2000. Al Ahly came in as champions on 60 points, Ismaily second on 54, and Zamalek third on 52 — a champion's summer for everyone except the champions.",
-   note="This page holds Zamalek's opening fixtures and the first two matches with links. The other 13 clubs and the full calendar are being mapped.",
+   facts=[("Clubs","14"),("Matches","182"),("Opened","15 September 2000"),("Champions","Zamalek · 65 pts"),("Relegated","Dina Farms, Koroum, Sohag Railways")],
+   intro="Zamalek took the 2000/01 Egyptian Premier League with 65 points, losing one match all season, eight clear of Al Ahly. All 182 matches are on the page, round by round, with the table as it stood after each one.",
+   note="Complete: all 182 matches with dates, scores and scorers, the final table, and the table after every round. Not carried: lineups, attendance, minutes played, and video — none verified for this season yet.",
    matches=[m for m in MATCHES if m[1].startswith("Egyptian")]),
 
  dict(id="champions-league", name="UEFA Champions League", short="Champions League",
@@ -1488,6 +1488,94 @@ def build_la_liga():
     print("la liga built:", len(clubs), "clubs,", len(rounds), "rounds")
 
 
+
+# ---------------- Egyptian Premier League 2000/01 ----------------
+EG_CREST = {"Zamalek":"zamalek","Al Ahly":"ahly","Ismaily":"ismaily","Al Masry":"masry",
+ "Mokawloon al-Arab":"mokawloon","Al Mehalla":"mehalla","Al Tersana":"tersana","Qanat":"qanat",
+ "Ittihad Alexandria":"ittihad","Mansoura":"mansoura","Koroum":"koroum","Sohag Railways":"sohag",
+ "Dina Farms":"dina","Ma'aden":"maaden"}
+CREST.update(EG_CREST)
+
+def build_egypt_pl():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "eg2001.json")))
+    rounds, table = d["rounds"], d["table"]
+
+    clubs = [r["team"] for r in table]
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+
+    final_tbl = es_table(table)
+    legend = ('<div class="legend"><span><b>1</b> Champions</span>'
+              '<span><b>12&#8211;14</b> Relegated</span></div>')
+
+    played, rhtml = [], ""
+    for r in rounds:
+        for m in r["matches"]:
+            played.append(m)
+        rows_html, last_d = "", None
+        for i, m in enumerate(r["matches"], 1):
+            if m["d"] != last_d:
+                rows_html += f'<div class="md-div"><span>{m["d"]}</span></div>'
+                last_d = m["d"]
+            hg, ag = es_scorers(m["sc"])
+            rows_html += cl_row(i, m["d"], m["h"], m["a"], m["hg"], m["ag"], "", "", hg, ag)
+        dates = [m["d"] for m in r["matches"] if m["d"]]
+        span = dates[0] if len(set(dates)) == 1 else (f"{dates[0]} &#8211; {dates[-1]}" if dates else "")
+        rhtml += f"""<details class="rnd" id="r{r['n']}">
+        <summary><span class="rn">Round {r['n']}</span><span class="rd">{span}</span><span class="rc">7 matches</span></summary>
+          <div class="gw-body">{rows_html}
+            <div class="nowatch-note">No verified video for these matches yet.</div>
+            <div class="tbl-after"><div class="k">The table after round {r['n']}</div>{es_table(es_standings(played))}</div>
+          </div>
+        </details>"""
+
+    facts = [("Clubs", "14"), ("Rounds", "26"), ("Matches", "182"),
+             ("Champions", "Zamalek · 65 pts"), ("Relegated", "Dina Farms, Koroum, Sohag Railways")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic · Egypt</span></div>
+  <h1>Egyptian<br>Premier League</h1>
+  <div class="comp-sub">14 clubs · 26 rounds · 182 matches · 15 September 2000 — May 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="table"><div class="no">01</div><h2>The final table</h2><div class="fill"></div>
+    <div class="meta">Zamalek · 65 points</div></div>
+  {final_tbl}
+  {legend}
+  <p class="lede" style="margin-top:26px">Zamalek won the league with 65 points from 26 matches, losing once, eight clear of Al Ahly. Al Masry finished third and Ismaily fourth. Dina Farms, Koroum and Sohag Railways went down.</p>
+
+  <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 14 clubs</h2><div class="fill"></div>
+    <div class="meta">Every club of the season</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+
+  <div class="sec-head" id="rounds"><div class="no">03</div><h2>The 26 rounds</h2><div class="fill"></div>
+    <div class="meta">Every match · the table after each round</div></div>
+  <p class="lede">Open a round for its seven fixtures, the scorers behind each score, and the table as it stood when that round finished.</p>
+  {rhtml}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 182 matches of the 2000/01 Egyptian Premier League are on this page with their dates, scores and goalscorers, and every round carries the table as it stood afterwards. Not carried: lineups, attendance, minutes played, and video — no verified match video for this season has been found yet. Some clubs have no crest on the page because no usable badge file exists for them; their names stand alone rather than carrying a guessed badge.</p></div>
+
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer and the final table from the RSSSF archive of the Egyptian 2000/01 season. Club crests from each club's Wikipedia entry.</p></div>
+
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Egyptian Premier League 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "egyptian-premier-league.html"), "w").write(doc)
+    print("egypt built:", len(clubs), "clubs,", len(rounds), "rounds")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl()
     print("built:", sorted(os.listdir(OUT)))
