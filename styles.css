@@ -822,3 +822,9 @@ details.pm.nowatch{padding-bottom:4px}
 .pm-wrap{display:block}
 .pm-watch{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 18px 46px}
 @media(max-width:640px){.pm-watch{padding-left:0}}
+
+/* ---------- club page links ---------- */
+a.cglink{display:block;text-decoration:none;color:inherit;transition:opacity .18s}
+a.cglink:hover{opacity:.72}
+.loan{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--brass);border:1px solid rgba(200,170,110,.35);border-radius:3px;padding:1px 5px;margin-left:6px}

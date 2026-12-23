@@ -1358,9 +1358,13 @@ def build_premier_league():
     story = "".join(f"<p>{p}</p>" for p in PL_STORY)
     cg = ""
     for i, (club, ground, cap) in enumerate(PL_CLUBS, 1):
+        sl = CREST.get(club, "")
+        href = f' href="club/{sl}.html"' if sl else ""
+        open_tag = f'<a class="cglink"{href}>' if href else "<div>"
+        close_tag = "</a>" if href else "</div>"
         cg += f"""<div class="cg"><div class="no">{i:02d}</div>
-          <div class="cn2">{crest(club)}<div class="n">{club}</div></div>
-          <div class="g">{ground}<b>{cap}</b></div></div>"""
+          {open_tag}<div class="cn2">{crest(club)}<div class="n">{club}</div></div>
+          <div class="g">{ground}<b>{cap}</b></div>{close_tag}</div>"""
 
     body = f"""
 <section class="comp-head">
@@ -1697,6 +1701,98 @@ def build_egypt_pl():
     print("egypt built:", len(clubs), "clubs,", len(rounds), "rounds")
 
 
+
+# ---------------- Club pages ----------------
+PL_WIKI = {"Arsenal":"Arsenal F.C.","Aston Villa":"Aston Villa F.C.","Bradford City":"Bradford City A.F.C.",
+"Charlton Athletic":"Charlton Athletic F.C.","Chelsea":"Chelsea F.C.","Coventry City":"Coventry City F.C.",
+"Derby County":"Derby County F.C.","Everton":"Everton F.C.","Ipswich Town":"Ipswich Town F.C.",
+"Leeds United":"Leeds United A.F.C.","Leicester City":"Leicester City F.C.","Liverpool":"Liverpool F.C.",
+"Manchester City":"Manchester City F.C.","Manchester United":"Manchester United F.C.","Middlesbrough":"Middlesbrough F.C.",
+"Newcastle United":"Newcastle United F.C.","Southampton":"Southampton F.C.","Sunderland":"Sunderland A.F.C.",
+"Tottenham Hotspur":"Tottenham Hotspur F.C.","West Ham United":"West Ham United F.C."}
+
+def _wikikey(club):
+    t = "2000–01 " + PL_WIKI.get(club, club) + " season"
+    return re.sub(r"[^a-z0-9]+", "-", t.lower())
+
+def _clean_transfers(rows, side):
+    out = []
+    for r in rows:
+        pl = (r.get("player") or "").strip()
+        if not pl or not re.match(r"^[A-Za-zÀ-ÿ'’. \-]{3,}$", pl):
+            continue
+        club = ((r.get("from") if side == "in" else r.get("to")) or "").strip()
+        if not club:
+            continue
+        fee = re.sub(r"\[\d+\]", "", (r.get("fee") or "")).strip()
+        date = re.sub(r"\[\d+\]", "", (r.get("date") or "")).strip()
+        out.append({"player": pl, "club": club, "fee": fee, "date": date,
+                    "loan": "loan" in (fee + " " + club).lower()})
+    return out
+
+def build_club_pages():
+    import json
+    sq = json.load(open(os.path.join(OUT, "data", "clubs_pl_squad.json")))
+    tr = json.load(open(os.path.join(OUT, "data", "clubs_pl_transfers.json")))
+    os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
+    grounds = {c: (g, cap) for c, g, cap in PL_CLUBS}
+    made = 0
+    for club, d in sq.items():
+        slug = CREST.get(club) or d["slug"]
+        squad = d["squad"]
+        t = tr.get(_wikikey(club), {"in": [], "out": []})
+        ins = _clean_transfers(t.get("in", []), "in")
+        outs = _clean_transfers(t.get("out", []), "out")
+        g, cap = grounds.get(club, ("", ""))
+        squad_rows = "".join(
+            f'<tr><td class="pos">{pl["no"]}</td><td class="l">{esc(pl["name"])}</td>'
+            f'<td>{pl["pos"]}</td><td>{esc(pl["dob"])}</td><td class="l">{esc(pl["birth"])}</td>'
+            f'<td class="l">{esc(pl["prev"])}</td></tr>' for pl in squad)
+        squad_tbl = ('<table class="pl-tbl"><thead><tr><th>No</th><th class="l">Player</th><th>Pos</th>'
+                     '<th>Born</th><th class="l">Birthplace</th><th class="l">Previous club</th></tr></thead>'
+                     f'<tbody>{squad_rows}</tbody></table>')
+        def trows(rows, side):
+            if not rows:
+                return '<p class="lede">No transfer list for this club has been sourced yet. The archive will not guess one.</p>'
+            html = ""
+            for r in rows:
+                tag = ' <span class="loan">loan</span>' if r["loan"] else ""
+                html += (f'<tr><td class="l">{esc(r["player"])}{tag}</td><td class="l">{esc(r["club"])}</td>'
+                         f'<td>{esc(r["fee"])}</td><td>{esc(r["date"])}</td></tr>')
+            col = "From" if side == "in" else "To"
+            return ('<table class="pl-tbl"><thead><tr><th class="l">Player</th><th class="l">' + col +
+                    '</th><th>Fee</th><th>Date</th></tr></thead><tbody>' + html + '</tbody></table>')
+        body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../../c/premier-league.html">Premier League</a></div>
+  <div class="kicker"><div class="rule"></div><span>Premier League &#183; 2000/01</span></div>
+  <h1>{esc(club)}</h1>
+  <div class="comp-sub">{len(squad)} players in the squad list &#183; {esc(g)}{(" &#183; " + cap) if cap else ""}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="squad"><div class="no">01</div><h2>The squad</h2><div class="fill"></div>
+    <div class="meta">{len(squad)} players</div></div>
+  {squad_tbl}
+  <div class="sec-head" id="in"><div class="no">02</div><h2>Arrivals</h2><div class="fill"></div>
+    <div class="meta">{len(ins)} listed</div></div>
+  {trows(ins, "in")}
+  <div class="sec-head" id="out"><div class="no">03</div><h2>Departures</h2><div class="fill"></div>
+    <div class="meta">{len(outs)} listed</div></div>
+  {trows(outs, "out")}
+  <div class="note" style="margin-top:44px"><div class="k">Sources and what is missing</div>
+    <p>The squad list, with shirt numbers, positions, dates of birth, birthplaces and previous clubs, comes from the FootballSquads archive of the 2000/01 Premier League. The transfer lists come from the club's Wikipedia 2000/01 season article. Lineups, appearances and goals are not carried here yet, and neither is a second source for every transfer line.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Premier League 2000/01</h3><p>The table, the 20 clubs and all 380 matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../../c/premier-league.html" style="color:var(--brass)">Back to the league &#8594;</a></div>
+  </div>
+</div>
+"""
+        doc = page(f"{club} 2000/01 — Anno Zero", body, root="../../", active="season")
+        open(os.path.join(OUT, "c", "club", slug + ".html"), "w").write(doc)
+        made += 1
+    print("club pages built:", made)
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages()
     print("built:", sorted(os.listdir(OUT)))
