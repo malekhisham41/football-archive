@@ -579,7 +579,6 @@ def match_rows(ms):
         out += f"""<div class="match">
         <div class="d">{d}</div>
         <div class="t"><a href="{url}" target="_blank" rel="noopener">{m}</a></div>
-        <button class="score" type="button" data-score=""><span class="v">—</span><span class="k">Tap to see</span></button>
         <div class="c">{comp}</div>
         <div class="b {cls}">{kind}{' · '+dur if dur not in ('—','') else ''}</div>
         <a class="go" href="{url}" target="_blank" rel="noopener">Watch &#8599;</a>
@@ -664,8 +663,6 @@ def build_season():
     <div class="meta">15 links · checked 23 Dec 2026</div>
   </div>
   {match_rows(MATCHES)}
-  <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
-    <span class="reveal-note">Covered by default so a season read in order does not spoil itself. One tap shows a score.</span></div>
   <div class="note">
     <div class="k">Spoilers</div>
     <p>YouTube titles and thumbnails give results away. Open the link without reading the title and without enlarging the thumbnail, or play the video straight from the link. Nothing on this page tells you a score.</p>
@@ -702,8 +699,7 @@ def build_comps():
       <div class="sec-head"><div class="no">02</div><h2>Matches with a link</h2><div class="fill"></div>
         <div class="meta">{len(c['matches'])} links</div></div>
       {match_rows(c['matches'])}
-      <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
-        <span class="reveal-note">Covered by default so a season read in order does not spoil itself. One tap shows a score.</span></div>"""
+"""
         body = f"""
 <section class="comp-head">
   <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
@@ -961,7 +957,7 @@ def build_premier_league():
             ms += f"""<div class="pm">
           <div class="n">{i:02d}</div>
           <div class="h">{m['h']}</div>
-          <button class="score" type="button" data-score="{score_v}"><span class="v">—</span><span class="k">Tap to see</span></button>
+          <div class="sc-val">{score_v}</div>
           <div class="a">{m['a']}</div>
           <div class="sc">{ht_line}{sc_line}</div>
           <div class="watch">{slots}</div>
@@ -1016,10 +1012,8 @@ def build_premier_league():
 
   <div class="sec-head"><div class="no">02</div><h2>The 38 rounds</h2><div class="fill"></div>
     <div class="meta">380 matches · scores covered</div></div>
-  <p class="lede">Every match of the season, in the order it was played. The score is covered until you tap it, and the scorers come with it — so a season read from August forward does not spoil itself.</p>
+  <p class="lede">Every match of the season, in the order it was played, with the score, the half-time score and the scorers on the line.</p>
   <div class="rounds">{rout}</div>
-  <div class="reveal-row"><button class="reveal-all" type="button">Show all results</button>
-    <span class="reveal-note">380 scores and their scorers at once. Nothing here is hidden permanently — it is an archive, the cover is only the default.</span></div>
 
   <div class="sec-head"><div class="no">03</div><h2>The final table</h2><div class="fill"></div>
     <div class="meta">38 games each · goal difference</div></div>

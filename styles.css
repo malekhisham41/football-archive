@@ -621,3 +621,20 @@ details.story[open]>summary{margin-bottom:26px}
   .wl{font-size:6.5px;padding:5px 7px 4px;letter-spacing:.1em}
   .gw-stand{margin-top:20px}
 }
+
+/* ---------- open archive: scores in the open ---------- */
+.pm .sc-val{grid-column:3;justify-self:center;font-family:'Archivo',sans-serif;font-weight:600;
+  font-size:17px;letter-spacing:-.01em;color:var(--paper);white-space:nowrap;
+  padding:2px 10px;border-radius:2px;background:rgba(242,236,225,.055)}
+.pm .sc{display:block;color:rgba(242,236,225,.42)}
+.pm .sc b{color:rgba(242,236,225,.62)}
+.match{grid-template-columns:88px 1fr 250px 150px 90px}
+@media (max-width:760px){
+  .pm .sc-val{font-size:15px;padding:2px 7px}
+  .match{grid-template-columns:64px 1fr;grid-template-areas:"d t" "c c" "b go";gap:8px 10px}
+  .match .d{grid-area:d;align-self:center}
+  .match .t{grid-area:t;font-size:14px}
+  .match .c{grid-area:c}
+  .match .b{grid-area:b}
+  .match .go{grid-area:go}
+}
