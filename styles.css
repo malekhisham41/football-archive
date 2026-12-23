@@ -726,3 +726,54 @@ details.pm > summary:hover .pm-tn{color:var(--paper)}
 /* badges whose own colour is too dark to read on black get a cream tile */
 .crest.cd{background:rgba(242,236,225,.9)}
 .pl-tbl .cnm .crest.cd,.clubgrid .cn2 .crest.cd,.club-top .left .crest.cd,.pm-cr.cd{background:rgba(242,236,225,.9)}
+
+/* ---------- champions league page ---------- */
+details.pm.nowatch > summary{grid-template-areas:"n h sc a c"}
+details.pm.nowatch{padding-bottom:4px}
+.grp{margin-top:40px}
+.grp-head{display:flex;align-items:baseline;gap:16px;margin-bottom:14px}
+.grp-head h3{font-family:'Archivo',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.02em;
+  font-stretch:103%;font-variation-settings:"wdth" 103,"wght" 700;margin:0}
+.grp-head .fill{flex:1;height:1px;background:var(--hair)}
+.grp-head .meta{font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--faint);white-space:nowrap}
+.md-div{display:flex;align-items:center;gap:14px;margin:20px 0 2px}
+.md-div span{font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--brass);white-space:nowrap}
+.md-div:after{content:"";flex:1;height:1px;background:var(--hair-2)}
+.ko-pair{margin-top:34px;border-top:1px solid var(--hair);padding-top:16px}
+.ko-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.ko-n{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.18em;color:rgba(198,161,91,.6)}
+.ko-t{font-family:'Archivo',sans-serif;font-weight:600;font-size:16px;letter-spacing:-.02em;color:var(--paper)}
+.ko-agg{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:7.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:rgba(242,236,225,.4);white-space:nowrap}
+.ko-pair details.pm{border-top:0}
+.ko-pair details.pm + details.pm{border-top:1px solid var(--hair-2)}
+.final-card{border:1px solid var(--hair);background:var(--ink-2);padding:30px 28px 26px;margin-top:18px}
+.fc-k{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brass);text-align:center}
+.fc-line{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:22px}
+.fc-t{display:flex;align-items:center;gap:14px;font-family:'Archivo',sans-serif;font-weight:600;
+  font-size:22px;letter-spacing:-.02em;color:var(--paper)}
+.fc-t span{white-space:nowrap}
+.fc-cr{width:38px;height:38px;padding:4px;background:rgba(242,236,225,.06);border-radius:7px;flex:none}
+.fc-sc{font-family:'Archivo',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.03em;
+  color:var(--paper);font-variant-numeric:tabular-nums}
+.fc-sub{text-align:center;margin-top:16px;font-family:'Inter Tight',sans-serif;font-style:italic;
+  font-size:14px;color:rgba(242,236,225,.55)}
+.fc-goals{display:flex;justify-content:center;gap:34px;margin-top:12px;font-family:'JetBrains Mono',monospace;
+  font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,236,225,.42)}
+@media (max-width:760px){
+  details.pm.nowatch > summary{grid-template-areas:"n h sc a c"}
+  .grp{margin-top:30px}
+  .grp-head h3{font-size:17px}
+  .ko-head{flex-wrap:wrap;gap:8px}
+  .ko-agg{margin-left:0;width:100%}
+  .final-card{padding:22px 16px 20px}
+  .fc-line{gap:10px;flex-wrap:nowrap}
+  .fc-t{font-size:13px;gap:8px}
+  .fc-t span{white-space:normal}
+  .fc-cr{width:26px;height:26px;padding:2px}
+  .fc-sc{font-size:24px}
+  .fc-goals{gap:18px;font-size:7px}
+}

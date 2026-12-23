@@ -1,0 +1,5998 @@
+{
+ "g1": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "d": "Sep 12",
+     "h": "Spartak Moskva",
+     "hht": "0",
+     "hs": 2,
+     "a": "Bayer Leverkusen",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Titov",
+       "m": [
+        [
+         "51",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bezrodnyi",
+       "m": [
+        [
+         "89",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 12",
+     "h": "Sporting CP (Lisboa)",
+     "hht": "2",
+     "hs": 2,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Sá Pinto",
+       "m": [
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Andre Cruz",
+       "m": [
+        [
+         "42",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Roberto Carlos",
+       "m": [
+        [
+         "50",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Rui Jorge",
+       "m": [
+        [
+         "76",
+         "og"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 20",
+     "h": "Bayer Leverkusen",
+     "hht": "0",
+     "hs": 3,
+     "a": "Sporting CP (Lisboa)",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Ramelow",
+       "m": [
+        [
+         "65",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Brdaric",
+       "m": [
+        [
+         "72",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Neuville",
+       "m": [
+        [
+         "77",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Andre Cruz",
+       "m": [
+        [
+         "12",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Sá Pinto",
+       "m": [
+        [
+         "79",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 20",
+     "h": "Real Madrid",
+     "hht": "0",
+     "hs": 1,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Helguera",
+       "m": [
+        [
+         "51",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 27",
+     "h": "Bayer Leverkusen",
+     "hht": "2",
+     "hs": 2,
+     "a": "Real Madrid",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Schneider",
+       "m": [
+        [
+         "27",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Ballack",
+       "m": [
+        [
+         "44",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Roberto Carlos",
+       "m": [
+        [
+         "32",
+         ""
+        ],
+        [
+         "75",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Guti",
+       "m": [
+        [
+         "69",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 27",
+     "h": "Spartak Moskva",
+     "hht": "1",
+     "hs": 3,
+     "a": "Sporting CP (Lisboa)",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Marcao",
+       "m": [
+        [
+         "67",
+         ""
+        ],
+        [
+         "87",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Robson",
+       "m": [
+        [
+         "43",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Sá Pinto",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 17",
+     "h": "Real Madrid",
+     "hht": "2",
+     "hs": 5,
+     "a": "Bayer Leverkusen",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Guti",
+       "m": [
+        [
+         "4",
+         ""
+        ],
+        [
+         "65",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Helguera",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Raúl",
+       "m": [
+        [
+         "75",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Figo",
+       "m": [
+        [
+         "87",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Brdaric",
+       "m": [
+        [
+         "19",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kirsten",
+       "m": [
+        [
+         "55",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Rink",
+       "m": [
+        [
+         "78",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 17",
+     "h": "Sporting CP (Lisboa)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Spartak Moskva",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Titov",
+       "m": [
+        [
+         "52",
+         ""
+        ],
+        [
+         "67",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Dimas",
+       "m": [
+        [
+         "16",
+         "og"
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 25",
+     "h": "Bayer Leverkusen",
+     "hht": "0",
+     "hs": 1,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Ballack",
+       "m": [
+        [
+         "52",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 25",
+     "h": "Real Madrid",
+     "hht": "2",
+     "hs": 4,
+     "a": "Sporting CP (Lisboa)",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Guti",
+       "m": [
+        [
+         "12",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Sávio",
+       "m": [
+        [
+         "42",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Morientes",
+       "m": [
+        [
+         "62",
+         ""
+        ],
+        [
+         "70",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 7",
+     "h": "Sporting CP (Lisboa)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Bayer Leverkusen",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Nov 7",
+     "h": "Spartak Moskva",
+     "hht": "0",
+     "hs": 1,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Geremi",
+       "m": [
+        [
+         "47",
+         "og"
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    }
+   ],
+   "table": [
+    {
+     "team": "Real Madrid",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 15,
+     "ga": 8,
+     "pts": 13
+    },
+    {
+     "team": "Spartak Moskva",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 9,
+     "ga": 3,
+     "pts": 12
+    },
+    {
+     "team": "Bayer Leverkusen",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 9,
+     "ga": 12,
+     "pts": 7
+    },
+    {
+     "team": "Sporting CP (Lisboa)",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 5,
+     "ga": 15,
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "d": "Sep 12",
+     "h": "AC Sparta Praha",
+     "hht": "0",
+     "hs": 0,
+     "a": "Arsenal",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Silvinho",
+       "m": [
+        [
+         "33",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 12",
+     "h": "Shakhtar Donetsk",
+     "hht": "0",
+     "hs": 0,
+     "a": "Lazio",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Lopez",
+       "m": [
+        [
+         "27",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Nedvìd",
+       "m": [
+        [
+         "68",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "S.Inzaghi",
+       "m": [
+        [
+         "78",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 20",
+     "h": "Arsenal",
+     "hht": "0",
+     "hs": 3,
+     "a": "Shakhtar Donetsk",
+     "aht": "2",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Wiltord",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Keown",
+       "m": [
+        [
+         "85",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Bacharev",
+       "m": [
+        [
+         "26",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Vorobei",
+       "m": [
+        [
+         "29",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 20",
+     "h": "Lazio",
+     "hht": "1",
+     "hs": 3,
+     "a": "AC Sparta Praha",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "a 70.S.Inzaghi",
+       "m": [
+        [
+         "35",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Simeone",
+       "m": [
+        [
+         "58",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 27",
+     "h": "Arsenal",
+     "hht": "1",
+     "hs": 2,
+     "a": "Lazio",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Ljungberg",
+       "m": [
+        [
+         "43",
+         ""
+        ],
+        [
+         "56",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 27",
+     "h": "AC Sparta Praha",
+     "hht": "0",
+     "hs": 3,
+     "a": "Shakhtar Donetsk",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Rosický",
+       "m": [
+        [
+         "54",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Horòák",
+       "m": [
+        [
+         "73",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Jaroík",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Zubov",
+       "m": [
+        [
+         "57",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Abramov",
+       "m": [
+        [
+         "84",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 17",
+     "h": "Lazio",
+     "hht": "1",
+     "hs": 1,
+     "a": "Arsenal",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Nedvìd",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Pires",
+       "m": [
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 17",
+     "h": "Shakhtar Donetsk",
+     "hht": "1",
+     "hs": 2,
+     "a": "AC Sparta Praha",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Gleveckas",
+       "m": [
+        [
+         "35",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Zubov",
+       "m": [
+        [
+         "87",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Jaroík",
+       "m": [
+        [
+         "16",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 25",
+     "h": "Arsenal",
+     "hht": "3",
+     "hs": 4,
+     "a": "AC Sparta Praha",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Parlour",
+       "m": [
+        [
+         "5",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Lauren",
+       "m": [
+        [
+         "8",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Dixon",
+       "m": [
+        [
+         "34",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kanu",
+       "m": [
+        [
+         "52",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Labant",
+       "m": [
+        [
+         "40",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Rosický",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 25",
+     "h": "Lazio",
+     "hht": "0",
+     "hs": 5,
+     "a": "Shakhtar Donetsk",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Lopez",
+       "m": [
+        [
+         "48",
+         ""
+        ],
+        [
+         "68",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Favalli",
+       "m": [
+        [
+         "19",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Verón",
+       "m": [
+        [
+         "57",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Vorobej",
+       "m": [
+        [
+         "41",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 7",
+     "h": "Shakhtar Donetsk",
+     "hht": "1",
+     "hs": 3,
+     "a": "Arsenal",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Atelkin",
+       "m": [
+        [
+         "34",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Vorobej",
+       "m": [
+        [
+         "57",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bielik",
+       "m": [
+        [
+         "66",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 7",
+     "h": "AC Sparta Praha",
+     "hht": "0",
+     "hs": 0,
+     "a": "Lazio",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Ravanelli",
+       "m": [
+        [
+         "43",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    }
+   ],
+   "table": [
+    {
+     "team": "Arsenal",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 11,
+     "ga": 8,
+     "pts": 13
+    },
+    {
+     "team": "Lazio",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 13,
+     "ga": 4,
+     "pts": 13
+    },
+    {
+     "team": "Shakhtar Donetsk",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 10,
+     "ga": 15,
+     "pts": 6
+    },
+    {
+     "team": "AC Sparta Praha",
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 6,
+     "ga": 13,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "matches": [
+    {
+     "d": "Sep 12",
+     "h": "Valencia CF",
+     "hht": "2",
+     "hs": 2,
+     "a": "Olympiakos (Peraías)",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Baraja",
+       "m": [
+        [
+         "36",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Diego Alonso",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Djordjevic",
+       "m": [
+        [
+         "74",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 12",
+     "h": "Olympique Lyonnais",
+     "hht": "2",
+     "hs": 3,
+     "a": "SC Heerenveen",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Anderson",
+       "m": [
+        [
+         "2",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Houttuin",
+       "m": [
+        [
+         "10",
+         "og"
+        ]
+       ]
+      },
+      {
+       "n": "Marlet",
+       "m": [
+        [
+         "58",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Talan",
+       "m": [
+        [
+         "35",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 20",
+     "h": "Olympiakos (Peraías)",
+     "hht": "2",
+     "hs": 2,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Ofori Quaye",
+       "m": [
+        [
+         "19",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Giovanni",
+       "m": [
+        [
+         "34",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Foe",
+       "m": [
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 20",
+     "h": "SC Heerenveen",
+     "hht": "0",
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Kily González",
+       "m": [
+        [
+         "38",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 27",
+     "h": "Valencia CF",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Zahovic",
+       "m": [
+        [
+         "78",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 27",
+     "h": "Olympiakos (Peraías)",
+     "hht": "0",
+     "hs": 2,
+     "a": "SC Heerenveen",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Giovanni",
+       "m": [
+        [
+         "52",
+         ""
+        ],
+        [
+         "69",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 17",
+     "h": "Olympique Lyonnais",
+     "hht": "0",
+     "hs": 1,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Marlet",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Sanchez",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Baraja",
+       "m": [
+        [
+         "86",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 17",
+     "h": "SC Heerenveen",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympiakos (Peraías)",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Jensen",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 25",
+     "h": "Olympiakos (Peraías)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Valencia CF",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Djordjevic",
+       "m": [
+        [
+         "65",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 25",
+     "h": "SC Heerenveen",
+     "hht": "0",
+     "hs": 0,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Malbranque",
+       "m": [
+        [
+         "67",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Marlet",
+       "m": [
+        [
+         "76",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 7",
+     "h": "Olympique Lyonnais",
+     "hht": "1",
+     "hs": 1,
+     "a": "Olympiakos (Peraías)",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Laigle",
+       "m": [
+        [
+         "2",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 7",
+     "h": "Valencia CF",
+     "hht": "1",
+     "hs": 1,
+     "a": "SC Heerenveen",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Diego Alonso",
+       "m": [
+        [
+         "10",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Venema",
+       "m": [
+        [
+         "37",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "table": [
+    {
+     "team": "Valencia CF",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 4,
+     "pts": 13
+    },
+    {
+     "team": "Olympique Lyonnais",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 8,
+     "ga": 6,
+     "pts": 9
+    },
+    {
+     "team": "Olympiakos (Peraías)",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 5,
+     "pts": 9
+    },
+    {
+     "team": "SC Heerenveen",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 9,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "matches": [
+    {
+     "d": "Sep 12",
+     "h": "Galatasaray",
+     "hht": "2",
+     "hs": 3,
+     "a": "AS Monaco",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Jardel",
+       "m": [
+        [
+         "16",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Hagi",
+       "m": [
+        [
+         "29",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Capone",
+       "m": [
+        [
+         "80",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Nonda",
+       "m": [
+        [
+         "50",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Simone",
+       "m": [
+        [
+         "62",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 12",
+     "h": "Rangers",
+     "hht": "3",
+     "hs": 5,
+     "a": "SK Sturm Graz",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Mols",
+       "m": [
+        [
+         "9",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "R. de Boer",
+       "m": [
+        [
+         "19",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Albertz",
+       "m": [
+        [
+         "29",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "van Bronckhorst",
+       "m": [
+        [
+         "71",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Dodds",
+       "m": [
+        [
+         "85",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 20",
+     "h": "AS Monaco",
+     "hht": "0",
+     "hs": 0,
+     "a": "Rangers",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "van Bronckhorst",
+       "m": [
+        [
+         "8",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 20",
+     "h": "SK Sturm Graz",
+     "hht": "1",
+     "hs": 3,
+     "a": "Galatasaray",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Juran",
+       "m": [
+        [
+         "31",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Schopp",
+       "m": [
+        [
+         "64",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Schupp",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 27",
+     "h": "Galatasaray",
+     "hht": "0",
+     "hs": 3,
+     "a": "Rangers",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Bülent Akin",
+       "m": [
+        [
+         "51",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Hakan Ünsal",
+       "m": [
+        [
+         "57",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Jardel",
+       "m": [
+        [
+         "70",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Kanchelskis",
+       "m": [
+        [
+         "72",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "van Bronckhorst",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 27",
+     "h": "AS Monaco",
+     "hht": "3",
+     "hs": 5,
+     "a": "SK Sturm Graz",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Simone",
+       "m": [
+        [
+         "13",
+         ""
+        ],
+        [
+         "38",
+         ""
+        ],
+        [
+         "41",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Farnerud",
+       "m": [
+        [
+         "76",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Nonda",
+       "m": [
+        [
+         "84",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 17",
+     "h": "Rangers",
+     "hht": "0",
+     "hs": 0,
+     "a": "Galatasaray",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Oct 17",
+     "h": "SK Sturm Graz",
+     "hht": "1",
+     "hs": 2,
+     "a": "AS Monaco",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Schopp",
+       "m": [
+        [
+         "40",
+         ""
+        ],
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 25",
+     "h": "AS Monaco",
+     "hht": "4",
+     "hs": 4,
+     "a": "Galatasaray",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Contreras",
+       "m": [
+        [
+         "6",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bonnal",
+       "m": [
+        [
+         "19",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Simone",
+       "m": [
+        [
+         "22",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Nonda",
+       "m": [
+        [
+         "26",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Hakan Ünsal",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bülent Akin",
+       "m": [
+        [
+         "63",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 25",
+     "h": "SK Sturm Graz",
+     "hht": "1",
+     "hs": 2,
+     "a": "Rangers",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Juran",
+       "m": [
+        [
+         "20",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Prilasnig",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 7",
+     "h": "Rangers",
+     "hht": "1",
+     "hs": 2,
+     "a": "AS Monaco",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Miller",
+       "m": [
+        [
+         "3",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Mols",
+       "m": [
+        [
+         "52",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Da Costa",
+       "m": [
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Simone",
+       "m": [
+        [
+         "78",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 7",
+     "h": "Galatasaray",
+     "hht": "1",
+     "hs": 2,
+     "a": "SK Sturm Graz",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Ergün",
+       "m": [
+        [
+         "30",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Jardel",
+       "m": [
+        [
+         "75",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Juran",
+       "m": [
+        [
+         "64",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Hakan Ünsal",
+       "m": [
+        [
+         "80",
+         "og"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "table": [
+    {
+     "team": "SK Sturm Graz",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 12,
+     "pts": 10
+    },
+    {
+     "team": "Galatasaray",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 10,
+     "ga": 13,
+     "pts": 8
+    },
+    {
+     "team": "Rangers",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 10,
+     "ga": 7,
+     "pts": 8
+    },
+    {
+     "team": "AS Monaco",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 13,
+     "ga": 10,
+     "pts": 7
+    }
+   ]
+  },
+  {
+   "name": "E",
+   "matches": [
+    {
+     "d": "Sep 13",
+     "h": "Hamburger SV",
+     "hht": "1",
+     "hs": 4,
+     "a": "Juventus",
+     "aht": "2",
+     "as": 4,
+     "hg": [
+      {
+       "n": "Yeboah",
+       "m": [
+        [
+         "17",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Mahdavikia",
+       "m": [
+        [
+         "65",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Butt",
+       "m": [
+        [
+         "72",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Kovac",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Tudor",
+       "m": [
+        [
+         "5",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "pen F.Inzaghi",
+       "m": [
+        [
+         "36",
+         ""
+        ],
+        [
+         "53",
+         ""
+        ],
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 13",
+     "h": "Panathinaikos",
+     "hht": "1",
+     "hs": 1,
+     "a": "Deportivo (La Coruña)",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Warzycha",
+       "m": [
+        [
+         "29",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Naybet",
+       "m": [
+        [
+         "84",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 19",
+     "h": "Juventus",
+     "hht": "1",
+     "hs": 2,
+     "a": "Panathinaikos",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Tacchinardi",
+       "m": [
+        [
+         "35",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Trezeguet",
+       "m": [
+        [
+         "83",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Goumas",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 19",
+     "h": "Deportivo (La Coruña)",
+     "hht": "1",
+     "hs": 2,
+     "a": "Hamburger SV",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Pandiani",
+       "m": [
+        [
+         "44",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Scaloni",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Barbarez",
+       "m": [
+        [
+         "53",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 26",
+     "h": "Juventus",
+     "hht": "0",
+     "hs": 0,
+     "a": "Deportivo (La Coruña)",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Sep 26",
+     "h": "Hamburger SV",
+     "hht": "0",
+     "hs": 0,
+     "a": "Panathinaikos",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Nasiopoulos",
+       "m": [
+        [
+         "36",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 18",
+     "h": "Deportivo (La Coruña)",
+     "hht": "1",
+     "hs": 1,
+     "a": "Juventus",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Victor",
+       "m": [
+        [
+         "12",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "F.Inzaghi",
+       "m": [
+        [
+         "10",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 18",
+     "h": "Panathinaikos",
+     "hht": "0",
+     "hs": 0,
+     "a": "Hamburger SV",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Oct 24",
+     "h": "Juventus",
+     "hht": "0",
+     "hs": 1,
+     "a": "Hamburger SV",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Kovacevic",
+       "m": [
+        [
+         "56",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Präger",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Yeboah",
+       "m": [
+        [
+         "48",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Panadic",
+       "m": [
+        [
+         "62",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 24",
+     "h": "Deportivo (La Coruña)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Panathinaikos",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Pandiani",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 8",
+     "h": "Panathinaikos",
+     "hht": "1",
+     "hs": 3,
+     "a": "Juventus",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "P.Sousa",
+       "m": [
+        [
+         "7",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Basinas",
+       "m": [
+        [
+         "58",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Warzycha",
+       "m": [
+        [
+         "65",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "F.Inzaghi",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 8",
+     "h": "Hamburger SV",
+     "hht": "1",
+     "hs": 1,
+     "a": "Deportivo (La Coruña)",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Mahdavikia",
+       "m": [
+        [
+         "10",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Makaay",
+       "m": [
+        [
+         "58",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "table": [
+    {
+     "team": "Deportivo (La Coruña)",
+     "p": 6,
+     "w": 2,
+     "d": 4,
+     "l": 0,
+     "gf": 6,
+     "ga": 4,
+     "pts": 10
+    },
+    {
+     "team": "Panathinaikos",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "pts": 8
+    },
+    {
+     "team": "Hamburger SV",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 9,
+     "ga": 9,
+     "pts": 6
+    },
+    {
+     "team": "Juventus",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 9,
+     "ga": 12,
+     "pts": 6
+    }
+   ]
+  },
+  {
+   "name": "F",
+   "matches": [
+    {
+     "d": "Sep 13",
+     "h": "Rosenborg BK",
+     "hht": "1",
+     "hs": 3,
+     "a": "Paris Saint-Germain",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Berg",
+       "m": [
+        [
+         "18",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "F.Johnsen",
+       "m": [
+        [
+         "62",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Skammelsrud",
+       "m": [
+        [
+         "90",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Christian",
+       "m": [
+        [
+         "7",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 13",
+     "h": "Helsingborg IF",
+     "hht": "0",
+     "hs": 1,
+     "a": "Bayern München",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "B.Johansen",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Scholl",
+       "m": [
+        [
+         "7",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Salihamidzic",
+       "m": [
+        [
+         "48",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Jancker",
+       "m": [
+        [
+         "55",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 19",
+     "h": "Paris Saint-Germain",
+     "hht": "1",
+     "hs": 4,
+     "a": "Helsingborg IF",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Anelka",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Robert",
+       "m": [
+        [
+         "63",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Christian",
+       "m": [
+        [
+         "80",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "El-Karkouri",
+       "m": [
+        [
+         "89",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "B.Johansen",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 19",
+     "h": "Bayern München",
+     "hht": "0",
+     "hs": 3,
+     "a": "Rosenborg BK",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Jancker",
+       "m": [
+        [
+         "73",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Elber",
+       "m": [
+        [
+         "77",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Linke",
+       "m": [
+        [
+         "80",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Sorensen",
+       "m": [
+        [
+         "38",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 26",
+     "h": "Paris Saint-Germain",
+     "hht": "0",
+     "hs": 1,
+     "a": "Bayern München",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Leroy",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 26",
+     "h": "Rosenborg BK",
+     "hht": "2",
+     "hs": 6,
+     "a": "Helsingborg IF",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "F.Johnsen",
+       "m": [
+        [
+         "20",
+         ""
+        ],
+        [
+         "29",
+         ""
+        ],
+        [
+         "78",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Strand",
+       "m": [
+        [
+         "50",
+         ""
+        ],
+        [
+         "51",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "S.Johansen",
+       "m": [
+        [
+         "64",
+         "og"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "B.Johansen",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 18",
+     "h": "Bayern München",
+     "hht": "1",
+     "hs": 2,
+     "a": "Paris Saint-Germain",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Salihamidzic",
+       "m": [
+        [
+         "4",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Paulo Sergio",
+       "m": [
+        [
+         "89",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 18",
+     "h": "Helsingborg IF",
+     "hht": "1",
+     "hs": 2,
+     "a": "Rosenborg BK",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "J.Jansson",
+       "m": [
+        [
+         "32",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Alvaro",
+       "m": [
+        [
+         "77",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 24",
+     "h": "Paris Saint-Germain",
+     "hht": "4",
+     "hs": 7,
+     "a": "Rosenborg BK",
+     "aht": "2",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Anelka",
+       "m": [
+        [
+         "35",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Dehu",
+       "m": [
+        [
+         "16",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Christian",
+       "m": [
+        [
+         "25",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Luccin",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Leroy",
+       "m": [
+        [
+         "76",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Robert",
+       "m": [
+        [
+         "86",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "George",
+       "m": [
+        [
+         "36",
+         ""
+        ],
+        [
+         "38",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 24",
+     "h": "Bayern München",
+     "hht": "0",
+     "hs": 0,
+     "a": "Helsingborg IF",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Nov 8",
+     "h": "Helsingborg IF",
+     "hht": "0",
+     "hs": 1,
+     "a": "Paris Saint-Germain",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Persson",
+       "m": [
+        [
+         "71",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Anelka",
+       "m": [
+        [
+         "34",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 8",
+     "h": "Rosenborg BK",
+     "hht": "1",
+     "hs": 1,
+     "a": "Bayern München",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "F.Johnsen",
+       "m": [
+        [
+         "27",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Jeremies",
+       "m": [
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "table": [
+    {
+     "team": "Bayern München",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 4,
+     "pts": 11
+    },
+    {
+     "team": "Paris Saint-Germain",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 9,
+     "pts": 10
+    },
+    {
+     "team": "Rosenborg BK (Trondheim)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 13,
+     "ga": 15,
+     "pts": 7
+    },
+    {
+     "team": "Helsingborg IF",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 6,
+     "ga": 14,
+     "pts": 5
+    }
+   ]
+  },
+  {
+   "name": "G",
+   "matches": [
+    {
+     "d": "Sep 13",
+     "h": "PSV (Eindhoven)",
+     "hht": "1",
+     "hs": 2,
+     "a": "Dynamo Kyiv",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Lucius",
+       "m": [
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bruggink",
+       "m": [
+        [
+         "53",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Shatskich",
+       "m": [
+        [
+         "6",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 13",
+     "h": "Manchester United",
+     "hht": "3",
+     "hs": 5,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Cole",
+       "m": [
+        [
+         "15",
+         ""
+        ],
+        [
+         "50",
+         ""
+        ],
+        [
+         "72",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Irwin",
+       "m": [
+        [
+         "32",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Sheringham",
+       "m": [
+        [
+         "42",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "J.Koller",
+       "m": [
+        [
+         "55",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 19",
+     "h": "Dynamo Kyiv",
+     "hht": "0",
+     "hs": 0,
+     "a": "Manchester United",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Sep 19",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 1,
+     "a": "PSV (Eindhoven)",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Dheedene",
+       "m": [
+        [
+         "80",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 26",
+     "h": "Dynamo Kyiv",
+     "hht": "0",
+     "hs": 4,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Demetradze",
+       "m": [
+        [
+         "89",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Husin",
+       "m": [
+        [
+         "52",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Shatskich",
+       "m": [
+        [
+         "80",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 26",
+     "h": "PSV (Eindhoven)",
+     "hht": "2",
+     "hs": 3,
+     "a": "Manchester United",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Bouma",
+       "m": [
+        [
+         "17",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "van Bommel",
+       "m": [
+        [
+         "38",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kezman",
+       "m": [
+        [
+         "64",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Scholes",
+       "m": [
+        [
+         "3",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 18",
+     "h": "RSC Anderlecht",
+     "hht": "4",
+     "hs": 4,
+     "a": "Dynamo Kyiv",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Radzinski",
+       "m": [
+        [
+         "37",
+         ""
+        ],
+        [
+         "41",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "de Boeck",
+       "m": [
+        [
+         "10",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Stoica",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Kaladze",
+       "m": [
+        [
+         "1",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bjalkevic",
+       "m": [
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 18",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 3,
+     "a": "PSV (Eindhoven)",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Sheringham",
+       "m": [
+        [
+         "8",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Scholes",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Yorke",
+       "m": [
+        [
+         "87",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "van Bommel",
+       "m": [
+        [
+         "75",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 24",
+     "h": "Dynamo Kyiv",
+     "hht": "0",
+     "hs": 0,
+     "a": "PSV (Eindhoven)",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Ooijer",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 24",
+     "h": "RSC Anderlecht",
+     "hht": "2",
+     "hs": 2,
+     "a": "Manchester United",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Radzinski",
+       "m": [
+        [
+         "15",
+         ""
+        ],
+        [
+         "33",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Irwin",
+       "m": [
+        [
+         "36",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 8",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 1,
+     "a": "Dynamo Kyiv",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Sheringham",
+       "m": [
+        [
+         "18",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 8",
+     "h": "PSV (Eindhoven)",
+     "hht": "1",
+     "hs": 2,
+     "a": "RSC Anderlecht",
+     "aht": "2",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Ramzy",
+       "m": [
+        [
+         "45",
+         ""
+        ],
+        [
+         "47",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Crasson",
+       "m": [
+        [
+         "9",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "J.Koller",
+       "m": [
+        [
+         "37",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Youla",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "table": [
+    {
+     "team": "RSC Anderlecht",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 11,
+     "ga": 14,
+     "pts": 12
+    },
+    {
+     "team": "Manchester United",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 7,
+     "pts": 10
+    },
+    {
+     "team": "PSV (Eindhoven)",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 9,
+     "ga": 9,
+     "pts": 9
+    },
+    {
+     "team": "Dynamo Kyiv",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 7,
+     "ga": 8,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "H",
+   "matches": [
+    {
+     "d": "Sep 13",
+     "h": "FC Barcelona",
+     "hht": "2",
+     "hs": 4,
+     "a": "Leeds United",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Rivaldo",
+       "m": [
+        [
+         "8",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "F.de Boer",
+       "m": [
+        [
+         "20",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kluivert",
+       "m": [
+        [
+         "74",
+         ""
+        ],
+        [
+         "84",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 13",
+     "h": "Milan",
+     "hht": "3",
+     "hs": 4,
+     "a": "Besiktas",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Coco",
+       "m": [
+        [
+         "36",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bierhoff",
+       "m": [
+        [
+         "44",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "",
+       "m": [
+        [
+         "45",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Shevcenko",
+       "m": [
+        [
+         "77",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Tayfur",
+       "m": [
+        [
+         "20",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Sep 19",
+     "h": "Leeds United",
+     "hht": "0",
+     "hs": 1,
+     "a": "Milan",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Bowyer",
+       "m": [
+        [
+         "89",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 19",
+     "h": "Besiktas",
+     "hht": "1",
+     "hs": 3,
+     "a": "FC Barcelona",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Ahmet Dursun",
+       "m": [
+        [
+         "37",
+         ""
+        ],
+        [
+         "74",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Nouma",
+       "m": [
+        [
+         "87",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 26",
+     "h": "Leeds United",
+     "hht": "3",
+     "hs": 6,
+     "a": "Besiktas",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Bowyer",
+       "m": [
+        [
+         "7",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Viduka",
+       "m": [
+        [
+         "12",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Matteo",
+       "m": [
+        [
+         "22",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bakke",
+       "m": [
+        [
+         "65",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Huckerby",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Sep 26",
+     "h": "FC Barcelona",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Coco",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bierhoff",
+       "m": [
+        [
+         "71",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Oct 18",
+     "h": "Besiktas",
+     "hht": "0",
+     "hs": 0,
+     "a": "Leeds United",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Oct 18",
+     "h": "Milan",
+     "hht": "3",
+     "hs": 3,
+     "a": "FC Barcelona",
+     "aht": "2",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Albertini",
+       "m": [
+        [
+         "25",
+         ""
+        ],
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "José Marí",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Rivaldo",
+       "m": [
+        [
+         "19",
+         ""
+        ],
+        [
+         "43",
+         ""
+        ],
+        [
+         "68",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 24",
+     "h": "Leeds United",
+     "hht": "1",
+     "hs": 1,
+     "a": "FC Barcelona",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Bowyer",
+       "m": [
+        [
+         "5",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Rivaldo",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Oct 24",
+     "h": "Besiktas",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan",
+     "aht": "2",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Shevcenko",
+       "m": [
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "José Marí",
+       "m": [
+        [
+         "43",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 8",
+     "h": "Milan",
+     "hht": "0",
+     "hs": 1,
+     "a": "Leeds United",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Serginho",
+       "m": [
+        [
+         "68",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Matteo",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 8",
+     "h": "FC Barcelona",
+     "hht": "2",
+     "hs": 5,
+     "a": "Besiktas",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Cocu",
+       "m": [
+        [
+         "11",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Luis Enrique",
+       "m": [
+        [
+         "17",
+         ""
+        ],
+        [
+         "49",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Rivaldo",
+       "m": [
+        [
+         "81",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Gabri",
+       "m": [
+        [
+         "88",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    }
+   ],
+   "table": [
+    {
+     "team": "Milan",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 12,
+     "ga": 6,
+     "pts": 11
+    },
+    {
+     "team": "Leeds United",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 9,
+     "ga": 6,
+     "pts": 9
+    },
+    {
+     "team": "FC Barcelona",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 13,
+     "ga": 9,
+     "pts": 8
+    },
+    {
+     "team": "Besiktas",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 4,
+     "ga": 17,
+     "pts": 4
+    }
+   ]
+  }
+ ],
+ "g2": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "d": "Nov 21",
+     "h": "Valencia CF",
+     "hht": "1",
+     "hs": 2,
+     "a": "SK Sturm Graz",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Carew",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Sanchez",
+       "m": [
+        [
+         "47",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 21",
+     "h": "Manchester United",
+     "hht": "0",
+     "hs": 3,
+     "a": "Panathinaikos",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Sheringham",
+       "m": [
+        [
+         "48",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Scholes",
+       "m": [
+        [
+         "81",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Karagounis",
+       "m": [
+        [
+         "64",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Dec 6",
+     "h": "Panathinaikos",
+     "hht": "0",
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Dec 6",
+     "h": "SK Sturm Graz",
+     "hht": "0",
+     "hs": 0,
+     "a": "Manchester United",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Scholes",
+       "m": [
+        [
+         "18",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Giggs",
+       "m": [
+        [
+         "89",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 14",
+     "h": "SK Sturm Graz",
+     "hht": "0",
+     "hs": 2,
+     "a": "Panathinaikos",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Haas",
+       "m": [
+        [
+         "60",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kocijan",
+       "m": [
+        [
+         "85",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 14",
+     "h": "Valencia CF",
+     "hht": "0",
+     "hs": 0,
+     "a": "Manchester United",
+     "aht": "0",
+     "as": 0,
+     "hg": [],
+     "ag": []
+    },
+    {
+     "d": "Feb 20",
+     "h": "Panathinaikos",
+     "hht": "0",
+     "hs": 1,
+     "a": "SK Sturm Graz",
+     "aht": "2",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Goumas",
+       "m": [
+        [
+         "72",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Schopp",
+       "m": [
+        [
+         "24",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Haas",
+       "m": [
+        [
+         "41",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 20",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 1,
+     "a": "Valencia CF",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Cole",
+       "m": [
+        [
+         "12",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Brown",
+       "m": [
+        [
+         "87",
+         "og"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 7",
+     "h": "SK Sturm Graz",
+     "hht": "0",
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as": 5,
+     "hg": [
+      {
+       "n": "Alonso",
+       "m": [
+        [
+         "88",
+         ""
+        ],
+        [
+         "90",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Ayala",
+       "m": [
+        [
+         "5",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Carew",
+       "m": [
+        [
+         "50",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kily Gonzalez",
+       "m": [
+        [
+         "60",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Mar 7",
+     "h": "Panathinaikos",
+     "hht": "1",
+     "hs": 1,
+     "a": "Manchester United",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Seitaridis",
+       "m": [
+        [
+         "25",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Scholes",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 13",
+     "h": "Valencia CF",
+     "hht": "1",
+     "hs": 2,
+     "a": "Panathinaikos",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Sanchez",
+       "m": [
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Angloma",
+       "m": [
+        [
+         "75",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Basinas",
+       "m": [
+        [
+         "27",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 13",
+     "h": "Manchester United",
+     "hht": "2",
+     "hs": 3,
+     "a": "SK Sturm Graz",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Butt",
+       "m": [
+        [
+         "5",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Sheringham",
+       "m": [
+        [
+         "20",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Keane",
+       "m": [
+        [
+         "86",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    }
+   ],
+   "table": [
+    {
+     "team": "Valencia CF",
+     "p": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "gf": 10,
+     "ga": 2,
+     "pts": 12
+    },
+    {
+     "team": "Manchester United",
+     "p": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "gf": 10,
+     "ga": 3,
+     "pts": 12
+    },
+    {
+     "team": "SK Sturm Graz",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 4,
+     "ga": 13,
+     "pts": 6
+    },
+    {
+     "team": "Panathinaikos",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 4,
+     "ga": 10,
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "d": "Nov 21",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 2,
+     "a": "Galatasaray",
+     "aht": "2",
+     "as": 2,
+     "hg": [
+      {
+       "n": "José Marí",
+       "m": [
+        [
+         "47",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Shevchenko",
+       "m": [
+        [
+         "73",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Jardel",
+       "m": [
+        [
+         "39",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Hasan",
+       "m": [
+        [
+         "41",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Nov 21",
+     "h": "Paris Saint-Germain",
+     "hht": "1",
+     "hs": 1,
+     "a": "Deportivo (La Coruña)",
+     "aht": "0",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Algerino",
+       "m": [
+        [
+         "37",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Naybet",
+       "m": [
+        [
+         "64",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Turu Flores",
+       "m": [
+        [
+         "70",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Makaay",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Dec 6",
+     "h": "Deportivo (La Coruña)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Helveg",
+       "m": [
+        [
+         "45",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Dec 6",
+     "h": "Galatasaray",
+     "hht": "0",
+     "hs": 1,
+     "a": "Paris Saint-Germain",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Ümit Davala",
+       "m": [
+        [
+         "51",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 14",
+     "h": "Galatasaray",
+     "hht": "1",
+     "hs": 1,
+     "a": "Deportivo (La Coruña)",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Suat",
+       "m": [
+        [
+         "11",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 14",
+     "h": "Milan AC",
+     "hht": "1",
+     "hs": 1,
+     "a": "Paris Saint-Germain",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Leonardo",
+       "m": [
+        [
+         "27",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Anelka",
+       "m": [
+        [
+         "30",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Feb 20",
+     "h": "Deportivo (La Coruña)",
+     "hht": "1",
+     "hs": 2,
+     "a": "Galatasaray",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Victor",
+       "m": [
+        [
+         "40",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Djalminha",
+       "m": [
+        [
+         "73",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 20",
+     "h": "Paris Saint-Germain",
+     "hht": "0",
+     "hs": 1,
+     "a": "Milan AC",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Robert",
+       "m": [
+        [
+         "75",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "José Marí",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 7",
+     "h": "Galatasaray",
+     "hht": "1",
+     "hs": 2,
+     "a": "Milan AC",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Hagi",
+       "m": [
+        [
+         "20",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Jardel",
+       "m": [
+        [
+         "86",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Mar 7",
+     "h": "Deportivo (La Coruña)",
+     "hht": "0",
+     "hs": 4,
+     "a": "Paris Saint-Germain",
+     "aht": "2",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Pandiani",
+       "m": [
+        [
+         "57",
+         ""
+        ],
+        [
+         "76",
+         ""
+        ],
+        [
+         "84",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Tristán",
+       "m": [
+        [
+         "60",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Leroy",
+       "m": [
+        [
+         "43",
+         ""
+        ],
+        [
+         "55",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Okocha",
+       "m": [
+        [
+         "29",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 13",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 1,
+     "a": "Deportivo (La Coruña)",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Shevchenko",
+       "m": [
+        [
+         "86",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Djalminha",
+       "m": [
+        [
+         "74",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 13",
+     "h": "Paris Saint-Germain",
+     "hht": "2",
+     "hs": 2,
+     "a": "Galatasaray",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Christian",
+       "m": [
+        [
+         "3",
+         ""
+        ],
+        [
+         "27",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    }
+   ],
+   "table": [
+    {
+     "team": "Deportivo (La Coruña)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 10,
+     "ga": 7,
+     "pts": 10
+    },
+    {
+     "team": "Galatasaray",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "team": "Milan AC",
+     "p": 6,
+     "w": 1,
+     "d": 4,
+     "l": 1,
+     "gf": 6,
+     "ga": 7,
+     "pts": 7
+    },
+    {
+     "team": "Paris Saint-Germain",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 10,
+     "pts": 5
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "matches": [
+    {
+     "d": "Nov 22",
+     "h": "Bayern München",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Jeremies",
+       "m": [
+        [
+         "55",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 22",
+     "h": "Spartak Moskva",
+     "hht": "1",
+     "hs": 4,
+     "a": "Arsenal",
+     "aht": "1",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Marcao",
+       "m": [
+        [
+         "29",
+         ""
+        ],
+        [
+         "51",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Titov",
+       "m": [
+        [
+         "77",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Robson",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Silvinho",
+       "m": [
+        [
+         "2",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Dec 5",
+     "h": "Arsenal",
+     "hht": "1",
+     "hs": 2,
+     "a": "Bayern München",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Henry",
+       "m": [
+        [
+         "4",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Kanu",
+       "m": [
+        [
+         "55",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Tarnat",
+       "m": [
+        [
+         "56",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Scholl",
+       "m": [
+        [
+         "66",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Dec 5",
+     "h": "Olympique Lyonnais",
+     "hht": "3",
+     "hs": 3,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Marlet",
+       "m": [
+        [
+         "2",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Anderson",
+       "m": [
+        [
+         "31",
+         ""
+        ],
+        [
+         "42",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 13",
+     "h": "Olympique Lyonnais",
+     "hht": "0",
+     "hs": 0,
+     "a": "Arsenal",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Henry",
+       "m": [
+        [
+         "59",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 13",
+     "h": "Bayern München",
+     "hht": "0",
+     "hs": 1,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Elber",
+       "m": [
+        [
+         "79",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Feb 21",
+     "h": "Arsenal",
+     "hht": "1",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Bergkamp",
+       "m": [
+        [
+         "33",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Edmilson",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Feb 21",
+     "h": "Spartak Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "Bayern München",
+     "aht": "1",
+     "as": 3,
+     "hg": [
+      {
+       "n": "pen Scholl",
+       "m": [
+        [
+         "17",
+         ""
+        ],
+        [
+         "75",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Paulo Sergio",
+       "m": [
+        [
+         "87",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Mar 6",
+     "h": "Olympique Lyonnais",
+     "hht": "2",
+     "hs": 3,
+     "a": "Bayern München",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Govou",
+       "m": [
+        [
+         "13",
+         ""
+        ],
+        [
+         "20",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Laigle",
+       "m": [
+        [
+         "71",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Mar 6",
+     "h": "Arsenal",
+     "hht": "0",
+     "hs": 1,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Henry",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Mar 14",
+     "h": "Bayern München",
+     "hht": "1",
+     "hs": 1,
+     "a": "Arsenal",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Elber",
+       "m": [
+        [
+         "10",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Mar 14",
+     "h": "Spartak Moskva",
+     "hht": "1",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Parfenov",
+       "m": [
+        [
+         "4",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Anderson",
+       "m": [
+        [
+         "68",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "table": [
+    {
+     "team": "Bayern München",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 5,
+     "pts": 13
+    },
+    {
+     "team": "Arsenal",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 8,
+     "pts": 8
+    },
+    {
+     "team": "Olympique Lyonnais",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 4,
+     "pts": 8
+    },
+    {
+     "team": "Spartak Moskva",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 10,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "matches": [
+    {
+     "d": "Nov 22",
+     "h": "Leeds United",
+     "hht": "0",
+     "hs": 0,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Hierro",
+       "m": [
+        [
+         "66",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Raúl",
+       "m": [
+        [
+         "68",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Nov 22",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 1,
+     "a": "Lazio",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Radzinski",
+       "m": [
+        [
+         "83",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Dec 5",
+     "h": "Lazio",
+     "hht": "0",
+     "hs": 0,
+     "a": "Leeds United",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Smith",
+       "m": [
+        [
+         "80",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    },
+    {
+     "d": "Dec 5",
+     "h": "Real Madrid",
+     "hht": "3",
+     "hs": 4,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Morientes",
+       "m": [
+        [
+         "12",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Figo",
+       "m": [
+        [
+         "23",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Helguera",
+       "m": [
+        [
+         "44",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Roberto Carlos",
+       "m": [
+        [
+         "73",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Stoica",
+       "m": [
+        [
+         "89",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Feb 13",
+     "h": "Real Madrid",
+     "hht": "1",
+     "hs": 3,
+     "a": "Lazio",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Morientes",
+       "m": [
+        [
+         "32",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Helguera",
+       "m": [
+        [
+         "82",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Figo",
+       "m": [
+        [
+         "89",
+         "pen"
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Crespo",
+       "m": [
+        [
+         "4",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Gottardi",
+       "m": [
+        [
+         "84",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Feb 13",
+     "h": "Leeds United",
+     "hht": "0",
+     "hs": 2,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Harte",
+       "m": [
+        [
+         "74",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Bowyer",
+       "m": [
+        [
+         "87",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Stoica",
+       "m": [
+        [
+         "65",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Feb 21",
+     "h": "Lazio",
+     "hht": "1",
+     "hs": 2,
+     "a": "Real Madrid",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Nedvìd",
+       "m": [
+        [
+         "4",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Crespo",
+       "m": [
+        [
+         "53",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Solari",
+       "m": [
+        [
+         "32",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Raúl",
+       "m": [
+        [
+         "73",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Feb 21",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 1,
+     "a": "Leeds United",
+     "aht": "3",
+     "as": 4,
+     "hg": [
+      {
+       "n": "J.Koller",
+       "m": [
+        [
+         "76",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Smith",
+       "m": [
+        [
+         "13",
+         ""
+        ],
+        [
+         "38",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Viduka",
+       "m": [
+        [
+         "34",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Harte",
+       "m": [
+        [
+         "81",
+         "pen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 6",
+     "h": "Real Madrid",
+     "hht": "2",
+     "hs": 3,
+     "a": "Leeds United",
+     "aht": "1",
+     "as": 2,
+     "hg": [
+      {
+       "n": "Raúl",
+       "m": [
+        [
+         "7",
+         ""
+        ],
+        [
+         "60",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Figo",
+       "m": [
+        [
+         "41",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Smith",
+       "m": [
+        [
+         "6",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Viduka",
+       "m": [
+        [
+         "54",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 6",
+     "h": "Lazio",
+     "hht": "1",
+     "hs": 2,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as": 1,
+     "hg": [
+      {
+       "n": "Lopez",
+       "m": [
+        [
+         "40",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Baronio",
+       "m": [
+        [
+         "77",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Stoica",
+       "m": [
+        [
+         "49",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 14",
+     "h": "Leeds United",
+     "hht": "2",
+     "hs": 3,
+     "a": "Lazio",
+     "aht": "2",
+     "as": 3,
+     "hg": [
+      {
+       "n": "Bowyer",
+       "m": [
+        [
+         "9",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Wilcox",
+       "m": [
+        [
+         "43",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Viduka",
+       "m": [
+        [
+         "62",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": [
+      {
+       "n": "Ravanelli",
+       "m": [
+        [
+         "21",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "",
+       "m": [
+        [
+         "29",
+         "pen"
+        ]
+       ]
+      },
+      {
+       "n": "Mihajlovic",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "d": "Mar 14",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 2,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as": 0,
+     "hg": [
+      {
+       "n": "Dindane",
+       "m": [
+        [
+         "85",
+         ""
+        ]
+       ]
+      },
+      {
+       "n": "Goor",
+       "m": [
+        [
+         "90",
+         ""
+        ]
+       ]
+      }
+     ],
+     "ag": []
+    }
+   ],
+   "table": [
+    {
+     "team": "Real Madrid",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 14,
+     "ga": 9,
+     "pts": 13
+    },
+    {
+     "team": "Leeds United",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 12,
+     "ga": 10,
+     "pts": 10
+    },
+    {
+     "team": "RSC Anderlecht",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 7,
+     "ga": 12,
+     "pts": 6
+    },
+    {
+     "team": "Lazio",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 9,
+     "ga": 11,
+     "pts": 5
+    }
+   ]
+  }
+ ],
+ "qf": [
+  {
+   "h": "Manchester United",
+   "a": "Bayern München",
+   "l1": [
+    0,
+    1
+   ],
+   "l2": [
+    1,
+    2
+   ],
+   "agg": "1-3x",
+   "hg": [],
+   "ag": []
+  },
+  {
+   "h": "Galatasaray",
+   "a": "Real Madrid",
+   "l1": [
+    3,
+    2
+   ],
+   "l2": [
+    0,
+    3
+   ],
+   "agg": "3-5x",
+   "hg": [],
+   "ag": []
+  },
+  {
+   "h": "Leeds United",
+   "a": "Deportivo La Coruña",
+   "l1": [
+    3,
+    0
+   ],
+   "l2": [
+    0,
+    2
+   ],
+   "agg": "3-2y",
+   "hg": [],
+   "ag": []
+  },
+  {
+   "h": "Arsenal",
+   "a": "Valencia CF",
+   "l1": [
+    2,
+    1
+   ],
+   "l2": [
+    0,
+    1
+   ],
+   "agg": "2-2*y",
+   "hg": [],
+   "ag": []
+  }
+ ],
+ "sf": [
+  {
+   "h": "Leeds United",
+   "a": "Valencia CF",
+   "l1": [
+    0,
+    0
+   ],
+   "l2": [
+    0,
+    3
+   ],
+   "agg": "0-3y",
+   "hg": [],
+   "ag": []
+  },
+  {
+   "h": "Real Madrid",
+   "a": "Bayern München",
+   "l1": [
+    0,
+    1
+   ],
+   "l2": [
+    1,
+    2
+   ],
+   "agg": "1-3x",
+   "hg": [],
+   "ag": []
+  }
+ ],
+ "final": {
+  "h": "Bayern München",
+  "a": "Valencia CF",
+  "hs": 1,
+  "as": 1,
+  "venue": "San Siro, Milan",
+  "date": "23 May 2001"
+ }
+}

@@ -223,11 +223,11 @@ COMPS = [
    matches=[m for m in MATCHES if m[1].startswith("Egyptian")]),
 
  dict(id="champions-league", name="UEFA Champions League", short="Champions League",
-   region="Europe", group="European", format="Two group stages, then knockouts",
+   region="Europe", group="European", format="32 clubs · two group stages · knockout rounds",
    status="open",
-   facts=[("Format","Two group stages"),("First matchday","12 September 2000"),("Real Madrid","Group A"),("Arsenal","Group B"),("Manchester United","Group G")],
-   intro="The 2000/01 Champions League ran two group stages. Real Madrid were drawn in Group A with Spartak Moscow, Bayer Leverkusen and Sporting. Arsenal were in Group B with Lazio, Shakhtar and Sparta Prague. Manchester United were in Group G with Anderlecht, PSV and Dynamo Kyiv.",
-   note="This page holds the first matchday for the three clubs, with links. The rest of the group stage is mapped.",
+   facts=[("Clubs","32 in the group stage"),("Format","Two group stages"),("Opened","12 September 2000"),("Final","23 May 2001 · San Siro"),("Champions","Bayern Munich")],
+   intro="The 2000/01 Champions League ran two group stages before the knockout rounds. Bayern Munich won it at San Siro, beating Valencia on penalties after a 1-1 draw.",
+   note="Complete: all 96 first-stage matches, all 48 second-stage matches, both legs of every quarter-final and semi-final, and the final. Not carried: the three qualifying rounds from July and August 2000.",
    matches=[m for m in MATCHES if m[1].startswith("Champions")]),
 
  dict(id="uefa-super-cup", name="UEFA Super Cup", short="UEFA Super Cup",
@@ -961,6 +961,13 @@ CREST = {
  "Newcastle United":"newcastle","Southampton":"southampton","Sunderland":"sunderland",
  "Tottenham Hotspur":"tottenham","West Ham United":"west-ham",
  "Real Madrid":"real-madrid","Zamalek":"zamalek",
+ "Sparta Prague":"sparta-prague","Monaco":"monaco","Bayer Leverkusen":"leverkusen","Bayern Munich":"bayern",
+ "Besiktas":"besiktas","Deportivo La Coruña":"deportivo","Dynamo Kyiv":"dynamo-kyiv","Barcelona":"barcelona",
+ "Galatasaray":"galatasaray","Hamburger SV":"hamburg","Helsingborg":"helsingborg","Juventus":"juventus",
+ "Lazio":"lazio","AC Milan":"milan","Olympiacos":"olympiacos","Lyon":"lyon","PSV Eindhoven":"psv",
+ "Panathinaikos":"panathinaikos","Paris Saint-Germain":"psg","Anderlecht":"anderlecht","Rangers":"rangers",
+ "Rosenborg":"rosenborg","Heerenveen":"heerenveen","Sturm Graz":"sturm-graz","Shakhtar Donetsk":"shakhtar",
+ "Spartak Moscow":"spartak","Sporting CP":"sporting","Valencia":"valencia",
 }
 
 FULLNAME = {
@@ -974,11 +981,13 @@ FULLNAME = {
 def fullname(club):
     return FULLNAME.get(club, club)
 
-DARK_CRESTS = {"derby", "tottenham"}
+DARK_CRESTS = {"derby", "tottenham", "juventus"}
 
 def crest(club, root="../", cls="crest"):
     slug = CREST.get(club)
     if not slug:
+        return ""
+    if not os.path.exists(os.path.join(OUT, "assets", "crests", slug + ".png")):
         return ""
     extra = " cd" if slug in DARK_CRESTS else ""
     return f'<img class="{cls}{extra}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
@@ -1021,6 +1030,178 @@ def wbtn(entry, missing):
     dur_html = f'<i>{dur}</i>' if dur else ""
     return (f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">'
             f'{label}{dur_html} &#8599;</a>')
+
+
+# ---------------------------------------------------------------- Champions League 2000/01
+CL_NAME = {
+ "Spartak Moskva":"Spartak Moscow","Sporting CP (Lisboa)":"Sporting CP","Bayer Leverkusen":"Bayer Leverkusen",
+ "Real Madrid":"Real Madrid","Arsenal":"Arsenal","Lazio":"Lazio","Shakhtar Donetsk":"Shakhtar Donetsk",
+ "AC Sparta Praha":"Sparta Prague","Feyenoord":"Feyenoord","Bayern München":"Bayern Munich",
+ "PSV (Eindhoven)":"PSV Eindhoven","Panathinaikos":"Panathinaikos","Deportivo (La Coruña)":"Deportivo La Coruña",
+ "Deportivo La Coruña":"Deportivo La Coruña","Paris Saint-Germain":"Paris Saint-Germain","Milan AC":"AC Milan",
+ "Milan":"AC Milan","Galatasaray":"Galatasaray","SK Sturm Graz":"Sturm Graz","AS Monaco":"Monaco",
+ "Rosenborg BK":"Rosenborg","Helsingborg IF":"Helsingborg","RSC Anderlecht":"Anderlecht",
+ "Manchester United":"Manchester United","Valencia CF":"Valencia","Leeds United":"Leeds United",
+ "Dynamo Kyiv":"Dynamo Kyiv","Olympique Lyonnais":"Lyon","Besiktas":"Besiktas","FC Barcelona":"Barcelona",
+ "Juventus":"Juventus","Hamburger SV":"Hamburger SV","SC Heerenveen":"Heerenveen","Olympiakos (Peraías)":"Olympiacos",
+ "Rangers":"Rangers",
+}
+def clname(t):
+    return CL_NAME.get(t, t)
+
+def cl_goals(players, side):
+    if not players: return ""
+    rows = ""
+    for p in players:
+        mins = ", ".join(f"{m}&#8242;{' ' + f if f else ''}" for m, f in p["m"])
+        nm = p["n"].replace("&", "&amp;")
+        rows += f'<span class="g">{nm}<i>{mins}</i></span>'
+    return rows
+
+def cl_row(n, d, h, a, hs, as_, hht, aht, hg, ag, extra=""):
+    ht = ""
+    if hht != "" and aht != "":
+        ht = f'<span class="pm-htk">HT</span> {hht}&#8211;{aht}'
+    detail = f"""<div class="pm-more">
+            <div class="pm-gh">{cl_goals(hg, 'h')}</div>
+            <div class="pm-ht">{ht}</div>
+            <div class="pm-ga">{cl_goals(ag, 'a')}</div>
+          </div>"""
+    return f"""<details class="pm nowatch">
+          <summary>
+            <div class="pm-n">{n}</div>
+            <div class="pm-h"><span class="pm-tn">{h}</span>{crest(h, cls='pm-cr')}</div>
+            <div class="pm-sc">{hs}&#8211;{as_}</div>
+            <div class="pm-a">{crest(a, cls='pm-cr')}<span class="pm-tn">{a}</span></div>
+            <div class="pm-caret">&#9656;</div>
+          </summary>
+          {detail}
+        </details>"""
+
+def cl_table(rows):
+    out = '<table class="pl-tbl"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>'
+    for i, r in enumerate(rows, 1):
+        gd = r["gf"] - r["ga"]
+        out += (f'<tr><td class="pos">{i}</td><td class="l"><span class="cnm">{crest(clname(r["team"]))}{clname(r["team"])}</span></td>'
+                f'<td>{r["p"]}</td><td>{r["w"]}</td><td>{r["d"]}</td><td>{r["l"]}</td>'
+                f'<td>{r["gf"]}</td><td>{r["ga"]}</td><td>{gd:+d}</td><td class="pts">{r["pts"]}</td></tr>')
+    return out + "</tbody></table>"
+
+def cl_group(g, idx):
+    rows = ""
+    last_d = None
+    for i, m in enumerate(g["matches"], 1):
+        if m["d"] != last_d:
+            rows += f'<div class="md-div"><span>{m["d"]}</span></div>'
+            last_d = m["d"]
+        rows += cl_row(i, m["d"], clname(m["h"]), clname(m["a"]), m["hs"], m["as"], m["hht"], m["aht"], m["hg"], m["ag"])
+    return f"""<div class="grp">
+      <div class="grp-head"><h3>Group {g['name']}</h3><div class="fill"></div><div class="meta">{len(g['matches'])} matches</div></div>
+      {cl_table(g['table'])}
+      <details class="rnd"><summary><span class="rn">The six matchdays</span><span class="rd">every result</span><span class="rc">{len(g['matches'])} matches</span></summary>
+        <div class="gw-body">{rows}</div>
+      </details>
+    </div>"""
+
+def build_champions_league():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "cl2001.json")))
+    g1, g2, qf, sf, final = d["g1"], d["g2"], d["qf"], d["sf"], d["final"]
+
+    # clubs
+    seen, clubs = set(), []
+    for g in g1:
+        for t in g["table"]:
+            nm = clname(t["team"])
+            if nm not in seen:
+                seen.add(nm); clubs.append(nm)
+    clubs.sort()
+    clubgrid = "".join(
+        f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{c}</span></div></div>' for c in clubs)
+
+    g1html = "".join(cl_group(g, i) for i, g in enumerate(g1, 1))
+    g2html = "".join(cl_group(g, i) for i, g in enumerate(g2, 1))
+
+    def two_legged(rows, label):
+        out = ""
+        for i, m in enumerate(rows, 1):
+            h, a = clname(m["h"]), clname(m["a"])
+            l1, l2 = m["l1"], m["l2"]
+            agg = m["agg"].replace("*", "").replace("x", "").replace("y", "")
+            out += f"""<div class="ko-pair">
+              <div class="ko-head"><div class="ko-n">{i:02d}</div><div class="ko-t">{h} v {a}</div>
+                <div class="ko-agg">{agg} on aggregate</div></div>
+              {cl_row(1, 'first leg', h, a, l1[0], l1[1], '', '', m['hg'], m['ag'])}
+              {cl_row(2, 'second leg', a, h, l2[1], l2[0], '', '', m['ag'], m['hg'])}
+            </div>"""
+        return out
+
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final · San Siro, Milan · 23 May 2001</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>{clname(final['h'])}</span>{crest(clname(final['h']), root='../', cls='fc-cr')}</div>
+        <div class="fc-sc">1&#8211;1</div>
+        <div class="fc-t">{crest(clname(final['a']), root='../', cls='fc-cr')}<span>{clname(final['a'])}</span></div>
+      </div>
+      <div class="fc-sub">Bayern Munich won 5&#8211;4 on penalties after extra time</div>
+      <div class="fc-goals"><span>Mendieta 3&#8242; pen</span><span>Effenberg 51&#8242; pen</span></div>
+    </div>"""
+
+    facts = [("Clubs","32 in the group stage"),("Format","Two group stages, then knockout"),
+             ("Opened","12 September 2000"),("Final","23 May 2001 · San Siro"),
+             ("Champions","Bayern Munich")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Europe</span></div>
+  <h1>Champions<br>League</h1>
+  <div class="comp-sub">32 clubs · two group stages · 16 knockout nights · 12 September 2000 — 23 May 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">San Siro · 23 May 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Bayern Munich and Valencia had already met in the group stage, and the final went the way the whole season had: no one giving an inch. Mendieta scored a third-minute penalty, Effenberg equalised from the spot just after the hour, and nothing else went in for seventy minutes. Bayern missed three of their first four penalties in the shootout and still won it, because Valencia missed three in a row at the end.</p>
+
+  <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 32 clubs</h2><div class="fill"></div>
+    <div class="meta">Group stage entrants</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+
+  <div class="sec-head"><div class="no">03</div><h2>The first group stage</h2><div class="fill"></div>
+    <div class="meta">8 groups · 96 matches</div></div>
+  <p class="lede">Eight groups of four, home and away, six matchdays each. The top two in every group went into the second group stage; the third-placed teams dropped into the UEFA Cup.</p>
+  {g1html}
+
+  <div class="sec-head"><div class="no">04</div><h2>The second group stage</h2><div class="fill"></div>
+    <div class="meta">4 groups · 48 matches</div></div>
+  <p class="lede">The sixteen survivors were drawn into four new groups. No one was eliminated here outright except by finishing bottom; the top two went to the quarter-finals. Real Madrid, Bayern, Leeds and Valencia came through.</p>
+  {g2html}
+
+  <div class="sec-head"><div class="no">05</div><h2>The knockout rounds</h2><div class="fill"></div>
+    <div class="meta">Quarter-finals · semi-finals</div></div>
+  {two_legged(qf, 'Quarter-finals')}
+  {two_legged(sf, 'Semi-finals')}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>This page carries the two group stages and the knockout rounds: all 96 first-stage matches, all 48 second-stage matches, both legs of every quarter-final and semi-final, and the final. Not carried: the three qualifying rounds from July and August 2000 (96 clubs, 48 ties), lineups, attendance and minutes played. The competition had no single league table — the group tables above are the real standings — so the "final table" on this page is the final itself.</p></div>
+
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, half-time score, goalscorer and group table from the RSSSF archive of the 2000/01 European competitions, prepared by Jirí Slavík and Karel Stokkermans. Club crests from each club's Wikipedia infobox. No verified video links exist for this competition yet; where they are found they will be added match by match.</p></div>
+
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3>
+      <p>Every competition of the season, the seven clubs and the opening matches.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Champions League 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "champions-league.html"), "w").write(doc)
+    print("champions league built:", len(clubs), "clubs,", len(g1), "+", len(g2), "groups")
 
 def build_premier_league():
     import json
@@ -1160,5 +1341,5 @@ def build_premier_league():
     open(os.path.join(OUT, "c", "premier-league.html"), "w").write(doc)
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league()
     print("built:", sorted(os.listdir(OUT)))
