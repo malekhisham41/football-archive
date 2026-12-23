@@ -1,0 +1,317 @@
+{
+ "Arsenal": {
+  "fs": 43,
+  "tm": 38,
+  "match": 35,
+  "fs_only": [
+   "Lauren Mayer",
+   "Edu",
+   "Liam Chilvers",
+   "Greg Lincoln",
+   "Greg Oates",
+   "Graham Stack",
+   "David Noble",
+   "James Harper"
+  ],
+  "tm_only": [
+   "Guy Demel",
+   "Laurén",
+   "Edú Gaspar"
+  ]
+ },
+ "Aston Villa": {
+  "fs": 35,
+  "tm": 33,
+  "match": 31,
+  "fs_only": [
+   "Ozalan Alpay",
+   "Najwan Ghrayib",
+   "Neil Tarrant",
+   "Matthew Ghent"
+  ],
+  "tm_only": [
+   "Alpay Özalan",
+   "Stefan Moore"
+  ]
+ },
+ "Bradford City": {
+  "fs": 38,
+  "tm": 42,
+  "match": 38,
+  "fs_only": [],
+  "tm_only": [
+   "Neville Southall",
+   "Matt Lawrence",
+   "Lee Todd",
+   "Lee Mills"
+  ]
+ },
+ "Charlton Athletic": {
+  "fs": 37,
+  "tm": 33,
+  "match": 32,
+  "fs_only": [
+   "Anthony Allman",
+   "Danny Shittu",
+   "David Collis",
+   "Mark Royal",
+   "Leigh Hales"
+  ],
+  "tm_only": [
+   "Mark DeBolla"
+  ]
+ },
+ "Chelsea": {
+  "fs": 38,
+  "tm": 38,
+  "match": 34,
+  "fs_only": [
+   "Leon Knight",
+   "Warren Cummings",
+   "Mark Nicholls",
+   "Luca Percassi"
+  ],
+  "tm_only": [
+   "Neil Barrett",
+   "Sam Parkin",
+   "Pierluigi Casiraghi",
+   "Mikael Forssell"
+  ]
+ },
+ "Coventry City": {
+  "fs": 44,
+  "tm": 38,
+  "match": 36,
+  "fs_only": [
+   "Tomas Gustafsson",
+   "Barry Ferguson",
+   "Stephen McPhee",
+   "Craig Strachan",
+   "Thomas Cudworth",
+   "Richard Spong",
+   "Gary McPhee",
+   "Daire Doyle"
+  ],
+  "tm_only": [
+   "Gary Montgomery",
+   "Tomas Antonelius"
+  ]
+ },
+ "Derby County": {
+  "fs": 37,
+  "tm": 39,
+  "match": 37,
+  "fs_only": [],
+  "tm_only": [
+   "Kristoffer Weckström",
+   "Gary Twigg"
+  ]
+ },
+ "Everton": {
+  "fs": 35,
+  "tm": 35,
+  "match": 34,
+  "fs_only": [
+   "Jamie Milligan"
+  ],
+  "tm_only": [
+   "David Carney"
+  ]
+ },
+ "Ipswich Town": {
+  "fs": 36,
+  "tm": 30,
+  "match": 30,
+  "fs_only": [
+   "Ashley Nicholls",
+   "Guillermo Graaven",
+   "Justin Miller",
+   "Stephen Moffatt",
+   "Stuart Niven",
+   "Neil Midgley"
+  ],
+  "tm_only": []
+ },
+ "Leeds United": {
+  "fs": 43,
+  "tm": 33,
+  "match": 33,
+  "fs_only": [
+   "Simon Watson",
+   "Kevin Dixon",
+   "Warren Feeney",
+   "Damien Lynch",
+   "Alan Martin",
+   "Tony Lennon",
+   "Harpal Singh",
+   "Lee Matthews",
+   "Jason Lanns",
+   "Alan Cawley"
+  ],
+  "tm_only": []
+ },
+ "Leicester City": {
+  "fs": 39,
+  "tm": 40,
+  "match": 37,
+  "fs_only": [
+   "Matthew Nurse",
+   "Tim McCann"
+  ],
+  "tm_only": [
+   "Jon Ashton",
+   "Danny Thomas",
+   "Jon Stevenson"
+  ]
+ },
+ "Liverpool": {
+  "fs": 36,
+  "tm": 35,
+  "match": 34,
+  "fs_only": [
+   "Dominic Matteo",
+   "John Newby"
+  ],
+  "tm_only": [
+   "Layton Maxwell"
+  ]
+ },
+ "Manchester City": {
+  "fs": 47,
+  "tm": 40,
+  "match": 39,
+  "fs_only": [
+   "Steven Hodgson",
+   "Leon Mike",
+   "Chris Killen",
+   "Chris Shuker",
+   "Robert Taylor",
+   "Nick Fenton",
+   "Gary Mason",
+   "David Laycock"
+  ],
+  "tm_only": [
+   "Dino Toppmöller"
+  ]
+ },
+ "Manchester United": {
+  "fs": 37,
+  "tm": 39,
+  "match": 36,
+  "fs_only": [
+   "Darren Fletcher"
+  ],
+  "tm_only": [
+   "Paul Tierney",
+   "Mark Lynch",
+   "Michael Twiss"
+  ]
+ },
+ "Middlesbrough": {
+  "fs": 41,
+  "tm": 36,
+  "match": 32,
+  "fs_only": [
+   "Paul Okon",
+   "Stuart Parnaby",
+   "Alan Moore",
+   "Steve Baker",
+   "Chistian Hanson",
+   "Craig Dove",
+   "Christian Ziege",
+   "Craig Harrison",
+   "Alun Armstrong"
+  ],
+  "tm_only": [
+   "Sam Russell",
+   "Brad Jones",
+   "Luke Wilkshire",
+   "Paul Okon-Engstler"
+  ]
+ },
+ "Newcastle United": {
+  "fs": 39,
+  "tm": 37,
+  "match": 33,
+  "fs_only": [
+   "Lomano Lua-Lua",
+   "David Beharall",
+   "Stuart Green",
+   "David McMahon",
+   "Garry Brady",
+   "Carl Serrant"
+  ],
+  "tm_only": [
+   "Jonny Brain",
+   "Steve Istead",
+   "Pablo Bonvín",
+   "Lomana LuaLua"
+  ]
+ },
+ "Southampton": {
+  "fs": 37,
+  "tm": 32,
+  "match": 27,
+  "fs_only": [
+   "Richard Dryden",
+   "Paul Hughes",
+   "Ryan Ashford",
+   "Phil Warner",
+   "Luis Boa Morte",
+   "David Hughes",
+   "Shayne Bradley",
+   "Patrice Tano",
+   "Patrick Colleter",
+   "Trond Egil Soldvelt"
+  ],
+  "tm_only": [
+   "Chris Sharpe",
+   "Paul Jones",
+   "Trond Soltvedt",
+   "Cléber Chalá",
+   "Scott McDonald"
+  ]
+ },
+ "Sunderland": {
+  "fs": 41,
+  "tm": 38,
+  "match": 37,
+  "fs_only": [
+   "Mark Maley",
+   "John Kennedy",
+   "Thomas Helmer",
+   "Nicky Summerbee"
+  ],
+  "tm_only": [
+   "Jonjo Dickman"
+  ]
+ },
+ "Tottenham Hotspur": {
+  "fs": 40,
+  "tm": 36,
+  "match": 35,
+  "fs_only": [
+   "Ciaran Toner",
+   "Neale Fenn",
+   "Maurizio Consorti",
+   "Steven Ferguson",
+   "Mark Gower"
+  ],
+  "tm_only": [
+   "Jon Jönsson"
+  ]
+ },
+ "West Ham United": {
+  "fs": 44,
+  "tm": 46,
+  "match": 43,
+  "fs_only": [
+   "Craig Etherington"
+  ],
+  "tm_only": [
+   "Vanni Chiarotto",
+   "Richard García",
+   "Marc Keller"
+  ]
+ }
+}
