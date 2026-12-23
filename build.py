@@ -997,6 +997,31 @@ def _pl_links():
             hi[(h, a)] = (url, kind, dur)
     return full, hi
 
+# verified watch links for the opening round: label says exactly what the video is
+PL_WATCH = {
+ ("Charlton","Man City"): {"hl": ("https://youtu.be/4lWFabbA_O4", "Extended highlights", "22:01", "")},
+ ("Chelsea","West Ham"): {"hl": ("https://youtu.be/WB3raL7oMM0", "Clip", "0:25", "clip")},
+ ("Coventry","Middlesbrough"): {"hl": ("https://youtu.be/dxEqjNdKF9U", "Highlights", "5:02", "")},
+ ("Derby","Southampton"): {"hl": ("https://youtu.be/im6cC_DnnTI", "Goals", "2:06", "clip")},
+ ("Leeds","Everton"): {"hl": ("https://youtu.be/vmDajw61GEQ", "Clip", "0:28", "clip")},
+ ("Leicester","Aston Villa"): {"hl": ("https://youtu.be/-2o2BX1fbhQ", "Clip", "0:50", "clip")},
+ ("Liverpool","Bradford"): {"hl": ("https://youtu.be/-lXmMf0ZpRk", "Goals", "1:47", "clip")},
+ ("Sunderland","Arsenal"): {"full": ("https://youtu.be/64QCfpsnyYc", "Full match", "1:37:47", ""),
+                            "hl": ("https://youtu.be/_ARMndCzm30", "Highlights", "6:41", "")},
+ ("Tottenham","Ipswich"): {"hl": ("https://youtu.be/3HwocAGSKsM", "Highlights", "4:01", "")},
+ ("Man Utd","Newcastle"): {"full": ("https://youtu.be/wfUlLzbXT-k", "Full match", "1:37:16", ""),
+                           "hl": ("https://youtu.be/BR8shaKGYE0", "Extended highlights", "21:52", "")},
+}
+
+def wbtn(entry, missing):
+    if not entry:
+        return f'<span class="wl off">{missing}</span>'
+    url, label, dur, kind = entry
+    cls = "wl on" + (" clip" if kind == "clip" else "")
+    dur_html = f'<i>{dur}</i>' if dur else ""
+    return (f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">'
+            f'{label}{dur_html} &#8599;</a>')
+
 def build_premier_league():
     import json
     rounds = json.load(open(os.path.join(OUT, "data", "pl2000.json")))
@@ -1008,13 +1033,16 @@ def build_premier_league():
         ms = ""
         for i, m in enumerate(r["matches"], 1):
             sc = m["scorers"].replace("&", "&amp;")
-            f = full.get((m["h"], m["a"]))
-            hgl = hi.get((m["h"], m["a"]))
-            slots = ""
-            slots += (f'<a class="wl on" href="{f[0]}" target="_blank" rel="noopener">Full match &#8599;</a>'
-                      if f else '<span class="wl off">No full match</span>')
-            slots += (f'<a class="wl on" href="{hgl[0]}" target="_blank" rel="noopener">Highlights &#8599;</a>'
-                      if hgl else '<span class="wl off">No highlights</span>')
+            w = PL_WATCH.get((m["h"], m["a"]))
+            if not w:
+                w = {}
+                f = full.get((m["h"], m["a"]))
+                hgl = hi.get((m["h"], m["a"]))
+                if f:
+                    w["full"] = (f[0], "Full match", "" if f[2] in ("\u2014", "") else f[2], "")
+                if hgl:
+                    w["hl"] = (hgl[0], "Highlights", "" if hgl[2] in ("\u2014", "") else hgl[2], "")
+            slots = wbtn(w.get("full"), "No full match") + wbtn(w.get("hl"), "No highlights")
             score_v = str(m['hs']) + "\u2013" + str(m['as'])
             segs = sc.split(";")
             hg = parse_goals(segs[0]) if sc else []
