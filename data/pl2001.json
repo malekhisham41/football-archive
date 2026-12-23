@@ -1,0 +1,4178 @@
+[
+ {
+  "round": 1,
+  "dates": [
+   "Aug 18",
+   "Aug 19"
+  ],
+  "matches": [
+   {
+    "h": "Charlton",
+    "a": "Everton",
+    "hs": 1,
+    "as": 2,
+    "date": "Aug 18",
+    "scorers": "Johansson 58,; Ferguson 64 pen, Weir 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 1,
+    "date": "Aug 18",
+    "scorers": "Ravanelli 45, Christie 65,; Blake 73",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 0,
+    "date": "Aug 18",
+    "scorers": "Bowyer 67, Smith 81",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Bolton",
+    "hs": 0,
+    "as": 5,
+    "date": "Aug 18",
+    "scorers": "Nolan 15,41, Ricketts 33, Frandsen 45,83",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "West Ham",
+    "hs": 2,
+    "as": 1,
+    "date": "Aug 18",
+    "scorers": "Owen 18, 77,; Di Canio pen 30",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 4,
+    "date": "Aug 18",
+    "scorers": "Henry 43, Pires 87 pen, Bergkamp 88, 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Ipswich",
+    "hs": 1,
+    "as": 0,
+    "date": "Aug 18",
+    "scorers": "Phillips 38 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Aston Villa                                        Att: 36,059",
+    "hs": 0,
+    "as": 0,
+    "date": "Aug 18",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Newcastle",
+    "hs": 1,
+    "as": 1,
+    "date": "Aug 19",
+    "scorers": "Zenden 8,; Acuna 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Fulham",
+    "hs": 3,
+    "as": 2,
+    "date": "Aug 19",
+    "scorers": "Beckham 35, Van Nistelroy 51, 53,; Saha 4,48",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 2,
+  "dates": [
+   "Aug 20",
+   "Aug 21",
+   "Aug 22",
+   "Sep 26",
+   "Oct 24",
+   "Jan 9"
+  ],
+  "matches": [
+   {
+    "h": "Everton",
+    "a": "Tottenham                                                       Att: 29,503",
+    "hs": 1,
+    "as": 1,
+    "date": "Aug 20",
+    "scorers": "Ferguson 65 pen,; Anderton 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Derby",
+    "hs": 3,
+    "as": 1,
+    "date": "Aug 21",
+    "scorers": "George 14,76 Naylor 48,; Ravanelli 84",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Middlesbrough",
+    "hs": 1,
+    "as": 0,
+    "date": "Aug 21",
+    "scorers": "Ricketts 39",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Leeds",
+    "hs": 1,
+    "as": 2,
+    "date": "Aug 21",
+    "scorers": "Wiltord 32,; Harte 53, Viduka 53",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Sunderland",
+    "hs": 2,
+    "as": 0,
+    "date": "Aug 22",
+    "scorers": "Hayles 70, Saha 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Manchester U",
+    "hs": 2,
+    "as": 2,
+    "date": "Aug 22",
+    "scorers": "Beckham (og) 49, Gillespie 69,; Giggs 20, Beckham 78",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Leicester",
+    "hs": 1,
+    "as": 0,
+    "date": "Sep 26",
+    "scorers": "Solano 33",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Charlton",
+    "hs": 1,
+    "as": 0,
+    "date": "Oct 24",
+    "scorers": "Kachloul 9",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Chelsea",
+    "hs": 2,
+    "as": 1,
+    "date": "Oct 24",
+    "scorers": "Carrick 5, Kanoute 13,; Hasselbaink 22",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Liverpool",
+    "hs": 2,
+    "as": 0,
+    "date": "Jan 9",
+    "scorers": "Beattie 63 pen, Riise (og) 71",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 3,
+  "dates": [
+   "Aug 25",
+   "Aug 26",
+   "Aug 27"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Leicester                                                        Att: 37,909",
+    "hs": 4,
+    "as": 0,
+    "date": "Aug 25",
+    "scorers": "Ljungberg 17, Wiltord 28, Henry 77, Kanu 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Tottenham",
+    "hs": 2,
+    "as": 1,
+    "date": "Aug 25",
+    "scorers": "Mahon 7, Duff 71,; Ziege 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as": 0,
+    "date": "Aug 25",
+    "scorers": "Campbell 17, Gemmill 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Derby                                                            Att: 20,197",
+    "hs": 0,
+    "as": 0,
+    "date": "Aug 25",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Charlton",
+    "hs": 0,
+    "as": 1,
+    "date": "Aug 25",
+    "scorers": "Lisbie 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Chelsea",
+    "hs": 0,
+    "as": 2,
+    "date": "Aug 25",
+    "scorers": "Hasselbaink 33, Stanic 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Leeds                                                         Att: 24,517",
+    "hs": 0,
+    "as": 0,
+    "date": "Aug 25",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Manchester U",
+    "hs": 1,
+    "as": 1,
+    "date": "Aug 26",
+    "scorers": "Vassell 4,; Alpay (og) 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Sunderland",
+    "hs": 1,
+    "as": 1,
+    "date": "Aug 26",
+    "scorers": "Bellamy 43,; Phillips 34",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Liverpool",
+    "hs": 2,
+    "as": 1,
+    "date": "Aug 27",
+    "scorers": "Ricketts 27, Holdsworth 90,; Heskey 66",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 4,
+  "dates": [
+   "Sep 8",
+   "Sep 9"
+  ],
+  "matches": [
+   {
+    "h": "Chelsea",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 8",
+    "scorers": "Hasselbaink 31 pen,; Henry 17",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "West Ham                                                       Att: 27,802",
+    "hs": 0,
+    "as": 0,
+    "date": "Sep 8",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Ipswich                                               Att: 18,774",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 8",
+    "scorers": "Sturridge 90,; Stewart 13",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Everton",
+    "hs": 4,
+    "as": 1,
+    "date": "Sep 8",
+    "scorers": "Veron 22, Cole 40, Fortune 46, Beckham 90,; Campbell 68",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Newcastle",
+    "hs": 1,
+    "as": 4,
+    "date": "Sep 8",
+    "scorers": "Cooper 4,; Shearer 34 pen, 76 Dabizas 59, Robert 62",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 0,
+    "date": "Sep 8",
+    "scorers": "Quinn 81",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 3,
+    "date": "Sep 8",
+    "scorers": "Gerrard 46,; Dublin 31, Hendrie 55, Vassell 86",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Bolton                                                 Att: 40,153",
+    "hs": 0,
+    "as": 0,
+    "date": "Sep 8",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 0,
+    "date": "Sep 9",
+    "scorers": "Ziege 76, Davies 87",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Fulham",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 9",
+    "scorers": "Melville (og) 34,; Boa Morte 38",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 5,
+  "dates": [
+   "Sep 15",
+   "Sep 16"
+  ],
+  "matches": [
+   {
+    "h": "Everton",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 3,
+    "date": "Sep 15",
+    "scorers": "Campbell 5,; Gerrard 12, Owen 31 pen, Riise 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Southampton",
+    "hs": 0,
+    "as": 1,
+    "date": "Sep 15",
+    "scorers": "Pahers 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Manchester U",
+    "hs": 4,
+    "as": 3,
+    "date": "Sep 15",
+    "scorers": "Robert 5, Lee 34, Dabizas 52, Shearer 82, -",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Leicester                                                         Att: 26,863",
+    "hs": 2,
+    "as": 3,
+    "date": "Sep 15",
+    "scorers": "Burton 4, Ravanelli 86 pen,; Sturridge 30,64 Izzet 90 (pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 3,
+    "date": "Sep 15",
+    "scorers": "Malbranque 48,; Ljungberg 17, Henry 82, Bergkamp 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "West Ham",
+    "hs": 2,
+    "as": 0,
+    "date": "Sep 15",
+    "scorers": "Deane 31, Johnston 41",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 16",
+    "scorers": "Armstrong 15,; Jansen 34",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Leeds",
+    "hs": 0,
+    "as": 2,
+    "date": "Sep 16",
+    "scorers": "Keane 21, Mills 62",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Chelsea",
+    "hs": 2,
+    "as": 3,
+    "date": "Sep 16",
+    "scorers": "Sheringham 66,90; Hasselbaink 45,81 pen, Desailly 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Sunderland                                                     Att: 31,668",
+    "hs": 0,
+    "as": 0,
+    "date": "Sep 16",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 6,
+  "dates": [
+   "Sep 17",
+   "Sep 19",
+   "Oct 24",
+   "Dec 5",
+   "Dec 12",
+   "Dec 18",
+   "Dec 19"
+  ],
+  "matches": [
+   {
+    "h": "Leicester",
+    "a": "Middlesbrough",
+    "hs": 1,
+    "as": 2,
+    "date": "Sep 17",
+    "scorers": "Jones 10,; Ince 85, Greening 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 19",
+    "scorers": "Neill 87,; Wallace 69",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 2,
+    "date": "Sep 19",
+    "scorers": "Phillips 79,; Ziege 26, Sheringham 51",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Ipswich",
+    "hs": 3,
+    "as": 3,
+    "date": "Oct 24",
+    "scorers": "Beattie 14, Pahars 23, Marsden 52,; Stewart 38,73 Venus 64",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Charlton",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 5",
+    "scorers": "Lisbie 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 1,
+    "date": "Dec 5",
+    "scorers": "Defoe 90,; Dublin 1",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Fulham                                                           Att: 37,153",
+    "hs": 0,
+    "as": 0,
+    "date": "Dec 12",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Derby",
+    "hs": 5,
+    "as": 0,
+    "date": "Dec 12",
+    "scorers": "Solskjaer 6,58 Keane 10, Van Nistelrooy 63, Scholes 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Newcastle                                                       Att: 38,012",
+    "hs": 1,
+    "as": 3,
+    "date": "Dec 18",
+    "scorers": "Pires 20,; O'Brien 60, Shearer 86 pen, Robert 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Everton",
+    "hs": 3,
+    "as": 2,
+    "date": "Dec 19",
+    "scorers": "Viduka 19, Fowler 26,71,; Moore 84, Weir 90",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 7,
+  "dates": [
+   "Sep 22",
+   "Sep 23",
+   "Sep 24"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 22",
+    "scorers": "Jeffers 74,; Ricketts 83",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Everton",
+    "hs": 1,
+    "as": 0,
+    "date": "Sep 22",
+    "scorers": "Grabbi 37",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Fulham                                                           Att: 18,918",
+    "hs": 0,
+    "as": 0,
+    "date": "Sep 22",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 0,
+    "date": "Sep 22",
+    "scorers": "Litmanen 57",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Ipswich",
+    "hs": 4,
+    "as": 0,
+    "date": "Sep 22",
+    "scorers": "Johnsen 13, Solskjaer 20,90 Cole 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Charlton",
+    "hs": 2,
+    "as": 2,
+    "date": "Sep 22",
+    "scorers": "Quinn 74,77; Bartlett 11, Brown 61",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as": 2,
+    "date": "Sep 23",
+    "scorers": "Hasselbaink 3,37; Stockdale 61, Boksic 90 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Derby",
+    "hs": 3,
+    "as": 0,
+    "date": "Sep 23",
+    "scorers": "Bakke 9, Kewell 74,78",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Newcastle",
+    "hs": 3,
+    "as": 0,
+    "date": "Sep 23",
+    "scorers": "Hutchison 18, Di Canio 53, Kanoute 82",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Aston Villa                                      Att: 26,794",
+    "hs": 1,
+    "as": 3,
+    "date": "Sep 24",
+    "scorers": "Pahars 45,; Boateng 9, Angel 15, Hadji 79",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 8,
+  "dates": [
+   "Sep 29",
+   "Sep 30"
+  ],
+  "matches": [
+   {
+    "h": "Bolton",
+    "a": "Sunderland",
+    "hs": 0,
+    "as": 2,
+    "date": "Sep 29",
+    "scorers": "Phillips 77, Craddock 83",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Leicester                                                        Att: 20,451",
+    "hs": 2,
+    "as": 0,
+    "date": "Sep 29",
+    "scorers": "Johansson 45, Bartlett 56",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 2,
+    "date": "Sep 29",
+    "scorers": "Henry 21,63 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "West Ham                                                      Att: 32,049",
+    "hs": 5,
+    "as": 0,
+    "date": "Sep 29",
+    "scorers": "Campbell 45, Hutchison (og) 52, Gravesen 56, Watson 75, Radzinski 79",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 3,
+    "date": "Sep 29",
+    "scorers": "Boksic 75 pen,; Beattie 66,86 Pahars 73 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Manchester U",
+    "hs": 3,
+    "as": 5,
+    "date": "Sep 29",
+    "scorers": "Richards 15, Ferdinand 25, Ziege 45; Cole 46, Blanc 58, Veron 76, Van Nistelrooy 72, Beckham 87",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 0,
+    "date": "Sep 30",
+    "scorers": "Angel 46, Vassell 72",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Chelsea",
+    "hs": 1,
+    "as": 1,
+    "date": "Sep 30",
+    "scorers": "Hayles 56,; Hasselbaink 32",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Leeds",
+    "hs": 1,
+    "as": 2,
+    "date": "Sep 30",
+    "scorers": "Stewart 22,; Keane 70, Venus (og) 86",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 2,
+    "date": "Sep 30",
+    "scorers": "Riise 3, Murphy 86",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 9,
+  "dates": [
+   "Oct 13",
+   "Oct 14",
+   "Oct 15"
+  ],
+  "matches": [
+   {
+    "h": "Liverpool",
+    "a": "Leeds",
+    "hs": 1,
+    "as": 1,
+    "date": "Oct 13",
+    "scorers": "Murphy 69,; Kewell 27",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 2,
+    "date": "Oct 13",
+    "scorers": "Pires 5, Henry 74",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Manchester U",
+    "hs": 1,
+    "as": 3,
+    "date": "Oct 13",
+    "scorers": "Phillips 83,; Varga (og) 35, Giggs 59, Cole 66",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Newcastle",
+    "hs": 0,
+    "as": 4,
+    "date": "Oct 13",
+    "scorers": "Solano 41, Robert 62, Shearer 72, Bellamy 84",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Middlesbrough                                     Att: 20,451",
+    "hs": 0,
+    "as": 0,
+    "date": "Oct 13",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 0,
+    "date": "Oct 13",
+    "scorers": "Hasselbaink 20 pen, Gudjohnsen 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Everton                                                           Att: 22,820",
+    "hs": 0,
+    "as": 0,
+    "date": "Oct 13",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "West Ham",
+    "hs": 7,
+    "as": 1,
+    "date": "Oct 14",
+    "scorers": "Flitcroft 18, Dunn 27, Johnson 28, Mc Cann (og) 63, Tugay 80, Jansen 82,",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Fulham",
+    "hs": 2,
+    "as": 0,
+    "date": "Oct 14",
+    "scorers": "Vassell 50, Taylor 61",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Derby",
+    "hs": 3,
+    "as": 1,
+    "date": "Oct 15",
+    "scorers": "Ferdinand 10, Ziege 41, Poyet 90,; Ravanelli 15",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 10,
+  "dates": [
+   "Oct 20",
+   "Oct 21",
+   "Oct 22"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Blackburn",
+    "hs": 3,
+    "as": 3,
+    "date": "Oct 20",
+    "scorers": "Pires 48, Bergkamp 53, Henry 78,; Gillespie 41, Dunn 58,89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Charlton",
+    "hs": 1,
+    "as": 1,
+    "date": "Oct 20",
+    "scorers": "Ravanelli 15,; Euell 73",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Aston Villa                                          Att: 33,352",
+    "hs": 3,
+    "as": 2,
+    "date": "Oct 20",
+    "scorers": "Watson 31, Radzinski 59, Gravesen 62,; Hadji 71, Schmeichel 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 4,
+    "date": "Oct 20",
+    "scorers": "Wise 58,; Fowler 5,43,90 Hyypia 10",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 2,
+    "date": "Oct 20",
+    "scorers": "Veron 25,; Nolan 35, Ricketts 84",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 0,
+    "date": "Oct 20",
+    "scorers": "Kanoute 53,81",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Ipswich",
+    "hs": 1,
+    "as": 1,
+    "date": "Oct 21",
+    "scorers": "Hayles 29,; Wright 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Chelsea                                                          Att: 40,171",
+    "hs": 0,
+    "as": 0,
+    "date": "Oct 21",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Tottenham",
+    "hs": 0,
+    "as": 2,
+    "date": "Oct 21",
+    "scorers": "Anderton 8, Poyet 20",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Sunderland",
+    "hs": 2,
+    "as": 0,
+    "date": "Oct 22",
+    "scorers": "Queudrue 2, Boksic 21",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 11,
+  "dates": [
+   "Oct 27",
+   "Oct 28",
+   "Oct 29"
+  ],
+  "matches": [
+   {
+    "h": "Aston Villa",
+    "a": "Bolton",
+    "hs": 3,
+    "as": 2,
+    "date": "Oct 27",
+    "scorers": "Angel 13,47 pen, Vassell 43,; Ricketts 2,75",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 2,
+    "date": "Oct 27",
+    "scorers": "Redknapp 14, Owen 43",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Newcastle",
+    "hs": 1,
+    "as": 3,
+    "date": "Oct 27",
+    "scorers": "Weir 51,; Bellamy 19, Solano 49, Acuna 86",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 1,
+    "date": "Oct 27",
+    "scorers": "Malbranque 25,33,; Beattie 32",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Leeds",
+    "hs": 1,
+    "as": 1,
+    "date": "Oct 27",
+    "scorers": "Solskjaer 89,; Viduka 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 1,
+    "date": "Oct 27",
+    "scorers": "Schwarz 54,; Kanu 40",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as": 1,
+    "date": "Oct 27",
+    "scorers": "Sheringham 58 pen, Ferdinand 61,; Boksic 9",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Chelsea",
+    "hs": 1,
+    "as": 1,
+    "date": "Oct 28",
+    "scorers": "Ravanelli 7,; Hasselbaink 48",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "West Ham                                                      Att: 22,834",
+    "hs": 2,
+    "as": 3,
+    "date": "Oct 28",
+    "scorers": "Hreidarsson 63, Holland 90,; Di Canio 22, Kanoute 72, Defoe 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Leicester                                                       Att: 21,873",
+    "hs": 0,
+    "as": 0,
+    "date": "Oct 29",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 12,
+  "dates": [
+   "Nov 3",
+   "Nov 4"
+  ],
+  "matches": [
+   {
+    "h": "Leicester",
+    "a": "Sunderland",
+    "hs": 1,
+    "as": 0,
+    "date": "Nov 3",
+    "scorers": "Akinbiyi 61",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Fulham",
+    "hs": 0,
+    "as": 2,
+    "date": "Nov 3",
+    "scorers": "Legwinski 44, Malbranque 65",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 2,
+    "date": "Nov 3",
+    "scorers": "Pahers 36,; Tugay 45, Hignett 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Aston Villa",
+    "hs": 3,
+    "as": 0,
+    "date": "Nov 3",
+    "scorers": "Bellamy 37,82 Shearer 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Everton",
+    "hs": 2,
+    "as": 2,
+    "date": "Nov 3",
+    "scorers": "Frandsen 10, Ricketts 90,; Stubbs 43, Gascoigne 57",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Derby                                                         Att: 28,117",
+    "hs": 5,
+    "as": 1,
+    "date": "Nov 3",
+    "scorers": "Nemeth 49, Marinelli 57,82 Boksic 61, Mustoe 73,; Ravanelli 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Manchester U",
+    "hs": 3,
+    "as": 1,
+    "date": "Nov 4",
+    "scorers": "Owen 32,51 Riise 39,; Beckham 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Tottenham                                                       Att: 40,203",
+    "hs": 2,
+    "as": 1,
+    "date": "Nov 4",
+    "scorers": "Harte 61, Kewell 82,; Poyet 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Charlton                                                          Att: 38,010",
+    "hs": 2,
+    "as": 4,
+    "date": "Nov 4",
+    "scorers": "Henry 7, 60 pen,; Brown 35, Wright (og) 43, Jensen 49, Euell 53",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Ipswich",
+    "hs": 2,
+    "as": 1,
+    "date": "Nov 4",
+    "scorers": "Zola 36, Dalla Bona 90,; Stewart pen 83",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 13,
+  "dates": [
+   "Nov 17",
+   "Nov 18",
+   "Nov 19"
+  ],
+  "matches": [
+   {
+    "h": "Aston Villa",
+    "a": "Middlesbrough                                                Att: 35,424",
+    "hs": 0,
+    "as": 0,
+    "date": "Nov 17",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 1,
+    "date": "Nov 17",
+    "scorers": "Poyet 90,; Pires 81",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 0,
+    "date": "Nov 17",
+    "scorers": "Mawane 25",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Newcastle",
+    "hs": 3,
+    "as": 1,
+    "date": "Nov 17",
+    "scorers": "Saha 20, Legwinski 28, Hayles 70,; Speed 65",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 0,
+    "date": "Nov 17",
+    "scorers": "Van Nistelrooy 21, Yorke 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 1,
+    "date": "Nov 17",
+    "scorers": "Jansen 52,; Owen 30",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Chelsea                                                          Att: 30,555",
+    "hs": 0,
+    "as": 0,
+    "date": "Nov 18",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Leeds",
+    "hs": 2,
+    "as": 0,
+    "date": "Nov 18",
+    "scorers": "Arca 48, Phillips 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 2,
+    "date": "Nov 18",
+    "scorers": "Holland 45,; Bergsson 6, Ricketts 25",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "West Ham",
+    "hs": 4,
+    "as": 4,
+    "date": "Nov 19",
+    "scorers": "Euell 21,28 Johansson 51,90,; Kitson 3,30,64 Defoe 84",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 14,
+  "dates": [
+   "Nov 24",
+   "Nov 25"
+  ],
+  "matches": [
+   {
+    "h": "Bolton",
+    "a": "Fulham                                                            Att: 23,848",
+    "hs": 0,
+    "as": 0,
+    "date": "Nov 24",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Blackburn                                                      Att: 37,978",
+    "hs": 0,
+    "as": 0,
+    "date": "Nov 24",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Everton                                                           Att: 21,539",
+    "hs": 0,
+    "as": 0,
+    "date": "Nov 24",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Derby",
+    "hs": 1,
+    "as": 0,
+    "date": "Nov 24",
+    "scorers": "Shearer 30 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Charlton",
+    "hs": 1,
+    "as": 0,
+    "date": "Nov 24",
+    "scorers": "Pahars 59",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Tottenham",
+    "hs": 0,
+    "as": 1,
+    "date": "Nov 24",
+    "scorers": "Ferdinand 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Sunderland",
+    "hs": 1,
+    "as": 0,
+    "date": "Nov 25",
+    "scorers": "Heskey 22",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 1,
+    "date": "Nov 25",
+    "scorers": "Smith 18,; Kachloul 35",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Ipswich                                                       Att: 32,586",
+    "hs": 0,
+    "as": 0,
+    "date": "Nov 25",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Manchester U",
+    "hs": 3,
+    "as": 1,
+    "date": "Nov 25",
+    "scorers": "Ljungberg 48, Henry 80,85,; Scholes 14",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 15,
+  "dates": [
+   "Dec 1",
+   "Dec 2",
+   "Dec 3"
+  ],
+  "matches": [
+   {
+    "h": "Manchester U",
+    "a": "Chelsea",
+    "hs": 0,
+    "as": 3,
+    "date": "Dec 1",
+    "scorers": "Melchiot 6, Hasselbaink 64, Gudjohnsen 86",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Leicester",
+    "hs": 0,
+    "as": 2,
+    "date": "Dec 1",
+    "scorers": "Akinbiyi 12, Scowcroft 51",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Middlesbrough",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 1",
+    "scorers": "Boksic 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Newcastle",
+    "hs": 1,
+    "as": 1,
+    "date": "Dec 1",
+    "scorers": "MacDonald 83,; Speed 73",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 1",
+    "scorers": "Owen 6",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 2,
+    "date": "Dec 1",
+    "scorers": "Ljungberg 5, Henry pen 56",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "West Ham",
+    "hs": 1,
+    "as": 0,
+    "date": "Dec 1",
+    "scorers": "Phillips 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Leeds                                                            Att: 20,918",
+    "hs": 0,
+    "as": 0,
+    "date": "Dec 2",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 0,
+    "date": "Dec 2",
+    "scorers": "Radzinski 50, Pembridge 87",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Bolton                                                          Att: 32,971",
+    "hs": 3,
+    "as": 2,
+    "date": "Dec 3",
+    "scorers": "Poyet 47, Ferdinand 48, Sheringham 86,; Ricketts 8, Wallace 56",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 16,
+  "dates": [
+   "Dec 8",
+   "Dec 9"
+  ],
+  "matches": [
+   {
+    "h": "Charlton",
+    "a": "Tottenham",
+    "hs": 3,
+    "as": 1,
+    "date": "Dec 8",
+    "scorers": "Stuart 4, Lisbie 19,78,; Poyet 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 0,
+    "date": "Dec 8",
+    "scorers": "Christie 66",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Everton",
+    "hs": 2,
+    "as": 0,
+    "date": "Dec 8",
+    "scorers": "Hayles 36,50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Southampton",
+    "hs": 0,
+    "as": 4,
+    "date": "Dec 8",
+    "scorers": "Svensson 12,75 Beattie 64, Pahars 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as": 0,
+    "date": "Dec 8",
+    "scorers": "Owen 27, Berger 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "West Ham",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 8",
+    "scorers": "Defoe 64",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Leeds",
+    "hs": 1,
+    "as": 2,
+    "date": "Dec 9",
+    "scorers": "Berg 83,; Kewell 55,62",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Chelsea                                                        Att: 48,017",
+    "hs": 0,
+    "as": 0,
+    "date": "Dec 9",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Newcastle",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 9",
+    "scorers": "Solano 20",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Aston Villa",
+    "hs": 3,
+    "as": 2,
+    "date": "Dec 9",
+    "scorers": "Wiltord 46, Henry 72,90,; Merson 21, Stone 34",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 17,
+  "dates": [
+   "Dec 15",
+   "Dec 16",
+   "Dec 17"
+  ],
+  "matches": [
+   {
+    "h": "Bolton",
+    "a": "Charlton                                                          Att: 20,834",
+    "hs": 0,
+    "as": 0,
+    "date": "Dec 15",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Derby",
+    "hs": 1,
+    "as": 0,
+    "date": "Dec 15",
+    "scorers": "Moore 76",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 15",
+    "scorers": "Van Nistelrooy 75",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 1,
+    "date": "Dec 15",
+    "scorers": "Bernard 65, Speed 70,; Dunn 34",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Sunderland",
+    "hs": 2,
+    "as": 0,
+    "date": "Dec 15",
+    "scorers": "Craddock (og) 43, Pahars 67",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Fulham",
+    "hs": 4,
+    "as": 0,
+    "date": "Dec 15",
+    "scorers": "Ferdinand 20, Anderton 40, Davies 71, Rebrov 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 1,
+    "date": "Dec 15",
+    "scorers": "Kanoute 36,; Cole 39",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Liverpool",
+    "hs": 4,
+    "as": 0,
+    "date": "Dec 16",
+    "scorers": "Le Saux 3, Hasselbaink 28, Dalla Bona 71, Gudjohnsen 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 2,
+    "date": "Dec 16",
+    "scorers": "Kewell 7, Viduka 59,; Deane 78, Scowcroft 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Ipswich",
+    "hs": 2,
+    "as": 1,
+    "date": "Dec 17",
+    "scorers": "Angel 44,70,; George 18",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 18,
+  "dates": [
+   "Dec 22",
+   "Dec 23",
+   "Feb 19"
+  ],
+  "matches": [
+   {
+    "h": "Derby",
+    "a": "Aston Villa",
+    "hs": 3,
+    "as": 1,
+    "date": "Dec 22",
+    "scorers": "Ravanelli 45, Carbone 67, Christie 87,; Angel 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Newcastle",
+    "hs": 3,
+    "as": 4,
+    "date": "Dec 22",
+    "scorers": "Bowyer 38, Viduka 50, Harte 56,; Bellamy 38, Elliott 59, Shearer 71 pen, Solano 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Blackburn",
+    "hs": 0,
+    "as": 2,
+    "date": "Dec 22",
+    "scorers": "Duff 57, Dunn 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Ipswich",
+    "hs": 1,
+    "as": 2,
+    "date": "Dec 22",
+    "scorers": "Davies 12,; George 40, Armstrong 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Southampton",
+    "hs": 6,
+    "as": 1,
+    "date": "Dec 22",
+    "scorers": "Van Nistelrooy 1,34,54 Solskjaer 41, Keane 72, Neville 78; Pahars 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Everton",
+    "hs": 1,
+    "as": 0,
+    "date": "Dec 22",
+    "scorers": "Reyna 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "West Ham",
+    "hs": 1,
+    "as": 1,
+    "date": "Dec 22",
+    "scorers": "Izzet 43,; Di Canio 74 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Bolton",
+    "hs": 5,
+    "as": 1,
+    "date": "Dec 23",
+    "scorers": "Gudjohnsen 41, HasselBaink 45, Zenden 56, Hendry (og) 76, Lampard 87,; Nolan 3",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 2,
+    "date": "Dec 23",
+    "scorers": "Litmanen 55,; Henry pen 45, Ljungberg 53",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Fulham",
+    "hs": 2,
+    "as": 1,
+    "date": "Feb 19",
+    "scorers": "Boksic 27, Nemeth 77,; Marlet 56",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 19,
+  "dates": [
+   "Dec 22",
+   "Dec 23",
+   "Feb 19"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Chelsea",
+    "hs": 2,
+    "as": 1,
+    "date": "Feb 19",
+    "scorers": "Campbell 49, Wiltord 71,; Lampard 31",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Leeds",
+    "hs": 0,
+    "as": 3,
+    "date": "Feb 19",
+    "scorers": "Fowler 2,16,89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Charlton                                                         Att: 17,900",
+    "hs": 0,
+    "as": 0,
+    "date": "Feb 19",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 0,
+    "date": "Feb 19",
+    "scorers": "Beattie 56",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Derby",
+    "hs": 4,
+    "as": 0,
+    "date": "Feb 19",
+    "scorers": "Schemmel 5, Di Canio 73, Sinclair 86, Defoe 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 2,
+    "date": "Feb 19",
+    "scorers": "Hendrie 21,; Litmanen 9, Smicer 73",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Sunderland",
+    "hs": 0,
+    "as": 3,
+    "date": "Feb 19",
+    "scorers": "Quinn 17,32 Kilbane 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 2,
+    "date": "Feb 19",
+    "scorers": "Giggs 78, Van Nistelrooy 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 0,
+    "date": "Feb 19",
+    "scorers": "Bent 48, Peralta 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Middlesbrough",
+    "hs": 3,
+    "as": 0,
+    "date": "Feb 19",
+    "scorers": "Shearer 29, Speed 58, Bernard 83",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 20,
+  "dates": [
+   "Dec 29",
+   "Dec 30"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as": 1,
+    "date": "Dec 29",
+    "scorers": "Pires 55, Cole 80,; Whelan 22",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 1,
+    "date": "Dec 29",
+    "scorers": "Angel 90 pen,; Ferdinand 38",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Derby",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 29",
+    "scorers": "Christie 40",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Leicester                                                         Att: 23,037",
+    "hs": 2,
+    "as": 2,
+    "date": "Dec 29",
+    "scorers": "Nolan 34, Ricketts 90,; Ricketts (og) 22, Deane 27",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Charlton",
+    "hs": 0,
+    "as": 3,
+    "date": "Dec 29",
+    "scorers": "Stuart 29, Euell 68, Konchesky 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Sunderland",
+    "hs": 5,
+    "as": 0,
+    "date": "Dec 29",
+    "scorers": "Armstrong 15,27 Gaardsoe 26, George 31, Clapham 86",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Chelsea",
+    "hs": 1,
+    "as": 2,
+    "date": "Dec 29",
+    "scorers": "Shearer 37,; Gudjohnsen 35,45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Leeds",
+    "hs": 0,
+    "as": 1,
+    "date": "Dec 29",
+    "scorers": "Bowyer 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 1,
+    "date": "Dec 29",
+    "scorers": "Sinclair 39,; Owen 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Manchester U",
+    "hs": 2,
+    "as": 3,
+    "date": "Dec 30",
+    "scorers": "Legwinski 45, Marlet 89,; Giggs 5,47 Van Nistelrooy 45",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 21,
+  "dates": [
+   "Jan 1",
+   "Jan 2",
+   "Jan 23"
+  ],
+  "matches": [
+   {
+    "h": "Charlton",
+    "a": "Ipswich",
+    "hs": 3,
+    "as": 2,
+    "date": "Jan 1",
+    "scorers": "Robinson 16, Parker 32, Euell 61,; Bent 1,5",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Southampton                                      Att: 35,156",
+    "hs": 2,
+    "as": 4,
+    "date": "Jan 1",
+    "scorers": "Gudjohnsen 20, Hasselbaink 45,; Beattie 7,73 Pahars 55, Marsden 64",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "West Ham",
+    "hs": 3,
+    "as": 0,
+    "date": "Jan 1",
+    "scorers": "Viduka 4,7 Fowler 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 1",
+    "scorers": "Gerrard 50,; Nolan 78",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Everton",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 1",
+    "scorers": "Festa 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 1",
+    "scorers": "Thome 86,; Taylor 59",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 1",
+    "scorers": "Richards 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Fulham",
+    "hs": 0,
+    "as": 1,
+    "date": "Jan 2",
+    "scorers": "Carbonari (og) 72)",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Newcastle",
+    "hs": 3,
+    "as": 1,
+    "date": "Jan 2",
+    "scorers": "Van Nistelrooy 24, Scholes 50,62,; Shearer 69",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 3,
+    "date": "Jan 23",
+    "scorers": "Izzet 68,; Van Bronckhorst 33, Henry 43, Wiltord 90",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 22,
+  "dates": [
+   "Jan 12",
+   "Jan 13"
+  ],
+  "matches": [
+   {
+    "h": "Aston Villa",
+    "a": "Derby",
+    "hs": 2,
+    "as": 1,
+    "date": "Jan 12",
+    "scorers": "Vassell 12, Angel 26,; Powell 23",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Charlton",
+    "hs": 4,
+    "as": 1,
+    "date": "Jan 12",
+    "scorers": "Tugay 5, Cole 45, Hignett 85, Jansen 89,; Euell 53",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Chelsea",
+    "hs": 2,
+    "as": 2,
+    "date": "Jan 12",
+    "scorers": "Ricketts 56, Nolan 79,; Gudjohnsen 53, Forssell 65",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Sunderland",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 12",
+    "scorers": "Blomqvist 27",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as": 1,
+    "date": "Jan 12",
+    "scorers": "Saha 40, Marlet 45,; Cooper 8",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Tottenham",
+    "hs": 2,
+    "as": 1,
+    "date": "Jan 12",
+    "scorers": "Bent 12, McGreal 81,; Poyet 58",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Leeds",
+    "hs": 3,
+    "as": 1,
+    "date": "Jan 12",
+    "scorers": "Duberry (og) 44, Dyer 60, Bellamy 87,; Smith 1",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Leicester",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 12",
+    "scorers": "Di Canio 36",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 13",
+    "scorers": "Ljungberg 62,; Riise 68",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Manchester U",
+    "hs": 1,
+    "as": 3,
+    "date": "Jan 13",
+    "scorers": "Beattie 3,; Van Nistelrooy 9, Beckham 45, Solskjaer 63",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 23,
+  "dates": [
+   "Jan 19",
+   "Jan 20",
+   "Jan 21"
+  ],
+  "matches": [
+   {
+    "h": "Derby",
+    "a": "Ipswich",
+    "hs": 1,
+    "as": 3,
+    "date": "Jan 19",
+    "scorers": "Christie 79,; Bent 47, Peralta 67, Reuser 87",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Newcastle                                                      Att: 21,354",
+    "hs": 0,
+    "as": 0,
+    "date": "Jan 19",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 19",
+    "scorers": "Owen 8,; Davies 46",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 1,
+    "date": "Jan 19",
+    "scorers": "Van Nistelrooy 45 pen, Keane 81,; Hignett 49",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 19",
+    "scorers": "Whelan 38,; Hansen 73",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Fulham",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 19",
+    "scorers": "Phillips 67,; Malbranque 15",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Everton",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 19",
+    "scorers": "Ferdinand 5,; Weir 8",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "West Ham",
+    "hs": 5,
+    "as": 1,
+    "date": "Jan 20",
+    "scorers": "Hasselbaink 45,60 Gudjohnsen 51,87 Forssell 90,; Defoe 88 Red Card: Di Canio (West Ham) 70 mins",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 1,
+    "date": "Jan 20",
+    "scorers": "Fowler 6,; Pires 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 2,
+    "date": "Jan 21",
+    "scorers": "Stuart 88,; Vassell 8, Angel 42",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 24,
+  "dates": [
+   "Jan 29",
+   "Jan 30"
+  ],
+  "matches": [
+   {
+    "h": "Charlton",
+    "a": "Derby",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 29",
+    "scorers": "Bart-Williams 79",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Middlesbrough",
+    "hs": 0,
+    "as": 1,
+    "date": "Jan 29",
+    "scorers": "Whelan 14",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 4,
+    "date": "Jan 29",
+    "scorers": "Solskjaer 15,39,64 Van Nistelrooy 84",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Arsenal",
+    "hs": 2,
+    "as": 3,
+    "date": "Jan 30",
+    "scorers": "Jansen 31,39,; Bergkamp 14,75 Henry 21",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Newcastle",
+    "hs": 1,
+    "as": 3,
+    "date": "Jan 30",
+    "scorers": "Iversen 17,; Acuna 67, Shearer 69, Bellamy 78",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Everton                                                          Att: 32,460",
+    "hs": 0,
+    "as": 0,
+    "date": "Jan 30",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "West Ham",
+    "hs": 2,
+    "as": 0,
+    "date": "Jan 30",
+    "scorers": "Davies 43, Fernandes 66",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Fulham",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 30",
+    "scorers": "Bent 10",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Leicester",
+    "hs": 1,
+    "as": 0,
+    "date": "Jan 30",
+    "scorers": "Heskey 57",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Leeds",
+    "hs": 2,
+    "as": 0,
+    "date": "Jan 30",
+    "scorers": "Gudjohnsen 2, Dalla Bona 31",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 25,
+  "dates": [
+   "Feb 2",
+   "Feb 3"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 1,
+    "date": "Feb 2",
+    "scorers": "Wiltord 40,; Tessem 80",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Ipswich",
+    "hs": 1,
+    "as": 2,
+    "date": "Feb 2",
+    "scorers": "Unsworth 28 pen,; Peralta 11, Holland 44",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Aston Villa                                         Att: 20,041",
+    "hs": 0,
+    "as": 0,
+    "date": "Feb 2",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Chelsea",
+    "hs": 2,
+    "as": 3,
+    "date": "Feb 2",
+    "scorers": "Scowcroft 24,68; Hasselbaink 62,90 Zola 79",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Sunderland",
+    "hs": 4,
+    "as": 1,
+    "date": "Feb 2",
+    "scorers": "Phil Neville 6, Beckham 25,",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Bolton",
+    "hs": 3,
+    "as": 2,
+    "date": "Feb 2",
+    "scorers": "Shearer 23, 43 Bellamy 79; Gardner 19, Southall 34",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 0,
+    "date": "Feb 2",
+    "scorers": "Sinclair 17, Kanoute 56",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 0,
+    "date": "Feb 2",
+    "scorers": "Morris 43",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 4,
+    "date": "Feb 3",
+    "scorers": "Ferdinand (og) 16, Heskey 61,63 Owen 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Charlton                                                      Att: 24,189",
+    "hs": 0,
+    "as": 0,
+    "date": "Feb 3",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 26,
+  "dates": [
+   "Feb 9",
+   "Feb 10"
+  ],
+  "matches": [
+   {
+    "h": "Aston Villa",
+    "a": "Chelsea",
+    "hs": 1,
+    "as": 1,
+    "date": "Feb 9",
+    "scorers": "Merson 28,; Lampard 65",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "West Ham",
+    "hs": 1,
+    "as": 0,
+    "date": "Feb 9",
+    "scorers": "Gardner 38",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Sunderland",
+    "hs": 0,
+    "as": 1,
+    "date": "Feb 9",
+    "scorers": "Quinn 80",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 0,
+    "date": "Feb 9",
+    "scorers": "Hayles 31, Malbranque 63",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 6,
+    "date": "Feb 9",
+    "scorers": "Abel Xavier 16, Heskey 43, 90, Hyypia 52, Owen 62,71",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Leeds",
+    "hs": 2,
+    "as": 2,
+    "date": "Feb 9",
+    "scorers": "Ince 51, Windass 88,; Bakke 19, Fowler 54",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Southampton",
+    "hs": 3,
+    "as": 1,
+    "date": "Feb 9",
+    "scorers": "Robert 24, Shearer 29,45 pen,; Pahars 39",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 1,
+    "date": "Feb 9",
+    "scorers": "Anderton 37, Davies 61,; Oakes 79",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 2,
+    "date": "Feb 10",
+    "scorers": "Solskjaer 33,74",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 1,
+    "date": "Feb 10",
+    "scorers": "Wiltord 62",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 27,
+  "dates": [
+   "Feb 23",
+   "Feb 24",
+   "Mar 13"
+  ],
+  "matches": [
+   {
+    "h": "Manchester U",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 0,
+    "date": "Feb 23",
+    "scorers": "Van Nistelrooy 50",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Fulham",
+    "hs": 4,
+    "as": 1,
+    "date": "Feb 23",
+    "scorers": "Lauren 5, Vieira 15, Henry 38,59,; Marlet 10",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Middlesbrough",
+    "hs": 1,
+    "as": 0,
+    "date": "Feb 23",
+    "scorers": "Kanoute 76 Red Card: Ehiogu (Middlesbrough) 89 mins",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Bolton",
+    "hs": 0,
+    "as": 0,
+    "date": "Feb 23",
+    "scorers": "Red Card: Delap (Southampton) 89 mins",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Everton",
+    "hs": 1,
+    "as": 1,
+    "date": "Feb 23",
+    "scorers": "Anelka 72,; Radzinski 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Derby",
+    "hs": 0,
+    "as": 3,
+    "date": "Feb 23",
+    "scorers": "Kinkladze 53, Strupar 64, Morris 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Newcastle",
+    "hs": 0,
+    "as": 1,
+    "date": "Feb 24",
+    "scorers": "Dabizas 64",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Charlton                                                          Att: 39,374",
+    "hs": 0,
+    "as": 0,
+    "date": "Feb 24",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Ipswich",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 13",
+    "scorers": "Duff 20, Cole 43,; Stewart 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Tottenham",
+    "hs": 4,
+    "as": 0,
+    "date": "Mar 13",
+    "scorers": "Hasselbaink 24,69,81 Lampard 90",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 28,
+  "dates": [
+   "Mar 2",
+   "Mar 3"
+  ],
+  "matches": [
+   {
+    "h": "Tottenham",
+    "a": "Sunderland",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 2",
+    "scorers": "Poyet 31, Ferdinand 63,; Mboma 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Leicester",
+    "hs": 1,
+    "as": 0,
+    "date": "Mar 2",
+    "scorers": "Sinclair (og) 4",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 1,
+    "date": "Mar 2",
+    "scorers": "Wallace 45,; Jansen 68 Red Card: Cole (Blackburn) 19 mins",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Chelsea",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 2",
+    "scorers": "Euell 72,89; Lampard 23",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 2,
+    "date": "Mar 2",
+    "scorers": "Anelka 13, Litmanen 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 3,
+    "date": "Mar 2",
+    "scorers": "George 82,; Delap 52, Ormerod 61, Marsden 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "West Ham",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 2",
+    "scorers": "Angel 23, Vassell 90,; Di Canio 13 (pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 2,
+    "date": "Mar 2",
+    "scorers": "Bergkamp 11, Campbell 41",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Leeds",
+    "hs": 0,
+    "as": 0,
+    "date": "Mar 3",
+    "scorers": "Red Card: Matteo (Leeds) 39 mins",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Manchester U",
+    "hs": 2,
+    "as": 2,
+    "date": "Mar 3",
+    "scorers": "Christie 8,77,; Scholes 41, Veron 60",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 29,
+  "dates": [
+   "Mar 5",
+   "Mar 6",
+   "Mar 9"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Derby",
+    "hs": 1,
+    "as": 0,
+    "date": "Mar 5",
+    "scorers": "Pires 69",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 0,
+    "date": "Mar 5",
+    "scorers": "McAteer 42",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Aston Villa",
+    "hs": 3,
+    "as": 0,
+    "date": "Mar 5",
+    "scorers": "Dunn 7, Duff 85, Cole 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Ipswich",
+    "hs": 2,
+    "as": 0,
+    "date": "Mar 6",
+    "scorers": "Fowler 46, Harte 78 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Fulham",
+    "hs": 3,
+    "as": 2,
+    "date": "Mar 6",
+    "scorers": "Melchiot 18, Gudjohnsen 29, Forssell 82,; Saha 20 pen,73",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Everton",
+    "hs": 1,
+    "as": 0,
+    "date": "Mar 6",
+    "scorers": "Sinclair 59",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Middlesbrough",
+    "hs": 1,
+    "as": 1,
+    "date": "Mar 6",
+    "scorers": "Svensson 38,; Whelan 57",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Newcastle",
+    "hs": 3,
+    "as": 0,
+    "date": "Mar 6",
+    "scorers": "Murphy 32,53 Hamann 75",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Tottenham",
+    "hs": 4,
+    "as": 0,
+    "date": "Mar 6",
+    "scorers": "Beckham 15,64 Van Nistelrooy 43 pen, 76",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Charlton",
+    "hs": 1,
+    "as": 1,
+    "date": "Mar 9",
+    "scorers": "Scowcroft 20,; Euell 42",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 30,
+  "dates": [
+   "Mar 16",
+   "Mar 17",
+   "Mar 18"
+  ],
+  "matches": [
+   {
+    "h": "Middlesbrough",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 2,
+    "date": "Mar 16",
+    "scorers": "Southgate 89,; Heskey 33, Riise 84",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Ipswich",
+    "hs": 2,
+    "as": 2,
+    "date": "Mar 16",
+    "scorers": "Robert 60, Shearer 88,; Bent Marcus 50,63",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Manchester U",
+    "hs": 3,
+    "as": 5,
+    "date": "Mar 16",
+    "scorers": "Lomas 8, Kanoute 20, Defoe 78; Beckham 17,89 pen, Butt 22,",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Fulham",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 16",
+    "scorers": "Unsworth 1, Ferguson 13,; Malbranque 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Sunderland",
+    "hs": 4,
+    "as": 0,
+    "date": "Mar 16",
+    "scorers": "Gallas 24, Gudjohnsen 73, Forssell 84, Dalla Bona 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Derby",
+    "hs": 1,
+    "as": 3,
+    "date": "Mar 16",
+    "scorers": "Gardner 46,; Christie 22,Ravanelli 53, Higginbotham pen 87",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 2,
+    "date": "Mar 16",
+    "scorers": "Pahars 29,87 pen,; Deane 21,25",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Blackburn",
+    "hs": 3,
+    "as": 1,
+    "date": "Mar 17",
+    "scorers": "Fowler 5,8 Kewell 71,; Jansen 49",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Arsenal",
+    "hs": 1,
+    "as": 2,
+    "date": "Mar 17",
+    "scorers": "Dublin 69,; Edu 15, Pires 60",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Charlton",
+    "hs": 0,
+    "as": 1,
+    "date": "Mar 18",
+    "scorers": "Powell 70",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 31,
+  "dates": [
+   "Mar 23",
+   "Mar 24",
+   "Apr 23",
+   "Apr 24"
+  ],
+  "matches": [
+   {
+    "h": "Charlton",
+    "a": "Bolton",
+    "hs": 1,
+    "as": 2,
+    "date": "Mar 23",
+    "scorers": "Johansson 52,; Djorkaeff 15,39",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Middlesbrough",
+    "hs": 0,
+    "as": 1,
+    "date": "Mar 23",
+    "scorers": "Boksic 9",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 1,
+    "date": "Mar 23",
+    "scorers": "McAteer 62,; Tessem 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Everton",
+    "hs": 3,
+    "as": 4,
+    "date": "Mar 23",
+    "scorers": "Strupar 57,81 Morris 76, -",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Aston Villa                                          Att: 25,247",
+    "hs": 0,
+    "as": 0,
+    "date": "Mar 23",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Leeds",
+    "hs": 0,
+    "as": 2,
+    "date": "Mar 23",
+    "scorers": "Viduka 18, Fowler 31",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Tottenham",
+    "hs": 0,
+    "as": 2,
+    "date": "Mar 24",
+    "scorers": "Sheringham 28, Poyet 32",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Chelsea",
+    "hs": 1,
+    "as": 0,
+    "date": "Mar 24",
+    "scorers": "Smicer 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Newcastle",
+    "hs": 2,
+    "as": 2,
+    "date": "Apr 23",
+    "scorers": "Gillespie 28, Cole 67,; Shearer 63,71",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "West Ham",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 24",
+    "scorers": "Ljungberg 77, Kanu 80",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 32,
+  "dates": [
+   "Mar 29",
+   "Mar 30"
+  ],
+  "matches": [
+   {
+    "h": "Newcastle",
+    "a": "Everton",
+    "hs": 6,
+    "as": 2,
+    "date": "Mar 29",
+    "scorers": "Shearer 13, Cort 15, O'Brien 56, Solano 71,79 Bernard 86, -",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 1,
+    "date": "Mar 30",
+    "scorers": "Queudrue 69,; Iversen 32",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Derby",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 30",
+    "scorers": "Terry 50, Petit 86,; Strupar 60",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Aston Villa",
+    "hs": 3,
+    "as": 2,
+    "date": "Mar 30",
+    "scorers": "Delaney (og) 8, Bobic 40, Nolan 76, -",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Sunderland",
+    "hs": 3,
+    "as": 0,
+    "date": "Mar 30",
+    "scorers": "Vieira 2, Bergkamp 4, Wiltord 30",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Blackburn",
+    "hs": 2,
+    "as": 1,
+    "date": "Mar 30",
+    "scorers": "Dickov 9, 77,; Hughes 46",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Fulham",
+    "hs": 1,
+    "as": 1,
+    "date": "Mar 30",
+    "scorers": "Delap 22,; Marlet 7",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Charlton",
+    "hs": 2,
+    "as": 0,
+    "date": "Mar 30",
+    "scorers": "Smicer 23, Owen 36",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Ipswich",
+    "hs": 3,
+    "as": 1,
+    "date": "Mar 30",
+    "scorers": "Lomas 36, Di Canio 74, Defoe 86,; Bent 71",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Manchester U",
+    "hs": 3,
+    "as": 4,
+    "date": "Mar 30",
+    "scorers": "Viduka 20, Harte 62, Bowyer 80,; Scholes 9, Solskjaer 37,39 Giggs 55",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 33,
+  "dates": [
+   "Jan 22",
+   "Apr 1",
+   "Apr 2"
+  ],
+  "matches": [
+   {
+    "h": "Manchester U",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 1,
+    "date": "Jan 22",
+    "scorers": "Murphy 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 1",
+    "scorers": "Duff 27, Yordi 29",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 3,
+    "date": "Apr 1",
+    "scorers": "Henry 16,25 Ljungberg 21",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Middlesbrough",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 1",
+    "scorers": "Mustoe 12",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Bolton",
+    "hs": 3,
+    "as": 1,
+    "date": "Apr 1",
+    "scorers": "Pistone 41, Radzinski 57, Chadwick 86,; N'Gotty 75",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "West Ham",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 1",
+    "scorers": "Kanoute 45",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Chelsea                                                          Att: 28,053",
+    "hs": 0,
+    "as": 0,
+    "date": "Apr 1",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 1",
+    "scorers": "Reyna 3,18,; Dickov 9",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Leeds",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 1",
+    "scorers": "Iversen 10, Sheringham 29,; Viduka 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Newcastle",
+    "hs": 1,
+    "as": 1,
+    "date": "Apr 2",
+    "scorers": "Crouch 26,; Shearer 3",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 34,
+  "dates": [
+   "Apr 6",
+   "Apr 7",
+   "Apr 8",
+   "May 8"
+  ],
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Tottenham",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 6",
+    "scorers": "Ljungberg 24, Lauren 86 pen,; Sheringham 81 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Ipswich",
+    "hs": 4,
+    "as": 1,
+    "date": "Apr 6",
+    "scorers": "Bobic 2,30,38 Djorkaeff 35,; Clapham 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Everton",
+    "hs": 3,
+    "as": 0,
+    "date": "Apr 6",
+    "scorers": "Hasselbaink 26,44 Zola 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Aston Villa",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 6",
+    "scorers": "Carbone 39, Ehiogu 65,; Angel 60",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Derby",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 6",
+    "scorers": "Oakley 29, Pahars 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Charlton",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 6",
+    "scorers": "Di Canio 23 pen, Kanoute 34",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 6",
+    "scorers": "Solskjaer 61",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Sunderland",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 7",
+    "scorers": "Craddock (og) 8, Keane 83",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Fulham",
+    "hs": 1,
+    "as": 1,
+    "date": "Apr 8",
+    "scorers": "Dyer 21,; Saha 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Blackburn                                                        Att: 40,663",
+    "hs": 4,
+    "as": 3,
+    "date": "May 8",
+    "scorers": "Murphy 23, Anelka 39, Hyypia 52, Heskey 86,; Duff 28,Cole 49, Jansen 80",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 35,
+  "dates": [
+   "Apr 10",
+   "Apr 13",
+   "Apr 23",
+   "Apr 24",
+   "May 8"
+  ],
+  "matches": [
+   {
+    "h": "Blackburn",
+    "a": "Chelsea                                                        Att: 25,441",
+    "hs": 0,
+    "as": 0,
+    "date": "Apr 10",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Southampton",
+    "hs": 1,
+    "as": 1,
+    "date": "Apr 13",
+    "scorers": "Rufus 17,; El Khalej 85",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Leicester",
+    "hs": 2,
+    "as": 2,
+    "date": "Apr 13",
+    "scorers": "Chadwick 64, Ferguson 86,; Deane 18,27",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Newcastle",
+    "hs": 2,
+    "as": 3,
+    "date": "Apr 13",
+    "scorers": "Christie 46, Morris 53,; Robert 73, Dyer 76, Lua Lua 90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Leeds                                                            Att: 40,039",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 13",
+    "scorers": "Viduka 29",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "West Ham",
+    "hs": 1,
+    "as": 1,
+    "date": "Apr 13",
+    "scorers": "Sheringham 53,; Pearce 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Liverpool",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 13",
+    "scorers": "Owen 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Bolton",
+    "hs": 3,
+    "as": 0,
+    "date": "Apr 23",
+    "scorers": "Goldbaek 42, Marlet 72, Hayles 76",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Middlesbrough",
+    "hs": 1,
+    "as": 0,
+    "date": "Apr 24",
+    "scorers": "Darren Bent 58",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 1,
+    "date": "May 8",
+    "scorers": "Wiltord 57",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 36,
+  "dates": [
+   "Apr 20",
+   "Apr 21"
+  ],
+  "matches": [
+   {
+    "h": "Chelsea",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 3,
+    "date": "Apr 20",
+    "scorers": "Scholes 15, Van Nistelrooy 41, Solskjaer 86",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Aston Villa",
+    "hs": 2,
+    "as": 2,
+    "date": "Apr 20",
+    "scorers": "Izzet 25 pen, Stevenson 67,; Vassell 22, Hitzlsperger 27",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Fulham",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 20",
+    "scorers": "Malbranque 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Tottenham",
+    "hs": 1,
+    "as": 1,
+    "date": "Apr 20",
+    "scorers": "Holdsworth 71,; Iversen 8",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Charlton",
+    "hs": 3,
+    "as": 0,
+    "date": "Apr 20",
+    "scorers": "Speed 22, Lua Lua 46, Shearer 89",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Derby",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 20",
+    "scorers": "Owen 16,90",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 3,
+    "date": "Apr 20",
+    "scorers": "Nemeth 90,; Yordi 33, Cole 74, Dunn 83 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Sunderland",
+    "hs": 3,
+    "as": 0,
+    "date": "Apr 20",
+    "scorers": "Sinclair 28, Lomas 52, Defoe 77",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Everton",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 20",
+    "scorers": "Watson 41",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Ipswich",
+    "hs": 2,
+    "as": 0,
+    "date": "Apr 21",
+    "scorers": "Ljungberg 68,78",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 37,
+  "dates": [
+   "Apr 27",
+   "Apr 28",
+   "Apr 29"
+  ],
+  "matches": [
+   {
+    "h": "Aston Villa",
+    "a": "Southampton",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 27",
+    "scorers": "Vassell 8,42,; Beattie 52",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Sunderland",
+    "hs": 2,
+    "as": 2,
+    "date": "Apr 27",
+    "scorers": "Euell 2, Lisbie 82,; Kilbane 2, Phillips 11",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Leeds",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 27",
+    "scorers": "Bowyer 16",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Leicester                                                        Att: 21,106",
+    "hs": 0,
+    "as": 0,
+    "date": "Apr 27",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Ipswich",
+    "a": "Manchester U",
+    "hs": 0,
+    "as": 1,
+    "date": "Apr 27",
+    "scorers": "Van Nistelrooy 45 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Chelsea",
+    "hs": 0,
+    "as": 2,
+    "date": "Apr 27",
+    "scorers": "Cole 38, Zenden 43",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "West Ham",
+    "hs": 3,
+    "as": 1,
+    "date": "Apr 27",
+    "scorers": "Shearer 41, Lua Lua 53, Robert 66,; Defoe 20",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Liverpool",
+    "hs": 1,
+    "as": 0,
+    "date": "Apr 27",
+    "scorers": "Poyet 41",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Blackburn",
+    "hs": 1,
+    "as": 2,
+    "date": "Apr 28",
+    "scorers": "Chadwick 51,; Jansen 10, Cole 83",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Arsenal",
+    "hs": 0,
+    "as": 2,
+    "date": "Apr 29",
+    "scorers": "Ljungberg 36, Wiltord 44",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "round": 38,
+  "dates": [
+   "Apr 27",
+   "Apr 28",
+   "Apr 29"
+  ],
+  "matches": [
+   {
+    "h": "Blackburn",
+    "a": "Fulham",
+    "hs": 3,
+    "as": 0,
+    "date": "Apr 29",
+    "scorers": "Cole 53,81 Duff 66",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as": 3,
+    "date": "Apr 29",
+    "scorers": "Gudjohnsen 70 pen,; Crouch 21, Vassell 63, Dublin 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Middlesbrough",
+    "hs": 1,
+    "as": 0,
+    "date": "Apr 29",
+    "scorers": "Smith 63",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Tottenham",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 29",
+    "scorers": "Dickov 60, Piper 71,; Sheringham 54 pen",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "West Ham",
+    "a": "Bolton",
+    "hs": 2,
+    "as": 1,
+    "date": "Apr 29",
+    "scorers": "Lomas 45, Pearce 89,; Djorkaeff 67",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Manchester U",
+    "a": "Charlton                                                     Att: 67,571",
+    "hs": 0,
+    "as": 0,
+    "date": "Apr 29",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Newcastle",
+    "hs": 3,
+    "as": 1,
+    "date": "Apr 29",
+    "scorers": "Svensson 17, Beattie 24 pen, Telfer 90,; Shearer 55",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Sunderland",
+    "a": "Derby",
+    "hs": 1,
+    "as": 1,
+    "date": "Apr 29",
+    "scorers": "Phillips 17,; Robinson 68",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Ipswich",
+    "hs": 5,
+    "as": 0,
+    "date": "Apr 29",
+    "scorers": "Riise 13,35, Owen 46, Smicer 57, Anelka 88",
+    "ht": "",
+    "ko": ""
+   },
+   {
+    "h": "Arsenal",
+    "a": "Everton",
+    "hs": 4,
+    "as": 3,
+    "date": "Apr 29",
+    "scorers": "",
+    "ht": "",
+    "ko": ""
+   }
+  ]
+ }
+]
