@@ -1,410 +1,8 @@
 [
  {
-  "name": "Qualifying Phase 1",
-  "meta": "Qualifying Phase 1 (Jul 12 and 19)",
+  "name": "Qualifying round",
+  "meta": "Qualifying Phase (Aug 10 and 24)",
   "ties": [
-   {
-    "h": "Birkirkara",
-    "a": "KR (Reykjavík)",
-    "l1": "1-2",
-    "l2": "1-4",
-    "agg": "2-6a",
-    "sc1": "45.Nwoko - 47.Sigthorsson, 72.Julisson",
-    "sc2": "52.Spiteri - 16.Winnie, 45.Benediktsson, 58. and 63.Sigthorsson"
-   },
-   {
-    "h": "F91 Dudelange",
-    "a": "Levski Sofia",
-    "l1": "0-4",
-    "l2": "0-2",
-    "agg": "0-6d",
-    "sc1": "11. and 87.Ivanov, 68.Cychmeistruk",
-    "sc2": "35.Ivanov, 52.Ivankov"
-   },
-   {
-    "h": "Haka Valkeakoski",
-    "a": "Linfield",
-    "l1": "1-0",
-    "l2": "1-2 *2-2",
-    "agg": "",
-    "sc1": "56.Wilson",
-    "sc2": "85.Kovacs - 22. and 72.Ferguson"
-   },
-   {
-    "h": "KÍ (Klaksvik)",
-    "a": "Crvena zvezda (Beograd)",
-    "l1": "0-3",
-    "l2": "0-2",
-    "agg": "0-5c",
-    "sc1": "44.Drulic, 68.Stevanovic, 90.Mirkovic",
-    "sc2": "10.Boskovic, 17.Drulic"
-   },
-   {
-    "h": "Llansantffraid",
-    "a": "FC Levadia Maardu",
-    "l1": "2-2",
-    "l2": "0-4",
-    "agg": "2-6b",
-    "sc1": "62.Wright, 89.Toner - 50.Bragin, 88.Krasnopjorov",
-    "sc2": "46.Krom, 58.Fenin, 60.Celnokov, 64.Edwards og"
-   },
-   {
-    "h": "Shirak Gyumri",
-    "a": "BATE Borisov",
-    "l1": "1-1",
-    "l2": "1-2",
-    "agg": "2-3",
-    "sc1": "30.Tahmazyan - 24.Kutusau",
-    "sc2": "74.Tahmazyan - 17.Rahozkin, 58.Lasankou"
-   },
-   {
-    "h": "Skonto Riga",
-    "a": "FK Shamkir",
-    "l1": "2-1",
-    "l2": "1-4",
-    "agg": "3-5f aet",
-    "sc1": "85.Baker",
-    "sc2": "81.Nuhiji - 67.Haylock"
-   },
-   {
-    "h": "SK Tirana",
-    "a": "Zimbru Chisinau",
-    "l1": "2-3",
-    "l2": "2-3",
-    "agg": "4-6e",
-    "sc1": "14.Dede, 16.Fortuzi - 28. and 50.Berco, 45.Boret",
-    "sc2": "11.Dabulla, 26.Kenesei - 9. and 34.Oprea, 85.Boret"
-   },
-   {
-    "h": "Zalgiris Kaunas",
-    "a": "Brotnjo Citluk",
-    "l1": "4-0",
-    "l2": "0-3",
-    "agg": "4-3",
-    "sc1": "11. and 36.Ksanavicius, 17.Zuta, 85.Poutkalis",
-    "sc2": "32. and 40.Katic, 37.Juricic"
-   }
-  ]
- },
- {
-  "name": "Qualifying Phase 2",
-  "meta": "Qualifying Phase 2 (Jul 26 and Aug 2)",
-  "ties": [
-   {
-    "h": "Besiktas",
-    "a": "Levski Sofia",
-    "l1": "1-0",
-    "l2": "1-1",
-    "agg": "2-1",
-    "sc1": "81.Nouma",
-    "sc2": "35.Havutcu - 64.Markov"
-   },
-   {
-    "h": "Brøndby IF",
-    "a": "KR (Reykjavík)",
-    "l1": "3-1",
-    "l2": "0-0",
-    "agg": "3-1",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Dinamo Bucuresti",
-    "a": "Polonia Warszawa",
-    "l1": "3-4",
-    "l2": "1-3",
-    "agg": "4-7d",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Rangers (Glasgow)",
-    "a": "Zalgiris Kaunas",
-    "l1": "4-1",
-    "l2": "0-0",
-    "agg": "4-1",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Haka Valkeakoski",
-    "a": "Inter Bratislava",
-    "l1": "0-0",
-    "l2": "0-1",
-    "agg": "0-1",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Helsingborg IF",
-    "a": "BATE Borisov",
-    "l1": "0-0",
-    "l2": "3-0",
-    "agg": "3-0e",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Crvena zvezda (Beograd)",
-    "a": "Torpedo Kutaisi",
-    "l1": "4-0",
-    "l2": "0-2",
-    "agg": "4-2",
-    "sc1": "24. and 90.Drulic, 37.Boskovic, 39.Pjanovic",
-    "sc2": "41.Imedadze, 90.Dzanasija"
-   },
-   {
-    "h": "Shakhtar Donetsk",
-    "a": "FC Levadia Maardu",
-    "l1": "4-1",
-    "l2": "5-1",
-    "agg": "9-2g",
-    "sc1": "4., 16. and 57.Atelkin, 71.Bielik - 80.Rockov",
-    "sc2": "36., 31. and 79.Vorobej, 90.Atelkin, 90.Zubov - 48.Bragin"
-   },
-   {
-    "h": "SK Slavia Praha",
-    "a": "FK Shamkir",
-    "l1": "1-0",
-    "l2": "4-1",
-    "agg": "5-1f",
-    "sc1": "61.Foran - 2.Berg, 14.Wisnes, 90.Belsvik",
-    "sc2": "64.Foran - 80.Berg"
-   },
-   {
-    "h": "SK Sturm Graz",
-    "a": "Hapoel Tel Aviv",
-    "l1": "3-0",
-    "l2": "2-1",
-    "agg": "5-1",
-    "sc1": "14.Vastic, 74.Reinmayr, 90.Neukirchner",
-    "sc2": "71.Korsós, 85.Kocijan - 80.Balili"
-   },
-   {
-    "h": "Zimbru Chisinau",
-    "a": "Maribor Teatanic",
-    "l1": "2-0",
-    "l2": "0-1",
-    "agg": "2-1a",
-    "sc1": "48.Kulik, 66.Epureanu",
-    "sc2": "3.Ceh"
-   },
-   {
-    "h": "Hajduk Split",
-    "a": "Dunaferr FC",
-    "l1": "0-2",
-    "l2": "2-2",
-    "agg": "2-4c",
-    "sc1": "57.Tököli, 90.Eger",
-    "sc2": "20.Zavadszky, 87.Tököli - 9. and 28.Bilic"
-   }
-  ]
- },
- {
-  "name": "Qualifying Phase 3",
-  "meta": "Qualifying Phase 3 (Aug 9 and Aug 23)",
-  "ties": [
-   {
-    "h": "FC Tirol Innsbruck",
-    "a": "Valencia CF",
-    "l1": "0-0",
-    "l2": "1-4",
-    "agg": "1-4",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Zimbru Chisinau",
-    "a": "AC Sparta Praha",
-    "l1": "0-1",
-    "l2": "0-1",
-    "agg": "0-2f",
-    "sc1": "61.Obajdin",
-    "sc2": "57.Obajdin"
-   },
-   {
-    "h": "Brøndby IF",
-    "a": "Hamburger SV",
-    "l1": "0-2",
-    "l2": "0-0",
-    "agg": "0-2c",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Helsingborg IF",
-    "a": "Internazionale FC",
-    "l1": "1-0",
-    "l2": "0-0",
-    "agg": "1-0",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Besiktas",
-    "a": "Lokomotiv Moskva",
-    "l1": "3-0",
-    "l2": "3-1",
-    "agg": "6-1b",
-    "sc1": "10.Kahveci, 80.Nouma, 90.Karhan",
-    "sc2": "28.Nouma, 73.Kahveci, 87.Tayfur - 50.Cerevcenko"
-   },
-   {
-    "h": "Inter Bratislava",
-    "a": "Olympique Lyonnais",
-    "l1": "1-2",
-    "l2": "1-2",
-    "agg": "2-4a",
-    "sc1": "75.Sz.Németh - 50.Da Silva, 90.Delmotte",
-    "sc2": "36.Pinte - 55.Marlet, 89.Malbranque"
-   },
-   {
-    "h": "RSC Anderlecht",
-    "a": "FC do Porto",
-    "l1": "1-0",
-    "l2": "0-0",
-    "agg": "1-0",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Herfølge BK",
-    "a": "Rangers (Glasgow)",
-    "l1": "0-3",
-    "l2": "0-3",
-    "agg": "0-6",
-    "sc1": "27.Albertz, 31.Wallace, 60.Amoruso",
-    "sc2": "47.Wallace, 74.Johnston, 90.Kanchelskis"
-   },
-   {
-    "h": "Dynamo Kyiv",
-    "a": "Crvena zvezda (Beograd)",
-    "l1": "0-0",
-    "l2": "1-1 *1-1",
-    "agg": "",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Polonia Warszawa",
-    "a": "Panathinaikos",
-    "l1": "2-2",
-    "l2": "1-2",
-    "agg": "3-4g",
-    "sc1": "45.Kielbowicz, 68.Kaliszan - 11.Warzycha, 37.Fissas",
-    "sc2": "86.Bak - 30.Liberopoulos, 61.Pflipsen"
-   },
-   {
-    "h": "Leeds United",
-    "a": "TSV 1860 München",
-    "l1": "2-1",
-    "l2": "1-0",
-    "agg": "3-1",
-    "sc1": "39.Smith, 71.Harte - 90.Agostino",
-    "sc2": "46.Smith"
-   },
-   {
-    "h": "SK Sturm Graz",
-    "a": "Feyenoord",
-    "l1": "2-1",
-    "l2": "1-1",
-    "agg": "3-2b",
-    "sc1": "80.Lengyel, 87.Tököli - 51.Strand, 86.Knutsen",
-    "sc2": "17.Tököli - 4.Berg, 48.Belsvik"
-   },
-   {
-    "h": "FC Sankt Gallen",
-    "a": "Galatasaray",
-    "l1": "1-2",
-    "l2": "2-2",
-    "agg": "3-4h",
-    "sc1": "14.Amoah - 39. and 78.Ribeiro",
-    "sc2": "30.Gane, 85.Amoah - 22.Zellweger og, 28.Jardel"
-   },
-   {
-    "h": "Milan AC",
-    "a": "Dinamo Zagreb",
-    "l1": "3-1",
-    "l2": "3-0",
-    "agg": "6-1d",
-    "sc1": "21. and 59.Shevchenko, 90.Comandini - 19.Pilipovic",
-    "sc2": "23. and 42.Shevchenko, 55.José Marí"
-   },
-   {
-    "h": "Shakhtar Donetsk",
-    "a": "SK Slavia Praha",
-    "l1": "0-1",
-    "l2": "2-0",
-    "agg": "2-1d aet",
-    "sc1": "89.Ulich",
-    "sc2": "90.Vorobej, 97.Atelkin"
-   }
-  ]
- },
- {
-  "name": "Quarter-Finals",
-  "meta": "Quarter-Finals (Apr 4 and 18)",
-  "ties": [
-   {
-    "h": "Manchester United",
-    "a": "Bayern München",
-    "l1": "0-1",
-    "l2": "1-2",
-    "agg": "1-3x",
-    "sc1": "86.Paulo Segio",
-    "sc2": "49.Giggs - 5.Elber, 39.Scholl"
-   },
-   {
-    "h": "Galatasaray",
-    "a": "Real Madrid",
-    "l1": "3-2",
-    "l2": "0-3",
-    "agg": "3-5x",
-    "sc1": "47.Ümit Davala pen, 66.Hasan, 75.Jardel - 33.Helguera, 43.Makelele",
-    "sc2": "15. and 37.Raúl, 28.Helguera"
-   },
-   {
-    "h": "Leeds United",
-    "a": "Deportivo La Coruña",
-    "l1": "3-0",
-    "l2": "0-2",
-    "agg": "3-2y",
-    "sc1": "26.Harte, 51.Smith, 66.Ferdinand",
-    "sc2": "9.Djalminha pen, 73.Diego Tristán"
-   },
-   {
-    "h": "Arsenal",
-    "a": "Valencia CF",
-    "l1": "2-1",
-    "l2": "0-1",
-    "agg": "2-2*y",
-    "sc1": "58.Henry, 60.Parlour - 41.Ayala",
-    "sc2": "75.Carew"
-   }
-  ]
- },
- {
-  "name": "Semi-Finals",
-  "meta": "Semi-Finals (May 2 and 9)",
-  "ties": [
-   {
-    "h": "Leeds United",
-    "a": "Valencia CF",
-    "l1": "0-0",
-    "l2": "0-3",
-    "agg": "0-3y",
-    "sc1": "",
-    "sc2": ""
-   },
-   {
-    "h": "Real Madrid",
-    "a": "Bayern München",
-    "l1": "0-1",
-    "l2": "1-2",
-    "agg": "1-3x",
-    "sc1": "55.Elber",
-    "sc2": "18.Figo - 8.Elber, 34.Jeremies"
-   },
    {
     "h": "Universitatea Craiova",
     "a": "Pobeda Prilep",
@@ -739,6 +337,15 @@
     "sc2": "14.Melo, 54.Silva, 60.Freking"
    },
    {
+    "h": "Constellacio",
+    "a": "Rayo Vallecano",
+    "l1": "0-10",
+    "l2": "0-6",
+    "agg": "0-16",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
     "h": "Lausanne-Sports",
     "a": "Cork City",
     "l1": "1-0",
@@ -768,7 +375,7 @@
   ]
  },
  {
-  "name": "First Round",
+  "name": "First round",
   "meta": "First Round (Sep 14 and 28)",
   "ties": [
    {
@@ -802,8 +409,8 @@
     "h": "VfB Stuttgart",
     "a": "Heart of Midlothian",
     "l1": "1-0",
-    "l2": "2-3 *3-3",
-    "agg": "",
+    "l2": "2-3",
+    "agg": "*3-3",
     "sc1": "35.Balakov",
     "sc2": "38.Hosny, 58.Bordon - 17.Naysmith, 61.Petric, 83.Cameron"
    },
@@ -1206,7 +813,7 @@
   ]
  },
  {
-  "name": "Second Round",
+  "name": "Second round",
   "meta": "Second Round (Oct 26 and Nov 9)",
   "ties": [
    {
@@ -1231,8 +838,8 @@
     "h": "Internazionale FC",
     "a": "Vitesse (Arnhem)",
     "l1": "0-0",
-    "l2": "1-1 *1-1",
-    "agg": "",
+    "l2": "1-1",
+    "agg": "*1-1",
     "sc1": "",
     "sc2": ""
    },
@@ -1348,8 +955,8 @@
     "h": "Rayo Vallecano",
     "a": "Viborg FF",
     "l1": "1-0",
-    "l2": "1-2 *2-2",
-    "agg": "",
+    "l2": "1-2",
+    "agg": "*2-2",
     "sc1": "18.Quevedo Garcia",
     "sc2": "78.Sanchez - 30. and 86.Fernandez"
    },
@@ -1428,7 +1035,7 @@
   ]
  },
  {
-  "name": "Third Round",
+  "name": "Third round",
   "meta": "Third Round (Nov 23 and Dec 7)",
   "ties": [
    {
@@ -1482,6 +1089,15 @@
     "l1": "4-3",
     "l2": "3-1",
     "agg": "7-4",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "CD Alavés (Vitoria)",
+    "a": "Rosenborg BK (Trondheim) Nor",
+    "l1": "1-1",
+    "l2": "3-1",
+    "agg": "4-2",
     "sc1": "55.Moreno - ??.????",
     "sc2": "19.Johnson og, 37.Vucko, 61.Moreno - 89.Skammelsrud pen"
    },
@@ -1569,7 +1185,7 @@
   ]
  },
  {
-  "name": "Fourth Round",
+  "name": "Fourth round",
   "meta": "Fourth Round (Feb 15 and 22)",
   "ties": [
    {
@@ -1621,8 +1237,8 @@
     "h": "PSV (Eindhoven)",
     "a": "Parma",
     "l1": "2-1",
-    "l2": "2-3 *4-4",
-    "agg": "",
+    "l2": "2-3",
+    "agg": "*4-4",
     "sc1": "24.Ooijer, 73.Rommedahl - 66.M´Boma",
     "sc2": "32.Rommedahl, 45.Kezman - 64. pen and 69.Milosevic, 90.Montano"
    },
@@ -1647,7 +1263,7 @@
   ]
  },
  {
-  "name": "Quarter-Finals",
+  "name": "Quarter-finals",
   "meta": "Quarter-Finals (Mar 8 and 15)",
   "ties": [
    {
@@ -1663,8 +1279,8 @@
     "h": "FC Barcelona",
     "a": "RC Celta (Vigo)",
     "l1": "2-1",
-    "l2": "2-3 *4-4",
-    "agg": "",
+    "l2": "2-3",
+    "agg": "*4-4",
     "sc1": "12. and 54.Kluivert - 68.Coira Lojo",
     "sc2": "29. and 43.Rivaldo - 34.Catanha, 64.Gustavo Lopez pen, 90.Mostovoj"
    },
@@ -1689,7 +1305,7 @@
   ]
  },
  {
-  "name": "Semi-Finals",
+  "name": "Semi-finals",
   "meta": "Semi-Finals (Apr 5 and 19)",
   "ties": [
    {

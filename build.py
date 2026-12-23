@@ -279,9 +279,10 @@ COMPS = [
    note="Complete from the round of 16 to the final: both legs of every tie, the aggregates, the scorers and the final. Not carried: the preliminary rounds before the last sixteen, lineups, and video."),
 
  dict(id="uefa-cup", name="UEFA Cup", short="UEFA Cup", region="Europe", group="European",
-   format="Knockout · two legs", status="mapped",
-   facts=[("Chelsea","Entered"),("Liverpool","Entered")],
-   intro="The UEFA Cup ran through the season with two-legged rounds.", note="Mapped, not built."),
+   format="Two-legged knockout, one match in the final", status="open",
+   facts=[("Winner","Liverpool"),("Final","5&#8211;4 after extra time v Alav&#233;s")],
+   intro="The UEFA Cup ran through the season with two-legged rounds; Liverpool won it in Dortmund in May.",
+   note="Built: 143 ties from the qualifying round to the final, with the final's goal list."),
 
  dict(id="intertoto", name="UEFA Intertoto Cup", short="Intertoto", region="Europe", group="European",
    format="Summer qualifying route into the UEFA Cup", status="mapped", facts=[],
@@ -2249,6 +2250,109 @@ def build_caf():
     print("caf built:", len(clubs), "clubs")
 
 
+def build_uefa_cup():
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "uefa2001.json")))
+    rounds = {r["name"]: r for r in d}
+
+    def legrow(dl, h, a, hs, as_, sc):
+        row = (f'<div style="display:flex;justify-content:space-between;gap:14px;padding:10px 0;'
+               f'border-top:1px solid rgba(255,255,255,.06);font-size:14px">'
+               f'<span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;'
+               f'color:var(--dim);min-width:72px">{dl}</span>'
+               f'<span style="flex:1">{esc(h)}</span>'
+               f'<span style="font-weight:600;color:var(--brass)">{hs}&#8211;{as_}</span>'
+               f'<span style="flex:1;text-align:right">{esc(a)}</span></div>')
+        if sc:
+            row += (f'<div style="font-size:11.5px;color:var(--dim);padding:0 0 10px;line-height:1.5">{esc(sc)}</div>')
+        return row
+
+    def round_html(name, label, no):
+        r = rounds.get(name)
+        if not r: return ""
+        out = (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2>'
+               f'<div class="fill"></div><div class="meta">{len(r["ties"])} ties</div></div>')
+        for i, t in enumerate(r["ties"], 1):
+            agg = re.sub(r"[a-z]", "", t["agg"]).strip()
+            note = ""
+            if t["agg"].endswith("p"): note = " &#183; on penalties"
+            elif "*" in t["agg"]: note = " &#183; away goals"
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(t["h"])} v {esc(t["a"])}</div>'
+                    f'<div class="ko-agg">{agg} on aggregate{note}</div></div>'
+                    + legrow("first leg", t["h"], t["a"], t["l1"][0], t["l1"][-1], t["sc1"])
+                    + legrow("second leg", t["a"], t["h"], t["l2"][0], t["l2"][-1], t["sc2"])
+                    + '</div>')
+        return out
+
+    goals = [("4&#8242;","1&#8211;0","Markus Babbel"),("16&#8242;","2&#8211;0","Steven Gerrard"),
+             ("27&#8242;","2&#8211;1","Iv&#225;n Alonso"),("41&#8242;","3&#8211;1","Gary McAllister (pen)"),
+             ("48&#8242;","3&#8211;2","Javi Moreno"),("51&#8242;","3&#8211;3","Javi Moreno"),
+             ("73&#8242;","4&#8211;3","Robbie Fowler"),("89&#8242;","4&#8211;4","Jordi Cruijff"),
+             ("116&#8242;","5&#8211;4","Delfi Gel&#237; (own goal)")]
+    goals_html = "".join(f'<div style="display:flex;gap:16px;padding:7px 0;border-top:1px solid rgba(255,255,255,.06);font-size:13.5px">'
+                         f'<span style="font-family:var(--mono);font-size:11px;color:var(--dim);min-width:44px">{m}</span>'
+                         f'<span style="font-family:var(--mono);font-size:11px;color:var(--brass);min-width:56px">{s}</span>'
+                         f'<span>{p}</span></div>' for m, s, p in goals)
+
+    ALAVES = "Deportivo Alavés"
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Westfalenstadion, Dortmund &#183; 16 May 2001</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Liverpool</span>{crest("Liverpool", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">5&#8211;4</div>
+        <div class="fc-t">{crest(ALAVES, root="../", cls="fc-cr")}<span>Alav&#233;s</span></div>
+      </div>
+      <div class="fc-sub">After extra time &#183; golden goal</div>
+    </div>
+    <div style="margin-top:20px">{goals_html}</div>"""
+
+    parts = ""
+    for i, (key, label) in enumerate([("Qualifying round","Qualifying round"),("First round","First round"),
+                                      ("Second round","Second round"),("Third round","Third round"),
+                                      ("Fourth round","Fourth round"),("Quarter-finals","Quarter-finals"),
+                                      ("Semi-finals","Semi-finals")], 2):
+        parts += round_html(key, label, i)
+
+    clubs = set()
+    for r in d:
+        for t in r["ties"]:
+            clubs.add(t["h"]); clubs.add(t["a"])
+    clubs.discard(""); clubs = sorted(clubs)
+
+    facts = [("Clubs", str(len(clubs))), ("Ties", "143"), ("Format", "Two-legged knockout, one match in the final"),
+             ("Winner", "Liverpool"), ("Final", "5&#8211;4 after extra time")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2000-01.html">Season 2000/01</a> <span>/</span> <a href="../season-2000-01.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Europe</span></div>
+  <h1>UEFA<br>Cup</h1>
+  <div class="comp-sub">143 ties from the qualifying round to the final &#183; August 2000 &#8212; May 2001</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Dortmund &#183; 16 May 2001</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Liverpool led 3&#8211;1 at half time and were still level at 4&#8211;4 when the match went into extra time. Delfi Gel&#237; turned Gary McAllister's cross into his own net in the 116th minute for the golden goal, and Liverpool had the cup in their first European final since Heysel.</p>
+  {parts}
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie of the competition is here with both legs, the aggregate and the scorers, and the final carries its full goal list. Not carried: lineups except the final's, attendances for anything but the final, and video &#8212; no verified footage of these matches has been checked yet, so no match row carries a watch slot. Some aggregates carry the source's note that a tie was settled on away goals or penalties; those are marked where the source states them.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date and scorer from the RSSSF archive of the 2000/01 European cups. Single source &#8212; not yet cross-checked against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2000/01</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2000-01.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("UEFA Cup 2000/01 — Anno Zero", body, root="../", active="season")
+    open(os.path.join(OUT, "c", "uefa-cup.html"), "w").write(doc)
+    print("uefa cup built:", len(clubs), "clubs")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup()
     print("built:", sorted(os.listdir(OUT)))
