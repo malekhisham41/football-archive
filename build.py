@@ -390,7 +390,7 @@ def hero_home():
       <div class="standfirst" id="selLine">The season as it began.<br>Nothing after it has happened yet.</div>
       <div class="hero-meta">
         <a class="cta" id="selCta" href="season-2000-01.html"><span id="ctaText">Open 2000/01</span><span class="arrow">&#8594;</span></a>
-        <div class="hero-note" id="selNote"><b>One season is open.</b>Pick a year on the rail below.<br>The rest open when their research is done.</div>
+        <div class="hero-note" id="selNote"><b>Two seasons are open.</b><a href="season-2001-02.html" style="color:var(--brass);margin-left:6px">2001/02 &#8594;</a><br>The rest open when their research is done.</div>
       </div>
     </div>
   </div>
@@ -402,7 +402,7 @@ def hero_home():
     <div class="v">2000 &#8594; 2026</div>
   </div>
   <div class="sel-grid" id="rail">{years}</div>
-  <div class="sel-note"><b>27 seasons</b><br>1 open<br>26 in research</div>
+  <div class="sel-note"><b>27 seasons</b><br>2 open<br>25 in research</div>
 </section>
 """
 
@@ -3160,6 +3160,162 @@ def build_arab_cup():
     print("arab cup built")
 
 
+def build_pl_season(season_label, rounds_file, table_file, out_name, season_page, opened, final_day, champions):
+    """Build a Premier League page for a season from parsed RSSSF data."""
+    import json
+    rounds = json.load(open(os.path.join(OUT, "data", rounds_file)))
+    table = json.load(open(os.path.join(OUT, "data", table_file)))
+    rout = ""
+    for r in rounds:
+        ds = " &#8212; ".join(r["dates"]) if r["dates"] else ""
+        ms = ""
+        for i, m in enumerate(r["matches"], 1):
+            segs = (m["scorers"] or "").split(";")
+            hg = parse_goals(segs[0]) if segs[0].strip() else []
+            ag = parse_goals(segs[1]) if len(segs) > 1 and segs[1].strip() else []
+            detail = f"""<div class="pm-more">
+            <div class="pm-gh">{goal_lines(hg, 'h') or '<span class="g">Scorers not in the source</span>'}</div>
+            <div class="pm-ht"></div>
+            <div class="pm-ga">{goal_lines(ag, 'a') or '<span class="g">Scorers not in the source</span>'}</div>
+          </div>"""
+            slots = wbtn(None, "No full match") + wbtn(None, "No highlights")
+            ms += f"""<details class="pm">
+          <summary>
+            <div class="pm-n">{i:02d}</div>
+            <div class="pm-h"><span class="pm-tn">{esc(m['h'])}</span>{crest(m['h'], cls='pm-cr')}</div>
+            <div class="pm-sc">{m['hs']}&#8211;{m['as']}</div>
+            <div class="pm-a">{crest(m['a'], cls='pm-cr')}<span class="pm-tn">{esc(m['a'])}</span></div>
+            <div class="pm-caret">&#9656;</div>
+            <div class="pm-w">{slots}</div>
+          </summary>
+          {detail}
+        </details>"""
+        op = " open" if r["round"] == 1 else ""
+        rid = ' id="gw1"' if r["round"] == 1 else ""
+        rout += f"""<details class="rnd"{op}{rid}><summary><span class="rn">Gameweek {r['round']}</span><span class="rd">{ds}</span><span class="rc">{len(r['matches'])} matches</span></summary>
+        <div class="gw-body">{ms}
+          <div class="gw-stand" data-r="{r['round']}"><div class="stand-k">Table after gameweek {r['round']}</div></div>
+        </div>
+      </details>"""
+    trows = ""
+    for t in table:
+        gd = t["gf"] - t["ga"]
+        trows += f"""<tr><td class="pos">{t['pos']}</td><td class="l"><span class="cnm">{crest(t['team'])}<span>{esc(t['team'])}</span></span></td>
+          <td>{t['p']}</td><td>{t['w']}</td><td>{t['d']}</td><td>{t['l']}</td>
+          <td>{t['gf']}</td><td>{t['ga']}</td><td>{gd:+d}</td><td class="pts">{t['pts']}</td></tr>"""
+    cg = ""
+    for i, t in enumerate(table, 1):
+        cg += f"""<div class="cg"><div class="no">{i:02d}</div>
+          <div><div class="cn2">{crest(t['team'])}<div class="n">{esc(t['team'])}</div></div></div></div>"""
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../{season_page}">Season {season_label}</a> <span>/</span> <a href="../{season_page}#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic &#183; England</span></div>
+  <h1>Premier League</h1>
+  <div class="comp-sub">20 clubs &#183; 38 rounds &#183; 380 matches &#183; {opened} &#8212; {final_day}</div>
+  <a class="cta" href="#gw1" style="margin-top:26px"><span>Start at gameweek 1</span><span class="arrow">&#8594;</span></a>
+  <div class="facts-row">
+    <div class="fact"><div class="k">Clubs</div><div class="v">20</div></div>
+    <div class="fact"><div class="k">Matches</div><div class="v">380, all present</div></div>
+    <div class="fact"><div class="k">Opened</div><div class="v">{opened}</div></div>
+    <div class="fact"><div class="k">Final day</div><div class="v">{final_day}</div></div>
+    <div class="fact"><div class="k">Champions</div><div class="v">{champions}</div></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="sec-head"><div class="no">01</div><h2>The final table</h2><div class="fill"></div>
+    <div class="meta">After gameweek 38 &#183; the end of the season</div></div>
+  <table class="pl-tbl">
+    <thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead>
+    <tbody>{trows}</tbody>
+  </table>
+
+  <div class="sec-head"><div class="no">02</div><h2>The 20 clubs</h2><div class="fill"></div>
+    <div class="meta">As they finished</div></div>
+  <div class="clubgrid">{cg}</div>
+
+  <div class="sec-head"><div class="no">03</div><h2>The 38 rounds</h2><div class="fill"></div>
+    <div class="meta">380 matches &#183; every result</div></div>
+  <p class="lede">Every match of the season in the order it was played. Tap any match for who scored.</p>
+  <div class="rounds">{rout}</div>
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 380 results with dates and scorers, the final table and the table after each round. Not carried on this page yet: the squad lists and transfer lists for these 20 clubs, the half-time scores, attendances, and watch links &#8212; no footage has been checked for this season, so every match row says so rather than guessing. The club pages linked from 2000/01 are that season's squads and are not linked here for that reason.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>All 380 results, dates and scorers from the RSSSF archive of the 2001/02 English season, and the final table from the same file. Single source so far: not yet cross-checked match by match against a second archive, which the 2000/01 page has been.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season {season_label}</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../{season_page}" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    payload = {"teams": sorted({m["h"] for r in rounds for m in r["matches"]}),
+               "rounds": [{"n": r["round"], "matches": [[m["h"], m["a"], m["hs"], m["as"]] for m in r["matches"]]} for r in rounds]}
+    import json as _json
+    data_js = "<script>const PLDATA = " + _json.dumps(payload, ensure_ascii=False) + ";</script>"
+    doc = page("Premier League %s — Anno Zero" % season_label, body + data_js + PL_JS, root="../", active="season")
+    open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
+    print(out_name, "built:", len(rounds), "rounds,", len(table), "clubs")
+
+
+SEASON2_COMPS = [
+  ("Premier League", "England", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/premier-league-2001-02.html"),
+  ("Champions League", "Europe", "Not built yet", "mapped", ""),
+  ("La Liga", "Spain", "Not built yet", "mapped", ""),
+  ("Egyptian Premier League", "Egypt", "Not built yet", "mapped", ""),
+  ("Egypt Cup", "Egypt", "Not built yet", "mapped", ""),
+  ("CAF Champions League 2002", "Africa", "Not built yet", "mapped", ""),
+  ("FA Cup", "England", "Not built yet", "mapped", ""),
+  ("League Cup", "England", "Not built yet", "mapped", ""),
+  ("Copa del Rey", "Spain", "Not built yet", "mapped", ""),
+  ("UEFA Cup", "Europe", "Not built yet", "mapped", ""),
+  ("World Cup 2002", "Korea and Japan", "Not built yet", "mapped", ""),
+  ("AFCON 2002", "Mali", "Not built yet", "mapped", ""),
+]
+
+
+def build_season_2002():
+    rows = ""
+    for name, region, fmt, st, href in SEASON2_COMPS:
+        label = "Open" if st == "open" else "In build"
+        tag = "a" if href else "div"
+        attr = f' href="{href}"' if href else ""
+        rows += (f'<{tag} class="comp"{attr}><div class="cn">{name}</div><div class="cr">{region}</div>'
+                 f'<div class="cf">{fmt}</div><div class="st {st}">{label}</div></{tag}>')
+    open_count = sum(1 for c in SEASON2_COMPS if c[3] == "open")
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="index.html">Anno Zero</a> <span>/</span> Seasons</div>
+  <div class="kicker"><div class="rule"></div><span>Season</span></div>
+  <h1>2001<em>/02</em></h1>
+  <div class="comp-sub">The second season &#183; the Premier League is open, the rest follow</div>
+  <div class="facts-row">
+    <div class="fact"><div class="k">Competitions open</div><div class="v">{open_count} of {len(SEASON2_COMPS)}</div></div>
+    <div class="fact"><div class="k">Champions</div><div class="v">Arsenal</div></div>
+    <div class="fact"><div class="k">Opened</div><div class="v">18 August 2001</div></div>
+    <div class="fact"><div class="k">Final day</div><div class="v">11 May 2002</div></div>
+    <div class="fact"><div class="k">Status</div><div class="v">In build</div></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="competitions"><div class="no">01</div><h2>The competitions</h2><div class="fill"></div>
+    <div class="meta">{open_count} open &#183; {len(SEASON2_COMPS) - open_count} to come</div></div>
+  <div class="comp-group">{rows}</div>
+  <div class="note" style="margin-top:44px"><div class="k">Where this season stands</div>
+    <p>The Premier League is complete: all 380 results with scorers, the final table, the table after every round, and all 20 clubs. The rest of the season is being built in the same order as 2000/01 and each competition opens here as it lands. Nothing is listed as open until it is built &#8212; a competition that shows "In build" has no page yet, and the season page says so rather than showing an empty one.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Results and tables from the RSSSF archive of the 2001/02 English season. Single source so far for this season.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>All seasons</h3><p>Choose a season.</p></div>
+    <div class="lock"><b>Next</b><a href="index.html" style="color:var(--brass)">Back to the seasons &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Season 2001/02 — Anno Zero", body, root="", active="season")
+    open(os.path.join(OUT, "season-2001-02.html"), "w").write(doc)
+    print("season 2001/02 built:", open_count, "open")
+
+
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup()
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002()
     print("built:", sorted(os.listdir(OUT)))
