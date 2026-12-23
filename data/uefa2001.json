@@ -1,0 +1,1720 @@
+[
+ {
+  "name": "Qualifying Phase 1",
+  "meta": "Qualifying Phase 1 (Jul 12 and 19)",
+  "ties": [
+   {
+    "h": "Birkirkara",
+    "a": "KR (Reykjavík)",
+    "l1": "1-2",
+    "l2": "1-4",
+    "agg": "2-6a",
+    "sc1": "45.Nwoko - 47.Sigthorsson, 72.Julisson",
+    "sc2": "52.Spiteri - 16.Winnie, 45.Benediktsson, 58. and 63.Sigthorsson"
+   },
+   {
+    "h": "F91 Dudelange",
+    "a": "Levski Sofia",
+    "l1": "0-4",
+    "l2": "0-2",
+    "agg": "0-6d",
+    "sc1": "11. and 87.Ivanov, 68.Cychmeistruk",
+    "sc2": "35.Ivanov, 52.Ivankov"
+   },
+   {
+    "h": "Haka Valkeakoski",
+    "a": "Linfield",
+    "l1": "1-0",
+    "l2": "1-2 *2-2",
+    "agg": "",
+    "sc1": "56.Wilson",
+    "sc2": "85.Kovacs - 22. and 72.Ferguson"
+   },
+   {
+    "h": "KÍ (Klaksvik)",
+    "a": "Crvena zvezda (Beograd)",
+    "l1": "0-3",
+    "l2": "0-2",
+    "agg": "0-5c",
+    "sc1": "44.Drulic, 68.Stevanovic, 90.Mirkovic",
+    "sc2": "10.Boskovic, 17.Drulic"
+   },
+   {
+    "h": "Llansantffraid",
+    "a": "FC Levadia Maardu",
+    "l1": "2-2",
+    "l2": "0-4",
+    "agg": "2-6b",
+    "sc1": "62.Wright, 89.Toner - 50.Bragin, 88.Krasnopjorov",
+    "sc2": "46.Krom, 58.Fenin, 60.Celnokov, 64.Edwards og"
+   },
+   {
+    "h": "Shirak Gyumri",
+    "a": "BATE Borisov",
+    "l1": "1-1",
+    "l2": "1-2",
+    "agg": "2-3",
+    "sc1": "30.Tahmazyan - 24.Kutusau",
+    "sc2": "74.Tahmazyan - 17.Rahozkin, 58.Lasankou"
+   },
+   {
+    "h": "Skonto Riga",
+    "a": "FK Shamkir",
+    "l1": "2-1",
+    "l2": "1-4",
+    "agg": "3-5f aet",
+    "sc1": "85.Baker",
+    "sc2": "81.Nuhiji - 67.Haylock"
+   },
+   {
+    "h": "SK Tirana",
+    "a": "Zimbru Chisinau",
+    "l1": "2-3",
+    "l2": "2-3",
+    "agg": "4-6e",
+    "sc1": "14.Dede, 16.Fortuzi - 28. and 50.Berco, 45.Boret",
+    "sc2": "11.Dabulla, 26.Kenesei - 9. and 34.Oprea, 85.Boret"
+   },
+   {
+    "h": "Zalgiris Kaunas",
+    "a": "Brotnjo Citluk",
+    "l1": "4-0",
+    "l2": "0-3",
+    "agg": "4-3",
+    "sc1": "11. and 36.Ksanavicius, 17.Zuta, 85.Poutkalis",
+    "sc2": "32. and 40.Katic, 37.Juricic"
+   }
+  ]
+ },
+ {
+  "name": "Qualifying Phase 2",
+  "meta": "Qualifying Phase 2 (Jul 26 and Aug 2)",
+  "ties": [
+   {
+    "h": "Besiktas",
+    "a": "Levski Sofia",
+    "l1": "1-0",
+    "l2": "1-1",
+    "agg": "2-1",
+    "sc1": "81.Nouma",
+    "sc2": "35.Havutcu - 64.Markov"
+   },
+   {
+    "h": "Brøndby IF",
+    "a": "KR (Reykjavík)",
+    "l1": "3-1",
+    "l2": "0-0",
+    "agg": "3-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Dinamo Bucuresti",
+    "a": "Polonia Warszawa",
+    "l1": "3-4",
+    "l2": "1-3",
+    "agg": "4-7d",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Rangers (Glasgow)",
+    "a": "Zalgiris Kaunas",
+    "l1": "4-1",
+    "l2": "0-0",
+    "agg": "4-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Haka Valkeakoski",
+    "a": "Inter Bratislava",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Helsingborg IF",
+    "a": "BATE Borisov",
+    "l1": "0-0",
+    "l2": "3-0",
+    "agg": "3-0e",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Crvena zvezda (Beograd)",
+    "a": "Torpedo Kutaisi",
+    "l1": "4-0",
+    "l2": "0-2",
+    "agg": "4-2",
+    "sc1": "24. and 90.Drulic, 37.Boskovic, 39.Pjanovic",
+    "sc2": "41.Imedadze, 90.Dzanasija"
+   },
+   {
+    "h": "Shakhtar Donetsk",
+    "a": "FC Levadia Maardu",
+    "l1": "4-1",
+    "l2": "5-1",
+    "agg": "9-2g",
+    "sc1": "4., 16. and 57.Atelkin, 71.Bielik - 80.Rockov",
+    "sc2": "36., 31. and 79.Vorobej, 90.Atelkin, 90.Zubov - 48.Bragin"
+   },
+   {
+    "h": "SK Slavia Praha",
+    "a": "FK Shamkir",
+    "l1": "1-0",
+    "l2": "4-1",
+    "agg": "5-1f",
+    "sc1": "61.Foran - 2.Berg, 14.Wisnes, 90.Belsvik",
+    "sc2": "64.Foran - 80.Berg"
+   },
+   {
+    "h": "SK Sturm Graz",
+    "a": "Hapoel Tel Aviv",
+    "l1": "3-0",
+    "l2": "2-1",
+    "agg": "5-1",
+    "sc1": "14.Vastic, 74.Reinmayr, 90.Neukirchner",
+    "sc2": "71.Korsós, 85.Kocijan - 80.Balili"
+   },
+   {
+    "h": "Zimbru Chisinau",
+    "a": "Maribor Teatanic",
+    "l1": "2-0",
+    "l2": "0-1",
+    "agg": "2-1a",
+    "sc1": "48.Kulik, 66.Epureanu",
+    "sc2": "3.Ceh"
+   },
+   {
+    "h": "Hajduk Split",
+    "a": "Dunaferr FC",
+    "l1": "0-2",
+    "l2": "2-2",
+    "agg": "2-4c",
+    "sc1": "57.Tököli, 90.Eger",
+    "sc2": "20.Zavadszky, 87.Tököli - 9. and 28.Bilic"
+   }
+  ]
+ },
+ {
+  "name": "Qualifying Phase 3",
+  "meta": "Qualifying Phase 3 (Aug 9 and Aug 23)",
+  "ties": [
+   {
+    "h": "FC Tirol Innsbruck",
+    "a": "Valencia CF",
+    "l1": "0-0",
+    "l2": "1-4",
+    "agg": "1-4",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Zimbru Chisinau",
+    "a": "AC Sparta Praha",
+    "l1": "0-1",
+    "l2": "0-1",
+    "agg": "0-2f",
+    "sc1": "61.Obajdin",
+    "sc2": "57.Obajdin"
+   },
+   {
+    "h": "Brøndby IF",
+    "a": "Hamburger SV",
+    "l1": "0-2",
+    "l2": "0-0",
+    "agg": "0-2c",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Helsingborg IF",
+    "a": "Internazionale FC",
+    "l1": "1-0",
+    "l2": "0-0",
+    "agg": "1-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Besiktas",
+    "a": "Lokomotiv Moskva",
+    "l1": "3-0",
+    "l2": "3-1",
+    "agg": "6-1b",
+    "sc1": "10.Kahveci, 80.Nouma, 90.Karhan",
+    "sc2": "28.Nouma, 73.Kahveci, 87.Tayfur - 50.Cerevcenko"
+   },
+   {
+    "h": "Inter Bratislava",
+    "a": "Olympique Lyonnais",
+    "l1": "1-2",
+    "l2": "1-2",
+    "agg": "2-4a",
+    "sc1": "75.Sz.Németh - 50.Da Silva, 90.Delmotte",
+    "sc2": "36.Pinte - 55.Marlet, 89.Malbranque"
+   },
+   {
+    "h": "RSC Anderlecht",
+    "a": "FC do Porto",
+    "l1": "1-0",
+    "l2": "0-0",
+    "agg": "1-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Herfølge BK",
+    "a": "Rangers (Glasgow)",
+    "l1": "0-3",
+    "l2": "0-3",
+    "agg": "0-6",
+    "sc1": "27.Albertz, 31.Wallace, 60.Amoruso",
+    "sc2": "47.Wallace, 74.Johnston, 90.Kanchelskis"
+   },
+   {
+    "h": "Dynamo Kyiv",
+    "a": "Crvena zvezda (Beograd)",
+    "l1": "0-0",
+    "l2": "1-1 *1-1",
+    "agg": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Polonia Warszawa",
+    "a": "Panathinaikos",
+    "l1": "2-2",
+    "l2": "1-2",
+    "agg": "3-4g",
+    "sc1": "45.Kielbowicz, 68.Kaliszan - 11.Warzycha, 37.Fissas",
+    "sc2": "86.Bak - 30.Liberopoulos, 61.Pflipsen"
+   },
+   {
+    "h": "Leeds United",
+    "a": "TSV 1860 München",
+    "l1": "2-1",
+    "l2": "1-0",
+    "agg": "3-1",
+    "sc1": "39.Smith, 71.Harte - 90.Agostino",
+    "sc2": "46.Smith"
+   },
+   {
+    "h": "SK Sturm Graz",
+    "a": "Feyenoord",
+    "l1": "2-1",
+    "l2": "1-1",
+    "agg": "3-2b",
+    "sc1": "80.Lengyel, 87.Tököli - 51.Strand, 86.Knutsen",
+    "sc2": "17.Tököli - 4.Berg, 48.Belsvik"
+   },
+   {
+    "h": "FC Sankt Gallen",
+    "a": "Galatasaray",
+    "l1": "1-2",
+    "l2": "2-2",
+    "agg": "3-4h",
+    "sc1": "14.Amoah - 39. and 78.Ribeiro",
+    "sc2": "30.Gane, 85.Amoah - 22.Zellweger og, 28.Jardel"
+   },
+   {
+    "h": "Milan AC",
+    "a": "Dinamo Zagreb",
+    "l1": "3-1",
+    "l2": "3-0",
+    "agg": "6-1d",
+    "sc1": "21. and 59.Shevchenko, 90.Comandini - 19.Pilipovic",
+    "sc2": "23. and 42.Shevchenko, 55.José Marí"
+   },
+   {
+    "h": "Shakhtar Donetsk",
+    "a": "SK Slavia Praha",
+    "l1": "0-1",
+    "l2": "2-0",
+    "agg": "2-1d aet",
+    "sc1": "89.Ulich",
+    "sc2": "90.Vorobej, 97.Atelkin"
+   }
+  ]
+ },
+ {
+  "name": "Quarter-Finals",
+  "meta": "Quarter-Finals (Apr 4 and 18)",
+  "ties": [
+   {
+    "h": "Manchester United",
+    "a": "Bayern München",
+    "l1": "0-1",
+    "l2": "1-2",
+    "agg": "1-3x",
+    "sc1": "86.Paulo Segio",
+    "sc2": "49.Giggs - 5.Elber, 39.Scholl"
+   },
+   {
+    "h": "Galatasaray",
+    "a": "Real Madrid",
+    "l1": "3-2",
+    "l2": "0-3",
+    "agg": "3-5x",
+    "sc1": "47.Ümit Davala pen, 66.Hasan, 75.Jardel - 33.Helguera, 43.Makelele",
+    "sc2": "15. and 37.Raúl, 28.Helguera"
+   },
+   {
+    "h": "Leeds United",
+    "a": "Deportivo La Coruña",
+    "l1": "3-0",
+    "l2": "0-2",
+    "agg": "3-2y",
+    "sc1": "26.Harte, 51.Smith, 66.Ferdinand",
+    "sc2": "9.Djalminha pen, 73.Diego Tristán"
+   },
+   {
+    "h": "Arsenal",
+    "a": "Valencia CF",
+    "l1": "2-1",
+    "l2": "0-1",
+    "agg": "2-2*y",
+    "sc1": "58.Henry, 60.Parlour - 41.Ayala",
+    "sc2": "75.Carew"
+   }
+  ]
+ },
+ {
+  "name": "Semi-Finals",
+  "meta": "Semi-Finals (May 2 and 9)",
+  "ties": [
+   {
+    "h": "Leeds United",
+    "a": "Valencia CF",
+    "l1": "0-0",
+    "l2": "0-3",
+    "agg": "0-3y",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Real Madrid",
+    "a": "Bayern München",
+    "l1": "0-1",
+    "l2": "1-2",
+    "agg": "1-3x",
+    "sc1": "55.Elber",
+    "sc2": "18.Figo - 8.Elber, 34.Jeremies"
+   },
+   {
+    "h": "Universitatea Craiova",
+    "a": "Pobeda Prilep",
+    "l1": "1-1",
+    "l2": "0-1",
+    "agg": "1-2",
+    "sc1": "31.Papura - 90.Zdraveski",
+    "sc2": "78.Zdraveski"
+   },
+   {
+    "h": "SS Folgore (Falciano)",
+    "a": "FC Basel",
+    "l1": "1-5",
+    "l2": "0-7",
+    "agg": "1-12j",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Neftchi Baku",
+    "a": "HIT Nova Gorica",
+    "l1": "1-0",
+    "l2": "1-3",
+    "agg": "2-3",
+    "sc1": "1.Husseinov",
+    "sc2": "62.Musaev - 11. and 87.Zlogar, 90.Gutalj"
+   },
+   {
+    "h": "SK Rapid (Wien)",
+    "a": "Teuta Durrës",
+    "l1": "2-0",
+    "l2": "4-0",
+    "agg": "6-0l",
+    "sc1": "50.Wagner, 77.Schöttel",
+    "sc2": "21.Lagonikakis, 26. and 76.Wetl, 66.Wagner"
+   },
+   {
+    "h": "Club Brugge KV",
+    "a": "FC Flora Tallinn",
+    "l1": "4-1",
+    "l2": "2-0",
+    "agg": "6-1r",
+    "sc1": "40. and 53.Fadiga, 79.Mendoza Acevedo, 83.Verheyen - 20.Saviauk",
+    "sc2": "23.Vermant, 82.Martens"
+   },
+   {
+    "h": "ÍBV (Vestmannaeyjar)",
+    "a": "Heart of Midlothian",
+    "l1": "0-2",
+    "l2": "0-3",
+    "agg": "0-5",
+    "sc1": "48.Severin, 66.Jackson",
+    "sc2": "6.McSwegan, 19.Tomaschek, 39.O´Neill"
+   },
+   {
+    "h": "AB (København)",
+    "a": "B36 (Tórshavn)",
+    "l1": "8-0",
+    "l2": "1-0",
+    "agg": "9-0",
+    "sc1": "33.Michaelsen, 45.Johansen, 48.Daugaard Hansen, 57. and 58.Sule, 67. and 70.Rasmussen, 69.Bjur",
+    "sc2": "70.Nielsen"
+   },
+   {
+    "h": "Coleraine",
+    "a": "Örgryte IS (Göteborg)",
+    "l1": "1-2",
+    "l2": "0-1",
+    "agg": "1-3",
+    "sc1": "59.McLaughlin - 8.Hemberg, 82.Johansson",
+    "sc2": "45.Kuhn"
+   },
+   {
+    "h": "Ararat Yerevan",
+    "a": "1.FC Kosice",
+    "l1": "2-3",
+    "l2": "1-1",
+    "agg": "3-4g",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Napredak Krusevac",
+    "a": "Tulevik Viljandi",
+    "l1": "5-1",
+    "l2": "1-1",
+    "agg": "6-2m",
+    "sc1": "6. and 20.Belic, 23., 45. and 83.Kojicic - 48.Ustritskij",
+    "sc2": "45.Belic - 37.Ustritskij"
+   },
+   {
+    "h": "MTK-Hungária (Budapest)",
+    "a": "Jokerit Helsinki",
+    "l1": "1-0",
+    "l2": "4-2",
+    "agg": "5-2",
+    "sc1": "6.Illés",
+    "sc2": "20. and 88.Ferenczi, 58.Illés, 74.Kuttor - 63.Hyryläinen, 83.Sumiala"
+   },
+   {
+    "h": "Vorskla Poltava",
+    "a": "Rabotnicki Skopje",
+    "l1": "2-0",
+    "l2": "2-0",
+    "agg": "4-0",
+    "sc1": "34.Kobzar, 65.Melascenko",
+    "sc2": "9.Melascenko, 47.Kobzar"
+   },
+   {
+    "h": "ÍA (Akranes)",
+    "a": "AA Gent",
+    "l1": "0-3",
+    "l2": "2-3",
+    "agg": "2-6b",
+    "sc1": "34.Schepens, 80.Pedersen, 90.Olcese",
+    "sc2": "8.Hinriksson, 43.Reynisson - 17. and 72.Kaklamanos, 65.Cipi"
+   },
+   {
+    "h": "Bangor City",
+    "a": "Halmstad BK",
+    "l1": "0-7",
+    "l2": "0-4",
+    "agg": "0-11i",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "FK Ventspils",
+    "a": "Vasas (Budapest)",
+    "l1": "2-1",
+    "l2": "1-3",
+    "agg": "3-4",
+    "sc1": "18. and 44.Landyrev - 87.Szili",
+    "sc2": "6.Bezborodov - 14.Kabát, 75. and 102.Peto"
+   },
+   {
+    "h": "Jeunesse d'Esch",
+    "a": "Celtic",
+    "l1": "0-4",
+    "l2": "0-7",
+    "agg": "0-11k",
+    "sc1": "37. and 57.Moravèík, 62.Larsson, 80.Lambert",
+    "sc2": "12., 14. and 15. Burchill, 20. and 46.Berkovic, 53.Riseth, 71.Petrov"
+   },
+   {
+    "h": "FK Drnovice",
+    "a": "Buducnost Banovici",
+    "l1": "3-0",
+    "l2": "1-0",
+    "agg": "4-0",
+    "sc1": "45.Zavadil, 66. and 72.Cupák",
+    "sc2": "70.Gomes"
+   },
+   {
+    "h": "Tomori Berat",
+    "a": "APOEL (Levkosia)",
+    "l1": "2-3",
+    "l2": "0-2",
+    "agg": "2-5c",
+    "sc1": "60.Lako, 90.Fani - 23.Obiku, 25.Scoric, 37.Ijasoumi",
+    "sc2": "24.Ijasoumi, 30.Obiku"
+   },
+   {
+    "h": "Rapid Bucuresti",
+    "a": "MIKA Ashtarak",
+    "l1": "3-0",
+    "l2": "0-1",
+    "agg": "3-1n",
+    "sc1": "37.Iencsi, 40.Maldarasanu, 90.Constantin",
+    "sc2": "77.Nikolyan"
+   },
+   {
+    "h": "WIT Georgia Tbilisi",
+    "a": "Beitar Jerusalem",
+    "l1": "0-3",
+    "l2": "1-1",
+    "agg": "1-4",
+    "sc1": "30.Mizrahi, 60.Ganon, 90.Rosso",
+    "sc2": "65.Melkadze - 47.Sandor"
+   },
+   {
+    "h": "Omonia (Levkosia)",
+    "a": "Neftohimik Burgas",
+    "l1": "0-0",
+    "l2": "1-2",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Zeljeznicar Sarajevo",
+    "a": "Wisla Kraków",
+    "l1": "0-0",
+    "l2": "1-3",
+    "agg": "1-3",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Sheriff Tiraspol",
+    "a": "Olimpija Ljubljana",
+    "l1": "0-0",
+    "l2": "0-3",
+    "agg": "0-3",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Kapaz (Gänjä)",
+    "a": "Antalyaspor",
+    "l1": "0-2",
+    "l2": "0-5",
+    "agg": "0-7a",
+    "sc1": "37.Kinali, 51.Andjelkovic",
+    "sc2": "3.Kinali, 50. and 88.Music, 67.Cakir, 76.Kariklar"
+   },
+   {
+    "h": "Zalgiris Vilnius",
+    "a": "Ruch Chorzów",
+    "l1": "2-1",
+    "l2": "0-6",
+    "agg": "2-7",
+    "sc1": "33.Saulenas, 55.Vileniskis - 14.Paluch",
+    "sc2": "14.Paluch, 37.Bizacki, 43. and 45.Jikia, 78.Surma, 86.Mizia"
+   },
+   {
+    "h": "Aberdeen",
+    "a": "Bohemians (Dublin)",
+    "l1": "1-2",
+    "l2": "1-0",
+    "agg": "2-2*",
+    "sc1": "62.Winters - 81.Maher, 87.Molloy",
+    "sc2": "69.Morrison og"
+   },
+   {
+    "h": "GÍ (Gøtu)",
+    "a": "IFK Norrköping",
+    "l1": "0-2",
+    "l2": "1-2",
+    "agg": "1-4h",
+    "sc1": "55.Wallerstedt, 86.Bergström",
+    "sc2": "49.Olsen - 40.Flodström, 56.Andersson"
+   },
+   {
+    "h": "Metalurgs Liepaja",
+    "a": "SK Brann (Bergen)",
+    "l1": "1-1",
+    "l2": "0-1",
+    "agg": "1-2",
+    "sc1": "80.Solonicins - 5.Karadas",
+    "sc2": "69.Razanauskas"
+   },
+   {
+    "h": "Slavia Mazyr",
+    "a": "Maccabi Haifa",
+    "l1": "1-1",
+    "l2": "0-0",
+    "agg": "1-1*",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Slovan Bratislava",
+    "a": "Lokomotivi Tbilisi",
+    "l1": "2-0",
+    "l2": "2-0",
+    "agg": "4-0",
+    "sc1": "37.Jancula, 70.Hrncar",
+    "sc2": "37.Meszaros, 80.Gögh"
+   },
+   {
+    "h": "Sliema Wanderers",
+    "a": "Partizan Beograd",
+    "l1": "2-1",
+    "l2": "1-4",
+    "agg": "3-5f",
+    "sc1": "10.Sylla, ,72.Busutill - 35.Ilic",
+    "sc2": "90.Turner - 4., 32. and 45.Ilic, 60.Rankovic"
+   },
+   {
+    "h": "Constructorul Chisinau",
+    "a": "CSKA Sofia",
+    "l1": "2-3",
+    "l2": "0-8",
+    "agg": "2-11d",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "AIK (Solna)",
+    "a": "FK Homel'",
+    "l1": "1-0",
+    "l2": "2-0",
+    "agg": "3-0o",
+    "sc1": "28.Asper",
+    "sc2": "71.Alm, 87.Mattiasson"
+   },
+   {
+    "h": "HJK (Helsinki)",
+    "a": "CS Grevenmacher",
+    "l1": "4-1",
+    "l2": "0-2",
+    "agg": "4-3e",
+    "sc1": "3.Pires Vieira, 18.Roiha, 78.Eremenko, 83.Haarala - 56.Huss",
+    "sc2": "58.Rodrigues da Cruz, 90.Thill"
+   },
+   {
+    "h": "Glentoran",
+    "a": "Lillestrøm SK",
+    "l1": "0-3",
+    "l2": "0-1",
+    "agg": "0-4",
+    "sc1": "20.Powell, 37.Berntsen, 53.Sundgot",
+    "sc2": "61.Powell"
+   },
+   {
+    "h": "Ekranas Panevezys",
+    "a": "Lierse SK",
+    "l1": "0-3",
+    "l2": "0-4",
+    "agg": "0-7p",
+    "sc1": "3.Claey, 6.van Meir, 78.Cavens",
+    "sc2": "7.Claeys, 47. and 89.Snoeckx, 60.Spiteri"
+   },
+   {
+    "h": "Boavista FC (Porto)",
+    "a": "Barry Town",
+    "l1": "2-0",
+    "l2": "3-0",
+    "agg": "5-0",
+    "sc1": "22.Silva, 40.Melo",
+    "sc2": "14.Melo, 54.Silva, 60.Freking"
+   },
+   {
+    "h": "Lausanne-Sports",
+    "a": "Cork City",
+    "l1": "1-0",
+    "l2": "1-0",
+    "agg": "2-0",
+    "sc1": "89.Horjak",
+    "sc2": "62.Gobet"
+   },
+   {
+    "h": "Rijeka",
+    "a": "Valletta",
+    "l1": "3-2",
+    "l2": "5-4",
+    "agg": "8-6q aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Amica Wronki",
+    "a": "FC Vaduz",
+    "l1": "3-0",
+    "l2": "3-3",
+    "agg": "6-3",
+    "sc1": "34.Kryszalowicz, 78.Dawidowski, 89.Król",
+    "sc2": "14.Andraszak, 23.Król, 83.Zienczuk - 8.Wegmann, 43.Slekys, 75.Polverino"
+   }
+  ]
+ },
+ {
+  "name": "First Round",
+  "meta": "First Round (Sep 14 and 28)",
+  "ties": [
+   {
+    "h": "Zimbru Chisinau",
+    "a": "Hertha BSC",
+    "l1": "1-2",
+    "l2": "0-2",
+    "agg": "1-4e",
+    "sc1": "1.Epureanu - 11.Preetz, 64.Daei",
+    "sc2": "23.Hartmann, 26.Daei"
+   },
+   {
+    "h": "Antalyaspor",
+    "a": "SV Werder Bremen",
+    "l1": "2-0",
+    "l2": "0-6",
+    "agg": "2-6",
+    "sc1": "43.Gaudino, 67.Atilla Birlik",
+    "sc2": "55., 58. and 65.Ailton, 8.Wicky, 41.Bode, 51.Stalteri"
+   },
+   {
+    "h": "Bohemians (Dublin)",
+    "a": "1.FC Kaiserslautern",
+    "l1": "1-3",
+    "l2": "1-0",
+    "agg": "2-3a",
+    "sc1": "90.Crowe pen - 72.Reich, 76.Christov, 79.Tare",
+    "sc2": "37.Crowe"
+   },
+   {
+    "h": "VfB Stuttgart",
+    "a": "Heart of Midlothian",
+    "l1": "1-0",
+    "l2": "2-3 *3-3",
+    "agg": "",
+    "sc1": "35.Balakov",
+    "sc2": "38.Hosny, 58.Bordon - 17.Naysmith, 61.Petric, 83.Cameron"
+   },
+   {
+    "h": "FK Drnovice",
+    "a": "TSV 1860 München",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1b",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Lokomotiv Moskva",
+    "a": "Neftohimik Burgas",
+    "l1": "4-2",
+    "l2": "0-0",
+    "agg": "4-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "IFK Norrköping",
+    "a": "Slovan Liberec",
+    "l1": "2-2",
+    "l2": "1-2",
+    "agg": "3-4c",
+    "sc1": "33.Flodström, 79.Andersson - 70.Lazzaro, 77.Nezmar",
+    "sc2": "55.Bjurström - 62.Jùn, 64.Nezmar"
+   },
+   {
+    "h": "Rapid Bucuresti",
+    "a": "Liverpool",
+    "l1": "0-1",
+    "l2": "0-0",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "FC Zürich",
+    "a": "RC Genk",
+    "l1": "1-2",
+    "l2": "0-2",
+    "agg": "1-4",
+    "sc1": "64.Bartlett - 52.Paas, 90.Ban",
+    "sc2": "31.Daerden, 90.Hendrikx"
+   },
+   {
+    "h": "SCT Olimpija Ljubljana",
+    "a": "RCD Espanyol",
+    "l1": "2-1",
+    "l2": "0-2",
+    "agg": "2-3",
+    "sc1": "15.Jukic, 45.Rakovic - 44.Galca pen",
+    "sc2": "15.Posse, 26.Manel"
+   },
+   {
+    "h": "Vorskla Poltava",
+    "a": "Boavista FC (Porto)",
+    "l1": "1-2",
+    "l2": "1-2",
+    "agg": "2-4",
+    "sc1": "38.Melascenko - 50.Jorge Couto, 89.Silva",
+    "sc2": "50.Onopko - 28.E.Sanchez, 37.Rogerio pen"
+   },
+   {
+    "h": "Brøndby IF",
+    "a": "NK Osijek",
+    "l1": "1-2",
+    "l2": "0-0",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Ruch Chorzów",
+    "a": "Internazionale FC",
+    "l1": "0-3",
+    "l2": "1-4",
+    "agg": "1-7",
+    "sc1": "62.Seedorf, 66.Recoba, 71.Keane",
+    "sc2": "86.Skwara - 6.Recoba pen, 41. and 88.Seedorf, 90.Colombo"
+   },
+   {
+    "h": "Pobeda Prilep",
+    "a": "Parma",
+    "l1": "0-2",
+    "l2": "0-4",
+    "agg": "0-6f",
+    "sc1": "23.Conceicao, 74.Di Vaio",
+    "sc2": "39.Montano, 55. and 78.Bonazzoli, 88.Di Vaio"
+   },
+   {
+    "h": "Lausanne-Sports",
+    "a": "Torpedo Moskva",
+    "l1": "3-2",
+    "l2": "2-0",
+    "agg": "5-2",
+    "sc1": "22. and 48.Kuzba, 51.Mazzoni - 14.Gaskin, 33.Litvinov",
+    "sc2": "29.Kuzba, 62.Puce"
+   },
+   {
+    "h": "RC Celta (Vigo)",
+    "a": "NK Rijeka",
+    "l1": "0-0",
+    "l2": "1-0",
+    "agg": "1-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Leicester City",
+    "a": "Crvena zvezda Beograd",
+    "l1": "1-1",
+    "l2": "1-3",
+    "agg": "2-4l",
+    "sc1": "43.Taggart - 2.Acimovic",
+    "sc2": "41.Mustafa - 22. and 71.Drulic, 47.Gvozdenovic"
+   },
+   {
+    "h": "Roda JC (Kerkrade)",
+    "a": "Inter Bratislava",
+    "l1": "0-2",
+    "l2": "1-2",
+    "agg": "1-4d",
+    "sc1": "22.Sz.Németh, 69.Babnic",
+    "sc2": "53.Tchoutang - 38.Babnic, 43.Sz.Németh"
+   },
+   {
+    "h": "Kryvbas Kryvyi Rih",
+    "a": "FC Nantes",
+    "l1": "0-1",
+    "l2": "0-5",
+    "agg": "0-6",
+    "sc1": "81.Ziani",
+    "sc2": "8., 33. and 54.Moldovan, 34.Da Rocha, 64.Gillet"
+   },
+   {
+    "h": "PAOK (Thessaloniki)",
+    "a": "Beitar Jerusalem",
+    "l1": "3-1",
+    "l2": "3-3",
+    "agg": "6-4",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "SK Slavia Praha",
+    "a": "AB (København)",
+    "l1": "3-0",
+    "l2": "2-0",
+    "agg": "5-0",
+    "sc1": "30. and 74.Kuchaø, 53.T.Doek",
+    "sc2": "46.Dostálek, 90.T.Doek"
+   },
+   {
+    "h": "SK Rapid Wien",
+    "a": "Örgryte IS (Göteborg)",
+    "l1": "3-0",
+    "l2": "1-1",
+    "agg": "4-1c",
+    "sc1": "20.Wagner, 27.Savicevic, 79.Ratajczyk",
+    "sc2": "61.Wagner - 73.Johansson"
+   },
+   {
+    "h": "AA Gent",
+    "a": "Ajax",
+    "l1": "0-6",
+    "l2": "0-3",
+    "agg": "0-9c",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Lillestrøm SK",
+    "a": "Dynamo Moskva",
+    "l1": "3-1",
+    "l2": "1-2",
+    "agg": "4-3",
+    "sc1": "8. and 13.Kristinsson, 68.Kihlberg - 42.Romascenko",
+    "sc2": "71.Sundgot - 25.Romascenko, 44.Stanjuk"
+   },
+   {
+    "h": "1.FC Kosice",
+    "a": "Grazer AK",
+    "l1": "2-3",
+    "l2": "0-0",
+    "agg": "2-3b",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "CSKA Sofia",
+    "a": "MTK-Hungária (Budapest)",
+    "l1": "1-2",
+    "l2": "1-0",
+    "agg": "2-2*",
+    "sc1": "7.Janev - 50.Ferenczi, 70.Kuttor",
+    "sc2": "85.Mircev pen"
+   },
+   {
+    "h": "CD Alavés (Vitoria)",
+    "a": "Gaziantepspor",
+    "l1": "0-0",
+    "l2": "4-3",
+    "agg": "4-3",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "FC Tirol Innsbruck",
+    "a": "Fiorentina",
+    "l1": "3-1",
+    "l2": "2-2",
+    "agg": "5-3",
+    "sc1": "29. and 50.Gilewicz, 45.Baur pen - 54.Mijatovic",
+    "sc2": "8.Mair, 87.Gilewicz - 25.Mijatovic, 62.Camara"
+   },
+   {
+    "h": "Club Brugge KV",
+    "a": "APOEL (Levkosia)",
+    "l1": "2-0",
+    "l2": "1-0",
+    "agg": "3-0",
+    "sc1": "37.Simons, 63.Mendoza",
+    "sc2": "30.Mendoza"
+   },
+   {
+    "h": "CSKA Moskva",
+    "a": "Viborg FF",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1k aet",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Celtic",
+    "a": "HJK (Helsinki)",
+    "l1": "2-0",
+    "l2": "1-2",
+    "agg": "3-2",
+    "sc1": "14. and 25.Larsson",
+    "sc2": "108.Sutton - 42. and 76.Roiha"
+   },
+   {
+    "h": "FC Gueugnon",
+    "a": "Iraklis (Thessaloniki)",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "FC Sankt Gallen",
+    "l1": "1-0",
+    "l2": "0-2",
+    "agg": "1-2j",
+    "sc1": "25.Panucci",
+    "sc2": "19.Müller, 35.Amoah"
+   },
+   {
+    "h": "Real Zaragoza",
+    "a": "Wisla Kraków",
+    "l1": "4-1",
+    "l2": "1-4",
+    "agg": "5-5",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Molde FK",
+    "a": "Rayo Vallecano",
+    "l1": "0-1",
+    "l2": "1-1",
+    "agg": "1-2",
+    "sc1": "16.Perez",
+    "sc2": "74.Hulsker - 37.Sanchez pen"
+   },
+   {
+    "h": "HIT Nova Gorica",
+    "a": "Roma",
+    "l1": "1-4",
+    "l2": "0-7",
+    "agg": "1-11",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "AIK (Solna)",
+    "a": "Herfølge BK",
+    "l1": "0-1",
+    "l2": "1-1",
+    "agg": "1-2",
+    "sc1": "23.Falck",
+    "sc2": "50.Novakovic pen - 96.Jensen"
+   },
+   {
+    "h": "Vitesse (Arnhem)",
+    "a": "Maccabi Haifa",
+    "l1": "3-0",
+    "l2": "1-2",
+    "agg": "4-2",
+    "sc1": "19.Martel, 63.Peeters, 90.Amoah",
+    "sc2": "90.Amoah - 68.Zano, 88.Attar"
+   },
+   {
+    "h": "Vasas (Budapest)",
+    "a": "AEK (Athinai)",
+    "l1": "2-2",
+    "l2": "0-2",
+    "agg": "2-4c",
+    "sc1": "89.Peto, 90.Komódi - 47.Peto og, 50.Nikolaidis",
+    "sc2": "27.Maladenis, 30.Nikolaidis pen"
+   },
+   {
+    "h": "Partizan Beograd",
+    "a": "FC Porto",
+    "l1": "1-1",
+    "l2": "0-1",
+    "agg": "1-2",
+    "sc1": "24.Rankovic - 89.Renivaldo",
+    "sc2": "90.Drulovic"
+   },
+   {
+    "h": "Alania Vladikavkaz",
+    "a": "Amica Wronki",
+    "l1": "0-3",
+    "l2": "0-2",
+    "agg": "0-5",
+    "sc1": "45.Kryszalowicz, 49.Krol, 89.Zienczuk",
+    "sc2": "37.Kryszalovicz, 73.Sobocinski"
+   },
+   {
+    "h": "Halmstad BK",
+    "a": "SL Benfica",
+    "l1": "2-1",
+    "l2": "2-2",
+    "agg": "4-3",
+    "sc1": "35.M.Svensson, 57.Selakovic - 40.Hooijdonk",
+    "sc2": "32.Gustafson, 88.Selakovic - 24.Hooijdonk, 90.Monteiro"
+   },
+   {
+    "h": "Dunaferr SE",
+    "a": "Feyenoord",
+    "l1": "0-1",
+    "l2": "1-3",
+    "agg": "1-4g",
+    "sc1": "60.Molnar og",
+    "sc2": "88.Tököli - 17.de Haan, 47.Kornejev, 83.van Vossen"
+   },
+   {
+    "h": "Lierse SK",
+    "a": "Girondins Bordeaux",
+    "l1": "0-0",
+    "l2": "1-5",
+    "agg": "1-5b",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Polonia Warszawa",
+    "a": "Udinese",
+    "l1": "0-1",
+    "l2": "0-2",
+    "agg": "0-3h",
+    "sc1": "55.Warley",
+    "sc2": "32.Bertotto, 90.Muzzi"
+   },
+   {
+    "h": "FC Basel",
+    "a": "SK Brann (Bergen)",
+    "l1": "3-2",
+    "l2": "4-4",
+    "agg": "7-6i",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Napredak Krusevac",
+    "a": "OFI (Iraklion)",
+    "l1": "0-0",
+    "l2": "0-6",
+    "agg": "0-6",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Slovan Bratislava",
+    "a": "Dinamo Zagreb",
+    "l1": "0-3",
+    "l2": "1-1",
+    "agg": "1-4",
+    "sc1": "38.Mujcin, 61.Cvitanovic, 90.Pilipovic",
+    "sc2": "5.Sedlák - 70.Mujcin"
+   }
+  ]
+ },
+ {
+  "name": "Second Round",
+  "meta": "Second Round (Oct 26 and Nov 9)",
+  "ties": [
+   {
+    "h": "Hertha BSC",
+    "a": "Amica Wronki",
+    "l1": "3-1",
+    "l2": "1-1",
+    "agg": "4-2c",
+    "sc1": "8.Preetz, 46.Beinlich, 65.Reiss - 87.Piskula",
+    "sc2": "67.Veit, 54.Król"
+   },
+   {
+    "h": "SV Werder Bremen",
+    "a": "RC Genk",
+    "l1": "4-1",
+    "l2": "5-2",
+    "agg": "9-3b",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Internazionale FC",
+    "a": "Vitesse (Arnhem)",
+    "l1": "0-0",
+    "l2": "1-1 *1-1",
+    "agg": "",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Crvena zvezda Beograd",
+    "a": "RC Celta (Vigo)",
+    "l1": "1-0",
+    "l2": "0-3",
+    "agg": "1-3e",
+    "sc1": "62.Drulic",
+    "sc2": "15., 38. and 90.Drulic - 23. and 70.Quedes da Silva, 50. and 65.P.Lopez, 55.McCarthy"
+   },
+   {
+    "h": "NK Osijek",
+    "a": "SK Rapid Wien",
+    "l1": "2-1",
+    "l2": "2-0",
+    "agg": "4-1d",
+    "sc1": "26. and 90.Bjelica - 36.Radovic",
+    "sc2": "14.Bjelica, 90.Jukic"
+   },
+   {
+    "h": "OFI (Iraklion)",
+    "a": "SK Slavia Praha",
+    "l1": "2-2",
+    "l2": "1-4",
+    "agg": "3-6",
+    "sc1": "41.Kolitsidakis, 78.Pereira da Silva - 31.R.Neèas, 68.K.Rada",
+    "sc2": "60.Munoz - 70., 78. and 89.Zelenka, 62.Kuchaø"
+   },
+   {
+    "h": "AEK (Athinai)",
+    "a": "Herfølge BK",
+    "l1": "5-0",
+    "l2": "1-2",
+    "agg": "6-2c",
+    "sc1": "48., 52., 64. and 75.Nikolaidis, 61.Zikos",
+    "sc2": "33.Petkov - 1.Jakobsen, 47.Hermansen"
+   },
+   {
+    "h": "FC Basel",
+    "a": "Feyenoord",
+    "l1": "1-2",
+    "l2": "0-1",
+    "agg": "1-3",
+    "sc1": "62.Tchouga - 59.Kalou, 83.Bosvelt",
+    "sc2": "3.Kalou"
+   },
+   {
+    "h": "Halmstad BK",
+    "a": "TSV 1860 München",
+    "l1": "3-2",
+    "l2": "1-3",
+    "agg": "4-5c",
+    "sc1": "13.Svensson, 33.Selakovic, 56.Andersson - 35.Max, 38.Hässler",
+    "sc2": "26.Hansson - 7. and 84.Max, 45.Agostino"
+   },
+   {
+    "h": "Parma",
+    "a": "Dinamo Zagreb",
+    "l1": "2-0",
+    "l2": "0-1",
+    "agg": "2-1",
+    "sc1": "61. and 79.Amoroso",
+    "sc2": "32.Sokota"
+   },
+   {
+    "h": "RCD Espanyol",
+    "a": "Grazer AK",
+    "l1": "4-0",
+    "l2": "0-1",
+    "agg": "4-1",
+    "sc1": "15.Tamudo Montero, 20.Galca, 30. and 45.Gonzalez Soriano",
+    "sc2": "65.Ehmann"
+   },
+   {
+    "h": "Liverpool",
+    "a": "Slovan Liberec",
+    "l1": "1-0",
+    "l2": "3-2",
+    "agg": "4-2",
+    "sc1": "87.Heskey",
+    "sc2": "31.Barmby, 76.Heskey, 82.Owen - 9.Stajner, 85.Breda"
+   },
+   {
+    "h": "Lausanne-Sports",
+    "a": "Ajax",
+    "l1": "1-0",
+    "l2": "2-2",
+    "agg": "3-2",
+    "sc1": "38.Mazzoni",
+    "sc2": "37.Mazzoni, 75.Kuzba - 16.Arveladze, 77.van der Gun"
+   },
+   {
+    "h": "Wisla Kraków",
+    "a": "FC Porto",
+    "l1": "0-0",
+    "l2": "0-3",
+    "agg": "0-3",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "FC Tirol Innsbruck",
+    "a": "VfB Stuttgart",
+    "l1": "1-0",
+    "l2": "1-3",
+    "agg": "2-3",
+    "sc1": "54.Mair",
+    "sc2": "60.Brzeczek - 7.Schneider, 17. and 44.Ganea"
+   },
+   {
+    "h": "Rayo Vallecano",
+    "a": "Viborg FF",
+    "l1": "1-0",
+    "l2": "1-2 *2-2",
+    "agg": "",
+    "sc1": "18.Quevedo Garcia",
+    "sc2": "78.Sanchez - 30. and 86.Fernandez"
+   },
+   {
+    "h": "FC Nantes",
+    "a": "MTK-Hungária (Budapest)",
+    "l1": "2-1",
+    "l2": "1-0",
+    "agg": "3-1",
+    "sc1": "63.Aristouy, 79.Gillet - 28.Illés",
+    "sc2": "85.Monterrubio"
+   },
+   {
+    "h": "Udinese",
+    "a": "PAOK (Thessaloniki)",
+    "l1": "1-0",
+    "l2": "0-3",
+    "agg": "1-3b aet",
+    "sc1": "90.Margiotta",
+    "sc2": "73. and 102.Camps, 108.Frousos"
+   },
+   {
+    "h": "Boavista FC (Porto)",
+    "a": "Roma",
+    "l1": "0-1",
+    "l2": "1-1",
+    "agg": "1-2",
+    "sc1": "73.Montella",
+    "sc2": "54.Ventura - 8.Nakata"
+   },
+   {
+    "h": "Girondins Bordeaux",
+    "a": "Celtic",
+    "l1": "1-1",
+    "l2": "2-1",
+    "agg": "3-2",
+    "sc1": "21.Dugarry - 24.Larsson",
+    "sc2": "80. and 116.Laslandes - 54.Petta"
+   },
+   {
+    "h": "Lokomotiv Moskva",
+    "a": "Inter Bratislava",
+    "l1": "1-0",
+    "l2": "2-1",
+    "agg": "3-1",
+    "sc1": "37.Loskov",
+    "sc2": "31.Cugajnov, 68.Dzanasija - 47.Cisovsky"
+   },
+   {
+    "h": "Iraklis (Thessaloniki)",
+    "a": "1.FC Kaiserslautern",
+    "l1": "1-3",
+    "l2": "3-2",
+    "agg": "4-5a",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Club Brugge KV",
+    "a": "FC Sankt Gallen",
+    "l1": "2-1",
+    "l2": "1-1",
+    "agg": "3-2",
+    "sc1": "53.Lembi, 76.Vermant - 28.Amoah",
+    "sc2": "90.Mendoza - 19.Amoah"
+   },
+   {
+    "h": "Lillestrøm SK",
+    "a": "CD Alavés (Vitoria)",
+    "l1": "1-3",
+    "l2": "2-2",
+    "agg": "3-5",
+    "sc1": "84.Helland - 2.Hegona Zubiaur, 22.Télezz, 47.Contra",
+    "sc2": "5.Strand, 51.Sögard - 1.Mocelin, 70.Dyone Roig"
+   }
+  ]
+ },
+ {
+  "name": "Third Round",
+  "meta": "Third Round (Nov 23 and Dec 7)",
+  "ties": [
+   {
+    "h": "Rangers",
+    "a": "1.FC Kaiserslautern",
+    "l1": "1-0",
+    "l2": "0-3",
+    "agg": "1-3b",
+    "sc1": "88.Albertz",
+    "sc2": "8.Klose, 65.Buck, 79.Lokvenc"
+   },
+   {
+    "h": "NK Osijek",
+    "a": "SK Slavia Praha",
+    "l1": "2-0",
+    "l2": "1-5",
+    "agg": "3-5",
+    "sc1": "32.Turkovic, 81.Neretljak",
+    "sc2": "45.Turkovic - 16. and 53.T.Doek, 29. and 90.Zelenka, 90.Kuchaø"
+   },
+   {
+    "h": "Bayer Leverkusen",
+    "a": "AEK (Athinai)",
+    "l1": "4-4",
+    "l2": "0-2",
+    "agg": "4-6",
+    "sc1": "24. and 41.Kirsten, 48.Kovac, 90.Ramelow - 5.Lakis, 46. and 79.Navas, 54.Tsartas pen",
+    "sc2": "17.Navas, 49.Tsartas"
+   },
+   {
+    "h": "Club Brugge KV",
+    "a": "FC Barcelona",
+    "l1": "0-2",
+    "l2": "1-1",
+    "agg": "1-3",
+    "sc1": "23.Rivaldo, 30.Kluivert",
+    "sc2": "26.Verheyen - 15.Rivaldo pen"
+   },
+   {
+    "h": "Hertha BSC",
+    "a": "Internazionale FC",
+    "l1": "0-0",
+    "l2": "1-2",
+    "agg": "1-2a",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "FC Nantes",
+    "a": "Lausanne-Sports",
+    "l1": "4-3",
+    "l2": "3-1",
+    "agg": "7-4",
+    "sc1": "55.Moreno - ??.????",
+    "sc2": "19.Johnson og, 37.Vucko, 61.Moreno - 89.Skammelsrud pen"
+   },
+   {
+    "h": "Feyenoord",
+    "a": "VfB Stuttgart",
+    "l1": "2-2",
+    "l2": "1-2",
+    "agg": "3-4c",
+    "sc1": "10.Tomasson, 45.Santiago - 36.Dundee, 76.Ganea",
+    "sc2": "70.Paauwe - 28.Melssner, 89.Balakov"
+   },
+   {
+    "h": "Parma",
+    "a": "TSV 1860 München",
+    "l1": "2-2",
+    "l2": "2-0",
+    "agg": "4-2c",
+    "sc1": "1.Appiah, 11.Micoud - 79.Týce, 89.Beierle",
+    "sc2": "72.Amoroso, 87.Conceicao"
+   },
+   {
+    "h": "Girondins Bordeaux",
+    "a": "SV Werder Bremen",
+    "l1": "4-1",
+    "l2": "0-0",
+    "agg": "4-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Shakhtar Donetsk",
+    "a": "RC Celta (Vigo)",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "PSV (Eindhoven)",
+    "a": "PAOK (Thessaloniki)",
+    "l1": "3-0",
+    "l2": "1-0",
+    "agg": "4-0",
+    "sc1": "3.Bruggink, 15. and 44.Kezman",
+    "sc2": "44.Bruggink"
+   },
+   {
+    "h": "Roma",
+    "a": "Hamburger SV",
+    "l1": "1-0",
+    "l2": "3-0",
+    "agg": "4-0",
+    "sc1": "32.Guigou",
+    "sc2": "25.Aldair, 58.Delvecchio, 60.Samuel"
+   },
+   {
+    "h": "Olympiakos (Peraías)",
+    "a": "Liverpool",
+    "l1": "2-2",
+    "l2": "0-2",
+    "agg": "2-4",
+    "sc1": "65. and 89.Alexandris - 38.Barmby, 66.Gerrard",
+    "sc2": "28.Heskey, 60.Barmby"
+   },
+   {
+    "h": "Lokomotiv Moskva",
+    "a": "Rayo Vallecano",
+    "l1": "0-0",
+    "l2": "0-2",
+    "agg": "0-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "RCD Espanyol",
+    "a": "FC Porto",
+    "l1": "0-2",
+    "l2": "0-0",
+    "agg": "0-2",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Fourth Round",
+  "meta": "Fourth Round (Feb 15 and 22)",
+  "ties": [
+   {
+    "h": "FC Porto",
+    "a": "FC Nantes",
+    "l1": "3-1",
+    "l2": "1-2",
+    "agg": "4-3",
+    "sc1": "16.Esquerdinha pen, 59.Gillet og, 85.Secretario - 14.Ahamada",
+    "sc2": "35.Pena - 69.Vahiura, 74.Arman"
+   },
+   {
+    "h": "AEK (Athinai)",
+    "a": "FC Barcelona",
+    "l1": "0-1",
+    "l2": "0-5",
+    "agg": "0-6",
+    "sc1": "42.Luis Enrique",
+    "sc2": "22., 30. and 59.Luis Enrique, 55.Rivaldo, 88.Gerard"
+   },
+   {
+    "h": "VfB Stuttgart",
+    "a": "RC Celta (Vigo)",
+    "l1": "0-0",
+    "l2": "1-2",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Roma",
+    "a": "Liverpool",
+    "l1": "0-2",
+    "l2": "1-0",
+    "agg": "1-2",
+    "sc1": "46. and 72.Owen",
+    "sc2": "70.Guigou"
+   },
+   {
+    "h": "CD Alavés (Vitoria)",
+    "a": "Internazionale FC",
+    "l1": "3-3",
+    "l2": "2-0",
+    "agg": "5-3",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "PSV (Eindhoven)",
+    "a": "Parma",
+    "l1": "2-1",
+    "l2": "2-3 *4-4",
+    "agg": "",
+    "sc1": "24.Ooijer, 73.Rommedahl - 66.M´Boma",
+    "sc2": "32.Rommedahl, 45.Kezman - 64. pen and 69.Milosevic, 90.Montano"
+   },
+   {
+    "h": "SK Slavia Praha",
+    "a": "1.FC Kaiserslautern",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Rayo Vallecano",
+    "a": "Girondins Bordeaux",
+    "l1": "4-1",
+    "l2": "2-1",
+    "agg": "6-2",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarter-Finals",
+  "meta": "Quarter-Finals (Mar 8 and 15)",
+  "ties": [
+   {
+    "h": "1.FC Kaiserslautern",
+    "a": "PSV (Eindhoven)",
+    "l1": "1-0",
+    "l2": "1-0",
+    "agg": "2-0x",
+    "sc1": "31.Koch",
+    "sc2": "70.Basler pen"
+   },
+   {
+    "h": "FC Barcelona",
+    "a": "RC Celta (Vigo)",
+    "l1": "2-1",
+    "l2": "2-3 *4-4",
+    "agg": "",
+    "sc1": "12. and 54.Kluivert - 68.Coira Lojo",
+    "sc2": "29. and 43.Rivaldo - 34.Catanha, 64.Gustavo Lopez pen, 90.Mostovoj"
+   },
+   {
+    "h": "CD Alavés (Vitoria)",
+    "a": "Rayo Vallecano",
+    "l1": "3-0",
+    "l2": "1-2",
+    "agg": "4-2",
+    "sc1": "30.Azkoitia Gabiola, 79.Eggen, 80.Vucko",
+    "sc2": "9.Cruyff - 41.Quevedo Garcia, 80.Cembranos"
+   },
+   {
+    "h": "FC Porto",
+    "a": "Liverpool",
+    "l1": "0-0",
+    "l2": "0-2",
+    "agg": "0-2",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Semi-Finals",
+  "meta": "Semi-Finals (Apr 5 and 19)",
+  "ties": [
+   {
+    "h": "FC Barcelona",
+    "a": "Liverpool",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "CD Alavés (Vitoria)",
+    "a": "1.FC Kaiserslautern",
+    "l1": "5-1",
+    "l2": "4-1",
+    "agg": "9-2",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "meta": "Final (Westfalenstadion, Dortmund, May 16)",
+  "ties": []
+ }
+]

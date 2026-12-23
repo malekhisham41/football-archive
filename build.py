@@ -991,7 +991,7 @@ def crest(club, root="../", cls="crest"):
     if slug and os.path.exists(os.path.join(OUT, "assets", "crests", slug + ".png")):
         extra = " cd" if slug in DARK_CRESTS else ""
         return f'<img class="{cls}{extra}" src="{root}assets/crests/{slug}.png" alt="" loading="lazy">'
-    words = [w for w in club.replace("-", " ").split() if w]
+    words = [w for w in club.replace("-", " ").replace("(", " ").replace(")", " ").split() if w and w[0].isalnum()]
     init = "".join(w[0] for w in words[:2]).upper() if words else "?"
     return f'<span class="{cls} mono" aria-hidden="true">{init}</span>'
 

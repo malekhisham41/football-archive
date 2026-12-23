@@ -815,6 +815,8 @@ details.pm.nowatch{padding-bottom:4px}
   font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.02em;
   width:22px;height:22px;flex:0 0 auto}
 .pm-cr.mono{width:20px;height:20px;font-size:8px}
+.pl-tbl .crest.mono{width:16px;height:16px;font-size:6.5px;letter-spacing:0;padding:0}
+@media(max-width:760px){.pl-tbl .crest.mono{width:14px;height:14px;font-size:6px}}
 .fc-cr.mono{width:26px;height:26px;font-size:9px}
 @media(max-width:640px){.pm-more .pm-ga{text-align:left}.pm-more .pm-ga .gt{text-align:left}}
 
