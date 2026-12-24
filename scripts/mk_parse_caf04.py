@@ -1,0 +1,6 @@
+s = open('/workspace/site/scripts/parse_caf03.py').read()
+s = s.replace("afcup03.txt", "afcup04.txt").replace("cafcl2003.json", "cafcl2004.json")
+s = s.replace('''l.strip().startswith("Champions' Cup 2003")''', '''l.strip().startswith("Champions' Cup 2004")''')
+s = s.replace('''l.strip().startswith("Cup Winners' Cup 2003")''', '''l.strip().startswith("Confederation Cup 2004")''')
+open('/workspace/site/scripts/parse_caf04.py', 'w').write(s)
+print('ok')

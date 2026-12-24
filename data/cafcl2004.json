@@ -1,0 +1,850 @@
+{
+ "qual": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Preliminary Round (Mar 7 and 21)",
+   "ties": [
+    {
+     "h": "SuperSport United",
+     "hc": "SAf",
+     "a": "Civics CC",
+     "ac": "Nam",
+     "l1": "5-0",
+     "l2": "1-0",
+     "agg": "6-0c",
+     "sc1": "Aubin Takutchie 8, Abram Raselemane 49, 89, Cavann Sibeko 64, Mokoro Tsweu 85",
+     "sc2": "Mokoro Tsweu 13",
+     "note": ""
+    },
+    {
+     "h": "Saint George",
+     "hc": "Eth",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "1-2",
+     "l2": "1-1",
+     "agg": "2-3",
+     "sc1": "Francis 21; Mutaz Kabair 53, ? 72",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Matlama",
+     "hc": "Les",
+     "a": "Orlando Pirates",
+     "ac": "SAf",
+     "l1": "0-3",
+     "l2": "0-4",
+     "agg": "0-7e",
+     "sc1": "Benedict Vilakazi 33, 56, Steve Lekoelea",
+     "sc2": "Beka Phakathi 10, Jimmy Kauleza 37, Lebogang Mokoena 50, 72",
+     "note": ""
+    },
+    {
+     "h": "Simba SC",
+     "hc": "Tan",
+     "a": "Zanaco (Lusaka)",
+     "ac": "Zam",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3",
+     "sc1": "Nteze John 62",
+     "sc2": "Cosmas Banda 14, Newa Mwewa 55, Winston Kalengo 93; Emmanuel Gabriel 77",
+     "note": ""
+    },
+    {
+     "h": "Bakili Bullets",
+     "hc": "Mwi",
+     "a": "SC Villa",
+     "ac": "Uga",
+     "l1": "2-1",
+     "l2": "0-0",
+     "agg": "2-1a",
+     "sc1": "Fisher Khondowe, ?; Alex Isabirye",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "APR FC",
+     "hc": "Rwa",
+     "a": "Anseba SC (Keren)",
+     "ac": "Eri",
+     "l1": "7-1",
+     "l2": "4-2",
+     "agg": "11-3a",
+     "sc1": "Jonas Zoweldi 13, Milly Hassan 42, Mike Koy 44, Olivier Karekezi 45+, Jean Paul Nsengiyumva 57, 71, Marc Silenge 83; Olivier Karekezi 25",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Dragons de l'Ou\u00e9m\u00e9",
+     "hc": "Ben",
+     "a": "AS Douane (Lom\u00e9)",
+     "ac": "Tog",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1*",
+     "sc1": "Martin Mond\u00e9 78; Badary S\u00e9\u00efbou 74",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ittihad (Tripoli)",
+     "hc": "Lby",
+     "a": "Sahel SC (Niamey)",
+     "ac": "Ngr",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Saint Michel d'Ouenz\u00e9",
+     "hc": "CoB",
+     "a": "US Bitam",
+     "ac": "Gab",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2x",
+     "sc1": "Bouithys 75, Nzemb\u00e9 93",
+     "sc2": "Fresnel Nieme 33, Serge Patrick Mabiala 64",
+     "note": ""
+    },
+    {
+     "h": "ASFA Yennenga",
+     "hc": "BuF",
+     "a": "Julius Berger",
+     "ac": "Nga",
+     "l1": "3-2",
+     "l2": "0-0",
+     "agg": "3-2d",
+     "sc1": "Landry Paul Gorogo 75, Moussa Konvelbo 88, Seydou Dagano 90+; Shuaibu Ishola 37, Endurance Idahor 51",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Armed Forces",
+     "hc": "Gam",
+     "a": "Jeanne d'Arc",
+     "ac": "Sen",
+     "l1": "0-3",
+     "l2": "0-3",
+     "agg": "0-6",
+     "sc1": "Dame Ndoye 24, Maguette Ndiaye, Pape Niokhor Fall 44",
+     "sc2": "Dame Ndoye 40, 62, Lamine Diarra 94",
+     "note": ""
+    },
+    {
+     "h": "Stade Malien",
+     "hc": "Mli",
+     "a": "Hearts of Oak (Accra)",
+     "ac": "Gha",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2",
+     "sc1": "Osei Kuffour 18, Dan Quaye 83pen",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Atl\u00e9tico Sport Avia\u00e7\u00e3o",
+     "hc": "Ang",
+     "a": "SC Cilu (Lukala)",
+     "ac": "CoK",
+     "l1": "1-1",
+     "l2": "1-0",
+     "agg": "2-1",
+     "sc1": "Malamba 24; Matondo 83",
+     "sc2": "Love Kabungula",
+     "note": ""
+    },
+    {
+     "h": "ASFAG (Conakry)",
+     "hc": "Gui",
+     "a": "ASC Diaraf",
+     "ac": "Sen",
+     "l1": "0-1",
+     "l2": "1-2",
+     "agg": "1-3e",
+     "sc1": "Idrissa Ndoye 20, Mansourou Ayanda 34; Ousmane Sylla 53",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Amazulu",
+     "hc": "Zim",
+     "a": "Maxaquene (Maputo)",
+     "ac": "Moz",
+     "l1": "3-1",
+     "l2": "4-3",
+     "agg": "7-4",
+     "sc1": "Vusa Nyoni 20, Sageby Sandaka 49, Norman Komani 75; Alfredo Mabui 44",
+     "sc2": "Helder 3, Miro 57, Alfredo Mabui 90; Esrom Nyandoro 15, Gift Zvavanhu 30, Norman Komani 39, Vusa Nyoni 51",
+     "note": ""
+    },
+    {
+     "h": "Petro Atl\u00e9tico (Luanda)",
+     "hc": "Ang",
+     "a": "Atl\u00e9tico Malabo",
+     "ac": "EqG",
+     "l1": "3-1",
+     "l2": "3-1",
+     "agg": "6-2a",
+     "sc1": "Fl\u00e1vio 43, Avelino Lopes 70, Nato Faial 93; Edouth\u00e1 17",
+     "sc2": "Ndongui 7; Tana 25, Fl\u00e1vio 58, Avelino Lopes 81",
+     "note": ""
+    },
+    {
+     "h": "AS Port-Louis 2000",
+     "hc": "Mts",
+     "a": "SuperSport United",
+     "ac": "SAf",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3",
+     "sc1": "Kersley Appou 62pen; Abram Raselemane 14",
+     "sc2": "Abram Raselemane 21, Thierry Collet 82og",
+     "note": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "hc": "Egy",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1d",
+     "sc1": "Richard Gustin 8",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Saint Michel United",
+     "hc": "Sey",
+     "a": "Orlando Pirates",
+     "ac": "SAf",
+     "l1": "2-3",
+     "l2": "1-5",
+     "agg": "3-8d",
+     "sc1": "Zablon Amanaka 2, James Bonne 92; Benedict Vilakazi 23, Edelbert Dinha 39pen, Behaka Phakatih 49",
+     "sc2": "Edelbert Dinha 12pen, Bheka Thakathi 35, 63, Lebo Mokoena 38, Benedict Vilakazi 58; Isaiah Onyango 17",
+     "note": ""
+    },
+    {
+     "h": "Zanaco (Lusaka)",
+     "hc": "Zam",
+     "a": "Bakili Bullets",
+     "ac": "Mwi",
+     "l1": "0-1",
+     "l2": "1-0",
+     "agg": "1-1",
+     "sc1": "Jimmy Zakazaka 19",
+     "sc2": "Cosmas Banda 27",
+     "note": ""
+    },
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "APR FC",
+     "ac": "Rwa",
+     "l1": "3-2",
+     "l2": "1-4",
+     "agg": "4-6a",
+     "sc1": "Jamal Hamza 19, Tamer Abdulhamid 53, Hazem Emam 77; Jimmy Gatete 39, Olivier Karekezi 42",
+     "sc2": "Marc Silengo 26, Jimmy Gatete 32, Hamuguni Makombe 43, Jimmy Mulisa 81; Tarek Abdulhamid 11",
+     "note": ""
+    },
+    {
+     "h": "Africa Sports",
+     "hc": "IvC",
+     "a": "AS Douane (Lom\u00e9)",
+     "ac": "Tog",
+     "l1": "4-1",
+     "l2": "1-0",
+     "agg": "5-1d",
+     "sc1": "Koutouan Nantcho 4, Paul Dagbei 45, Labi Kassiaty 72, Blaise Kouassi 73; Bernard Houessou 89",
+     "sc2": "Nasbato Naz\u00e9",
+     "note": ""
+    },
+    {
+     "h": "Esp\u00e9rance ST (Tunis)",
+     "hc": "Tun",
+     "a": "Sahel SC (Niamey)",
+     "ac": "Ngr",
+     "l1": "4-0",
+     "l2": "1-0",
+     "agg": "5-0c",
+     "sc1": "Harbaoui 33, Radhi Jaidi 60, Skander Souayah 70pen, Ibrahim Diaky 88",
+     "sc2": "Harbaoui 80 (or Hicham Jooma 72?)",
+     "note": ""
+    },
+    {
+     "h": "Cotonsport de Garoua",
+     "hc": "Cam",
+     "a": "Saint Michel d'Ouenz\u00e9",
+     "ac": "CoB",
+     "l1": "4-1",
+     "l2": "0-1",
+     "agg": "4-2e",
+     "sc1": "Emmanuel Amungwa 43, 83, Buba Minusu 65, Fran\u00e7ois Dikoume 73; Ayessa Rom\u00e9o Gautier 69",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "USM Alger",
+     "hc": "Alg",
+     "a": "ASFA Yennenga",
+     "ac": "BuF",
+     "l1": "8-1",
+     "l2": "2-2",
+     "agg": "10-3",
+     "sc1": "Billel Dziri 20, 47, Amar Ammour 21, Mamadou Diallo 31, 62, 88, Hocine Metref 79, Hamidou Balbone 87; Mamadou Konte 64",
+     "sc2": "Mamadou Konte 36, 85pen; Mamadou Diallo 44, 75",
+     "note": ""
+    },
+    {
+     "h": "ASEC (Abidjan)",
+     "hc": "IvC",
+     "a": "Asante Kotoko (Kumasi)",
+     "ac": "Gha",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1*e",
+     "sc1": "Vincent Die Foneye 55; Shilla Alhassan 77",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Raja Casablanca",
+     "hc": "Mor",
+     "a": "Jeanne d'Arc",
+     "ac": "Sen",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2d",
+     "sc1": "Hicham Misbah 69, Mustapha Bidoudane 90",
+     "sc2": "Lamine Diarra 11, Mass\u00e9ye Gaye 23",
+     "note": ""
+    },
+    {
+     "h": "Canon de Yaound\u00e9",
+     "hc": "Cam",
+     "a": "AS Vita Club",
+     "ac": "CoK",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1b",
+     "sc1": "Mathieu Mebega 34, Ferdinand Maemble 83, Jean Charles Ndjom 89",
+     "sc2": "Patrick Mungunu 85; Mathieu Ndenga (Tshatchoua?) 32",
+     "note": ""
+    },
+    {
+     "h": "Hearts of Oak (Accra)",
+     "hc": "Gha",
+     "a": "Atl\u00e9tico Sport Avia\u00e7\u00e3o",
+     "ac": "Ang",
+     "l1": "4-1",
+     "l2": "1-1",
+     "agg": "5-2e",
+     "sc1": "Louis Agyeman 15, Osei Kuffour 37, Adjah Tetteh 68, Ablade Morgan 88; Sebastiao Cabungula 19",
+     "sc2": "Cabungula Love 14; Louis Agyeman 62",
+     "note": ""
+    },
+    {
+     "h": "Etoile du Sahel",
+     "hc": "Tun",
+     "a": "HUS Agadir",
+     "ac": "Mor",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "sc1": "Imed Mhadhebi 14pen, Karim Hagui 61",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "ASC Diaraf",
+     "ac": "Sen",
+     "l1": "3-0",
+     "l2": "0-2",
+     "agg": "3-2b",
+     "sc1": "Bob Osim 33pen, Ndidi Anumunu 36, David Tyakase 42",
+     "sc2": "Babacar Mbengue 23, Abdoulaye Coulibaly 69",
+     "note": ""
+    },
+    {
+     "h": "Amazulu",
+     "hc": "Zim",
+     "a": "Petro Atl\u00e9tico (Luanda)",
+     "ac": "Ang",
+     "l1": "0-0",
+     "l2": "1-2",
+     "agg": "1-2f",
+     "sc1": "Elijah Litana 68, 83; Vusa Nyoni 61",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "SuperSport United",
+     "hc": "SAf",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "sc1": "Aubin Takuchie, Abram Raselemane",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Orlando Pirates",
+     "hc": "SAf",
+     "a": "Bakili Bullets",
+     "ac": "Mwi",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*z",
+     "sc1": "Edelbert Dinha 19pen, Benedict Vilakazi 38; Ganizani Malunga 74",
+     "sc2": "Dick Malidadi 78",
+     "note": ""
+    },
+    {
+     "h": "APR FC",
+     "hc": "Rwa",
+     "a": "Africa Sports",
+     "ac": "IvC",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1x",
+     "sc1": "Olivier Karekezi 60",
+     "sc2": "Koutouan Nantcho 83",
+     "note": ""
+    },
+    {
+     "h": "Esp\u00e9rance ST (Tunis)",
+     "hc": "Tun",
+     "a": "Cotonsport de Garoua",
+     "ac": "Cam",
+     "l1": "3-0",
+     "l2": "0-1",
+     "agg": "3-1x",
+     "sc1": "Ibrahim Diaky 11, 70, Ali Zitouni 20",
+     "sc2": "Mathurin Kameni 41pen",
+     "note": ""
+    },
+    {
+     "h": "USM Alger",
+     "hc": "Alg",
+     "a": "Asante Kotoko (Kumasi)",
+     "ac": "Gha",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2x",
+     "sc1": "Mahieddine Meftah 16, Moncef Ouichaoui 77",
+     "sc2": "Nana Arhin Duah 5, Yussif Chibsah 81",
+     "note": ""
+    },
+    {
+     "h": "Jeanne d'Arc",
+     "hc": "Sen",
+     "a": "Canon de Yaound\u00e9",
+     "ac": "Cam",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "sc1": "Makh\u00e8te Ndiaye 45pen, 61",
+     "sc2": "Elvis Moukake 34, Samuel Inobe 75; Ndoye Ndiaye 28",
+     "note": ""
+    },
+    {
+     "h": "Hearts of Oak (Accra)",
+     "hc": "Gha",
+     "a": "Etoile du Sahel",
+     "ac": "Tun",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1y",
+     "sc1": "Francis Boffman 43",
+     "sc2": "Mohamed Jedidi 31",
+     "note": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "Petro Atl\u00e9tico (Luanda)",
+     "ac": "Ang",
+     "l1": "1-1",
+     "l2": "2-1",
+     "agg": "3-2",
+     "sc1": "Emeka Nwanna 67; Fl\u00e1vio 27",
+     "sc2": "Avelino Lopes 70; Emeka Nwanna 11, David Tyankale 86",
+     "note": ""
+    }
+   ],
+   "matches": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "Jul 10",
+     "h": "Bakili Bullets",
+     "a": "Etoile du Sahel",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Emeka Okpara 89",
+     "venue": ""
+    },
+    {
+     "date": "Jul 10",
+     "h": "Africa Sports",
+     "a": "Enyimba",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Onyekachi Okonkwo 27, Obinna Nwaneri 47, Ndidi Anumnu 76",
+     "venue": ""
+    },
+    {
+     "date": "Jul 25",
+     "h": "Etoile du Sahel",
+     "a": "Africa Sports",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ben Fraj 10pen; Obiakor 81",
+     "venue": ""
+    },
+    {
+     "date": "Jul 25",
+     "h": "Enyimba",
+     "a": "Bakili Bullets",
+     "hg": 6,
+     "ag": 0,
+     "sc": "Joetex Frimpong 26, Ndidi Anumunu 32, Onyekachi Okonkwo 47pen, Muri Ogunbiyi 80, 89, Chibuzor Ozurumba 85",
+     "venue": ""
+    },
+    {
+     "date": "Aug 7",
+     "h": "Etoile du Sahel",
+     "a": "Enyimba",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Zoubeir Beya 89",
+     "venue": ""
+    },
+    {
+     "date": "Aug 8",
+     "h": "Bakili Bullets",
+     "a": "Africa Sports",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Grant Lungu 34, Dick Malidili 38; Taoufik Olosipe 31",
+     "venue": ""
+    },
+    {
+     "date": "Sep 12",
+     "h": "Enyimba",
+     "a": "Etoile du Sahel",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Obinna Nwaneri 48pen; Emeka Opara 2",
+     "venue": ""
+    },
+    {
+     "date": "Sep 12",
+     "h": "Africa Sports",
+     "a": "Bakili Bullets",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Massaoubu Nikiewa 90; Robert Ngambi 18",
+     "venue": ""
+    },
+    {
+     "date": "Sep 26",
+     "h": "Etoile du Sahel",
+     "a": "Bakili Bullets",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Kandia Traor\u00e9 25; Fisher Kondowe 44",
+     "venue": ""
+    },
+    {
+     "date": "Sep 26",
+     "h": "Enyimba",
+     "a": "Africa Sports",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Taofeek Oyasipe 37",
+     "venue": ""
+    },
+    {
+     "date": "Oct 16",
+     "h": "Africa Sports",
+     "a": "Etoile du Sahel",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Blaise Kouassi 25pen, 30, 45pen; Aymen Bouchhioua 8, Saber Ben Frej 13pen",
+     "venue": ""
+    },
+    {
+     "date": "Oct 16",
+     "h": "Bakili Bullets",
+     "a": "Enyimba",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Robert Ngami 62; Emeka Nwanna 35",
+     "venue": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Etoile du Sahel (Sousse)",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 5,
+     "pts": 11
+    },
+    {
+     "pos": 2,
+     "team": "Enyimba (Aba)",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 11,
+     "ga": 4,
+     "pts": 8
+    },
+    {
+     "pos": 3,
+     "team": "Africa Sports (Abidjan)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 10,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "Bakili Bullets (Blantyre)",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 5,
+     "ga": 11,
+     "pts": 6
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "Jul 10",
+     "h": "SuperSport United",
+     "a": "Esp\u00e9rance",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Richard Randjies 60; Ali Zitouni 26, 47",
+     "venue": ""
+    },
+    {
+     "date": "Jul 11",
+     "h": "Jeanne d'Arc",
+     "a": "USM Alger",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Makhete Ndiaye 30, Lamine Diarra 80; Mamadou Diallo 73",
+     "venue": ""
+    },
+    {
+     "date": "Jul 23",
+     "h": "USM Alger",
+     "a": "SuperSport United",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mamadou Diallo 34, 90+4; Abram Raselemane 84",
+     "venue": ""
+    },
+    {
+     "date": "Jul 24",
+     "h": "Esp\u00e9rance",
+     "a": "Jeanne d'Arc",
+     "hg": 5,
+     "ag": 0,
+     "sc": "Ali Zitouni 29, 63, Skander Souayah 31, Bouabdellah Daoud 79, Joahar Mnari 87",
+     "venue": "Sfax"
+    },
+    {
+     "date": "Aug 6",
+     "h": "Esp\u00e9rance",
+     "a": "USM Alger",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ali Zitouni 23, 67; Bilal Dziri 57",
+     "venue": ""
+    },
+    {
+     "date": "Aug 7",
+     "h": "SuperSport United",
+     "a": "Jeanne d'Arc",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Ricardo Katza 53; Makhete Ndiaye 89",
+     "venue": ""
+    },
+    {
+     "date": "Sep 10",
+     "h": "USM Alger",
+     "a": "Esp\u00e9rance",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Lassa\u00e2d Bourahli 15, 55, Mamadou Diallo 50",
+     "venue": ""
+    },
+    {
+     "date": "Sep 11",
+     "h": "Jeanne d'Arc",
+     "a": "SuperSport United",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Masseye Gaye 60, Makhete Ndiaye 70",
+     "venue": ""
+    },
+    {
+     "date": "Sep 25",
+     "h": "USM Alger",
+     "a": "Jeanne d'Arc",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mamadou Diallo 72 Dame Ndoye 14",
+     "venue": ""
+    },
+    {
+     "date": "Sep 26",
+     "h": "Esp\u00e9rance",
+     "a": "SuperSport United",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Ali Zitouni 36, Joahar Mnari 58",
+     "venue": ""
+    },
+    {
+     "date": "Oct 17",
+     "h": "Jeanne d'Arc",
+     "a": "Esp\u00e9rance",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Raymond Mendy 77, Lamine Diarra 80; Ziad Triki 40pen",
+     "venue": ""
+    },
+    {
+     "date": "Oct 17",
+     "h": "SuperSport United",
+     "a": "USM Alger",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Tsweu Mokoro 77, Sibusiso Mahlangu 86",
+     "venue": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Esp\u00e9rance (Tunis)",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 12,
+     "ga": 7,
+     "pts": 12
+    },
+    {
+     "pos": 2,
+     "team": "Jeanne d'Arc (Dakar)",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 9,
+     "pts": 11
+    },
+    {
+     "pos": 3,
+     "team": "USM Alger",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 8,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "SuperSport United (Pretoria)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 9,
+     "pts": 4
+    }
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "h": "Jeanne d'Arc",
+   "hc": "Sen",
+   "a": "Etoile du Sahel",
+   "ac": "Tun",
+   "l1": "2-1",
+   "l2": "0-3",
+   "agg": "2-4x",
+   "sc1": "Lamine Diarra 61, 70; Emeka Opara 51",
+   "sc2": "Kandia Traor\u00e9 5, 76, Emeke Opara",
+   "note": ""
+  },
+  {
+   "h": "Enyimba (Aba)",
+   "hc": "Nga",
+   "a": "Esp\u00e9rance ST (Tunis)",
+   "ac": "Tun",
+   "l1": "1-1",
+   "l2": "1-1",
+   "agg": "2-2",
+   "sc1": "Eric Fasindo 90; Joahar Mnari 77",
+   "sc2": "Ali Zitouni 43; David Tyavkase 60",
+   "note": ""
+  }
+ ],
+ "final": {
+  "h": "Etoile du Sahel",
+  "hc": "Tun",
+  "a": "Enyimba (Aba)",
+  "ac": "Nga",
+  "l1": "2-1",
+  "l2": "1-2",
+  "agg": "3-3x",
+  "sc1": "Imed Mhadhebi 44pen, Kandia Traor\u00e9 53; Emeka Nwanna 15",
+  "sc2": "Vincent Enyeama 43pen, Mouri Ogunbiyi 53; Kais Zouaghi 63",
+  "note": ""
+ },
+ "topscorers": []
+}
