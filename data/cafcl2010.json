@@ -1,0 +1,958 @@
+{
+ "qual": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Feb 14 and 28",
+   "ties": [
+    {
+     "h": "APR FC",
+     "hc": "Rwa",
+     "a": "Recreativo do Libolo",
+     "ac": "Ang",
+     "l1": "2-2",
+     "l2": "1-0",
+     "agg": "3-2e",
+     "sc1": "Kabange Twite 18, Victor Nyirenda 83; Afonso Fuxito 54, 90",
+     "sc2": "Didier Serry 77",
+     "note": ""
+    },
+    {
+     "h": "Djoliba AC (Bamako)",
+     "hc": "Mli",
+     "a": "Al-Ahly (Benghazi)",
+     "ac": "Lby",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "ASC Linguère (St.-Louis)",
+     "hc": "Sen",
+     "a": "Asante Kotoko",
+     "ac": "Gha",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2b",
+     "sc1": "Kabiru Imoro 32, Isaac Amoako 50 pen",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Sofapaka",
+     "hc": "Ken",
+     "a": "Ismaily",
+     "ac": "Egy",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "US Stade Tamponnaise",
+     "hc": "Reu",
+     "a": "Ajesaia",
+     "ac": "Mad",
+     "l1": "2-1",
+     "l2": "3-1",
+     "agg": "5-2b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Fello Star de Labé",
+     "hc": "Gui",
+     "a": "Raja Casablanca",
+     "ac": "Mor",
+     "l1": "1-3",
+     "l2": "1-1",
+     "agg": "2-4",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Sony de Elá Nguema",
+     "hc": "EqG",
+     "a": "Petro Atlético (Luanda)",
+     "ac": "Ang",
+     "l1": "2-3",
+     "l2": "1-6",
+     "agg": "3-9",
+     "sc1": "Etah 35, Yamba Asha, Joka (3), Job; Emeka",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Sahel SC (Niamey)",
+     "hc": "Ngr",
+     "a": "Club Africain",
+     "ac": "Tun",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Armed Forces",
+     "hc": "Gam",
+     "a": "JS Kabylie",
+     "ac": "Alg",
+     "l1": "1-2",
+     "l2": "0-3",
+     "agg": "1-5e",
+     "sc1": "Essaid Belkalem 82og; Fares Hamiti 48, Mohamed Amine Aoudia 57",
+     "sc2": "Nassim Oussalah 24, Mohamed Rabie Meftah 52, Mohamed Seguer 79",
+     "note": ""
+    },
+    {
+     "h": "Gazelle FC",
+     "hc": "Chd",
+     "a": "Bayelsa United (Yenagoa)",
+     "ac": "Nga",
+     "l1": "1-0",
+     "l2": "2-2",
+     "agg": "3-2",
+     "sc1": "Greyanda Fiacre 24, Mannir Ubale 69pen; Gbemi Akinrolabu 43, ? 89pen",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Saint George",
+     "hc": "Eth",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "1-1",
+     "l2": "1-3",
+     "agg": "2-4f",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "East End Lions",
+     "hc": "SLe",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "2-2",
+     "l2": "2-3",
+     "agg": "4-5c",
+     "sc1": "Issa Kamara, Mohamed Kabia; Shander Chiekh, Koaled Korbi",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Stade Mandji (P. Gentil)",
+     "hc": "Gab",
+     "a": "ASFA/Yennenga",
+     "ac": "BFa",
+     "l1": "0-2",
+     "l2": "1-4",
+     "agg": "1-6",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "La Passe FC",
+     "hc": "Sey",
+     "a": "Curepipe Starlight",
+     "ac": "Mts",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Gaborone United",
+     "hc": "Bot",
+     "a": "Orlando Pirates",
+     "ac": "SAf",
+     "l1": "0-0",
+     "l2": "2-2",
+     "agg": "*2-2b",
+     "sc1": "Katlego Mashego 40, Bennett Chenene 54; Katlego Mashego 84og, Stephen Maposa 86",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Young Africans",
+     "hc": "Tan",
+     "a": "FC Saint-Eloi Lupopo",
+     "ac": "CoK",
+     "l1": "2-3",
+     "l2": "0-1",
+     "agg": "2-4e",
+     "sc1": "Kigi Makasi 1-2, Mrisho Ngassa 69; Carrington Gomba 5, 80. Philip Marufu 38",
+     "sc2": "Kayembe Muyaya 76",
+     "note": ""
+    },
+    {
+     "h": "Mafunzo",
+     "hc": "Zan",
+     "a": "Gunners (Harare)",
+     "ac": "Zim",
+     "l1": "1-2",
+     "l2": "0-4",
+     "agg": "1-6",
+     "sc1": "Tafadzwa Dube 90og; David Rediyoni 45, Norman Maroto 49",
+     "sc2": "Norman Maroto 38, Ramson Zhuwawo 42, 71, Ali Sadiki 90",
+     "note": ""
+    },
+    {
+     "h": "AS Tempête Mocaf",
+     "hc": "CAf",
+     "a": "Al-Ittihad (Tripoli)",
+     "ac": "Lby",
+     "l1": "1-2",
+     "l2": "0-6",
+     "agg": "1-8e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "CF Os Balantas",
+     "hc": "GBi",
+     "a": "DH El Jadidi",
+     "ac": "Mor",
+     "l1": "0-0",
+     "l2": "0-3",
+     "agg": "0-3e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "URA (Kampala)",
+     "hc": "Uga",
+     "a": "Zanaco (Lusaka)",
+     "ac": "Zam",
+     "l1": "1-0",
+     "l2": "0-4",
+     "agg": "1-4a",
+     "sc1": "Manko Kawesa 90",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Diables Noirs (Brazzav.)",
+     "hc": "CoB",
+     "a": "ES Sétif",
+     "ac": "Alg",
+     "l1": "3-2",
+     "l2": "0-2",
+     "agg": "3-4f",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Vital'ô (Bujumbura)",
+     "hc": "Bur",
+     "a": "Tiko United",
+     "ac": "Cam",
+     "l1": "2-2",
+     "l2": "2-2",
+     "agg": "4-4e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Mbabane Swallows",
+     "hc": "Swa",
+     "a": "SuperSport United",
+     "ac": "SAf",
+     "l1": "1-3",
+     "l2": "2-2",
+     "agg": "3-5f",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Apaches Club (Mitsamouli)",
+     "hc": "Com",
+     "a": "Ferroviário (Maputo)",
+     "ac": "Moz",
+     "l1": "3-5",
+     "l2": "1-4",
+     "agg": "4-9a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "1/16 Finals",
+   "meta": "Mar 21 and Apr 4",
+   "ties": [
+    {
+     "h": "APR FC",
+     "hc": "Rwa",
+     "a": "TP Mazembe (Lubumbashi)",
+     "ac": "CoK",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2z",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Djoliba AC (Bamako)",
+     "hc": "Mli",
+     "a": "ASC Linguère (St.-Louis)",
+     "ac": "Sen",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1w",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Ismaily",
+     "hc": "Egy",
+     "a": "US Stade Tamponnaise",
+     "ac": "Reu",
+     "l1": "3-1",
+     "l2": "0-1",
+     "agg": "3-2e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Africa Sports (Abidjan)",
+     "hc": "IvC",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "0-0",
+     "l2": "1-4",
+     "agg": "1-4",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Raja Casablanca",
+     "hc": "Mor",
+     "a": "Petro Atlético (Luanda)",
+     "ac": "Ang",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Club Africain",
+     "hc": "Tun",
+     "a": "JS Kabylie",
+     "ac": "Alg",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Gazelle FC",
+     "hc": "Chd",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3f",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Espérance (Tunis)",
+     "hc": "Tun",
+     "a": "ASFA/Yennenga",
+     "ac": "BFa",
+     "l1": "4-1",
+     "l2": "3-1",
+     "agg": "7-2e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Curepipe Starlight",
+     "hc": "Mts",
+     "a": "Gaborone United",
+     "ac": "Bot",
+     "l1": "0-3",
+     "l2": "0-3",
+     "agg": "0-6c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "FC Saint-Eloi Lupopo",
+     "hc": "CoK",
+     "a": "Dynamos (Harare)",
+     "ac": "Zim",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2x",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Gunners (Harare)",
+     "hc": "Zim",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ittihad (Tripoli)",
+     "hc": "Lby",
+     "a": "DH El Jadidi",
+     "ac": "Mor",
+     "l1": "1-1",
+     "l2": "1-1",
+     "agg": "2-2a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Zanaco (Lusaka)",
+     "hc": "Zam",
+     "a": "ASEC (Abidjan)",
+     "ac": "IvC",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Union Douala",
+     "hc": "Cam",
+     "a": "ES Sétif",
+     "ac": "Alg",
+     "l1": "0-2",
+     "l2": "0-5",
+     "agg": "0-7d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Tiko United",
+     "hc": "Cam",
+     "a": "Heartland (Owerri)",
+     "ac": "Nga",
+     "l1": "2-2",
+     "l2": "1-1",
+     "agg": "3-3*y",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "SuperSport United",
+     "hc": "SAf",
+     "a": "Ferroviário (Maputo)",
+     "ac": "Moz",
+     "l1": "3-0",
+     "l2": "0-2",
+     "agg": "3-2e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "1/8 Finals",
+   "meta": "Apr 25 and May 9",
+   "ties": [
+    {
+     "h": "Djoliba AC (Bamako)",
+     "hc": "Mli",
+     "a": "TP Mazembe (Lubumbashi)",
+     "ac": "CoK",
+     "l1": "0-1",
+     "l2": "0-3",
+     "agg": "0-4",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Hilal (Omdurman)",
+     "hc": "Sud",
+     "a": "Ismaily",
+     "ac": "Egy",
+     "l1": "0-1",
+     "l2": "1-3",
+     "agg": "1-4",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "JS Kabylie",
+     "hc": "Alg",
+     "a": "Petro Atlético (Luanda)",
+     "ac": "Ang",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Espérance (Tunis)",
+     "hc": "Tun",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Dynamos (Harare)",
+     "hc": "Zim",
+     "a": "Gaborone United",
+     "ac": "Bot",
+     "l1": "4-1",
+     "l2": "0-1",
+     "agg": "4-2c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ittihad (Tripoli)",
+     "hc": "Lby",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "2-0",
+     "l2": "0-3",
+     "agg": "2-3a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "ES Sétif",
+     "hc": "Alg",
+     "a": "Zanaco (Lusaka)",
+     "ac": "Zam",
+     "l1": "1-0",
+     "l2": "2-2",
+     "agg": "3-2d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "SuperSport United",
+     "hc": "SAf",
+     "a": "Heartland (Owerri)",
+     "ac": "Nga",
+     "l1": "1-1",
+     "l2": "1-3",
+     "agg": "2-4b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "Jul 16",
+     "raw": "ES Sétif-Espérance",
+     "h": "ES Sétif",
+     "a": "Espérance (Tunis)",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 18",
+     "raw": "Dynamos-TP Mazembe",
+     "h": "Dynamos (Harare)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "date": "Jul 31",
+     "raw": "Espérance-Dynamos",
+     "h": "Espérance (Tunis)",
+     "a": "Dynamos (Harare)",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 1",
+     "raw": "TP Mazembe-ES Sétif",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "ES Sétif",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "date": "Aug 15",
+     "raw": "TP Mazembe-Espérance",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Espérance (Tunis)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 15",
+     "raw": "Dynamos-ES Sétif",
+     "h": "Dynamos (Harare)",
+     "a": "ES Sétif",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 27",
+     "raw": "ES Sétif-Dynamos",
+     "h": "ES Sétif",
+     "a": "Dynamos (Harare)",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 28",
+     "raw": "Espérance-TP Mazembe",
+     "h": "Espérance (Tunis)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 11",
+     "raw": "Espérance-ES Sétif",
+     "h": "Espérance (Tunis)",
+     "a": "ES Sétif",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "date": "Sep 12",
+     "raw": "TP Mazembe-Dynamos",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Dynamos (Harare)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 18",
+     "raw": "ES Sétif-TP Mazembe",
+     "h": "ES Sétif",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 18",
+     "raw": "Dynamos-Espérance",
+     "h": "Dynamos (Harare)",
+     "a": "Espérance (Tunis)",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Espérance (Tunis)",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 9,
+     "ga": 4,
+     "pts": 13
+    },
+    {
+     "pos": 2,
+     "team": "TP Mazembe (Lubumbashi)",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 7,
+     "pts": 11
+    },
+    {
+     "pos": 3,
+     "team": "ES Sétif",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 7,
+     "ga": 6,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "team": "Dynamos (Harare)",
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 2,
+     "ga": 9,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "Jul 18",
+     "raw": "Heartland-Al-Ahly (Cairo)",
+     "h": "Heartland (Owerri)",
+     "a": "Al-Ahly (Cairo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 18",
+     "raw": "Ismaily-JS Kabylie",
+     "h": "Ismaily",
+     "a": "JS Kabylie",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 31",
+     "raw": "JS Kabylie-Heartland",
+     "h": "JS Kabylie",
+     "a": "Heartland (Owerri)",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 1",
+     "raw": "Al-Ahly (Cairo)-Ismaily",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 15",
+     "raw": "Ismaily-Heartland",
+     "h": "Ismaily",
+     "a": "Heartland (Owerri)",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 15",
+     "raw": "JS Kabylie-Al-Ahly (Cairo)",
+     "h": "JS Kabylie",
+     "a": "Al-Ahly (Cairo)",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 28",
+     "raw": "Al-Ahly (Cairo)-JS Kabylie",
+     "h": "Al-Ahly (Cairo)",
+     "a": "JS Kabylie",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 29",
+     "raw": "Heartland-Ismaily",
+     "h": "Heartland (Owerri)",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 10",
+     "raw": "JS Kabylie-Ismaily",
+     "h": "JS Kabylie",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 12",
+     "raw": "Al-Ahly (Cairo)-Heartland",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Heartland (Owerri)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 19",
+     "raw": "Heartland-JS Kabylie",
+     "h": "Heartland (Owerri)",
+     "a": "JS Kabylie",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 19",
+     "raw": "Ismaily-Al-Ahly (Cairo)",
+     "h": "Ismaily",
+     "a": "Al-Ahly (Cairo)",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "JS Kabylie",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 6,
+     "ga": 2,
+     "pts": 14
+    },
+    {
+     "pos": 2,
+     "team": "Al-Ahly (Cairo)",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 9,
+     "pts": 8
+    },
+    {
+     "pos": 3,
+     "team": "Ismaily",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 7,
+     "ga": 8,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "team": "Heartland (Owerri)",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 5,
+     "ga": 7,
+     "pts": 5
+    }
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "h": "TP Mazembe (Lubumbashi)",
+   "hc": "CoK",
+   "a": "JS Kabylie",
+   "ac": "Alg",
+   "l1": "3-1",
+   "l2": "0-0",
+   "agg": "3-1x",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Al-Ahly (Cairo)",
+   "hc": "Egy",
+   "a": "Espérance (Tunis)",
+   "ac": "Tun",
+   "l1": "2-1",
+   "l2": "0-1",
+   "agg": "2-2*",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  }
+ ],
+ "final": [
+  {
+   "h": "TP Mazembe (Lubumbashi)",
+   "hc": "CoK",
+   "a": "Espérance (Tunis)",
+   "ac": "Tun",
+   "l1": "5-0",
+   "l2": "1-1",
+   "agg": "6-1",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  }
+ ]
+}
