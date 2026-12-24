@@ -1,0 +1,771 @@
+{
+ "qual": [
+  {
+   "name": "Preliminary Round",
+   "ties": [
+    {
+     "h": "Stade Olympique de l'Emyrne",
+     "hc": "Mad",
+     "a": "Olympique de Moka",
+     "ac": "Mts",
+     "l1": "2-0",
+     "l2": "2-1",
+     "agg": "4-1",
+     "note": "1st leg 17 Feb, 2nd leg 24 Feb"
+    },
+    {
+     "h": "Costa do Sol",
+     "hc": "Moz",
+     "a": "Prince Louis FC",
+     "ac": "Bur",
+     "l1": "4-0",
+     "l2": "1-0",
+     "agg": "5-0",
+     "note": ""
+    },
+    {
+     "h": "Hintsa FC",
+     "hc": "Eri",
+     "a": "APR FC",
+     "ac": "Rwa",
+     "l1": "1-0",
+     "l2": "0-4",
+     "agg": "1-4",
+     "note": "1st leg 2 Feb, 2nd leg 16 Feb"
+    },
+    {
+     "h": "Red Star",
+     "hc": "Sey",
+     "a": "Simba SC",
+     "ac": "Tan",
+     "l1": "0-1",
+     "l2": "0-3",
+     "agg": "1-3",
+     "note": "1st leg 2 Feb, 2nd leg 16 Feb"
+    },
+    {
+     "h": "Wallidan FC",
+     "hc": "Gam",
+     "a": "Horoya AC",
+     "ac": "Gui",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1",
+     "note": "1st leg 2 Feb"
+    },
+    {
+     "h": "Tourbillon",
+     "hc": "Cha",
+     "a": "Dynamic Togolais",
+     "ac": "Tog",
+     "l1": "3-2",
+     "l2": "0-0",
+     "agg": "3-2",
+     "note": ""
+    },
+    {
+     "h": "Olympique Real",
+     "hc": "CAf",
+     "a": "Akonangui FC",
+     "ac": "EqG",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1",
+     "note": "1-1 after two legs, Akonangui won 7-6 on penalties"
+    },
+    {
+     "h": "Mogoditshane Fighters",
+     "hc": "Bot",
+     "a": "Lesotho Defence Force",
+     "ac": "Les",
+     "l1": "0-1",
+     "l2": "1-1",
+     "agg": "1-2",
+     "note": "1st leg 2 Feb"
+    },
+    {
+     "h": "Oserian Fastac",
+     "hc": "Ken",
+     "a": "Mebrat Hail",
+     "ac": "Eth",
+     "l1": "1-0",
+     "l2": "2-1",
+     "agg": "3-1",
+     "note": "1st leg 2 Feb; 2nd leg 15 Feb in Nakuru"
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "ties": [
+    {
+     "h": "Petro Atletico",
+     "hc": "Ang",
+     "a": "Stade Olympique de l'Emyrne",
+     "ac": "Mad",
+     "l1": "1-1",
+     "l2": "",
+     "agg": "1-1",
+     "note": "played as a single match in Luanda on 10 March because of civil unrest in Madagascar; Emyrne won 3-1 on penalties"
+    },
+    {
+     "h": "Highlanders",
+     "hc": "Zim",
+     "a": "Costa do Sol",
+     "ac": "Moz",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "1st leg 17 Mar"
+    },
+    {
+     "h": "ASEC Mimosas",
+     "hc": "IvC",
+     "a": "FC 105 Libreville",
+     "ac": "Gab",
+     "l1": "4-0",
+     "l2": "4-2",
+     "agg": "8-2",
+     "note": ""
+    },
+    {
+     "h": "Enyimba",
+     "hc": "Nga",
+     "a": "Etoile Filante",
+     "ac": "BuF",
+     "l1": "4-0",
+     "l2": "1-3",
+     "agg": "5-3",
+     "note": "1st leg in Calabar"
+    },
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "APR FC",
+     "ac": "Rwa",
+     "l1": "6-0",
+     "l2": "0-0",
+     "agg": "6-0",
+     "note": "1st leg 9 Mar"
+    },
+    {
+     "h": "Nkana FC",
+     "hc": "Zam",
+     "a": "Simba SC",
+     "ac": "Tan",
+     "l1": "4-0",
+     "l2": "0-3",
+     "agg": "4-3",
+     "note": "1st leg 9 Mar; 2nd leg 22 Mar in Morogoro"
+    },
+    {
+     "h": "Raja Casablanca",
+     "hc": "Mor",
+     "a": "Wallidan FC",
+     "ac": "Gam",
+     "l1": "2-1",
+     "l2": "3-1",
+     "agg": "5-2",
+     "note": "2nd leg 23 Mar"
+    },
+    {
+     "h": "Cotonsport Garoua",
+     "hc": "Cam",
+     "a": "Etoile du Congo",
+     "ac": "CoB",
+     "l1": "0-1",
+     "l2": "1-1",
+     "agg": "1-2",
+     "note": ""
+    },
+    {
+     "h": "Esperance",
+     "hc": "Tun",
+     "a": "Tourbillon",
+     "ac": "Cha",
+     "l1": "5-1",
+     "l2": "3-1",
+     "agg": "8-2",
+     "note": "1st leg 9 Mar; 2nd leg 23 Mar"
+    },
+    {
+     "h": "Al Medina",
+     "hc": "Lby",
+     "a": "Akonangui FC",
+     "ac": "EqG",
+     "l1": "3-1",
+     "l2": "2-4",
+     "agg": "5-5",
+     "note": "2nd leg 23 Mar; Al Medina advanced on away goals"
+    },
+    {
+     "h": "Hearts of Oak",
+     "hc": "Gha",
+     "a": "Stade Malien",
+     "ac": "Mli",
+     "l1": "1-1",
+     "l2": "1-3",
+     "agg": "2-4",
+     "note": ""
+    },
+    {
+     "h": "CR Belouizdad",
+     "hc": "Alg",
+     "a": "Jeanne d'Arc",
+     "ac": "Sen",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "2nd leg 23 Mar"
+    },
+    {
+     "h": "TP Mazembe",
+     "hc": "CoK",
+     "a": "Lesotho Defence Force",
+     "ac": "Les",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": ""
+    },
+    {
+     "h": "Orlando Pirates",
+     "hc": "SAf",
+     "a": "SS Saint-Louisienne",
+     "ac": "Reu",
+     "l1": "2-1",
+     "l2": "2-0",
+     "agg": "4-1",
+     "note": "1st leg 9 Mar; 2nd leg 23 Mar"
+    },
+    {
+     "h": "Al Ahly",
+     "hc": "Egy",
+     "a": "Oserian Fastac",
+     "ac": "Ken",
+     "l1": "2-1",
+     "l2": "0-0",
+     "agg": "2-1",
+     "note": "1st leg 8 Mar; 2nd leg 23 Mar in Nakuru"
+    },
+    {
+     "h": "Al Merreikh",
+     "hc": "Sud",
+     "a": "SC Villa",
+     "ac": "Uga",
+     "l1": "2-1",
+     "l2": "2-2",
+     "agg": "4-3",
+     "note": "1st leg 9 Mar"
+    }
+   ]
+  },
+  {
+   "name": "Second Round",
+   "ties": [
+    {
+     "h": "Stade Olympique de l'Emyrne",
+     "hc": "Mad",
+     "a": "Costa do Sol",
+     "ac": "Moz",
+     "l1": "2-1",
+     "l2": "0-2",
+     "agg": "2-3",
+     "note": ""
+    },
+    {
+     "h": "ASEC Mimosas",
+     "hc": "IvC",
+     "a": "Enyimba",
+     "ac": "Nga",
+     "l1": "4-1",
+     "l2": "1-3",
+     "agg": "5-4",
+     "note": "2nd leg in Calabar"
+    },
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "Nkana FC",
+     "ac": "Zam",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": "2nd leg 27 Apr"
+    },
+    {
+     "h": "Raja Casablanca",
+     "hc": "Mor",
+     "a": "Etoile du Congo",
+     "ac": "CoB",
+     "l1": "3-0",
+     "l2": "2-3",
+     "agg": "5-3",
+     "note": ""
+    },
+    {
+     "h": "Esperance",
+     "hc": "Tun",
+     "a": "Al Medina",
+     "ac": "Lby",
+     "l1": "4-0",
+     "l2": "1-2",
+     "agg": "5-2",
+     "note": ""
+    },
+    {
+     "h": "Stade Malien",
+     "hc": "Mli",
+     "a": "Jeanne d'Arc",
+     "ac": "Sen",
+     "l1": "0-3",
+     "l2": "1-2",
+     "agg": "1-5",
+     "note": "2nd leg 27 Apr"
+    },
+    {
+     "h": "TP Mazembe",
+     "hc": "CoK",
+     "a": "Orlando Pirates",
+     "ac": "SAf",
+     "l1": "1-1",
+     "l2": "3-1",
+     "agg": "4-2",
+     "note": "2nd leg 27 Apr"
+    },
+    {
+     "h": "Al Ahly",
+     "hc": "Egy",
+     "a": "Al Merreikh",
+     "ac": "Sud",
+     "l1": "2-0",
+     "l2": "1-3",
+     "agg": "3-3",
+     "note": "1st leg 12 Apr; 2nd leg 27 Apr; Al Ahly advanced on away goals"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "3 Aug",
+     "h": "Al Ahly",
+     "a": "Jeanne d'Arc",
+     "hg": 1,
+     "ag": 2,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "3 Aug",
+     "h": "TP Mazembe",
+     "a": "Raja Casablanca",
+     "hg": 2,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "17 Aug",
+     "h": "Jeanne d'Arc",
+     "a": "TP Mazembe",
+     "hg": 0,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "18 Aug",
+     "h": "Raja Casablanca",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "1 Sep",
+     "h": "Al Ahly",
+     "a": "TP Mazembe",
+     "hg": 1,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "1 Sep",
+     "h": "Jeanne d'Arc",
+     "a": "Raja Casablanca",
+     "hg": 1,
+     "ag": 2,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "14 Sep",
+     "h": "TP Mazembe",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "15 Sep",
+     "h": "Raja Casablanca",
+     "a": "Jeanne d'Arc",
+     "hg": 2,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "5 Oct",
+     "h": "Raja Casablanca",
+     "a": "TP Mazembe",
+     "hg": 1,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "6 Oct",
+     "h": "Jeanne d'Arc",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "18 Oct",
+     "h": "TP Mazembe",
+     "a": "Jeanne d'Arc",
+     "hg": 3,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "18 Oct",
+     "h": "Al Ahly",
+     "a": "Raja Casablanca",
+     "hg": 3,
+     "ag": 3,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "team": "Raja Casablanca",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 8,
+     "pts": 13,
+     "pos": 1
+    },
+    {
+     "team": "TP Mazembe",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 3,
+     "pts": 10,
+     "pos": 2
+    },
+    {
+     "team": "Jeanne d'Arc",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 7,
+     "ga": 10,
+     "pts": 6,
+     "pos": 3
+    },
+    {
+     "team": "Al Ahly",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 7,
+     "ga": 9,
+     "pts": 5,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "2 Aug",
+     "h": "Zamalek",
+     "a": "ASEC Mimosas",
+     "hg": 3,
+     "ag": 1,
+     "venue": "",
+     "sc": "Abdelhalim Ali 3",
+     "note": ""
+    },
+    {
+     "date": "4 Aug",
+     "h": "Costa do Sol",
+     "a": "Esperance",
+     "hg": 0,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "17 Aug",
+     "h": "Esperance",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 1,
+     "venue": "",
+     "sc": "Hossam Hassan",
+     "note": ""
+    },
+    {
+     "date": "18 Aug",
+     "h": "ASEC Mimosas",
+     "a": "Costa do Sol",
+     "hg": 5,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "31 Aug",
+     "h": "Costa do Sol",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "venue": "",
+     "sc": "Abdelhalim Ali, Walid Salah Abdel Latif",
+     "note": ""
+    },
+    {
+     "date": "31 Aug",
+     "h": "Esperance",
+     "a": "ASEC Mimosas",
+     "hg": 2,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "13 Sep",
+     "h": "Zamalek",
+     "a": "Costa do Sol",
+     "hg": 3,
+     "ag": 0,
+     "venue": "",
+     "sc": "Wael El-Quabbani, Hossam Hassan, Hazem Emam",
+     "note": ""
+    },
+    {
+     "date": "15 Sep",
+     "h": "ASEC Mimosas",
+     "a": "Esperance",
+     "hg": 3,
+     "ag": 1,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "5 Oct",
+     "h": "ASEC Mimosas",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 0,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    },
+    {
+     "date": "6 Oct",
+     "h": "Esperance",
+     "a": "Costa do Sol",
+     "hg": 4,
+     "ag": 1,
+     "venue": "Monastir",
+     "sc": "",
+     "note": "played in Monastir"
+    },
+    {
+     "date": "19 Oct",
+     "h": "Zamalek",
+     "a": "Esperance",
+     "hg": 1,
+     "ag": 0,
+     "venue": "",
+     "sc": "Medhat Abdel Hady",
+     "note": ""
+    },
+    {
+     "date": "19 Oct",
+     "h": "Costa do Sol",
+     "a": "ASEC Mimosas",
+     "hg": 0,
+     "ag": 2,
+     "venue": "",
+     "sc": "",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "team": "Zamalek",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 3,
+     "pts": 13,
+     "pos": 1
+    },
+    {
+     "team": "ASEC Mimosas",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 12,
+     "ga": 6,
+     "pts": 12,
+     "pos": 2
+    },
+    {
+     "team": "Esperance",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 6,
+     "pts": 10,
+     "pos": 3
+    },
+    {
+     "team": "Costa do Sol",
+     "p": 6,
+     "w": 0,
+     "d": 0,
+     "l": 6,
+     "gf": 1,
+     "ga": 17,
+     "pts": 0,
+     "pos": 4
+    }
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "h": "ASEC Mimosas",
+   "a": "Raja Casablanca",
+   "l1": "2-0",
+   "l2": "0-4",
+   "agg": "2-4",
+   "sc1": "Koffi N'dri 80, 88",
+   "sc2": "Hicham Aboucherouane 45, Francois Endene Elokan 63, 89, Omar Zoubit 90",
+   "note": "1st leg 2 Nov"
+  },
+  {
+   "h": "TP Mazembe",
+   "a": "Zamalek",
+   "l1": "1-1",
+   "l2": "0-2",
+   "agg": "1-3",
+   "sc1": "Mbombonko Ngoy 43; Abdelhalim Ali 47",
+   "sc2": "Hossam Hassan 4pen, 36",
+   "note": "2nd leg 15 Nov"
+  }
+ ],
+ "final": {
+  "h": "Raja Casablanca",
+  "a": "Zamalek",
+  "l1": "0-0",
+  "l2": "0-1",
+  "agg": "0-1",
+  "sc1": "",
+  "sc2": "Tamer Abdel Hamid 45+4",
+  "venue": "Stade Mohamed V, Casablanca and Cairo International Stadium",
+  "dates": [
+   "30 Nov 2002",
+   "13 Dec 2002"
+  ],
+  "att": [
+   "60,000",
+   "67,310"
+  ],
+  "ref": [
+   "Falla N'Doye (Senegal)",
+   "Al-Shelmani (Libya)"
+  ]
+ },
+ "topscorers": [
+  [
+   7,
+   "Ahmed Belal (Al Ahly, Egypt)"
+  ],
+  [
+   7,
+   "Antonin Nantcho Koutouan (ASEC Mimosas, Ivory Coast)"
+  ],
+  [
+   7,
+   "Hicham Aboucherouane (Raja Casablanca, Morocco)"
+  ],
+  [
+   6,
+   "Hossam Hassan (Zamalek, Egypt)"
+  ],
+  [
+   6,
+   "Nathalie Suivestin (Stade Olympique de l'Emyrne, Madagascar)"
+  ],
+  [
+   5,
+   "Abdelhalim Ali (Zamalek, Egypt)"
+  ],
+  [
+   5,
+   "Mamadou Dansoko and Bakari Kone (both ASEC Mimosas, Ivory Coast)"
+  ],
+  [
+   5,
+   "Francois Endene Elokan (Raja Casablanca, Morocco)"
+  ]
+ ]
+}

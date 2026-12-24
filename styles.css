@@ -652,6 +652,8 @@ details.story[open]>summary{margin-bottom:26px}
 .clubgrid .cn2 .n{margin-top:0}
 .pl-tbl .cnm{display:inline-flex;align-items:center;gap:9px}
 .pl-tbl .cnm .crest{width:17px;height:17px;flex:none}
+.pl-tbl .cn3 .crest{width:18px;height:18px;flex:none}
+.pl-tbl .cn3{display:flex;align-items:center;gap:8px}
 .club-top .left .crest{width:46px;height:46px;padding:4px;background:rgba(242,236,225,.05);border-radius:8px}
 @media (max-width:760px){
   .clubgrid .cn2{gap:9px;margin-top:8px}

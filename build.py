@@ -2659,6 +2659,139 @@ def build_africa_cups():
         "Every tie from the first round to the final, both legs and the aggregate. Not carried: lineups, attendances and video. One first-round tie (SM Sanga Balende&#8211;Deportivo Mongomo) was abandoned and awarded, and the page says so rather than inventing a score.")
 
 
+
+def build_caf_2002():
+    """CAF Champions League 2002 - Zamalek's fifth title."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "cafcl2002.json")))
+
+    def gtbl(g):
+        rows = ""
+        for t in g["table"]:
+            gd = t["gf"] - t["ga"]
+            rows += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cn3">{crest(t["team"], root="../")}'
+                     f'<span>{esc(t["team"])}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                     f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>'
+                + rows + '</tbody></table>')
+
+    def grp(g, no):
+        ms = ""
+        for i, m in enumerate(g["matches"], 1):
+            gh, ga = es_scorers(m["sc"], m["hg"], m["ag"])
+            extra = f' <span class="pm-ven">({esc(m["venue"])})</span>' if m.get("venue") else ""
+            ms += cl_row(i, m["date"] + extra, m["h"], m["a"], m["hg"], m["ag"], "", "", gh, ga)
+        return (f'<div class="sec-head" id="g{g["name"].lower()}"><div class="no">{no:02d}</div>'
+                f'<h2>Group {g["name"]}</h2><div class="fill"></div><div class="meta">{len(g["matches"])} matches</div></div>'
+                f'<div class="tbl-wrap">{gtbl(g)}</div>'
+                f'<div class="ko-div">Matches</div>{ms}')
+
+    def two_legged(ties, label):
+        out = f'<div class="ko-div">{label}</div>'
+        for i, m in enumerate(ties, 1):
+            l1, l2 = m["l1"], m["l2"]
+            note = f' &#183; {esc(m["note"])}' if m.get("note") else ""
+            if not l2:
+                body = _legrow("only leg", m["h"], m["a"], l1[0], l1[2])
+            else:
+                body = (_legrow("first leg", m["h"], m["a"], l1[0], l1[2])
+                        + _legrow("second leg", m["a"], m["h"], l2[0], l2[2]))
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(m["h"])} v {esc(m["a"])}</div>'
+                    f'<div class="ko-agg">{esc(m["agg"])} on aggregate{note}</div></div>'
+                    + body + '</div>')
+        return out
+
+    f = d["final"]
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; two legs &#183; Casablanca and Cairo</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>{esc(f["h"])}</span>{crest(f["h"], root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">0&#8211;1</div>
+        <div class="fc-t">{crest(f["a"], root="../", cls="fc-cr")}<span>{esc(f["a"])}</span></div>
+      </div>
+      <div class="fc-sub">Zamalek won 1&#8211;0 on aggregate &#183; 30 November and 13 December 2002</div>
+      <div class="fc-goals"><span>First leg 0&#8211;0 &#183; 60,000 &#183; Falla N'Doye</span><span>Second leg: Tamer Abdel Hamid 45+4&#8242; &#183; 67,310 &#183; Al-Shelmani</span></div>
+    </div>
+    <div style="margin-top:22px">
+      {cl_row(1, "First leg &#183; Stade Mohamed V, Casablanca &#183; 30 Nov", f["h"], f["a"], 0, 0, "", "", *es_scorers("", 0, 0))}
+      {cl_row(2, "Second leg &#183; Cairo International Stadium &#183; 13 Dec", f["a"], f["h"], 1, 0, "", "", *es_scorers("Tamer Abdel Hamid 45+4", 1, 0))}
+    </div>"""
+
+    groups_html = "".join(grp(g, i) for i, g in enumerate(d["groups"], 2))
+    semis_html = two_legged(d["semis"], "Semi-finals")
+    qual_html = "".join(two_legged(r["ties"], r["name"] + " &#183; " + str(len(r["ties"])) + " ties") for r in d["qual"])
+
+    clubs = set()
+    for r in d["qual"]:
+        for t in r["ties"]:
+            clubs.add(t["h"]); clubs.add(t["a"])
+    for g in d["groups"]:
+        for t in g["table"]:
+            clubs.add(t["team"])
+    for t in d["semis"]:
+        clubs.add(t["h"]); clubs.add(t["a"])
+    clubs = sorted(clubs)
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{esc(c)}</span></div></div>' for c in clubs)
+
+    srows = ""
+    for i, (goals, who) in enumerate(d["topscorers"], 1):
+        m = re.match(r"^(.*?) \((.*)\)$", who)
+        nm, club = (m.group(1), m.group(2)) if m else (who, "")
+        srows += (f'<div class="scorer-row"><div class="n">{i}</div>'
+                  f'<div><div class="p">{esc(nm)}</div><div class="c">{esc(club)}</div></div>'
+                  f'<div class="g">{goals}</div></div>')
+
+    facts = [("Clubs", str(len(clubs))), ("Format", "Two-legged rounds, then two groups of four"),
+             ("Champion", "Zamalek"), ("Final", "0&#8211;0 and 1&#8211;0 v Raja Casablanca"),
+             ("Egypt", "Zamalek champions, Al Ahly in the group stage")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2001-02.html">Season 2001/02</a> <span>/</span> <a href="../season-2001-02.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Africa</span></div>
+  <h1>CAF Champions<br>League</h1>
+  <div class="comp-sub">Two-legged rounds, two groups of four, then a two-legged final &#183; 2002 calendar year</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Casablanca &#183; 30 November 2002 &#183; Cairo &#183; 13 December 2002</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Zamalek won their fifth African title in December 2002, and they won it without conceding in either leg of the final: a goalless night in Casablanca, then Tamer Abdel Hamid's goal four minutes into first-half stoppage time in Cairo in front of 67,310. Hossam Hassan had carried them there with two goals in the semi-final second leg against TP Mazembe, the first from the penalty spot after four minutes.</p>
+
+  {groups_html}
+  <div class="sec-head" id="semis"><div class="no">04</div><h2>Semi-finals</h2><div class="fill"></div><div class="meta">2 ties</div></div>
+  {semis_html}
+  <div class="sec-head" id="qual"><div class="no">05</div><h2>The rounds before the groups</h2><div class="fill"></div>
+    <div class="meta">33 ties &#183; February to April 2002</div></div>
+  {qual_html}
+  <div class="sec-head" id="clubs"><div class="no">06</div><h2>The clubs</h2><div class="fill"></div>
+    <div class="meta">{len(clubs)} clubs</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+  <div class="sec-head" id="scorers"><div class="no">07</div><h2>The scorers</h2><div class="fill"></div>
+    <div class="meta">As the source gives them</div></div>
+  <div class="scorers">{srows}</div>
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie of the competition with both legs and the aggregate, all 24 group matches with dates, and both group tables &#8212; each table recomputed from the 12 matches and matching the source's own table exactly. Scorers come from the Egyptian archive, which carries them for the Zamalek and Al Ahly matches only; the other group matches have no scorer list in either source, so their rows say so rather than showing an empty line. One tie disagrees with itself in the source: Red Star&#8211;Simba SC prints legs of 0&#8211;1 and 0&#8211;3 but an aggregate of 1&#8211;3. Both are shown as printed. No verified video of the final was found, so no watch link is published here; a link goes in only after it is opened and checked.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, table and the final's attendances and referees from the RSSSF archive of the African club competitions 2002. Scorers for the Zamalek and Al Ahly matches, and the topscorer list, cross-checked against Dr Tarek Said's Egyptian clubs in African competitions 2002 (zamalek-eg.net) and the BBC's 2002 Champions League index. The group tables were recomputed from the matches and agree.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2001/02</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2001-02.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("CAF Champions League 2002 — Anno Zero", body, root="../", active="season",
+               nav_season="../season-2001-02.html", nav_label="Season 2001/02")
+    open(os.path.join(OUT, "c", "caf-champions-league-2002.html"), "w").write(doc)
+    print("caf 2002 built:", len(clubs), "clubs")
+
+
 def build_caf_super_cup():
     body = f"""
 <section class="comp-head">
@@ -3266,7 +3399,7 @@ SEASON2_COMPS = [
   ("La Liga", "Spain", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/la-liga-2001-02.html"),
   ("Egyptian Premier League", "Egypt", "14 clubs &#183; 26 rounds &#183; every result", "open", "c/egyptian-premier-league-2001-02.html"),
   ("Egypt Cup", "Egypt", "61 matches &#183; first round to the final", "open", "c/egypt-cup-2001-02.html"),
-  ("CAF Champions League 2002", "Africa", "Not built yet", "mapped", ""),
+  ("CAF Champions League 2002", "Africa", "Two-legged rounds &#183; two groups &#183; final", "open", "c/caf-champions-league-2002.html"),
   ("FA Cup", "England", "Not built yet", "mapped", ""),
   ("League Cup", "England", "Not built yet", "mapped", ""),
   ("Copa del Rey", "Spain", "Not built yet", "mapped", ""),
@@ -3546,5 +3679,5 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
