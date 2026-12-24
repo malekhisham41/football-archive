@@ -1,0 +1,122 @@
+{
+ "Arsenal": {
+  "manager": "{{sortname|Arsène|Wenger| |Wenger, Arsene}}",
+  "captain": "{{sortname|Cesc|Fàbregas| |Fabregas, Cesc}}",
+  "kit": "Nike",
+  "sponsor": "Emirates"
+ },
+ "Aston Villa": {
+  "manager": "{{sortname|Martin|O'Neill| |Oneill, Martin}}",
+  "captain": "{{sortname|Stiliyan|Petrov}}",
+  "kit": "Nike",
+  "sponsor": "Acorns Children's Hospice"
+ },
+ "Birmingham City": {
+  "manager": "{{sortname|Alex|McLeish| |Macleish, Alex}}",
+  "captain": "{{sortname|Stephen|Carr}}",
+  "kit": "Umbro",
+  "sponsor": "F&C Investments"
+ },
+ "Blackburn Rovers": {
+  "manager": "{{sortname|Sam|Allardyce}}",
+  "captain": "{{sortname|Ryan|Nelsen}}",
+  "kit": "Umbro",
+  "sponsor": "Crown Paints"
+ },
+ "Bolton Wanderers": {
+  "manager": "{{sortname|Owen|Coyle}}",
+  "captain": "{{sortname|Kevin|Davies}}",
+  "kit": "Reebok",
+  "sponsor": "188BET"
+ },
+ "Burnley": {
+  "manager": "{{sortname|Brian|Laws}}",
+  "captain": "{{sortname|Steven|Caldwell}}",
+  "kit": "Erreà",
+  "sponsor": "Cooke Fuels"
+ },
+ "Chelsea": {
+  "manager": "{{sortname|Carlo|Ancelotti}}",
+  "captain": "{{sortname|John|Terry}}",
+  "kit": "Adidas",
+  "sponsor": "Samsung"
+ },
+ "Everton": {
+  "manager": "{{sortname|David|Moyes}}",
+  "captain": "{{sortname|Phil|Neville}}",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Chang Beer"
+ },
+ "Fulham": {
+  "manager": "{{sortname|Roy|Hodgson}}",
+  "captain": "{{sortname|Danny|Murphy|Danny Murphy (footballer born 1977)}}",
+  "kit": "Nike",
+  "sponsor": "LG Electronics"
+ },
+ "Hull City": {
+  "manager": "{{sortname|Iain|Dowie}}*",
+  "captain": "{{sortname|Ian|Ashbee}}",
+  "kit": "Umbro",
+  "sponsor": "Totesport.com"
+ },
+ "Liverpool": {
+  "manager": "{{sortname|Rafael|Benítez| |Benitez, Rafael}}",
+  "captain": "{{sortname|Steven|Gerrard}}",
+  "kit": "Adidas",
+  "sponsor": "Carlsberg"
+ },
+ "Manchester City": {
+  "manager": "{{sortname|Roberto|Mancini}}",
+  "captain": "{{sortname|Kolo|Touré| |Toure, Kolo}}",
+  "kit": "Umbro",
+  "sponsor": "Etihad Airways"
+ },
+ "Manchester United": {
+  "manager": "{{sortname|Sir Alex|Ferguson|Alex Ferguson|Ferguson, Alex}}",
+  "captain": "{{sortname|Gary|Neville}}",
+  "kit": "Nike",
+  "sponsor": "AIG"
+ },
+ "Portsmouth": {
+  "manager": "{{sortname|Avram|Grant}}",
+  "captain": "{{sortname|David|James|David James (footballer, born 1970)}}",
+  "kit": "Canterbury",
+  "sponsor": "Jobsite"
+ },
+ "Stoke City": {
+  "manager": "{{sortname|Tony|Pulis}}",
+  "captain": "{{sortname|Abdoulaye|Faye}}",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Britannia"
+ },
+ "Sunderland": {
+  "manager": "{{sortname|Steve|Bruce}}",
+  "captain": "{{sortname|Lorik|Cana}}",
+  "kit": "Umbro",
+  "sponsor": "Boylesports"
+ },
+ "Tottenham Hotspur": {
+  "manager": "{{sortname|Harry|Redknapp}}",
+  "captain": "{{sortname|Ledley|King}}",
+  "kit": "Puma",
+  "sponsor": "Mansion"
+ },
+ "West Ham United": {
+  "manager": "{{sortname|Gianfranco|Zola}}",
+  "captain": "{{sortname|Matthew|Upson}}",
+  "kit": "Umbro",
+  "sponsor": "SBOBET"
+ },
+ "Wigan Athletic": {
+  "manager": "{{sortname|Roberto|Martínez| |Martinez, Roberto}}",
+  "captain": "{{sortname|Mario|Melchiot}}",
+  "kit": "Vandanel",
+  "sponsor": "188BET"
+ },
+ "Wolverhampton Wanderers": {
+  "manager": "{{sortname|Mick|McCarthy}}",
+  "captain": "{{sortname|Karl|Henry}}",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Sportingbet"
+ }
+}
