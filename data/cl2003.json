@@ -1,0 +1,2689 @@
+{
+ "g1": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "AJ Auxerre",
+     "hht": null,
+     "hs": 0,
+     "a": "PSV (Eindhoven)",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "Arsenal",
+     "hht": "0",
+     "hs": 2,
+     "a": "Borussia Dortmund",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Bergkamp 62, Ljungberg 77"
+    },
+    {
+     "d": "Sep 25",
+     "h": "PSV (Eindhoven)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Arsenal",
+     "aht": "1",
+     "as_": 4,
+     "sc": "Gilberto Silva 1, Ljungberg 66, Henry 83, 90+1"
+    },
+    {
+     "d": "Sep 25",
+     "h": "Borussia Dortmund",
+     "hht": "1",
+     "hs": 2,
+     "a": "AJ Auxerre",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Koller 6, Amoroso 78; Mwaruwari 83"
+    },
+    {
+     "d": "Oct 2",
+     "h": "PSV (Eindhoven)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Borussia Dortmund",
+     "aht": "1",
+     "as_": 3,
+     "sc": "van der Schaaf 74; Koller 21, Rosicky 69, Amoroso 90+2"
+    },
+    {
+     "d": "Oct 2",
+     "h": "AJ Auxerre",
+     "hht": "0",
+     "hs": 0,
+     "a": "Arsenal",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Gilberto Silva 48"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Borussia Dortmund",
+     "hht": "1",
+     "hs": 1,
+     "a": "PSV (Eindhoven)",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Koller 10; Bruggink 47"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Arsenal",
+     "hht": "0",
+     "hs": 1,
+     "a": "AJ Auxerre",
+     "aht": "2",
+     "as_": 2,
+     "sc": "Kanu 53; Kapo Obou 8, Fadiga 27"
+    },
+    {
+     "d": "Oct 30",
+     "h": "PSV (Eindhoven)",
+     "hht": "1",
+     "hs": 3,
+     "a": "AJ Auxerre",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Bruggink 34, Rommedahl 48, Robben 64"
+    },
+    {
+     "d": "Oct 30",
+     "h": "Borussia Dortmund",
+     "hht": "1",
+     "hs": 2,
+     "a": "Arsenal",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Gilberto Silva 38 og, Rosicky 63 pen; Henry 18"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Arsenal",
+     "hht": null,
+     "hs": 0,
+     "a": "PSV (Eindhoven)",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "AJ Auxerre",
+     "hht": "0",
+     "hs": 1,
+     "a": "Borussia Dortmund",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Mwaruwari 76"
+    }
+   ],
+   "table": [
+    {
+     "team": "Arsenal",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 4,
+     "pts": 10,
+     "note": "2 1 0 1 3-2 3",
+     "pos": 1
+    },
+    {
+     "team": "Borussia Dortmund",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 7,
+     "pts": 10,
+     "note": "2 1 0 1 2-3 3",
+     "pos": 2
+    },
+    {
+     "team": "AJ Auxerre",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 7,
+     "pts": 7,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "PSV (Eindhoven)",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 5,
+     "ga": 8,
+     "pts": 6,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "Valencia CF",
+     "hht": "2",
+     "hs": 2,
+     "a": "Liverpool",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Aimar 20, Baraja 38"
+    },
+    {
+     "d": "Sep 17",
+     "h": "FC Basel",
+     "hht": "0",
+     "hs": 2,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": "H Yakin 50, Rossi 55"
+    },
+    {
+     "d": "Sep 25",
+     "h": "Liverpool",
+     "hht": "1",
+     "hs": 1,
+     "a": "FC Basel",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Baros 34; Rossi 42"
+    },
+    {
+     "d": "Sep 25",
+     "h": "Spartak Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Angulo 6, Mista 71, Sanchez 85"
+    },
+    {
+     "d": "Oct 2",
+     "h": "Liverpool",
+     "hht": "3",
+     "hs": 5,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Heskey 7, 90, Cheyrou 15, Hyypiä 29, Diao 81"
+    },
+    {
+     "d": "Oct 2",
+     "h": "Valencia CF",
+     "hht": "4",
+     "hs": 6,
+     "a": "FC Basel",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Carew 9, 13, Fabio Aurelio 18, Baraja 28, Aimar 57, Mista 59; Rossi 46,"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Spartak Moskva",
+     "hht": "1",
+     "hs": 1,
+     "a": "Liverpool",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Danishevsky 23; Owen 29, 70, 90"
+    },
+    {
+     "d": "Oct 22",
+     "h": "FC Basel",
+     "hht": "1",
+     "hs": 2,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Ergic 32, 89; Baraja 36, Torres 73"
+    },
+    {
+     "d": "Oct 30",
+     "h": "Liverpool",
+     "hht": "0",
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Rufete 34"
+    },
+    {
+     "d": "Nov 5",
+     "h": "Spartak Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "FC Basel",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Rossi 18, Gimenez 89"
+    },
+    {
+     "d": "Nov 12",
+     "h": "FC Basel",
+     "hht": "3",
+     "hs": 3,
+     "a": "Liverpool",
+     "aht": "0",
+     "as_": 3,
+     "sc": "Rossi 2, Gimenez 22, Atouba 29; Murphy 61, Smicer 64, Owen 85"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Valencia CF",
+     "hht": "1",
+     "hs": 3,
+     "a": "Spartak Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Sanchez 38, 46, Fabio Aurelio 78"
+    }
+   ],
+   "table": [
+    {
+     "team": "Valencia CF",
+     "p": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "gf": 17,
+     "ga": 4,
+     "pts": 16,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "FC Basel",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 12,
+     "ga": 12,
+     "pts": 9,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Liverpool",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 8,
+     "pts": 8,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "Spartak Moskva",
+     "p": 6,
+     "w": 0,
+     "d": 0,
+     "l": 6,
+     "gf": 1,
+     "ga": 18,
+     "pts": 0,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "KRC Genk",
+     "hht": null,
+     "hs": 0,
+     "a": "AEK (Athinai)",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "AS Roma",
+     "hht": "0",
+     "hs": 0,
+     "a": "Real Madrid",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Guti 41, 75"
+    },
+    {
+     "d": "Sep 25",
+     "h": "AEK (Athinai)",
+     "hht": null,
+     "hs": 0,
+     "a": "AS Roma",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 25",
+     "h": "Real Madrid",
+     "hht": "2",
+     "hs": 6,
+     "a": "KRC Genk",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Zokora 44 og, Salgado 45, Luis Figo 55 pen, Guti 65, Celades 72, Raul 75"
+    },
+    {
+     "d": "Oct 2",
+     "h": "AEK (Athinai)",
+     "hht": "3",
+     "hs": 3,
+     "a": "Real Madrid",
+     "aht": "2",
+     "as_": 3,
+     "sc": "Tsiartas 6, Maladenis 26, Nikolaidis 28; Zidane 16, 40, Guti 59"
+    },
+    {
+     "d": "Oct 2",
+     "h": "KRC Genk",
+     "hht": "0",
+     "hs": 0,
+     "a": "AS Roma",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Cassono 81"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Real Madrid",
+     "hht": "2",
+     "hs": 2,
+     "a": "AEK (Athinai)",
+     "aht": "0",
+     "as_": 2,
+     "sc": "McManaman 24, 43; Katsuranis 74, Centeno 86"
+    },
+    {
+     "d": "Oct 22",
+     "h": "AS Roma",
+     "hht": null,
+     "hs": 0,
+     "a": "KRC Genk",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 30",
+     "h": "AEK (Athinai)",
+     "hht": "1",
+     "hs": 1,
+     "a": "KRC Genk",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Lakis 30; Sonck 22"
+    },
+    {
+     "d": "Oct 30",
+     "h": "Real Madrid",
+     "hht": "0",
+     "hs": 0,
+     "a": "AS Roma",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Totti 27"
+    },
+    {
+     "d": "Nov 12",
+     "h": "AS Roma",
+     "hht": "1",
+     "hs": 1,
+     "a": "AEK (Athinai)",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Delvecchio 40; Centeno 90"
+    },
+    {
+     "d": "Nov 12",
+     "h": "KRC Genk",
+     "hht": "0",
+     "hs": 1,
+     "a": "Real Madrid",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Sonck 86; Tote 21"
+    }
+   ],
+   "table": [
+    {
+     "team": "Real Madrid",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 15,
+     "ga": 7,
+     "pts": 9,
+     "note": "2 1 0 1 3-1 3",
+     "pos": 1
+    },
+    {
+     "team": "AS Roma",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 3,
+     "ga": 4,
+     "pts": 9,
+     "note": "2 1 0 1 1-3 3",
+     "pos": 2
+    },
+    {
+     "team": "AEK (Athinai)",
+     "p": 6,
+     "w": 0,
+     "d": 6,
+     "l": 0,
+     "gf": 7,
+     "ga": 7,
+     "pts": 6,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "KRC Genk",
+     "p": 6,
+     "w": 0,
+     "d": 4,
+     "l": 2,
+     "gf": 2,
+     "ga": 9,
+     "pts": 4,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "Rosenborg BK (Trondheim)",
+     "hht": "0",
+     "hs": 2,
+     "a": "Internazionale",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Karadas 52, 65; Crespo 33, 79"
+    },
+    {
+     "d": "Sep 17",
+     "h": "Ajax",
+     "hht": "2",
+     "hs": 2,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Ibrahimovic 11, 34; Anderson 84"
+    },
+    {
+     "d": "Sep 25",
+     "h": "Internazionale",
+     "hht": "0",
+     "hs": 1,
+     "a": "Ajax",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Crespo 74"
+    },
+    {
+     "d": "Sep 25",
+     "h": "Olympique Lyonnais",
+     "hht": "4",
+     "hs": 5,
+     "a": "Rosenborg BK (Trondheim)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Carriere 6, Vairelles 26, 45, Anderson 34, Luyindula 75"
+    },
+    {
+     "d": "Oct 2",
+     "h": "Internazionale",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Cannavaro 73; Govou 21, Anderson 60"
+    },
+    {
+     "d": "Oct 2",
+     "h": "Rosenborg BK (Trondheim)",
+     "hht": null,
+     "hs": 0,
+     "a": "Ajax",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Olympique Lyonnais",
+     "hht": "2",
+     "hs": 3,
+     "a": "Internazionale",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Anderson 21, 75, Carriere 44; Cacapa 31 og, Crespo 56, 66"
+    },
+    {
+     "d": "Oct 22",
+     "h": "Ajax",
+     "hht": "1",
+     "hs": 1,
+     "a": "Rosenborg BK (Trondheim)",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Ibrahimovic 41; Enerly 84 pen"
+    },
+    {
+     "d": "Oct 30",
+     "h": "Internazionale",
+     "hht": "1",
+     "hs": 3,
+     "a": "Rosenborg BK (Trondheim)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Recoba 31, Saarinen 52 og, Crespo 72"
+    },
+    {
+     "d": "Oct 30",
+     "h": "Olympique Lyonnais",
+     "hht": "0",
+     "hs": 0,
+     "a": "Ajax",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Pienaar 7, van der Vaart 90+3"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Ajax",
+     "hht": "0",
+     "hs": 1,
+     "a": "Internazionale",
+     "aht": "0",
+     "as_": 2,
+     "sc": "van der Vaart 90+4; Crespo 51, 53"
+    },
+    {
+     "d": "Nov 12",
+     "h": "Rosenborg BK (Trondheim)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Brattbakk 70; Govou 85"
+    }
+   ],
+   "table": [
+    {
+     "team": "Internazionale",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 12,
+     "ga": 8,
+     "pts": 11,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Ajax",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "pts": 8,
+     "note": "2 2 0 0 4-1 6",
+     "pos": 2
+    },
+    {
+     "team": "Olympique Lyonnais",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 9,
+     "pts": 8,
+     "note": "2 0 0 2 1-4 0",
+     "pos": 3
+    },
+    {
+     "team": "Rosenborg BK (Trondheim)",
+     "p": 6,
+     "w": 0,
+     "d": 4,
+     "l": 2,
+     "gf": 4,
+     "ga": 12,
+     "pts": 4,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "E",
+   "matches": [
+    {
+     "d": "Sep 18",
+     "h": "Feyenoord",
+     "hht": "0",
+     "hs": 1,
+     "a": "Juventus",
+     "aht": "1",
+     "as_": 1,
+     "sc": "van Hooijdonk 75; Camoranesi 31"
+    },
+    {
+     "d": "Sep 18",
+     "h": "Dynamo Kyiv",
+     "hht": "1",
+     "hs": 2,
+     "a": "Newcastle United",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Shatskikh 17, Khatskevich 62"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Juventus",
+     "hht": "2",
+     "hs": 5,
+     "a": "Dynamo Kyiv",
+     "aht": "0",
+     "as_": 0,
+     "sc": "di Vaio 14, 53, Del Piero 22, Davids 67, Nedved 89"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Newcastle United",
+     "hht": "0",
+     "hs": 0,
+     "a": "Feyenoord",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Pardo 4"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Juventus",
+     "hht": "0",
+     "hs": 2,
+     "a": "Newcastle United",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Del Piero 66, 81"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Feyenoord",
+     "hht": "0",
+     "hs": 0,
+     "a": "Dynamo Kyiv",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 23",
+     "h": "Newcastle United",
+     "hht": "0",
+     "hs": 1,
+     "a": "Juventus",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Griffin 62"
+    },
+    {
+     "d": "Oct 23",
+     "h": "Dynamo Kyiv",
+     "hht": "1",
+     "hs": 2,
+     "a": "Feyenoord",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Khatskevich 16, Belkevich 47"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Juventus",
+     "hht": "1",
+     "hs": 2,
+     "a": "Feyenoord",
+     "aht": "0",
+     "as_": 0,
+     "sc": "di Vaio 4, 69"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Newcastle United",
+     "hht": "0",
+     "hs": 2,
+     "a": "Dynamo Kyiv",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Speed 58, Shearer 69 pen; Shatskikh 47"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Dynamo Kyiv",
+     "hht": "0",
+     "hs": 1,
+     "a": "Juventus",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Shatskikh 50; Salas 53, Zalayeta 61"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Feyenoord",
+     "hht": "0",
+     "hs": 2,
+     "a": "Newcastle United",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Bombarda 65, Lurling 71; Bellamy 45+1, 90+1, Viana 49"
+    }
+   ],
+   "table": [
+    {
+     "team": "Juventus",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 12,
+     "ga": 3,
+     "pts": 13,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Newcastle United",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 8,
+     "pts": 9,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Dynamo Kyiv",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 9,
+     "pts": 7,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "Feyenoord",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 4,
+     "ga": 8,
+     "pts": 5,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "F",
+   "matches": [
+    {
+     "d": "Sep 18",
+     "h": "Manchester United",
+     "hht": "2",
+     "hs": 5,
+     "a": "Maccabi Haifa",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Giggs 10, Solskjaer 35, Veron 46, van Nistelrooy 54, Forlán 89 pen;"
+    },
+    {
+     "d": "Sep 18",
+     "h": "Olympiakos (Piraeus)",
+     "hht": "3",
+     "hs": 6,
+     "a": "Bayer Leverkusen",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Kleine 27 og, Giannakopulos 38, Djordjevic 44, 64 pen, 73, Zetterberg 88;"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Maccabi Haifa",
+     "hht": "1",
+     "hs": 3,
+     "a": "Olympiakos (Piraeus)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Aiyegbeni 27 pen, 60, 86"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Bayer Leverkusen",
+     "hht": "0",
+     "hs": 1,
+     "a": "Manchester United",
+     "aht": "2",
+     "as_": 2,
+     "sc": "Berbatov 52; van Nistelrooy 31, 44"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Maccabi Haifa",
+     "hht": "0",
+     "hs": 0,
+     "a": "Bayer Leverkusen",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Babic 31, 64"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Manchester United",
+     "hht": "2",
+     "hs": 4,
+     "a": "Olympiakos (Piraeus)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Giggs 19, 67, Veron 26, Solskjaer 76"
+    },
+    {
+     "d": "Oct 23",
+     "h": "Bayer Leverkusen",
+     "hht": "1",
+     "hs": 2,
+     "a": "Maccabi Haifa",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Babic 45, Juan 67; Pralija 53"
+    },
+    {
+     "d": "Oct 23",
+     "h": "Olympiakos (Piraeus)",
+     "hht": "0",
+     "hs": 2,
+     "a": "Manchester United",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Chutos 70, Djordjevic 74; Blanc 21, Veron 59, Scholes 84"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Maccabi Haifa",
+     "hht": "1",
+     "hs": 3,
+     "a": "Manchester United",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Katan 40, Zutautas 56, Aiyegbeni 78 pen"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Bayer Leverkusen",
+     "hht": "1",
+     "hs": 2,
+     "a": "Olympiakos (Piraeus)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Juan 14, Schneider 90 pen"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Olympiakos (Piraeus)",
+     "hht": "1",
+     "hs": 3,
+     "a": "Maccabi Haifa",
+     "aht": "3",
+     "as_": 3,
+     "sc": "Alexandris 37, Niniadis 49, Antzas 78; Badir 9, Aiyegbeni 11, Katan 41"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 2,
+     "a": "Bayer Leverkusen",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Veron 42, van Nistelrooy 69"
+    }
+   ],
+   "table": [
+    {
+     "team": "Manchester United",
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 16,
+     "ga": 8,
+     "pts": 15,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Bayer Leverkusen",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 9,
+     "ga": 11,
+     "pts": 9,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Maccabi Haifa",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 12,
+     "ga": 12,
+     "pts": 7,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "Olympiakos (Piraeus)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 11,
+     "ga": 17,
+     "pts": 4,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "G",
+   "matches": [
+    {
+     "d": "Sep 18",
+     "h": "Bayern München",
+     "hht": "0",
+     "hs": 2,
+     "a": "RC Deportivo (La Coruña)",
+     "aht": "2",
+     "as_": 3,
+     "sc": "Salihamidzic 57, Elber 64; Makaay 12, 45+1, 77"
+    },
+    {
+     "d": "Sep 18",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 2,
+     "a": "RC Lens",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Inzaghi 57, 61; Moreira 75"
+    },
+    {
+     "d": "Sep 24",
+     "h": "RC Deportivo (La Coruña)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "2",
+     "as_": 4,
+     "sc": "Seedorf 17, Inzaghi 33, 55, 62"
+    },
+    {
+     "d": "Sep 24",
+     "h": "RC Lens",
+     "hht": "0",
+     "hs": 1,
+     "a": "Bayern München",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Utaka 76; Linke 22"
+    },
+    {
+     "d": "Oct 1",
+     "h": "RC Deportivo (La Coruña)",
+     "hht": "0",
+     "hs": 3,
+     "a": "RC Lens",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Makaay 49, Capdevilla 79, Cesar 84; Moreira 10"
+    },
+    {
+     "d": "Oct 1",
+     "h": "Bayern München",
+     "hht": "0",
+     "hs": 1,
+     "a": "Milan AC",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Pizarro 54; Inzaghi 52, 84"
+    },
+    {
+     "d": "Oct 23",
+     "h": "RC Lens",
+     "hht": "0",
+     "hs": 3,
+     "a": "RC Deportivo (La Coruña)",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Coulibaly 61, Moreira 79, Thomert 84; Makaay 15"
+    },
+    {
+     "d": "Oct 23",
+     "h": "Milan AC",
+     "hht": "1",
+     "hs": 2,
+     "a": "Bayern München",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Serginho 11, Inzaghi 64; Tarnat 23"
+    },
+    {
+     "d": "Oct 29",
+     "h": "RC Deportivo (La Coruña)",
+     "hht": "0",
+     "hs": 2,
+     "a": "Bayern München",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Viktor 54, Makaay 89; Santa Cruz 77"
+    },
+    {
+     "d": "Oct 29",
+     "h": "RC Lens",
+     "hht": "1",
+     "hs": 2,
+     "a": "Milan AC",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Moreira 41, Utaka 49; Shevchenko 31"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Milan AC",
+     "hht": "1",
+     "hs": 1,
+     "a": "RC Deportivo (La Coruña)",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Tomasson 34; Diego Tristan 58, Makaay 70"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Bayern München",
+     "hht": "2",
+     "hs": 3,
+     "a": "RC Lens",
+     "aht": "1",
+     "as_": 3,
+     "sc": "N Kovac 6, Warmuz 18 og, Feulner 87; Fink 20 og, Bakari 54, Blanchard 90"
+    }
+   ],
+   "table": [
+    {
+     "team": "Milan AC",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 12,
+     "ga": 7,
+     "pts": 12,
+     "note": "2 1 0 1 5-2 3",
+     "pos": 1
+    },
+    {
+     "team": "RC Deportivo (La Coruña)",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 11,
+     "ga": 12,
+     "pts": 12,
+     "note": "2 1 0 1 2-5 3",
+     "pos": 2
+    },
+    {
+     "team": "RC Lens",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 11,
+     "ga": 11,
+     "pts": 8,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "Bayern München",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 9,
+     "ga": 13,
+     "pts": 2,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "H",
+   "matches": [
+    {
+     "d": "Sep 18",
+     "h": "Lokomotiv Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "Galatasaray SK",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Sarr 72, Arif Erdem 81"
+    },
+    {
+     "d": "Sep 18",
+     "h": "FC Barcelona",
+     "hht": "3",
+     "hs": 3,
+     "a": "Club Brugge KV",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Luis Enrique 4, Mendieta 39, Saviola 43; Simons 22, Englebert 83"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Galatasaray SK",
+     "hht": "0",
+     "hs": 0,
+     "a": "FC Barcelona",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Kluivert 27, Luis Enrique 59"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Club Brugge KV",
+     "hht": "0",
+     "hs": 0,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Galatasaray SK",
+     "hht": "0",
+     "hs": 0,
+     "a": "Club Brugge KV",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Lokomotiv Moskva",
+     "hht": "0",
+     "hs": 1,
+     "a": "FC Barcelona",
+     "aht": "2",
+     "as_": 3,
+     "sc": "Obiorah 56; Kluivert 29, Saviola 32, 49"
+    },
+    {
+     "d": "Oct 23",
+     "h": "Club Brugge KV",
+     "hht": "1",
+     "hs": 3,
+     "a": "Galatasaray SK",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Maertens 45+1, Verheyen 72, Saeternes 90+1; Pinto 56"
+    },
+    {
+     "d": "Oct 23",
+     "h": "FC Barcelona",
+     "hht": "0",
+     "hs": 1,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": "F de Boer 76"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Galatasaray SK",
+     "hht": "0",
+     "hs": 1,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Hasan Sas 73; Loskov 70, Evsees 75"
+    },
+    {
+     "d": "Oct 29",
+     "h": "Club Brugge KV",
+     "hht": "0",
+     "hs": 0,
+     "a": "FC Barcelona",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Roquelme 64"
+    },
+    {
+     "d": "Nov 13",
+     "h": "FC Barcelona",
+     "hht": "2",
+     "hs": 3,
+     "a": "Galatasaray SK",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Dani 10, Gerard 44, Geovanni 56; Cihan 20"
+    },
+    {
+     "d": "Nov 13",
+     "h": "Lokomotiv Moskva",
+     "hht": "1",
+     "hs": 2,
+     "a": "Club Brugge KV",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Cesar 45, Loskov 90+2"
+    }
+   ],
+   "table": [
+    {
+     "team": "FC Barcelona",
+     "p": 6,
+     "w": 6,
+     "d": 0,
+     "l": 0,
+     "gf": 13,
+     "ga": 4,
+     "pts": 18,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Lokomotiv Moskva",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 7,
+     "pts": 7,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Club Brugge KV",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 5,
+     "ga": 7,
+     "pts": 5,
+     "note": "to UEFA Cup",
+     "pos": 3
+    },
+    {
+     "team": "Galatasaray SK",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 10,
+     "pts": 4,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  }
+ ],
+ "g2": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "d": "Nov 27",
+     "h": "Bayer Leverkusen",
+     "hht": "1",
+     "hs": 1,
+     "a": "FC Barcelona",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Berbatov 39; Saviola 48, Overmars 88"
+    },
+    {
+     "d": "Nov 27",
+     "h": "Newcastle United",
+     "hht": "0",
+     "hs": 1,
+     "a": "Internazionale",
+     "aht": "3",
+     "as_": 4,
+     "sc": "Solano 72; Morfeo 2, Almeyda 42, Crespo 45+1, Recoba 81"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Internazionale",
+     "hht": "2",
+     "hs": 3,
+     "a": "Bayer Leverkusen",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Di Biagio 15, 27, Butt 80 og; Zivkovic 63, Franca 90"
+    },
+    {
+     "d": "Dec 11",
+     "h": "FC Barcelona",
+     "hht": "2",
+     "hs": 3,
+     "a": "Newcastle United",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Dani 7, Kluivert 35, Motta 58; Ameobi 24"
+    },
+    {
+     "d": "Feb 18",
+     "h": "FC Barcelona",
+     "hht": "2",
+     "hs": 3,
+     "a": "Internazionale",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Saviola 8, Cocu 31, Kluivert 68"
+    },
+    {
+     "d": "Feb 18",
+     "h": "Bayer Leverkusen",
+     "hht": "1",
+     "hs": 1,
+     "a": "Newcastle United",
+     "aht": "3",
+     "as_": 3,
+     "sc": "Franca 26; Ameobi 6, 16, Lualua 33"
+    },
+    {
+     "d": "Feb 26",
+     "h": "Internazionale",
+     "hht": null,
+     "hs": 0,
+     "a": "FC Barcelona",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 26",
+     "h": "Newcastle United",
+     "hht": "3",
+     "hs": 3,
+     "a": "Bayer Leverkusen",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Shearer 5, 11, 36 pen; Babic 73"
+    },
+    {
+     "d": "Mar 11",
+     "h": "FC Barcelona",
+     "hht": "1",
+     "hs": 2,
+     "a": "Bayer Leverkusen",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Saviola 17, Kleine 50 og"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Internazionale",
+     "hht": "0",
+     "hs": 2,
+     "a": "Newcastle United",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Vieri 47, Cordoba 61; Shearer 42, 49"
+    },
+    {
+     "d": "Mar 19",
+     "h": "Bayer Leverkusen",
+     "hht": "0",
+     "hs": 0,
+     "a": "Internazionale",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Martins 36, Emre 90"
+    },
+    {
+     "d": "Mar 19",
+     "h": "Newcastle United",
+     "hht": "0",
+     "hs": 0,
+     "a": "FC Barcelona",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Kluivert 60, Motta 75"
+    }
+   ],
+   "table": [
+    {
+     "team": "FC Barcelona",
+     "p": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "gf": 12,
+     "ga": 2,
+     "pts": 16,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Internazionale",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 11,
+     "ga": 8,
+     "pts": 11,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Newcastle United",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 10,
+     "ga": 13,
+     "pts": 7,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "Bayer Leverkusen",
+     "p": 6,
+     "w": 0,
+     "d": 0,
+     "l": 6,
+     "gf": 5,
+     "ga": 15,
+     "pts": 0,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "d": "Nov 27",
+     "h": "AS Roma",
+     "hht": "1",
+     "hs": 1,
+     "a": "Arsenal",
+     "aht": "1",
+     "as_": 3,
+     "sc": "Cassano 5; Henry 6, 70, 75"
+    },
+    {
+     "d": "Nov 27",
+     "h": "Valencia CF",
+     "hht": "0",
+     "hs": 1,
+     "a": "Ajax",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Angulo 90+2; Ibrahimovic 89"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Ajax",
+     "hht": "1",
+     "hs": 2,
+     "a": "AS Roma",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Ibrahimovic 11, Litmanen 66; Batistuta 88"
+    },
+    {
+     "d": "Dec 10",
+     "h": "Arsenal",
+     "hht": null,
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 18",
+     "h": "Arsenal",
+     "hht": "1",
+     "hs": 1,
+     "a": "Ajax",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Wiltord 5; de Jong 17"
+    },
+    {
+     "d": "Feb 18",
+     "h": "AS Roma",
+     "hht": "0",
+     "hs": 0,
+     "a": "Valencia CF",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Carew 78"
+    },
+    {
+     "d": "Feb 26",
+     "h": "Ajax",
+     "hht": null,
+     "hs": 0,
+     "a": "Arsenal",
+     "aht": null,
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 26",
+     "h": "Valencia CF",
+     "hht": "0",
+     "hs": 0,
+     "a": "AS Roma",
+     "aht": "3",
+     "as_": 3,
+     "sc": "Titti 24, 30, Emerson 36"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Arsenal",
+     "hht": "1",
+     "hs": 1,
+     "a": "AS Roma",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Vieira 12; Cassano 45+2"
+    },
+    {
+     "d": "Mar 11",
+     "h": "Ajax",
+     "hht": "0",
+     "hs": 1,
+     "a": "Valencia CF",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Pasanen 57; Gonzalez 28 pen"
+    },
+    {
+     "d": "Mar 19",
+     "h": "AS Roma",
+     "hht": "1",
+     "hs": 1,
+     "a": "Ajax",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Cassano 23; van der Meyde 1"
+    },
+    {
+     "d": "Mar 19",
+     "h": "Valencia CF",
+     "hht": "1",
+     "hs": 2,
+     "a": "Arsenal",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Carew 34, 57; Henry 49"
+    }
+   ],
+   "table": [
+    {
+     "team": "Valencia CF",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 5,
+     "ga": 6,
+     "pts": 9,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Ajax",
+     "p": 6,
+     "w": 1,
+     "d": 5,
+     "l": 0,
+     "gf": 6,
+     "ga": 5,
+     "pts": 8,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Arsenal",
+     "p": 6,
+     "w": 1,
+     "d": 4,
+     "l": 1,
+     "gf": 6,
+     "ga": 5,
+     "pts": 7,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "AS Roma",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 7,
+     "ga": 8,
+     "pts": 5,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "matches": [
+    {
+     "d": "Nov 26",
+     "h": "Milan AC",
+     "hht": "1",
+     "hs": 1,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Shevchenko 40"
+    },
+    {
+     "d": "Nov 26",
+     "h": "Lokomotiv Moskva",
+     "hht": "1",
+     "hs": 1,
+     "a": "Borussia Dortmund",
+     "aht": "2",
+     "as_": 2,
+     "sc": "Ignashevich 31; Frings 33, Koller 43"
+    },
+    {
+     "d": "Dec 11",
+     "h": "Borussia Dortmund",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Inzaghi 49"
+    },
+    {
+     "d": "Dec 11",
+     "h": "Real Madrid",
+     "hht": "1",
+     "hs": 2,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 2,
+     "sc": "Raul 21, 76; Obiorah 47, Mnguni 74"
+    },
+    {
+     "d": "Feb 19",
+     "h": "Real Madrid",
+     "hht": "1",
+     "hs": 2,
+     "a": "Borussia Dortmund",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Raul 43, Ronaldo 55; Koller 30"
+    },
+    {
+     "d": "Feb 19",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 1,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Tomasson 61"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Borussia Dortmund",
+     "hht": "1",
+     "hs": 1,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Koller 23; Portillo 90+2"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Lokomotiv Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Rivaldo 34 pen"
+    },
+    {
+     "d": "Mar 12",
+     "h": "Real Madrid",
+     "hht": "1",
+     "hs": 3,
+     "a": "Milan AC",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Raul 12, 57, Guti 86; Rivaldo 81"
+    },
+    {
+     "d": "Mar 12",
+     "h": "Borussia Dortmund",
+     "hht": "1",
+     "hs": 3,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Frings 39, Koller 58, Amoroso 66"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 0,
+     "a": "Borussia Dortmund",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Koller 80"
+    },
+    {
+     "d": "Mar 18",
+     "h": "Lokomotiv Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "Real Madrid",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Ronaldo 35"
+    }
+   ],
+   "table": [
+    {
+     "team": "Milan AC",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 5,
+     "ga": 4,
+     "pts": 12,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Real Madrid",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 6,
+     "pts": 11,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Borussia Dortmund",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 5,
+     "pts": 10,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "Lokomotiv Moskva",
+     "p": 6,
+     "w": 0,
+     "d": 1,
+     "l": 5,
+     "gf": 3,
+     "ga": 10,
+     "pts": 1,
+     "note": "",
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "matches": [
+    {
+     "d": "Nov 26",
+     "h": "FC Basel",
+     "hht": "1",
+     "hs": 1,
+     "a": "Manchester United",
+     "aht": "0",
+     "as_": 3,
+     "sc": "Gimenez 1; van Nistelrooy 62, 63, Solskjaer 69"
+    },
+    {
+     "d": "Nov 26",
+     "h": "RC Deportivo (La Coruña)",
+     "hht": "2",
+     "hs": 2,
+     "a": "Juventus",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Diego Tristan 9, Makaay 12; Birindelli 38, Nedved 57"
+    },
+    {
+     "d": "Dec 11",
+     "h": "Juventus",
+     "hht": "3",
+     "hs": 4,
+     "a": "FC Basel",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Trezeguet 3, Montero 34, Tacchinardi 43, Del Piero 51 pen"
+    },
+    {
+     "d": "Dec 11",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 2,
+     "a": "RC Deportivo (La Coruña)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "van Nistelrooy 7, 55"
+    },
+    {
+     "d": "Feb 19",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 2,
+     "a": "Juventus",
+     "aht": "0",
+     "as_": 1,
+     "sc": "Brown 4, van Nistelrooy 85; Nedved 90+2"
+    },
+    {
+     "d": "Feb 19",
+     "h": "FC Basel",
+     "hht": "1",
+     "hs": 1,
+     "a": "RC Deportivo (La Coruña)",
+     "aht": "0",
+     "as_": 0,
+     "sc": "H Yakin 30"
+    },
+    {
+     "d": "Feb 25",
+     "h": "Juventus",
+     "hht": "0",
+     "hs": 0,
+     "a": "Manchester United",
+     "aht": "2",
+     "as_": 3,
+     "sc": "Giggs 15, 41, van Nistelrooy 63"
+    },
+    {
+     "d": "Feb 25",
+     "h": "RC Deportivo (La Coruña)",
+     "hht": "1",
+     "hs": 1,
+     "a": "FC Basel",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Diego Tristan 3"
+    },
+    {
+     "d": "Mar 12",
+     "h": "Manchester United",
+     "hht": "0",
+     "hs": 1,
+     "a": "FC Basel",
+     "aht": "1",
+     "as_": 1,
+     "sc": "G Neville 53; Gimenez 14"
+    },
+    {
+     "d": "Mar 12",
+     "h": "Juventus",
+     "hht": "1",
+     "hs": 3,
+     "a": "RC Deportivo (La Coruña)",
+     "aht": "1",
+     "as_": 2,
+     "sc": "Ferrara 12, Trezeguet 63, Tudor 90+3; Diego Tristan 34, Makaay 52"
+    },
+    {
+     "d": "Mar 18",
+     "h": "FC Basel",
+     "hht": "1",
+     "hs": 2,
+     "a": "Juventus",
+     "aht": "1",
+     "as_": 1,
+     "sc": "Cantaluppi 38, Gimenez 90+2; Tacchinardi 10"
+    },
+    {
+     "d": "Mar 18",
+     "h": "RC Deportivo (La Coruña)",
+     "hht": "1",
+     "hs": 2,
+     "a": "Manchester United",
+     "aht": "0",
+     "as_": 0,
+     "sc": "Victor 32, Lynch 47 og"
+    }
+   ],
+   "table": [
+    {
+     "team": "Manchester United",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 11,
+     "ga": 5,
+     "pts": 13,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Juventus",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 11,
+     "pts": 7,
+     "note": "4 2 1 1 10- 6  7",
+     "pos": 2
+    },
+    {
+     "team": "FC Basel",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 10,
+     "pts": 7,
+     "note": "4 2 0 2  3- 6  6",
+     "pos": 3
+    },
+    {
+     "team": "RC Deportivo (La Coruña)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 7,
+     "ga": 8,
+     "pts": 7,
+     "note": "4 1 1 2  5- 6  4",
+     "pos": 4
+    }
+   ]
+  }
+ ],
+ "qf": [
+  {
+   "h": "Real Madrid",
+   "hc": "Esp",
+   "a": "Manchester United",
+   "ac": "Eng",
+   "l1": "3-1",
+   "l2": "3-4",
+   "agg": "6-5x",
+   "extra": "",
+   "sc1": "Luis Figo 11, Raul 28, 49; van Nistelrooy 51",
+   "sc2": "van Nistelrooy 43, Helguera 53 og, Beckham 71, 84; Ronaldo 12, 51, 59"
+  },
+  {
+   "h": "Internazionale",
+   "hc": "Ita",
+   "a": "Valencia CF",
+   "ac": "Esp",
+   "l1": "1-0",
+   "l2": "1-2 *2-2",
+   "agg": "",
+   "extra": "",
+   "sc1": "Vieri 14",
+   "sc2": "Aimar 7, Baraja 51; Vieri 5"
+  },
+  {
+   "h": "Ajax",
+   "hc": "Net",
+   "a": "Milan AC",
+   "ac": "Ita",
+   "l1": "0-0",
+   "l2": "2-3",
+   "agg": "2-3x",
+   "extra": "",
+   "sc1": "Inzaghi 30, Shevchenko 65, Tomasson 90+1; Litmanen 63, Pienaar 81",
+   "sc2": ""
+  },
+  {
+   "h": "Juventus",
+   "hc": "Ita",
+   "a": "FC Barcelona",
+   "ac": "Esp",
+   "l1": "1-1",
+   "l2": "2-1",
+   "agg": "3-2",
+   "extra": "aet",
+   "sc1": "Montero 16; Saviola 78",
+   "sc2": "Xavi 66; Nedved 53, Zalayeta 114"
+  }
+ ],
+ "sf": [
+  {
+   "h": "Real Madrid",
+   "hc": "Esp",
+   "a": "Juventus",
+   "ac": "Ita",
+   "l1": "2-1",
+   "l2": "1-3",
+   "agg": "3-4x",
+   "extra": "",
+   "sc1": "Ronaldo 23, Roberto Carlos 73; Trezeguet 45",
+   "sc2": "Trezeguet 12, Del Piero 43, Nedved 73; Zidane 89"
+  },
+  {
+   "h": "Milan AC",
+   "hc": "Ita",
+   "a": "Internazionale",
+   "ac": "Ita",
+   "l1": "0-0",
+   "l2": "1-1 *1-1",
+   "agg": "",
+   "extra": "",
+   "sc1": "Martins 83; Shevchenko 45+1",
+   "sc2": ""
+  }
+ ],
+ "final": {
+  "h": "Juventus",
+  "a": "Milan AC",
+  "hs": 0,
+  "as_": 0,
+  "pens": "3-2",
+  "venue": "Old Trafford, Manchester",
+  "date": "28 May 2003",
+  "att": "63,000"
+ },
+ "qual": [
+  {
+   "name": "Qualifying Phase 1",
+   "ties": [
+    {
+     "h": "Tampere United",
+     "hc": "Fin",
+     "a": "Pyunik Yerevan",
+     "ac": "Arm",
+     "l1": "0-4",
+     "l2": "0-2",
+     "agg": "0-6",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Skonto Riga",
+     "hc": "Lat",
+     "a": "Barry Town",
+     "ac": "Wal",
+     "l1": "5-0",
+     "l2": "1-0",
+     "agg": "6-0",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Portadown",
+     "hc": "Nir",
+     "a": "Belshyna Babruisk",
+     "ac": "Bls",
+     "l1": "0-0",
+     "l2": "2-3",
+     "agg": "2-3y",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "F'91 Dudelange",
+     "hc": "Lux",
+     "a": "Vardar Skopje",
+     "ac": "Mac",
+     "l1": "1-1",
+     "l2": "0-3",
+     "agg": "1-4x",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FBK Kaunas",
+     "hc": "Lit",
+     "a": "Dinamo Tiranë",
+     "ac": "Alb",
+     "l1": "2-3",
+     "l2": "0-0",
+     "agg": "2-3",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Flora Tallinn",
+     "hc": "Est",
+     "a": "APOEL (Lefkosia)",
+     "ac": "Cyp",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zeljeznicar Sarajevo",
+     "hc": "Bos",
+     "a": "ÍA (Akranes)",
+     "ac": "Isl",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Hibernians",
+     "hc": "Mal",
+     "a": "Shelbourne",
+     "ac": "Ire",
+     "l1": "2-2",
+     "l2": "1-0",
+     "agg": "3-2",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Torpedo Kutaisi",
+     "hc": "Geo",
+     "a": "B 36 (Tórshavn)",
+     "ac": "Far",
+     "l1": "5-2",
+     "l2": "1-0",
+     "agg": "6-2",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sheriff Tiraspol",
+     "hc": "Mol",
+     "a": "Zhenis Astana",
+     "ac": "Kaz",
+     "l1": "2-1",
+     "l2": "2-3 *4-4",
+     "agg": "",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Qualifying Phase 2",
+   "ties": [
+    {
+     "h": "Zalaegerszegi TE",
+     "hc": "Hon",
+     "a": "NK Zagreb",
+     "ac": "Cro",
+     "l1": "1-0",
+     "l2": "1-2 *2-2y",
+     "agg": "",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Club Brugge KV",
+     "hc": "Bel",
+     "a": "Dinamo Bucuresti",
+     "ac": "Rom",
+     "l1": "3-1",
+     "l2": "1-0",
+     "agg": "4-1",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MSK Zilina",
+     "hc": "Svk",
+     "a": "FC Basel",
+     "ac": "Sui",
+     "l1": "1-1",
+     "l2": "0-3",
+     "agg": "1-4",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Skonto Riga",
+     "hc": "Lat",
+     "a": "Levski Sofia",
+     "ac": "Bul",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Dynamo Kyiv",
+     "hc": "Ukr",
+     "a": "Pyunik Yerevan",
+     "ac": "Arm",
+     "l1": "4-0",
+     "l2": "2-2",
+     "agg": "6-2",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Brøndby IF",
+     "hc": "Den",
+     "a": "Dinamo Tiranë",
+     "ac": "Alb",
+     "l1": "1-0",
+     "l2": "4-0",
+     "agg": "5-0",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "NK Maribor",
+     "hc": "Sln",
+     "a": "APOEL (Lefkosia)",
+     "ac": "Cyp",
+     "l1": "2-1",
+     "l2": "2-4",
+     "agg": "4-5",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Vardar Skopje",
+     "hc": "Mac",
+     "a": "Legia Warszawa",
+     "ac": "Pol",
+     "l1": "1-3",
+     "l2": "1-1",
+     "agg": "2-4",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Boavista FC (Porto)",
+     "hc": "Por",
+     "a": "Hibernians",
+     "ac": "Mal",
+     "l1": "4-0",
+     "l2": "3-3",
+     "agg": "7-3",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Maccabi Haifa",
+     "hc": "Isr",
+     "a": "Belshyna Babruisk",
+     "ac": "Bls",
+     "l1": "4-0",
+     "l2": "1-0",
+     "agg": "5-0x",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Lillestrøm SK",
+     "hc": "Nor",
+     "a": "Zeljeznicar Sarajevo",
+     "ac": "Bos",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Hammarby IF",
+     "hc": "Swe",
+     "a": "Partizan Beograd",
+     "ac": "Yug",
+     "l1": "1-1",
+     "l2": "0-4",
+     "agg": "1-5z",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AC Sparta Praha",
+     "hc": "Cze",
+     "a": "Torpedo Kutaisi",
+     "ac": "Geo",
+     "l1": "3-0",
+     "l2": "2-1",
+     "agg": "5-1",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sheriff Tiraspol",
+     "hc": "Mol",
+     "a": "Grazer AK",
+     "ac": "Aut",
+     "l1": "1-4",
+     "l2": "0-2",
+     "agg": "1-6",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Qualifying Phase 3",
+   "ties": [
+    {
+     "h": "Sporting CP (Lisboa)",
+     "hc": "Por",
+     "a": "Internazionale",
+     "ac": "Ita",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2x",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Milan AC",
+     "hc": "Ita",
+     "a": "FC Slovan Liberec",
+     "ac": "Cze",
+     "l1": "1-0",
+     "l2": "1-2 *2-2",
+     "agg": "",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Rosenborg BK (Trondheim) Nor",
+     "hc": "Brøndby IF",
+     "a": "Den",
+     "ac": "1-0",
+     "l1": "3-2",
+     "l2": "4-2",
+     "agg": "",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shakhtar Donets'k",
+     "hc": "Ukr",
+     "a": "Club Brugge KV",
+     "ac": "Bel",
+     "l1": "1-1",
+     "l2": "1-1",
+     "agg": "2-2",
+     "extra": "1-4p",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "APOEL (Lefkosia)",
+     "hc": "Cyp",
+     "a": "AEK (Athinai)",
+     "ac": "Gre",
+     "l1": "2-3",
+     "l2": "0-1",
+     "agg": "2-4v",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Barcelona",
+     "hc": "Esp",
+     "a": "Legia Warszawa",
+     "ac": "Pol",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Levski Sofia",
+     "hc": "Bul",
+     "a": "Dynamo Kyiv",
+     "ac": "Ukr",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zeljeznicar Sarajevo",
+     "hc": "Bos",
+     "a": "Newcastle United",
+     "ac": "Eng",
+     "l1": "0-1",
+     "l2": "0-4",
+     "agg": "0-5",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Partizan Beograd",
+     "hc": "Yug",
+     "a": "Bayern München",
+     "ac": "Ger",
+     "l1": "0-3",
+     "l2": "1-3",
+     "agg": "1-6x",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "KRC Genk",
+     "hc": "Bel",
+     "a": "AC Sparta Praha",
+     "ac": "Cze",
+     "l1": "2-0",
+     "l2": "2-4 *4-4w",
+     "agg": "",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Maccabi Haifa",
+     "hc": "Isr",
+     "a": "SK Sturm Graz",
+     "ac": "Aut",
+     "l1": "2-0",
+     "l2": "3-3",
+     "agg": "5-3y",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Celtic (Glasgow)",
+     "hc": "Sco",
+     "a": "FC Basel",
+     "ac": "Sui",
+     "l1": "3-1",
+     "l2": "0-2",
+     "agg": "3-3*",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Feyenoord",
+     "hc": "Net",
+     "a": "Fenerbahçe SK",
+     "ac": "Tur",
+     "l1": "1-0",
+     "l2": "2-0",
+     "agg": "3-0w",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zalaegerszegi TE",
+     "hc": "Hon",
+     "a": "Manchester United",
+     "ac": "Eng",
+     "l1": "1-0",
+     "l2": "0-5",
+     "agg": "1-5z",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Boavista FC (Porto)",
+     "hc": "Por",
+     "a": "AJ Auxerre",
+     "ac": "Fra",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1v",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Grazer AK",
+     "hc": "Aut",
+     "a": "Lokomotiv Moskva",
+     "ac": "Rus",
+     "l1": "0-2",
+     "l2": "3-3",
+     "agg": "3-5",
+     "extra": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  }
+ ]
+}
