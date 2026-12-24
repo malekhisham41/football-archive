@@ -1,39 +1,50 @@
 [
  {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
+  "name": "Round 1",
+  "meta": "Aug 30",
   "ties": [
    {
-    "h": "12-10-2006  17:00   Real Sporting de Gijón B (3) - Club Marino de Luanco (2B)",
-    "a": "aet, 4-5p",
-    "hs": 1,
-    "as_": 1,
+    "h": "Badalona",
+    "a": "Vilajoiosa",
+    "hs": 2,
+    "as_": 0,
     "leg": "",
     "sc": "",
-    "l1": "1-1",
+    "l1": "2-0",
     "l2": "",
-    "agg": "1-1",
+    "agg": "2-0",
     "sc1": "",
     "sc2": ""
    },
    {
-    "h": "30-08-2006  17:45   SD Noja (3) - SD Gama (3)",
-    "a": "aet",
+    "h": "Sestao River",
+    "a": "Burgos",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Segoviana",
+    "a": "U. Oviedo",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Eibar",
+    "a": "Oviedo",
     "hs": 2,
     "as_": 1,
     "leg": "",
@@ -43,92 +54,10 @@
     "agg": "2-1",
     "sc1": "",
     "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": [
-   {
-    "h": "27-09-2006  18:00   CE Sabadell FC (3) - CF Vilanova i la Geltrú (3)",
-    "a": "4-2p",
-    "hs": 5,
-    "as_": 3,
-    "leg": "",
-    "sc": "",
-    "l1": "5-3",
-    "l2": "",
-    "agg": "5-3",
-    "sc1": "",
-    "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": [
-   {
-    "h": "25-10-2006  20:00   CE Sabadell FC (3) - RCD Espanyol de Barcelona B (2B)",
-    "a": "4-3p",
-    "hs": 1,
-    "as_": 2,
-    "leg": "",
-    "sc": "",
-    "l1": "1-2",
-    "l2": "",
-    "agg": "1-2",
-    "sc1": "",
-    "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": [
-   {
-    "h": "20-09-2006  18:30   CD Huracán Z (3) - CD Guijuelo (2B)",
-    "a": "3-4p",
-    "hs": 1,
-    "as_": 2,
-    "leg": "",
-    "sc": "",
-    "l1": "1-2",
-    "l2": "",
-    "agg": "1-2",
-    "sc1": "",
-    "sc2": ""
    },
    {
-    "h": "20-09-2006  20:15   Arandina CF (3) - CD Mirandés (3)",
-    "a": "4-3p",
+    "h": "Benidorm",
+    "a": "Gramenet",
     "hs": 1,
     "as_": 0,
     "leg": "",
@@ -140,8 +69,47 @@
     "sc2": ""
    },
    {
-    "h": "27-09-2006  20:15   CD Mirandés (3) - CD Laguna (3)",
-    "a": "3-5p",
+    "h": "Granada",
+    "a": "Portuense",
+    "hs": 1,
+    "as_": 2,
+    "leg": "",
+    "sc": "",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "R. Unión",
+    "a": "F. Logroñés",
+    "hs": 3,
+    "as_": 2,
+    "leg": "",
+    "sc": "",
+    "l1": "3-2",
+    "l2": "",
+    "agg": "3-2",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Écija",
+    "a": "Villanovense",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Lugo",
+    "a": "G. Torrelavega",
     "hs": 2,
     "as_": 0,
     "leg": "",
@@ -151,89 +119,10 @@
     "agg": "2-0",
     "sc1": "",
     "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": [
+   },
    {
-    "h": "08-11-2006  20:30*  CD San Isidro (3) - Atlético Granadilla (3)",
-    "a": "4-3p",
-    "hs": 2,
-    "as_": 2,
-    "leg": "",
-    "sc": "",
-    "l1": "2-2",
-    "l2": "",
-    "agg": "2-2",
-    "sc1": "",
-    "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": [
-   {
-    "h": "15-11-2006  20:30*  CD Tenerife B (3) - CD San Isidro (3)",
-    "a": "aet, 5-3p",
-    "hs": 1,
-    "as_": 1,
-    "leg": "",
-    "sc": "",
-    "l1": "1-1",
-    "l2": "",
-    "agg": "1-1",
-    "sc1": "",
-    "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": [
-   {
-    "h": "26-08-2006  17:30   CD Varea (3) - SD Oyonesa (3)",
-    "a": "aet, SD Oyonesa won on penalty kicks",
+    "h": "Uni. L.P.",
+    "a": "Fuertevent.             [aet, 4-3 pen]",
     "hs": 0,
     "as_": 0,
     "leg": "",
@@ -243,83 +132,895 @@
     "agg": "0-0",
     "sc1": "",
     "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": [
+   },
    {
-    "h": "13-09-2006  18:00   Club Atlético River Ebro (3) - Haro Deportivo (3)",
-    "a": "aet, 1-3p",
-    "hs": 1,
+    "h": "Rayo Vallecano",
+    "a": "Pontevedra",
+    "hs": 4,
     "as_": 1,
     "leg": "",
     "sc": "",
-    "l1": "1-1",
+    "l1": "4-1",
     "l2": "",
-    "agg": "1-1",
-    "sc1": "",
-    "sc2": ""
-   }
-  ]
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Semifinals",
-  "meta": "",
-  "ties": []
- },
- {
-  "name": "Final",
-  "meta": "",
-  "ties": [
-   {
-    "h": "20-12-2006  19:00   Rayo Vallecano de Madrid B (3) - CD Don Benito (3)",
-    "a": "aet",
-    "hs": 3,
-    "as_": 0,
-    "leg": "",
-    "sc": "",
-    "l1": "3-0",
-    "l2": "",
-    "agg": "3-0",
+    "agg": "4-1",
     "sc1": "",
     "sc2": ""
    },
    {
-    "h": "20-12-2006  20:00   AD Parla (3) - UD Puertollano (2B)",
-    "a": "aet, 4-1p",
-    "hs": 0,
-    "as_": 2,
+    "h": "Sta. Eulalia",
+    "a": "Eldense",
+    "hs": 2,
+    "as_": 1,
     "leg": "",
     "sc": "",
-    "l1": "0-2",
+    "l1": "2-1",
     "l2": "",
-    "agg": "0-2",
+    "agg": "2-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Barbastro",
+    "a": "Terrassa                [aet, 5-4 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Alicante",
+    "a": "Lleida",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "P. Sport",
+    "a": "S. Andreu",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Girona",
+    "a": "Orihuela",
+    "hs": 0,
+    "as_": 4,
+    "leg": "",
+    "sc": "",
+    "l1": "0-4",
+    "l2": "",
+    "agg": "0-4",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Linares",
+    "a": "Córdoba",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "Aug 31",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "Aug 31",
+    "sc2": ""
+   },
+   {
+    "h": "Puertollano",
+    "a": "Parla",
+    "hs": 4,
+    "as_": 1,
+    "leg": "",
+    "sc": "",
+    "l1": "4-1",
+    "l2": "",
+    "agg": "4-1",
     "sc1": "",
     "sc2": ""
    }
   ]
  },
  {
+  "name": "Round 2",
+  "meta": "Sep 20",
+  "ties": [
+   {
+    "h": "Vecindario",
+    "a": "Hércules                [aet]",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Piti 93",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Piti 93",
+    "sc2": ""
+   },
+   {
+    "h": "Málaga",
+    "a": "Ciudad Murcia",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "Antonio Hidalgo 16pen, Perico 43; Curro Montoya 75",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "Antonio Hidalgo 16pen, Perico 43; Curro Montoya 75",
+    "sc2": ""
+   },
+   {
+    "h": "Lorca",
+    "a": "Valladolid",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Toché 21",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Toché 21",
+    "sc2": ""
+   },
+   {
+    "h": "Xerez",
+    "a": "Albacete",
+    "hs": 3,
+    "as_": 0,
+    "leg": "",
+    "sc": "Yordi 48pen, 49, 75",
+    "l1": "3-0",
+    "l2": "",
+    "agg": "3-0",
+    "sc1": "Yordi 48pen, 49, 75",
+    "sc2": ""
+   },
+   {
+    "h": "Cádiz",
+    "a": "Sporting",
+    "hs": 3,
+    "as_": 2,
+    "leg": "",
+    "sc": "Abraham Paz 40pen, 86pen, 90; Barral 24pen, Abraham Paz 46og",
+    "l1": "3-2",
+    "l2": "",
+    "agg": "3-2",
+    "sc1": "Abraham Paz 40pen, 86pen, 90; Barral 24pen, Abraham Paz 46og",
+    "sc2": ""
+   },
+   {
+    "h": "Tenerife",
+    "a": "Alavés",
+    "hs": 1,
+    "as_": 2,
+    "leg": "",
+    "sc": "Ángel 68; Blanco 43og, Gabri 40",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "1-2",
+    "sc1": "Ángel 68; Blanco 43og, Gabri 40",
+    "sc2": ""
+   },
+   {
+    "h": "Murcia",
+    "a": "Las Palmas",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Nauzet Alemán 72",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Nauzet Alemán 72",
+    "sc2": ""
+   },
+   {
+    "h": "Numancia",
+    "a": "Poli Ejido              [aet, 2-4 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Julio Alvarez 41; Ortiz 74",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Julio Alvarez 41; Ortiz 74",
+    "sc2": ""
+   },
+   {
+    "h": "Salamanca",
+    "a": "Almería",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Bermejo 14",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Bermejo 14",
+    "sc2": ""
+   },
+   {
+    "h": "Elche",
+    "a": "Ponferradina",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Toledo 76",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Toledo 76",
+    "sc2": ""
+   },
+   {
+    "h": "Écija",
+    "a": "Real Unión",
+    "hs": 3,
+    "as_": 0,
+    "leg": "",
+    "sc": "Nolito 28, 43, Requena 67",
+    "l1": "3-0",
+    "l2": "",
+    "agg": "3-0",
+    "sc1": "Nolito 28, 43, Requena 67",
+    "sc2": ""
+   },
+   {
+    "h": "Portuense",
+    "a": "Fuenlabrada",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Sanlucar 73, 90",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Sanlucar 73, 90",
+    "sc2": ""
+   },
+   {
+    "h": "Lugo",
+    "a": "Rayo                    [aet, 0-3 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Pablo Rodriguez 63; Raul Molina 72",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Pablo Rodriguez 63; Raul Molina 72",
+    "sc2": ""
+   },
+   {
+    "h": "Alcoyano",
+    "a": "Benidorm",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "Riano 7, Calvo 60pen; Molina 75",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "Riano 7, Calvo 60pen; Molina 75",
+    "sc2": ""
+   },
+   {
+    "h": "G. Segoviana",
+    "a": "Cartagena",
+    "hs": 3,
+    "as_": 1,
+    "leg": "",
+    "sc": "Jairo 77, 80, Ramirez 90; Sivori 53",
+    "l1": "3-1",
+    "l2": "",
+    "agg": "3-1",
+    "sc1": "Jairo 77, 80, Ramirez 90; Sivori 53",
+    "sc2": ""
+   },
+   {
+    "h": "Peña Sport",
+    "a": "Barbastro",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Amatrien 27, Aizcuren 49",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Amatrien 27, Aizcuren 49",
+    "sc2": ""
+   },
+   {
+    "h": "Badalona",
+    "a": "Racing Ferrol",
+    "hs": 3,
+    "as_": 0,
+    "leg": "",
+    "sc": "Xavier Monteys Monty 40, Albert Puigdollers 42, Pedro Tarradellas 63",
+    "l1": "3-0",
+    "l2": "",
+    "agg": "3-0",
+    "sc1": "Xavier Monteys Monty 40, Albert Puigdollers 42, Pedro Tarradellas 63",
+    "sc2": ""
+   },
+   {
+    "h": "Eibar",
+    "a": "Aguilas",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Asensio 90",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Asensio 90",
+    "sc2": ""
+   },
+   {
+    "h": "Burgos",
+    "a": "Orihuela",
+    "hs": 3,
+    "as_": 2,
+    "leg": "",
+    "sc": "Burgueña 16, Samuel 65pen, Sel Puente 76; Perez 13, Lozano 44",
+    "l1": "3-2",
+    "l2": "",
+    "agg": "3-2",
+    "sc1": "Burgueña 16, Samuel 65pen, Sel Puente 76; Perez 13, Lozano 44",
+    "sc2": ""
+   },
+   {
+    "h": "Puertollano",
+    "a": "Lleida                  [aet, 4-3 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Badajoz",
+    "a": "Linares",
+    "hs": 1,
+    "as_": 5,
+    "leg": "",
+    "sc": "Sota  89pen; Pedro Diaz 3, 6, 83, David Gallo 46, Catanha 64",
+    "l1": "1-5",
+    "l2": "",
+    "agg": "1-5",
+    "sc1": "Sota  89pen; Pedro Diaz 3, 6, 83, David Gallo 46, Catanha 64",
+    "sc2": ""
+   },
+   {
+    "h": "Univ. LP",
+    "a": "Santa Eulalia",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Angel Sanchez 81",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Angel Sanchez 81",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 3",
+  "meta": "Oct 4",
+  "ties": [
+   {
+    "h": "Castellón",
+    "a": "Cádiz",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Romerito 50",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Romerito 50",
+    "sc2": ""
+   },
+   {
+    "h": "Elche",
+    "a": "Valladolid",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Baraja 81pen",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Baraja 81pen",
+    "sc2": ""
+   },
+   {
+    "h": "Poli Ejido",
+    "a": "Alavés                  [aet, 4-5 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Mikel Rico 44; Wesley 34",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Mikel Rico 44; Wesley 34",
+    "sc2": ""
+   },
+   {
+    "h": "Almería",
+    "a": "Málaga                  [aet, 4-5 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Hércules",
+    "a": "Las Palmas",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Turiel 72, Piti 80",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Turiel 72, Piti 80",
+    "sc2": ""
+   },
+   {
+    "h": "Portuense",
+    "a": "Linares                 [aet]",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Merino 109",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Merino 109",
+    "sc2": ""
+   },
+   {
+    "h": "Rayo",
+    "a": "Puertollano             [aet, 5-4 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Écija",
+    "a": "Eibar                   [aet, 5-4 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Burgos",
+    "a": "G. Segoviana            [aet, 5-6 pen]",
+    "hs": 2,
+    "as_": 2,
+    "leg": "",
+    "sc": "Serrano 69, Goiria 91; Ramírez 3, Mariano 92",
+    "l1": "2-2",
+    "l2": "",
+    "agg": "2-2",
+    "sc1": "Serrano 69, Goiria 91; Ramírez 3, Mariano 92",
+    "sc2": ""
+   },
+   {
+    "h": "Badalona",
+    "a": "Universidad LP          [aet, 7-6 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Javier Lezaun 92; Ojeda 119",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Javier Lezaun 92; Ojeda 119",
+    "sc2": ""
+   },
+   {
+    "h": "Peña Sport",
+    "a": "Alcoyano",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Murillo 20, Joseba 27",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Murillo 20, Joseba 27",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 4",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Alavés",
+    "a": "Celta",
+    "l1": "0-0",
+    "l2": "0-1",
+    "agg": "1-0",
+    "sc1": "",
+    "sc2": "Wesley Lopes da Silva 47",
+    "note": ""
+   },
+   {
+    "h": "Atlético",
+    "a": "Levante",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Juan Francisco Nino 86 Oct 25",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "Ecija",
+    "a": "Real Madrid",
+    "l1": "1-1",
+    "l2": "5-1",
+    "agg": "2-6",
+    "sc1": "Manuel Agudo Nolito 81; Antonio Cassano 66",
+    "sc2": "David Beckham 49, Ronaldo Luiz Nazario de Lima 67, Dec 13",
+    "note": ""
+   },
+   {
+    "h": "Badalona",
+    "a": "FC Barcelona",
+    "l1": "1-2",
+    "l2": "4-0",
+    "agg": "1-6",
+    "sc1": "Pedro Tarradellas 90+pen; Eidur Gudjohsen 63, 77",
+    "sc2": "Giovanni van Bronckhorst Gio 24, Santiago Ezquerro 40,",
+    "note": ""
+   },
+   {
+    "h": "Peña Sport",
+    "a": "Osasuna",
+    "l1": "0-0",
+    "l2": "4-0",
+    "agg": "0-4",
+    "sc1": "",
+    "sc2": "Pierre Webó Kouamo 16, Bernardo Daniel Romeo 54,",
+    "note": ""
+   },
+   {
+    "h": "Portuense",
+    "a": "Valencia",
+    "l1": "1-2",
+    "l2": "2-0",
+    "agg": "1-4",
+    "sc1": "José Ocaña 3; Miguel Angel Angulo 21, 74",
+    "sc2": "David Silva 6, Hugo Viana 45",
+    "note": ""
+   },
+   {
+    "h": "Gimnástica",
+    "a": "Sevilla",
+    "l1": "0-1",
+    "l2": "3-0",
+    "agg": "0-4",
+    "sc1": "Kepa Blanco 36",
+    "sc2": "Enzo Maresca 26pen, Aitor Ocio 45, Sergio Paulo Barbosa Duda 65",
+    "note": ""
+   },
+   {
+    "h": "Rayo",
+    "a": "Espanyol",
+    "l1": "1-1",
+    "l2": "0-1",
+    "agg": "2-1",
+    "sc1": "Diego Torres 42pen; Luis García 90+pen",
+    "sc2": "Miguel Michel 56",
+    "note": ""
+   },
+   {
+    "h": "Castellón",
+    "a": "Villarreal",
+    "l1": "0-2",
+    "l2": "2-0",
+    "agg": "0-4",
+    "sc1": "Kahveci Nihat 12, Diego Forlán 24",
+    "sc2": "Kahveci Nihat 12, 66",
+    "note": ""
+   },
+   {
+    "h": "Xerez",
+    "a": "Getafe",
+    "l1": "0-2",
+    "l2": "1-2",
+    "agg": "2-3",
+    "sc1": "Pablo Redondo 74pen, Valentin Pachón 76",
+    "sc2": "Alexis Ruano 66; Jorge Yordi 1pen, Sergio Castaño 34",
+    "note": ""
+   },
+   {
+    "h": "Málaga",
+    "a": "Real Sociedad",
+    "l1": "4-1",
+    "l2": "2-1",
+    "agg": "5-3",
+    "sc1": "Salvador Ballesta Salva 45, Ernesto Gomez 60,",
+    "sc2": "Iñigo Díaz de Cerio 7, 75; Richard Javier Morales 80",
+    "note": ""
+   },
+   {
+    "h": "Real Valladolid",
+    "a": "Nástic",
+    "l1": "1-0",
+    "l2": "1-3",
+    "agg": "4-1",
+    "sc1": "Álvaro Antón 68",
+    "sc2": "Javier Portillo 18; Óscar Sánchez 59, Álvaro Antón Camarero 60,",
+    "note": ""
+   },
+   {
+    "h": "Hércules",
+    "a": "Zaragoza",
+    "l1": "1-1",
+    "l2": "2-0",
+    "agg": "1-3",
+    "sc1": "Juan Luis Hens Lorite Juanlu 16; Andres D'Alessandro 68",
+    "sc2": "Andrés D'Alessandro 56, Henrique de Souza Ewerthon 66",
+    "note": ""
+   },
+   {
+    "h": "Deportivo",
+    "a": "Racing",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Fabián Estoyanoff 52pen",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "Recreativo",
+    "a": "Betis",
+    "l1": "0-0",
+    "l2": "2-0",
+    "agg": "0-2",
+    "sc1": "",
+    "sc2": "Fernando Fernández Escribano 41pen,",
+    "note": ""
+   },
+   {
+    "h": "Athletic",
+    "a": "Mallorca",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Igor Gabilondo 13; Maxi López 51",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   }
+  ]
+ },
+ {
+  "name": "1/8 Finals",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Atletico de Madrid",
+    "a": "Osasuna",
+    "l1": "1-1",
+    "l2": "2-0",
+    "agg": "1-3",
+    "sc1": "Jan 10",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Málaga",
+    "a": "Zaragoza",
+    "l1": "0-3",
+    "l2": "0-1",
+    "agg": "1-3",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Valladolid",
+    "a": "Villarreal",
+    "l1": "2-1",
+    "l2": "0-1",
+    "agg": "3-1",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Rayo Vallecano",
+    "a": "Sevilla",
+    "l1": "0-0",
+    "l2": "3-1",
+    "agg": "1-3",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Mallorca",
+    "a": "Deportivo",
+    "l1": "1-2",
+    "l2": "1-1",
+    "agg": "2-3",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Alavés",
+    "a": "Barcelona",
+    "l1": "0-2",
+    "l2": "3-2",
+    "agg": "2-5",
+    "sc1": "",
+    "sc2": "Jan 17",
+    "note": ""
+   },
+   {
+    "h": "Getafe",
+    "a": "Valencia",
+    "l1": "1-1",
+    "l2": "2-4",
+    "agg": "5-3",
+    "sc1": "Jan 11",
+    "sc2": "Jan 18",
+    "note": ""
+   },
+   {
+    "h": "Betis",
+    "a": "R. Madrid",
+    "l1": "0-0",
+    "l2": "1-1",
+    "agg": "1-1",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Getafe",
+    "a": "Osasuna",
+    "l1": "3-0",
+    "l2": "1-0",
+    "agg": "3-1",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Deportivo",
+    "a": "Valladolid",
+    "l1": "4-1",
+    "l2": "1-1",
+    "agg": "5-2",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Barcelona",
+    "a": "Zaragoza",
+    "l1": "0-1",
+    "l2": "1-2",
+    "agg": "2-2",
+    "sc1": "Feb 1",
+    "sc2": "Mar 20]                                          due to crowd trouble",
+    "note": ""
+   },
+   {
+    "h": "Sevilla",
+    "a": "Betis",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   }
+  ]
+ },
+ {
   "name": "Semifinals",
   "meta": "",
-  "ties": []
+  "ties": [
+   {
+    "h": "Barcelona",
+    "a": "Getafe",
+    "l1": "5-2",
+    "l2": "4-0",
+    "agg": "5-6",
+    "sc1": "Apr 19",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Deportivo",
+    "a": "Sevilla",
+    "l1": "0-3",
+    "l2": "2-0",
+    "agg": "0-5",
+    "sc1": "",
+    "sc2": "My 10",
+    "note": ""
+   }
+  ]
  },
  {
   "name": "Final",
-  "meta": "",
-  "ties": []
+  "meta": "Jun 23, Estadio Santiago Bernabéu, Madrid",
+  "ties": [
+   {
+    "h": "Sevilla",
+    "a": "Getafe",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Kanouté 11",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Kanouté 11",
+    "sc2": ""
+   }
+  ]
  }
 ]
