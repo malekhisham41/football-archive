@@ -1,0 +1,734 @@
+{
+ "qual": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Preliminary Round  (Feb 16 and Mar 2)",
+   "ties": [
+    {
+     "h": "Wallidan FC",
+     "hc": "Gam",
+     "a": "Dragons de l'Ou\u00e9m\u00e9",
+     "ac": "Ben",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "sc1": "JALLOW Lamarana 36",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "FC Nouadhibou",
+     "hc": "Mtn",
+     "a": "AS Niamey",
+     "ac": "Ngr",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*x",
+     "sc1": "DEWAHI Oueissou 44, NDIAYA Mohamed 79; IDRISSA Yaeouba 79",
+     "sc2": "IDRISSA Saidou 71",
+     "note": ""
+    },
+    {
+     "h": "Sony El\u00e1 Nguema",
+     "hc": "EqG",
+     "a": "AS Douane (Lom\u00e9)",
+     "ac": "Tog",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "sc1": "SAIBOU Badarou 82",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "SC Villa",
+     "hc": "Uga",
+     "a": "Muzinga",
+     "ac": "Bur",
+     "l1": "4-1",
+     "l2": "0-1",
+     "agg": "4-2z",
+     "sc1": "EDGAR Watson 42, TENDWA Vicent 52, SSOZI Phillip 79, ISHBIRYE Alex 82; TOTO Michel 2",
+     "sc2": "NDAYISHIMIYE Charle 7",
+     "note": ""
+    },
+    {
+     "h": "Saint George",
+     "hc": "Eth",
+     "a": "Rayon Sport",
+     "ac": "Rwa",
+     "l1": "1-3",
+     "l2": "1-0",
+     "agg": "2-3",
+     "sc1": "BEKELE Teworos 9; MAKOMBA Aziz 50, MADEYI Amon 51, ABDULAZIZ Hunter 88",
+     "sc2": "YOHANIS Muluken 87",
+     "note": ""
+    },
+    {
+     "h": "AS ADEMA",
+     "hc": "Mad",
+     "a": "SS Saint-Louisienne",
+     "ac": "Reu",
+     "l1": "1-0",
+     "l2": "0-3",
+     "agg": "1-3y",
+     "sc1": "FIDELE J M 53",
+     "sc2": "CAUMARTIN Jean-Philype 13, BOUCHER Nicod\u00e8me 24, MOSA Fabrice 51",
+     "note": ""
+    },
+    {
+     "h": "Red Sea",
+     "hc": "Eri",
+     "a": "Nzoia Sugar (Bungoma)",
+     "ac": "Ken",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2x",
+     "sc1": "SULEN Mahamood 61, FASSIL Abraha 74",
+     "sc2": "MWALALA Bernard 25, BARAZA Mike 82",
+     "note": ""
+    },
+    {
+     "h": "Simba SC",
+     "hc": "Tan",
+     "a": "Botswana Defence Force",
+     "ac": "Bot",
+     "l1": "1-0",
+     "l2": "3-1",
+     "agg": "4-1y",
+     "sc1": "ABDALLAH Mohamed 30",
+     "sc2": "MOHAMED Ratabu 13, MADARANA Suleiman 66, RAMADHAN Ramadhan 77; RAMODISA Kenny 64",
+     "note": ""
+    },
+    {
+     "h": "La Passe FC",
+     "hc": "Sey",
+     "a": "AS Port-Louis 2000",
+     "ac": "Mts",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2x",
+     "sc1": "SAINDINA Bruno 22",
+     "sc2": "EDMOND Jonny 54, BADAL L W 73",
+     "note": ""
+    }
+   ],
+   "matches": []
+  },
+  {
+   "name": "First Round",
+   "meta": "First Round (Apr 13 and 27)",
+   "ties": [
+    {
+     "h": "USM Alger",
+     "hc": "Alg",
+     "a": "Wallidan FC",
+     "ac": "Gam",
+     "l1": "2-0w",
+     "l2": "1-2",
+     "agg": "3-2",
+     "sc1": "ACHIOU Hocine 48, BOURAHLI Issad 76",
+     "sc2": "AMMOUR Omar 14; SAMBA BAI Omar 49, 55",
+     "note": ""
+    },
+    {
+     "h": "Stade Malien",
+     "hc": "Mli",
+     "a": "AS Police (Brazzaville)",
+     "ac": "CoB",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "*2-2",
+     "sc1": "MAKAU Sissiko 48",
+     "sc2": "DIALLO Gaoussou 73; BEAULUA Sidoine 26, POUROU Armand 40",
+     "note": ""
+    },
+    {
+     "h": "Canon de Yaound\u00e9",
+     "hc": "Cam",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "5-0",
+     "l2": "0-4z",
+     "agg": "5-4",
+     "sc1": "EDOA 46, MOKAKE Markus 57, NGON Adjam 62, DIKOUME Fran\u00e7ois 68, 88",
+     "sc2": "EL RASHID Haitham 47, 53, 66, AMAR Mohammed 70",
+     "note": ""
+    },
+    {
+     "h": "FC Saint Eloi-Lupopo",
+     "hc": "CoK",
+     "a": "USM Libreville",
+     "ac": "Gab",
+     "l1": "0-1",
+     "l2": "3-0z",
+     "agg": "3-1v",
+     "sc1": "EBIO Joseph (1st half)",
+     "sc2": "KATALAY Mujanay 26, EALE Lutula 50, TSHAMA Mwana 77",
+     "note": ""
+    },
+    {
+     "h": "ASEC (Abidjan)",
+     "hc": "IvC",
+     "a": "AS Niamey",
+     "ac": "Ngr",
+     "l1": "3-0",
+     "l2": "2-2",
+     "agg": "5-2",
+     "sc1": "LOLO Igor Alexandre 33, BEUGRE Ahiba Herman 46, DOUMBIA Mamadou 87",
+     "sc2": "MABEA Tia 49, LOLO Igor Alexandre 85; IDRISSA Laouali 38, IDRISSA S 88",
+     "note": ""
+    },
+    {
+     "h": "HUS Agadir",
+     "hc": "Mor",
+     "a": "Al-Ittihad (Tripoli)",
+     "ac": "Lby",
+     "l1": "0-0",
+     "l2": "0-0y",
+     "agg": "0-0",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Hearts of Oak",
+     "hc": "Gha",
+     "a": "AS Douane (Lom\u00e9)",
+     "ac": "Tog",
+     "l1": "1-0",
+     "l2": "3-1",
+     "agg": "4-1",
+     "sc1": "WISDOM Abbey 60",
+     "sc2": "TOSSON Kodjo David 6; OSEI-KUFFOUR 48, 85, ABBEY 81",
+     "note": ""
+    },
+    {
+     "h": "Atl\u00e9tico Sport Avia\u00e7\u00e3o",
+     "hc": "Ang",
+     "a": "SC Villa",
+     "ac": "Uga",
+     "l1": "1-2",
+     "l2": "2-0",
+     "agg": "3-2",
+     "sc1": "In\u00c1CIO DE CARVALHO Sid\u00f3nio \"Malamba\"; ISABIRYE Alex, TRENDWA Vincent 75",
+     "sc2": "CABUNGULA 79, HAIDERY Vicente 89",
+     "note": ""
+    },
+    {
+     "h": "Jeanne d'Arc",
+     "hc": "Sen",
+     "a": "ASFA/Yennenga",
+     "ac": "BuF",
+     "l1": "2-0x",
+     "l2": "0-1",
+     "agg": "2-1",
+     "sc1": "YANGOGO Narcisse 48, 72",
+     "sc2": "OUEDRAOGO Hanado ?",
+     "note": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "Satellite FC",
+     "ac": "Gui",
+     "l1": "3-0",
+     "l2": "5-2",
+     "agg": "8-2",
+     "sc1": "TYANKASE David 16, ANUMUNU Ndidi 19, FRINPONG Joetex 66",
+     "sc2": "JOETEX Frinpong 21, 23, 56, EZEJI Victor 78, EZENWA Ekene 89; CAMARA Foday M 10, CAMARA Ousman 18",
+     "note": ""
+    },
+    {
+     "h": "Esp\u00e9rance (Tunis)",
+     "hc": "Tun",
+     "a": "Rayon Sport",
+     "ac": "Rwa",
+     "l1": "5-0w",
+     "l2": "2-2z",
+     "agg": "7-2",
+     "sc1": "ZITOUNI Ali 20, 74, MELKI Mourad 52, JAIDI Radhi 67, SOUAYAH Skander 90+1",
+     "sc2": "GASANA Philipe 27 og, BENJE Jean Marc 74; ABDULAZIZ Hunter 4, 47",
+     "note": ""
+    },
+    {
+     "h": "Highlanders (Bulawayo)",
+     "hc": "Zim",
+     "a": "SS Saint-Louisienne",
+     "ac": "Reu",
+     "l1": "3-1",
+     "l2": "1-1",
+     "agg": "4-2u",
+     "sc1": "CHORUMA Richard 4, NGODZO Johane 16pen, 89; BOUCHER Nicodeme 10",
+     "sc2": "CAUMARTIN Jean-Philippe 90; TSODZO 60",
+     "note": ""
+    },
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "Nzoia Sugar (Bungoma)",
+     "ac": "Ken",
+     "l1": "3-0",
+     "l2": "4-1z",
+     "agg": "7-1",
+     "sc1": "ABDEL HALIM Ali 56, YAHIA Hazim 68, HOSAM Hasan 79",
+     "sc2": "ABDEL HALIM Ali 22, SAIED Gamal 49, YAYA Hazem 53, ABDEL HAMED Tarek 90; EVANS Walekhwa 62",
+     "note": ""
+    },
+    {
+     "h": "Santos (Cape Town)",
+     "hc": "SAf",
+     "a": "Simba SC",
+     "ac": "Tan",
+     "l1": "0-0",
+     "l2": "0-0",
+     "agg": "0-0",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Ismaily",
+     "hc": "Egy",
+     "a": "Zanaco",
+     "ac": "Zam",
+     "l1": "1-0",
+     "l2": "0-0z",
+     "agg": "1-0",
+     "sc1": "AMR Fahim 45",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Ferrovi\u00e1rio (Maputo)",
+     "hc": "Moz",
+     "a": "AS Port-Louis 2000",
+     "ac": "Mts",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2",
+     "sc1": "MATSOLO Sergio 32, MUSUNGU Lumbombo 41",
+     "sc2": "CODTE Westley 67, ENFLE Stephan 86",
+     "note": ""
+    }
+   ],
+   "matches": []
+  },
+  {
+   "name": "Second Round",
+   "meta": "Second Round (May 18 and Jun 1)",
+   "ties": [
+    {
+     "h": "Stade Malien",
+     "hc": "Mli",
+     "a": "USM Alger",
+     "ac": "Alg",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3w",
+     "sc1": "TRAOR\u00c9 A. 49pen; GHOUL Tarek 51pen",
+     "sc2": "BOURAHLI Issad 27, DZIRI Billel 52",
+     "note": ""
+    },
+    {
+     "h": "FC Saint Eloi-Lupopo",
+     "hc": "CoK",
+     "a": "Canon de Yaound\u00e9",
+     "ac": "Cam",
+     "l1": "0-0",
+     "l2": "1-3",
+     "agg": "1-3y",
+     "sc1": "FALE Litula 23; MOKAKE Mercus 56, AMBANE Francis 69, NGONA Claude 77pen",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "HUS Agadir",
+     "hc": "Mor",
+     "a": "ASEC (Abidjan)",
+     "ac": "IvC",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "sc1": "SORO Adama 62",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Atl\u00e9tico Sport Avia\u00e7\u00e3o",
+     "hc": "Ang",
+     "a": "Hearts of Oak",
+     "ac": "Gha",
+     "l1": "3-0",
+     "l2": "0-2",
+     "agg": "3-2",
+     "sc1": "MAIECO Domingos 3, PEREIRA Joao 24, DA SILVA Radima 85",
+     "sc2": "KINGSTON Laryea 45+1, COPSON Edmund 73",
+     "note": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "Jeanne d'Arc",
+     "ac": "Sen",
+     "l1": "4-0",
+     "l2": "0-0",
+     "agg": "4-0z",
+     "sc1": "JOETEX Frinpong 11, ANUMUNU Ndidi 24, UGUNBIYI Muri 36, TYAVKARSE David 82",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Highlanders (Bulawayo)",
+     "hc": "Zim",
+     "a": "Esp\u00e9rance (Tunis)",
+     "ac": "Tun",
+     "l1": "1-1",
+     "l2": "0-6",
+     "agg": "1-7x",
+     "sc1": "MKHOKHELI Dube 36; ZITOUNI Ali 89",
+     "sc2": "AMUAH Diaky 15, 56, 85, MNARI Saouhar 35, MELKI Mourad 46, 60",
+     "note": ""
+    },
+    {
+     "h": "Simba SC",
+     "hc": "Tan",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1",
+     "sc1": "EMNUEL Gabriel 55",
+     "sc2": "ABDELHALIEM Abdelhaliem 59",
+     "note": ""
+    },
+    {
+     "h": "AS Port-Louis 2000",
+     "hc": "Mts",
+     "a": "Ismaily",
+     "ac": "Egy",
+     "l1": "0-1",
+     "l2": "0-6",
+     "agg": "0-7w",
+     "sc1": "DRAMAN Traore 52",
+     "sc2": "SAYED Mohamed 24, MOHAMED Mohsen 46, 73, TRAORE Abdulrahman 59, 76, AHMED Fathi 88",
+     "note": ""
+    }
+   ],
+   "matches": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "Aug 9",
+     "h": "ASEC",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": "MABEATIA Beauregard 82; TRAORE Abdulrahman 64",
+     "venue": ""
+    },
+    {
+     "date": "Aug 10",
+     "h": "Enyimba",
+     "a": "Simba SC",
+     "hg": 3,
+     "ag": 0,
+     "sc": "YUSUF Mohammed 21, MURI Ogunbiyi 28, JOETEX Frinpong 30",
+     "venue": ""
+    },
+    {
+     "date": "Aug 22",
+     "h": "Ismaily",
+     "a": "Enyimba",
+     "hg": 6,
+     "ag": 1,
+     "sc": "HENEDAK Saber 42pen, TRAORE Abdulrahman 59, 79, MOHAMED Mohsen 62, 64, EMAD Nahas 88; OBINNA Nwaneri 90+2",
+     "venue": ""
+    },
+    {
+     "date": "Aug 24",
+     "h": "Simba SC",
+     "a": "ASEC",
+     "hg": 1,
+     "ag": 0,
+     "sc": "ULIMBOKA Mwarinwe 49",
+     "venue": ""
+    },
+    {
+     "date": "Sep 7",
+     "h": "Enyimba",
+     "a": "ASEC",
+     "hg": 3,
+     "ag": 1,
+     "sc": "DOUMBIA Mamadou 4 og, NDIDI Anumnu 36, 63 pen; NDIRI KOFFI Christian 39",
+     "venue": ""
+    },
+    {
+     "date": "Sep 7",
+     "h": "Simba SC",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "venue": ""
+    },
+    {
+     "date": "Sep 19",
+     "h": "Ismaily",
+     "a": "Simba SC",
+     "hg": 2,
+     "ag": 1,
+     "sc": "AL-NAHAS Emad 22, ABOUGREISHA Mohamed Salah 71; MACHO Yusuf 57",
+     "venue": ""
+    },
+    {
+     "date": "Sep 21",
+     "h": "ASEC",
+     "a": "Enyimba",
+     "hg": 0,
+     "ag": 2,
+     "sc": "OMOLADE Ajibabe 87, OKONKWO Onyekachi 90",
+     "venue": ""
+    },
+    {
+     "date": "Oct 3",
+     "h": "Ismaily",
+     "a": "ASEC",
+     "hg": 2,
+     "ag": 0,
+     "sc": "DIMY St\u00e9phane 10og, ABOUGREISHA Mohamed Salah 33",
+     "venue": ""
+    },
+    {
+     "date": "Oct 5",
+     "h": "Simba SC",
+     "a": "Enyimba",
+     "hg": 2,
+     "ag": 1,
+     "sc": "GABRIEL Emmanuel 24, PAWASA Boniface 65; TYAKASE David 36",
+     "venue": ""
+    },
+    {
+     "date": "Oct 19",
+     "h": "ASEC",
+     "a": "Simba SC",
+     "hg": 4,
+     "ag": 3,
+     "sc": "MAHAN Armand 8, DIE Vincent 17, MABEA Beauregard 72, KANTE Seydou 90pen; PWASA Boniface 52, MACHO Yusuf 64, MWAKINGWE Ulimboka 68",
+     "venue": ""
+    },
+    {
+     "date": "Oct 19",
+     "h": "Enyimba",
+     "a": "Ismaily",
+     "hg": 4,
+     "ag": 2,
+     "sc": "ANUMUNU Ndidi 20, 90pen, UGUNBIYI Muru 25, NWANNA Emeka 79; EL GAMAL 15, MOHAMED Mohsen 88",
+     "venue": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Enyimba (Aba)",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 14,
+     "ga": 11,
+     "pts": 12
+    },
+    {
+     "pos": 2,
+     "team": "Ismaily",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 13,
+     "ga": 7,
+     "pts": 11
+    },
+    {
+     "pos": 3,
+     "team": "Simba SC (Dar-es-Salaam)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 7,
+     "ga": 10,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "ASEC (Abidjan)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 6,
+     "ga": 12,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "Aug 9",
+     "h": "AS Avia\u00e7\u00e3o",
+     "a": "USM Alger",
+     "hg": 1,
+     "ag": 0,
+     "sc": "DE CARVALHO INACIO SIDONIO Malamba 11",
+     "venue": ""
+    },
+    {
+     "date": "Aug 9",
+     "h": "Esp\u00e9rance",
+     "a": "Canon de Yaound\u00e9",
+     "hg": 2,
+     "ag": 1,
+     "sc": "MELKI Mourad 12, SOUAYAH Skander 50; MOKAKE MWAMBO Marcus 43",
+     "venue": ""
+    },
+    {
+     "date": "Sep 5",
+     "h": "USM Alger",
+     "a": "Canon de Yaound\u00e9",
+     "hg": 3,
+     "ag": 0,
+     "sc": "BENCHERGUI Abed 2, OUICHAOUI Moncef 40, 59pen",
+     "venue": ""
+    },
+    {
+     "date": "Sep 6",
+     "h": "AS Avia\u00e7\u00e3o",
+     "a": "Esp\u00e9rance",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "venue": ""
+    },
+    {
+     "date": "Sep 20",
+     "h": "Esp\u00e9rance",
+     "a": "AS Avia\u00e7\u00e3o",
+     "hg": 1,
+     "ag": 0,
+     "sc": "SOUAYEH Skander 13",
+     "venue": ""
+    },
+    {
+     "date": "Oct 3",
+     "h": "USM Alger",
+     "a": "AS Avia\u00e7\u00e3o",
+     "hg": 2,
+     "ag": 0,
+     "sc": "BENCHERGUI Abed 31, DZIRI Billel 42",
+     "venue": ""
+    },
+    {
+     "date": "Oct 18",
+     "h": "Esp\u00e9rance",
+     "a": "USM Alger",
+     "hg": 2,
+     "ag": 0,
+     "sc": "BEN YOUNES Imed 3, AZAIEZ Walid 15",
+     "venue": ""
+    },
+    {
+     "date": "Oct 18",
+     "h": "AS Avia\u00e7\u00e3o",
+     "a": "Canon de Yaound\u00e9",
+     "hg": 1,
+     "ag": 2,
+     "sc": "CABUNGULA Arsenio 'Love' 21; ADJAM Ngon 52, MBA Robert Jama 90",
+     "venue": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Esp\u00e9rance (Tunis)",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 7,
+     "ga": 2,
+     "pts": 14
+    },
+    {
+     "pos": 2,
+     "team": "USM Alger",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 7,
+     "ga": 4,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "Canon de Yaound\u00e9",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 10,
+     "pts": 7
+    }
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "h": "Ismaily",
+   "hc": "Egy",
+   "a": "Esp\u00e9rance (Tunis)",
+   "ac": "Tun",
+   "l1": "3-1",
+   "l2": "3-1",
+   "agg": "6-2",
+   "sc1": "TRAORE Abdulrahman 30, ABD RABBOU Hosni 86pen, DIOUBATE Lanfia 89; JAIDI Radhi 71; red card: TRIKI Zied (E) 83",
+   "sc2": "SOUAYEH Skander 42pen; FETHI Ahmed 21, TRAORE Abdulrahman 34, ABOUGREISHA Mohamed Salah 63",
+   "note": ""
+  },
+  {
+   "h": "USM Alger",
+   "hc": "Alg",
+   "a": "Enyimba (Aba)",
+   "ac": "Nga",
+   "l1": "1-1",
+   "l2": "1-2",
+   "agg": "2-3",
+   "sc1": "OUICHAOUI Moncef 38pen; OCHEI Michael 62; red card: OMOLADE Ajibade (E) 70",
+   "sc2": "GHOUL Tarek 44og, EZENWA Ekene Ezenwa 90+2; DZIRI Bilel 4",
+   "note": ""
+  }
+ ],
+ "final": [
+  {
+   "h": "Enyimba (Aba)",
+   "hc": "Nga",
+   "a": "Ismaily",
+   "ac": "Egy",
+   "l1": "2-0",
+   "l2": "0-1",
+   "agg": "2-1",
+   "sc1": "NWANNA Emeka 28, ANUMUNU Ndidi 49",
+   "sc2": "ABD RABBOU Hosni 27pen",
+   "note": ""
+  }
+ ]
+}
