@@ -1,0 +1,1812 @@
+[
+ {
+  "name": "1",
+  "matches": [
+   {
+    "date": "8-9-02",
+    "venue": "Luanda",
+    "h": "Angola",
+    "a": "Nigeria",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Lilongwe",
+    "h": "Malawi",
+    "a": "Angola",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Russell Mwafulirwa 85",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Blantyre",
+    "h": "Malawi",
+    "a": "Nigeria",
+    "hg": 0,
+    "ag": 1,
+    "sc": "John Utaka 10",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Abuja",
+    "h": "Nigeria",
+    "a": "Malawi",
+    "hg": 4,
+    "ag": 1,
+    "sc": "Yakubu Aiyegbeni 10, 16, Nwankwo Kanu 22, 35; Esau Kanyenda 8",
+    "note": ""
+   },
+   {
+    "date": "21-6-03",
+    "venue": "Benin City",
+    "h": "Nigeria",
+    "a": "Angola",
+    "hg": 2,
+    "ag": 2,
+    "sc": "Uche Kalu 57, Peter Odemwigie 62pen; Figueiredo 9, Akwa 55",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Luanda",
+    "h": "Angola",
+    "a": "Malawi",
+    "hg": 5,
+    "ag": 1,
+    "sc": "Maupo Msowoya 2, Akwa 3, Flavio 33, Stopirra 76, Chinho 89; Peter Mgangira 78",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "NIGERIA",
+    "p": 4,
+    "w": 2,
+    "d": 2,
+    "l": 0,
+    "gf": 7,
+    "ga": 3,
+    "pts": 8
+   },
+   {
+    "pos": 2,
+    "team": "Angola",
+    "p": 4,
+    "w": 1,
+    "d": 2,
+    "l": 1,
+    "gf": 7,
+    "ga": 4,
+    "pts": 5
+   },
+   {
+    "pos": 3,
+    "team": "Malawi",
+    "p": 4,
+    "w": 1,
+    "d": 0,
+    "l": 3,
+    "gf": 3,
+    "ga": 10,
+    "pts": 3
+   }
+  ],
+  "note": "NB: Djibouti withdrew."
+ },
+ {
+  "name": "2",
+  "matches": [
+   {
+    "date": "7-9-02",
+    "venue": "Niamey",
+    "h": "Niger",
+    "a": "Ethiopia",
+    "hg": 3,
+    "ag": 1,
+    "sc": "Ibrahim Tankari 55, 61, Garba Abdoulaye 80; Achenafi Guirma 16",
+    "note": ""
+   },
+   {
+    "date": "8-9-02",
+    "venue": "Conakry",
+    "h": "Guinea",
+    "a": "Liberia",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Titi Camara 1, Fode Mansare 54, Ibrahima Sory 69",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Monrovia",
+    "h": "Liberia",
+    "a": "Niger",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Prince Daye 80",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Addis Ababa",
+    "h": "Ethiopia",
+    "a": "Guinea",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Abege Yared 63",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Addis Ababa",
+    "h": "Ethiopia",
+    "a": "Liberia",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Antenehe Feleke 80",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Conakry",
+    "h": "Guinea",
+    "a": "Niger",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Fode Mansare 40pen, Abdoulaye Sylla 90",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Niamey",
+    "h": "Niger",
+    "a": "Guinea",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Yahaya Tankari 69",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Monrovia",
+    "h": "Liberia",
+    "a": "Ethiopia",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Steve Mennoh 57",
+    "note": ""
+   },
+   {
+    "date": "21-6-03",
+    "venue": "Accra (Ghana)",
+    "h": "Liberia",
+    "a": "Guinea",
+    "hg": 1,
+    "ag": 2,
+    "sc": "Daye Prince 20; Souleymane Youla 11, 50",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Addis Ababa",
+    "h": "Ethiopia",
+    "a": "Niger",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Abdulahi Azad 15og, Ermias Kidanu 51",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Niamey",
+    "h": "Niger",
+    "a": "Liberia",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Soumaila Alhassan 90pen",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Conakry",
+    "h": "Guinea",
+    "a": "Ethiopia",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Souleymane Youla 32, 72, Pascal Feindouno 55",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "GUINEA",
+    "p": 6,
+    "w": 4,
+    "d": 0,
+    "l": 2,
+    "gf": 10,
+    "ga": 3,
+    "pts": 12
+   },
+   {
+    "pos": 2,
+    "team": "Niger",
+    "p": 6,
+    "w": 3,
+    "d": 0,
+    "l": 3,
+    "gf": 5,
+    "ga": 6,
+    "pts": 9
+   },
+   {
+    "pos": 3,
+    "team": "Ethiopia",
+    "p": 6,
+    "w": 3,
+    "d": 0,
+    "l": 3,
+    "gf": 5,
+    "ga": 7,
+    "pts": 9
+   },
+   {
+    "pos": 4,
+    "team": "Liberia",
+    "p": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf": 3,
+    "ga": 7,
+    "pts": 6
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "3",
+  "matches": [
+   {
+    "date": "8-9-02",
+    "venue": "Cotonou",
+    "h": "Benin",
+    "a": "Tanzania",
+    "hg": 4,
+    "ag": 0,
+    "sc": "Anicet Adjamounsi 9, 38, Oumar Tchomogo 75pen, Moussa Latoundji 85",
+    "note": ""
+   },
+   {
+    "date": "8-9-02",
+    "venue": "Khartoum",
+    "h": "Sudan",
+    "a": "Zambia",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Chaswe Nsfowa 89",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Mwanza",
+    "h": "Tanzania",
+    "a": "Sudan",
+    "hg": 1,
+    "ag": 2,
+    "sc": "Abdallah Rajab 17; Jasten Lado 27, Khalid Mussa 55",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Lusaka",
+    "h": "Zambia",
+    "a": "Benin",
+    "hg": 1,
+    "ag": 1,
+    "sc": "Rotson Kilambe 75; Wassion Oladikpikpo 45",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Dar es Salaam",
+    "h": "Tanzania",
+    "a": "Zambia",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Meshack Lungu 25",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Khartoum",
+    "h": "Sudan",
+    "a": "Benin",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Tambal 35, 70, Kabir 68",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Lusaka",
+    "h": "Zambia",
+    "a": "Tanzania",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Harry Milanzi 44, 81",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Cotonou",
+    "h": "Benin",
+    "a": "Sudan",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Omar Tchmogo 55pen, 72, Moure Ogoudiyi 90",
+    "note": ""
+   },
+   {
+    "date": "21-6-03",
+    "venue": "Lusaka",
+    "h": "Zambia",
+    "a": "Sudan",
+    "hg": 1,
+    "ag": 1,
+    "sc": "Songwe Chalwe 72; Abedi Dalag 23",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Dar es Salaam",
+    "h": "Tanzania",
+    "a": "Benin",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Moussoro Kabirou 66",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Cotonou",
+    "h": "Benin",
+    "a": "Zambia",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Omar Tchomogo 9, 26, Moussa Latoundji 75",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Omdurman",
+    "h": "Sudan",
+    "a": "Tanzania",
+    "hg": null,
+    "ag": null,
+    "sc": "",
+    "note": "Tanzania withdrew"
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "BENIN",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 12,
+    "ga": 4,
+    "pts": 13
+   },
+   {
+    "pos": 2,
+    "team": "Zambia",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 6,
+    "ga": 5,
+    "pts": 11
+   },
+   {
+    "pos": 3,
+    "team": "Sudan",
+    "p": 5,
+    "w": 2,
+    "d": 1,
+    "l": 2,
+    "gf": 6,
+    "ga": 6,
+    "pts": 7
+   },
+   {
+    "pos": 4,
+    "team": "Tanzania",
+    "p": 5,
+    "w": 0,
+    "d": 0,
+    "l": 5,
+    "gf": 1,
+    "ga": 10,
+    "pts": 0
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "4",
+  "matches": [
+   {
+    "date": "8-9-02",
+    "venue": "Brazzaville",
+    "h": "Congo-Brazzaville",
+    "a": "Burkina Faso",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "9-9-02",
+    "venue": "Bangui",
+    "h": "Central African Rep.",
+    "a": "Mozambique",
+    "hg": 1,
+    "ag": 1,
+    "sc": "Marcelin Tamboula 72; Goncalves Fumo 60",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Ouagadougou",
+    "h": "Burkina Faso",
+    "a": "Central African Rep.",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Amadou Tour\u00e9 60, Dieudonn\u00e9 Minougou 75; Berede Dehand\u00e9 Ouefio 38",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Maputo",
+    "h": "Mozambique",
+    "a": "Congo-Brazzaville",
+    "hg": 0,
+    "ag": 3,
+    "sc": "Madza Tsoumou 49, Rolf-Christel Gui\u00e9-Mien 70, Walter Bakouma 73",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Maputo",
+    "h": "Mozambique",
+    "a": "Burkina Faso",
+    "hg": 1,
+    "ag": 0,
+    "sc": "D\u00e1rio 89",
+    "note": ""
+   },
+   {
+    "date": "4-5-03",
+    "venue": "Brazzaville",
+    "h": "Congo-Brazzaville",
+    "a": "Central African Rep.",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Roch Embingou 6, Oscar Owolo 52; Igor Makita 84",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Ouagadougou",
+    "h": "Burkina Faso",
+    "a": "Mozambique",
+    "hg": 4,
+    "ag": 0,
+    "sc": "Moumouni Dagano 6, 8, Amadou Tour\u00e9 34, Dieudonn\u00e9 Minoungou 88",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Bangui",
+    "h": "Central African Rep.",
+    "a": "Congo-Brazzaville",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "21-6-03",
+    "venue": "Ouagadougou",
+    "h": "Burkina Faso",
+    "a": "Congo-Brazzaville",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Amadou Tour\u00e9 54pen, Rahim Ou\u00e9draogo 61, Dieudonn\u00e9 Minoungou 75",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Maputo",
+    "h": "Mozambique",
+    "a": "Central African Rep.",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Jossias 73pen",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Bangui",
+    "h": "Central African Rep.",
+    "a": "Burkina Faso",
+    "hg": 0,
+    "ag": 3,
+    "sc": "Moumouni Dagano 30, 71, Dieudonne Minoungou 90+",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Brazzaville",
+    "h": "Congo-Brazzaville",
+    "a": "Mozambique",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "BURKINA FASO",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 12,
+    "ga": 2,
+    "pts": 13
+   },
+   {
+    "pos": 2,
+    "team": "Congo-Brazzaville",
+    "p": 6,
+    "w": 2,
+    "d": 3,
+    "l": 1,
+    "gf": 5,
+    "ga": 4,
+    "pts": 9
+   },
+   {
+    "pos": 3,
+    "team": "Mozambique",
+    "p": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf": 3,
+    "ga": 8,
+    "pts": 8
+   },
+   {
+    "pos": 4,
+    "team": "Central African Rep.",
+    "p": 6,
+    "w": 0,
+    "d": 2,
+    "l": 4,
+    "gf": 3,
+    "ga": 9,
+    "pts": 2
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "5",
+  "matches": [
+   {
+    "date": "6-9-02",
+    "venue": "Nouakchott",
+    "h": "Mauritania",
+    "a": "Cape Verde",
+    "hg": 0,
+    "ag": 2,
+    "sc": "Clavio Zelilo 45, Antonio Duarte 60",
+    "note": ""
+   },
+   {
+    "date": "7-9-02",
+    "venue": "Nairobi",
+    "h": "Kenya",
+    "a": "Togo",
+    "hg": 3,
+    "ag": 0,
+    "sc": "John Baraza 62, Musa Otieno 68, Denis Oliech 90",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Praia",
+    "h": "Cape Verde",
+    "a": "Kenya",
+    "hg": 0,
+    "ag": 1,
+    "sc": "John Baraza 58",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Lom\u00e9",
+    "h": "Togo",
+    "a": "Mauritania",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Emmanuel Adabyo Sheyi 23",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Nairobi",
+    "h": "Kenya",
+    "a": "Mauritania",
+    "hg": 4,
+    "ag": 0,
+    "sc": "Robert Mambo 15, 70, Paul Oyuga 43, Dennis Oliech 46",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Praia",
+    "h": "Cape Verde",
+    "a": "Togo",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Duca 68, Calo 80; Azia Wondu 37",
+    "note": ""
+   },
+   {
+    "date": "6-6-03",
+    "venue": "Nouakchott",
+    "h": "Mauritania",
+    "a": "Kenya",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Lom\u00e9",
+    "h": "Togo",
+    "a": "Cape Verde",
+    "hg": 5,
+    "ag": 2,
+    "sc": "Alexandro Sania 2, Sherif Tour\u00e9 23, 32, Paulo De Souza 72, Emmanuel Adebayor 78; Claudio Aguiar 6, Carlos Morais 26",
+    "note": ""
+   },
+   {
+    "date": "21-6-03",
+    "venue": "Praia",
+    "h": "Cape Verde",
+    "a": "Mauritania",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Claudio 'Lito' Agguar 65, Carlos Morais 76pen, 82; match was stopped for 20 minutes before penalty kick and abandoned at 3-0 in 85' when Mauritania were reduced to six players following 5 red cards; result will presumably stand",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Lom\u00e9",
+    "h": "Togo",
+    "a": "Kenya",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Alexandro Paria 23, 57pen",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Nouakchott",
+    "h": "Mauritania",
+    "a": "Togo",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Nairobi",
+    "h": "Kenya",
+    "a": "Cape Verde",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Dennis Oliech 84",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "KENYA",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 9,
+    "ga": 2,
+    "pts": 13
+   },
+   {
+    "pos": 2,
+    "team": "Togo",
+    "p": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf": 9,
+    "ga": 7,
+    "pts": 10
+   },
+   {
+    "pos": 3,
+    "team": "Cape Verde",
+    "p": 6,
+    "w": 3,
+    "d": 0,
+    "l": 3,
+    "gf": 9,
+    "ga": 8,
+    "pts": 9
+   },
+   {
+    "pos": 4,
+    "team": "Mauritania",
+    "p": 6,
+    "w": 0,
+    "d": 2,
+    "l": 4,
+    "gf": 0,
+    "ga": 10,
+    "pts": 2
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "6",
+  "matches": [
+   {
+    "date": "8-9-02",
+    "venue": "Victoria",
+    "h": "Seychelles",
+    "a": "Eritrea",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Roddy Victor 50",
+    "note": ""
+   },
+   {
+    "date": "8-9-02",
+    "venue": "Harare",
+    "h": "Zimbabwe",
+    "a": "Mali",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Lazarus Muhoni 30",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Asmara",
+    "h": "Eritrea",
+    "a": "Zimbabwe",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Peter Ndlovu 10",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Bamako",
+    "h": "Mali",
+    "a": "Seychelles",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Seydou Keita 30, Mamady Sidibe 75, Dramane Coulibaly 85",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Asmara",
+    "h": "Eritrea",
+    "a": "Mali",
+    "hg": 0,
+    "ag": 2,
+    "sc": "Ibrahim Thiam 54, Dramane Coulibaly 89",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Harare",
+    "h": "Zimbabwe",
+    "a": "Seychelles",
+    "hg": 3,
+    "ag": 1,
+    "sc": "Peter Ndlovu 19pen, 94pen, Adam Ndlovu 90; Brian Methe 91",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Victoria",
+    "h": "Seychelles",
+    "a": "Zimbabwe",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Alpha Balde 75pen, Philip Zialor 81; Adam Ndlovu 86",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Bamako",
+    "h": "Mali",
+    "a": "Eritrea",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Coulibaly Soumaila 20",
+    "note": ""
+   },
+   {
+    "date": "21-6-03",
+    "venue": "Asmara",
+    "h": "Eritrea",
+    "a": "Seychelles",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Yonas Fessehaye 62",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Bamako",
+    "h": "Mali",
+    "a": "Zimbabwe",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Victoria",
+    "h": "Seychelles",
+    "a": "Mali",
+    "hg": 0,
+    "ag": 2,
+    "sc": "Sammy Traor\u00e9 60, Bassala Tour\u00e9 85",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Harare",
+    "h": "Zimbabwe",
+    "a": "Eritrea",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Peter Ndlovu 11, 17pen",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "MALI",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 8,
+    "ga": 1,
+    "pts": 13
+   },
+   {
+    "pos": 2,
+    "team": "ZIMBABWE",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 8,
+    "ga": 3,
+    "pts": 13
+   },
+   {
+    "pos": 3,
+    "team": "Seychelles",
+    "p": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf": 4,
+    "ga": 10,
+    "pts": 6
+   },
+   {
+    "pos": 4,
+    "team": "Eritrea",
+    "p": 6,
+    "w": 1,
+    "d": 0,
+    "l": 5,
+    "gf": 1,
+    "ga": 7,
+    "pts": 3
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "7",
+  "matches": [
+   {
+    "date": "7-9-02",
+    "venue": "Libreville",
+    "h": "Gabon",
+    "a": "Morocco",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Youssef Chippo 16",
+    "note": ""
+   },
+   {
+    "date": "8-9-02",
+    "venue": "Malabo",
+    "h": "Equatorial Guinea",
+    "a": "Sierra Leone",
+    "hg": 1,
+    "ag": 3,
+    "sc": "Ricardo Mavidi 82; Mamadou Bah 38, Sesay 46, Menssary 68",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Freetown",
+    "h": "Sierra Leone",
+    "a": "Gabon",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Paul Kpaka 45, Mamadou Alpha Jor Bah 52",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Rabat",
+    "h": "Morocco",
+    "a": "Equatorial Guinea",
+    "hg": 5,
+    "ag": 0,
+    "sc": "Adil Ramzi 8, Mustapha Bidodane 24, Youssef Safri 27, Rachid Roki 45, Noureddine Kacemi 70",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Freetown",
+    "h": "Sierra Leone",
+    "a": "Morocco",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Libreville",
+    "h": "Gabon",
+    "a": "Equatorial Guinea",
+    "hg": 4,
+    "ag": 0,
+    "sc": "Eric Mouloungui 8, Yannick Lary 40, 49, Etienne Bito'o 65pen",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Casablanca",
+    "h": "Morocco",
+    "a": "Sierra Leone",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Youssef Chippo 25",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Malabo",
+    "h": "Equatorial Guinea",
+    "a": "Gabon",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Jesus Mba 22, Andres Mangongo 50; Dissikadie Alain 43",
+    "note": ""
+   },
+   {
+    "date": "20-6-03",
+    "venue": "Rabat",
+    "h": "Morocco",
+    "a": "Gabon",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Mohamed El Yaacoubi 22, Zaid Jaziri 75",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Freetown",
+    "h": "Sierra Leone",
+    "a": "Equatorial Guinea",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Mohammed Kallon 71, Amed Kabbah 90",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Malabo",
+    "h": "Equatorial Guinea",
+    "a": "Morocco",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Houcine Kharja 60",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Libreville",
+    "h": "Gabon",
+    "a": "Sierra Leone",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Bruno Zita Mbanangoye 33, Nde Mintsa",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "MOROCCO",
+    "p": 6,
+    "w": 5,
+    "d": 1,
+    "l": 0,
+    "gf": 10,
+    "ga": 0,
+    "pts": 16
+   },
+   {
+    "pos": 2,
+    "team": "Sierra Leone",
+    "p": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf": 7,
+    "ga": 4,
+    "pts": 10
+   },
+   {
+    "pos": 3,
+    "team": "Gabon",
+    "p": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf": 7,
+    "ga": 7,
+    "pts": 6
+   },
+   {
+    "pos": 4,
+    "team": "Equatorial Guinea",
+    "p": 6,
+    "w": 1,
+    "d": 0,
+    "l": 5,
+    "gf": 3,
+    "ga": 16,
+    "pts": 3
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "8",
+  "matches": [
+   {
+    "date": "8-9-02",
+    "venue": "Maseru",
+    "h": "Lesotho",
+    "a": "Senegal",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Henri Camara 35",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Banjul",
+    "h": "Gambia",
+    "a": "Lesotho",
+    "hg": 6,
+    "ag": 0,
+    "sc": "Aziz Corr Nyang 7, 40, Tapha Sarr 45, Jatto Ceesay 55, 88, Sefo Soli (5-0)",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Banjul",
+    "h": "Gambia",
+    "a": "Senegal",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Dakar",
+    "h": "Senegal",
+    "a": "Gambia",
+    "hg": 3,
+    "ag": 1,
+    "sc": "Lamine Diatta 8, Henry Camara 36, El Hadji Diouf 73; Ebou Sillah 63",
+    "note": ""
+   },
+   {
+    "date": "14-6-03",
+    "venue": "Dakar",
+    "h": "Senegal",
+    "a": "Lesotho",
+    "hg": 3,
+    "ag": 0,
+    "sc": "Hadji Diouf 26pen, Henry Camara 66, 70",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Maseru",
+    "h": "Lesotho",
+    "a": "Gambia",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Molefe Makhele 87",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "SENEGAL",
+    "p": 4,
+    "w": 3,
+    "d": 1,
+    "l": 0,
+    "gf": 7,
+    "ga": 1,
+    "pts": 10
+   },
+   {
+    "pos": 2,
+    "team": "Gambia",
+    "p": 4,
+    "w": 1,
+    "d": 1,
+    "l": 2,
+    "gf": 7,
+    "ga": 4,
+    "pts": 4
+   },
+   {
+    "pos": 3,
+    "team": "Lesotho",
+    "p": 4,
+    "w": 1,
+    "d": 0,
+    "l": 3,
+    "gf": 1,
+    "ga": 10,
+    "pts": 3
+   }
+  ],
+  "note": "NB: Sao Tome and Principe withdrew."
+ },
+ {
+  "name": "9",
+  "matches": [
+   {
+    "date": "7-9-02",
+    "venue": "Gaborone",
+    "h": "Botswana",
+    "a": "Swaziland",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "8-9-02",
+    "venue": "Musrata",
+    "h": "Libya",
+    "a": "Congo-Kinshasa",
+    "hg": 3,
+    "ag": 2,
+    "sc": "Ani Al-Mallian 16, Gehad Muntaser 36, Essam Belal 41pen; Shabani Nonda 22, Kikeba 52",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Kinshasa",
+    "h": "Congo-Kinshasa",
+    "a": "Botswana",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Lomano Tr\u00e9sor Lua Lua 6, Merlin Mpaina 21",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Mbabane",
+    "h": "Swaziland",
+    "a": "Libya",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Jerry Gamedze 81, Wonder Nhleko 83; Mohamed Marhbelo Salah 20pen",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Tripoli",
+    "h": "Libya",
+    "a": "Botswana",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Mbabane",
+    "h": "Swaziland",
+    "a": "Congo-Kinshasa",
+    "hg": 1,
+    "ag": 1,
+    "sc": "Mfanzile Dlamini 10; Kampamba Musasa 65",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Gaborone",
+    "h": "Botswana",
+    "a": "Libya",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Ahmed Masli 89",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Kinshasa",
+    "h": "Congo-Kinshasa",
+    "a": "Swaziland",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Marlin Piana 18, Kambamba Musasa 71",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Kinshasa",
+    "h": "Congo-Kinshasa",
+    "a": "Libya",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Alain Masudi 29, Merlin Mpiana 83; Ilid Hamed 49",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Somhlolo",
+    "h": "Swaziland",
+    "a": "Botswana",
+    "hg": 3,
+    "ag": 2,
+    "sc": "Siza Dlamini 7, 25, Sibusiso Dlamini 18; Michael Mogaladi 41, Pius Kolagano 56",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Tripoli",
+    "h": "Libya",
+    "a": "Swaziland",
+    "hg": 6,
+    "ag": 2,
+    "sc": "Tarek Taib (2), Khaleb al-Mirghan, Nader Tarhouni, Ahmed Saad, Ali al-Milyan; Bongali Dlamini (2)",
+    "note": ""
+   },
+   {
+    "date": "5-7-03",
+    "venue": "Gaborone",
+    "h": "Botswana",
+    "a": "Congo-Kinshasa",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "CONGO-KINSHASA",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 9,
+    "ga": 5,
+    "pts": 11
+   },
+   {
+    "pos": 2,
+    "team": "Libya",
+    "p": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf": 12,
+    "ga": 8,
+    "pts": 10
+   },
+   {
+    "pos": 3,
+    "team": "Swaziland",
+    "p": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf": 8,
+    "ga": 12,
+    "pts": 8
+   },
+   {
+    "pos": 4,
+    "team": "Botswana",
+    "p": 6,
+    "w": 0,
+    "d": 3,
+    "l": 3,
+    "gf": 2,
+    "ga": 6,
+    "pts": 3
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "10",
+  "matches": [
+   {
+    "date": "7-9-02",
+    "venue": "Antananarivo",
+    "h": "Madagascar",
+    "a": "Egypt",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Menahely Ruphin 73",
+    "note": ""
+   },
+   {
+    "date": "12-10-02",
+    "venue": "Flacq",
+    "h": "Mauritius",
+    "a": "Madagascar",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Ruphin Menaleky 26",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Port Louis",
+    "h": "Mauritius",
+    "a": "Egypt",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Ahmed Hossan 43",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Port Said",
+    "h": "Egypt",
+    "a": "Mauritius",
+    "hg": 7,
+    "ag": 0,
+    "sc": "Ahmed Hossam 7pen, 22, Tarek El Sayed 18, Gamal Hamza 53, Hazem Emam 61, Ahmed Hassan 72, 89",
+    "note": ""
+   },
+   {
+    "date": "20-6-03",
+    "venue": "Port Said",
+    "h": "Egypt",
+    "a": "Madagascar",
+    "hg": 6,
+    "ag": 0,
+    "sc": "Bechir Al Tabei 1, Ahmed Bilal 9, 24, 56, 83, Ahmed Hossam 41",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Antananarivo",
+    "h": "Madagascar",
+    "a": "Mauritius",
+    "hg": 0,
+    "ag": 2,
+    "sc": "Christopher Perle 16, Kersley Appou 31pen",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "EGYPT",
+    "p": 4,
+    "w": 3,
+    "d": 0,
+    "l": 1,
+    "gf": 14,
+    "ga": 1,
+    "pts": 9
+   },
+   {
+    "pos": 2,
+    "team": "Madagascar",
+    "p": 4,
+    "w": 2,
+    "d": 0,
+    "l": 2,
+    "gf": 2,
+    "ga": 8,
+    "pts": 6
+   },
+   {
+    "pos": 3,
+    "team": "Mauritius",
+    "p": 4,
+    "w": 1,
+    "d": 0,
+    "l": 3,
+    "gf": 2,
+    "ga": 9,
+    "pts": 3
+   }
+  ],
+  "note": "NB: Guinea Bissau withdrew."
+ },
+ {
+  "name": "11",
+  "matches": [
+   {
+    "date": "8-9-02",
+    "venue": "Abidjan",
+    "h": "Ivory Coast",
+    "a": "South Africa",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Bloemfontein",
+    "h": "South Africa",
+    "a": "Burundi",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Patrick Mayo 13, Delron Buckley 39",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Bujumbura",
+    "h": "Burundi",
+    "a": "Ivory Coast",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Dagui Bakari 11",
+    "note": ""
+   },
+   {
+    "date": "8-6-03",
+    "venue": "Abidjan",
+    "h": "Ivory Coast",
+    "a": "Burundi",
+    "hg": 6,
+    "ag": 1,
+    "sc": "Didier Drogba 7, 27, 32, Dagui Bakari 56, 78, Aruna Dindane 70; Sadi Shabani 88",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Polokwane",
+    "h": "South Africa",
+    "a": "Ivory Coast",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Shaun Bartlett 21, Siyabonga Nomvete 65; Bonaventure Kalou 41",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Bujumbura",
+    "h": "Burundi",
+    "a": "South Africa",
+    "hg": 0,
+    "ag": 2,
+    "sc": "Teboho Mokoena 1, Stanton Fredericks 30",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "SOUTH AFRICA",
+    "p": 4,
+    "w": 3,
+    "d": 1,
+    "l": 0,
+    "gf": 6,
+    "ga": 1,
+    "pts": 10
+   },
+   {
+    "pos": 2,
+    "team": "Ivory Coast",
+    "p": 4,
+    "w": 2,
+    "d": 1,
+    "l": 1,
+    "gf": 8,
+    "ga": 3,
+    "pts": 7
+   },
+   {
+    "pos": 3,
+    "team": "Burundi",
+    "p": 4,
+    "w": 0,
+    "d": 0,
+    "l": 4,
+    "gf": 1,
+    "ga": 11,
+    "pts": 0
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "12",
+  "matches": [
+   {
+    "date": "7-9-02",
+    "venue": "Windhoek",
+    "h": "Namibia",
+    "a": "Algeria",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Collen Benjamin 36?og",
+    "note": ""
+   },
+   {
+    "date": "11-10-02",
+    "venue": "Annaba",
+    "h": "Algeria",
+    "a": "Chad",
+    "hg": 4,
+    "ag": 1,
+    "sc": "Nassim Akrour 26, 72pen, Djamel Belmadi 54, 69; Naama Naay 70",
+    "note": ""
+   },
+   {
+    "date": "30-3-03",
+    "venue": "Ndjam\u00e9na",
+    "h": "Chad",
+    "a": "Namibia",
+    "hg": 2,
+    "ag": 0,
+    "sc": "Mahamad Hisseine 57, 90",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Windhoek",
+    "h": "Namibia",
+    "a": "Chad",
+    "hg": 2,
+    "ag": 1,
+    "sc": "Floris Diergaardt 24, George Hummel 76pen; Mahamat Hussein 35",
+    "note": ""
+   },
+   {
+    "date": "20-6-03",
+    "venue": "Blida",
+    "h": "Algeria",
+    "a": "Namibia",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Nasreddine Kraouche 5",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Ndjam\u00e9na",
+    "h": "Chad",
+    "a": "Algeria",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "ALGERIA",
+    "p": 4,
+    "w": 3,
+    "d": 1,
+    "l": 0,
+    "gf": 6,
+    "ga": 1,
+    "pts": 10
+   },
+   {
+    "pos": 2,
+    "team": "Chad",
+    "p": 4,
+    "w": 1,
+    "d": 1,
+    "l": 2,
+    "gf": 4,
+    "ga": 6,
+    "pts": 4
+   },
+   {
+    "pos": 3,
+    "team": "Namibia",
+    "p": 4,
+    "w": 1,
+    "d": 0,
+    "l": 3,
+    "gf": 2,
+    "ga": 5,
+    "pts": 3
+   }
+  ],
+  "note": ""
+ },
+ {
+  "name": "13",
+  "matches": [
+   {
+    "date": "7-9-02",
+    "venue": "Kampala",
+    "h": "Uganda",
+    "a": "Ghana",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Philip Obwiny 52",
+    "note": ""
+   },
+   {
+    "date": "13-10-02",
+    "venue": "Accra",
+    "h": "Ghana",
+    "a": "Rwanda",
+    "hg": 4,
+    "ag": 2,
+    "sc": "Elias Ntaganda 24og, Mohammed Hamza 42, Charles Taylor 58, Derek Boateng 70pen; Hassan Milly 16, Hamao Ndijumama 43pen",
+    "note": ""
+   },
+   {
+    "date": "29-3-03",
+    "venue": "Kigali",
+    "h": "Rwanda",
+    "a": "Uganda",
+    "hg": 0,
+    "ag": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "7-6-03",
+    "venue": "Kampala",
+    "h": "Uganda",
+    "a": "Rwanda",
+    "hg": 0,
+    "ag": 1,
+    "sc": "Jimmy Gatete 40",
+    "note": ""
+   },
+   {
+    "date": "22-6-03",
+    "venue": "Kumasi",
+    "h": "Ghana",
+    "a": "Uganda",
+    "hg": 1,
+    "ag": 1,
+    "sc": "Charles Amoah 84; Assani Bajoba 16",
+    "note": ""
+   },
+   {
+    "date": "6-7-03",
+    "venue": "Kigali",
+    "h": "Rwanda",
+    "a": "Ghana",
+    "hg": 1,
+    "ag": 0,
+    "sc": "Jimmy Gatete 49",
+    "note": ""
+   }
+  ],
+  "table": [
+   {
+    "pos": 1,
+    "team": "RWANDA",
+    "p": 4,
+    "w": 2,
+    "d": 1,
+    "l": 1,
+    "gf": 4,
+    "ga": 4,
+    "pts": 7
+   },
+   {
+    "pos": 2,
+    "team": "Uganda",
+    "p": 4,
+    "w": 1,
+    "d": 2,
+    "l": 1,
+    "gf": 2,
+    "ga": 2,
+    "pts": 5
+   },
+   {
+    "pos": 3,
+    "team": "Ghana",
+    "p": 4,
+    "w": 1,
+    "d": 1,
+    "l": 2,
+    "gf": 5,
+    "ga": 5,
+    "pts": 4
+   }
+  ],
+  "note": ""
+ }
+]
