@@ -1,0 +1,5 @@
+s = open('/workspace/site/scripts/parse_uefa03.py').read()
+s = s.replace('ec200203.txt', 'ec200304.txt').replace('uefa2003.json', 'uefa2004.json')
+s = s.replace("startswith('UEFA Cup 2002-03')", "startswith('UEFA Cup 2003-04')")
+open('/workspace/site/scripts/parse_uefa04.py', 'w').write(s)
+print('ok')
