@@ -18,6 +18,7 @@ for a, b in [('\xc2\x96', '-'), ('\xc2\x97', '-'), ('\u2013', '-'), ('\u2014', '
 lines = raw.split('\n')
 
 r1 = next(i for i, l in enumerate(lines) if l.strip() == 'Round 1')
+copa = next(i for i, l in enumerate(lines) if l.strip().startswith('Copa del Rey'))
 ft = next(i for i, l in enumerate(lines) if i < r1 and l.strip() == 'Final Table:')
 TBL = re.compile(r'^\s*(\d{1,2})\.(.+?)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)-\s*(\d+)\s+(\d+)(?:\s+\[.*\])?\s*(.*)$')
 table = []
@@ -40,19 +41,18 @@ def k(n):
 
 
 T2 = {}
+table_names = {row['team'] for row in table}
 for row in table:
     T2[k(row['team'])] = row['team']
 seen38 = False
 rounds, cur, date = [], None, ''
-for ln in lines[r1:]:
+for ln in lines[r1:copa]:
     t = ln.strip()
     if not t:
         continue
     m = RND.match(t)
     if m:
-        if int(m.group(1)) == 38:
-            seen38 = True
-        elif seen38:
+        if len(rounds) >= 38:
             break
         cur = {'round': int(m.group(1)), 'dates': [], 'matches': []}
         rounds.append(cur); date = ''
@@ -60,13 +60,35 @@ for ln in lines[r1:]:
     if cur is None:
         continue
     d = DATE.match(t)
-    if d:
+    if d and re.search(r'(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b', d.group(1)) and len(d.group(1)) < 24:
         date = d.group(1); cur['dates'].append(date); continue
     mm = MATCH.match(ln.rstrip())
     if mm and not ln.startswith(' '):
         h, hs, as_, a = mm.groups()
         hh = NAMES.get(h.strip(), h.strip()); aa = NAMES.get(a.strip(), a.strip())
-        hh = T2.get(k(hh), hh); aa = T2.get(k(aa), aa)
+
+        def canon(nm):
+            if nm in table_names:
+                return nm
+            kk = k(nm)
+            if kk in T2:
+                return T2[kk]
+            cands = [t for t in table_names if k(t)[:6] == kk[:6] or k(t).startswith(kk) or kk.startswith(k(t))]
+            return cands[0] if len(cands) == 1 else nm
+
+        ALIAS = {'Deportivo La Coruña': 'RC Deportivo', 'Deportivo': 'RC Deportivo',
+                 'Alavés': 'Deportivo Alavés', 'Alaves': 'Deportivo Alavés',
+                 'Racing': 'Racing de Santander', 'Athletic': 'Athletic de Bilbao',
+                 'Betis': 'Real Betis Balompié', 'Real Betis': 'Real Betis Balompié',
+                 'Cádiz': 'Cádiz CF', 'Málaga': 'Málaga CF', 'Celta': 'RC Celta',
+                 'Espanyol': 'RCD Espanyol', 'Mallorca': 'RCD Mallorca',
+                 'Sociedad': 'Real Sociedad', 'Madrid': 'Real Madrid CF',
+                 'Barcelona': 'FC Barcelona', 'Valencia': 'Valencia CF',
+                 'Sevilla': 'Sevilla FC', 'Osasuna': 'CA Osasuna',
+                 'Villarreal': 'Villarreal CF', 'Getafe': 'Getafe CF',
+                 'Zaragoza': 'Real Zaragoza', 'Atlético': 'Atlético de Madrid'}
+        hh = ALIAS.get(hh, hh); aa = ALIAS.get(aa, aa)
+        hh = canon(hh); aa = canon(aa)
         cur['matches'].append({'d': date, 'h': hh, 'a': aa,
                                'hg': int(hs), 'ag': int(as_), 'sc': ''})
         continue
