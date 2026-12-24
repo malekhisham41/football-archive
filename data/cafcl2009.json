@@ -1,0 +1,934 @@
+{
+ "qual": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Feb 1 and 15",
+   "ties": [
+    {
+     "h": "Primeiro Agosto",
+     "hc": "Ang",
+     "a": "CARA (Brazzaville)",
+     "ac": "CoB",
+     "l1": "5-2",
+     "l2": "2-1",
+     "agg": "7-3b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Canon (Yaoundé)",
+     "hc": "Cam",
+     "a": "AS Inter Star",
+     "ac": "Bur",
+     "l1": "1-1",
+     "l2": "1-0",
+     "agg": "2-1",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Académie Ny Antsika",
+     "hc": "Mad",
+     "a": "US Stade Tamponnaise",
+     "ac": "Reu",
+     "l1": "0-6",
+     "l2": "0-6y",
+     "agg": "",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "AS Douanes (Dakar)",
+     "hc": "Sen",
+     "a": "Ports Authority",
+     "ac": "SLe",
+     "l1": "3-1",
+     "l2": "1-0",
+     "agg": "4-1c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Kano Pillars",
+     "hc": "Nga",
+     "a": "Elect Sport (N'Djaména)",
+     "ac": "Chd",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Young Africans",
+     "hc": "Tan",
+     "a": "Etoile d'Or (Mirontsy)",
+     "ac": "Com",
+     "l1": "8-1",
+     "l2": "6-0",
+     "agg": "14-1b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Club Africain",
+     "hc": "Tun",
+     "a": "Sporting Clube (Bafata)",
+     "ac": "GBi",
+     "l1": "",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": "",
+     "note": "the source records this tie as a walkover; its footnote says Al-Tahrir withdrew before the first leg"
+    },
+    {
+     "h": "Djoliba AC",
+     "hc": "Mli",
+     "a": "Casa Sport (Ziguinchor)",
+     "ac": "Sen",
+     "l1": "4-0",
+     "l2": "1-0",
+     "agg": "5-0",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Zesco United",
+     "hc": "Zam",
+     "a": "Mathare United",
+     "ac": "Ken",
+     "l1": "2-0",
+     "l2": "3-1",
+     "agg": "5-1c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Ferroviário (Maputo)",
+     "hc": "Moz",
+     "a": "Kampala City Council",
+     "ac": "Uga",
+     "l1": "2-1",
+     "l2": "0-2",
+     "agg": "2-3d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "SuperSport United",
+     "hc": "SAf",
+     "a": "Curepipe Starlight",
+     "ac": "Mts",
+     "l1": "3-0",
+     "l2": "5-2",
+     "agg": "8-2",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Merreikh (Omdurman)",
+     "hc": "Sud",
+     "a": "ATRACO (Kigali)",
+     "ac": "Rwa",
+     "l1": "2-1",
+     "l2": "0-0",
+     "agg": "2-1b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Heartland (Owerri)",
+     "hc": "Nga",
+     "a": "Black Star",
+     "ac": "Lbr",
+     "l1": "4-0",
+     "l2": "6-1",
+     "agg": "10-1b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "FAR (Rabat)",
+     "hc": "Mor",
+     "a": "Sporting Clube (Praia)",
+     "ac": "CVI",
+     "l1": "6-1",
+     "l2": "0-1",
+     "agg": "6-2c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "DC Motema Pembe",
+     "hc": "CoK",
+     "a": "Mangasport (Moanda)",
+     "ac": "Gab",
+     "l1": "1-2",
+     "l2": "0-1",
+     "agg": "1-3",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Petro Atlético (Luanda)",
+     "hc": "Ang",
+     "a": "Royal Leopards",
+     "ac": "Swa",
+     "l1": "3-0",
+     "l2": "3-0",
+     "agg": "6-0d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "IZ Khémisset",
+     "hc": "Mor",
+     "a": "Wallidan",
+     "ac": "Gam",
+     "l1": "",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": "",
+     "note": "the source records this tie as a walkover; its footnote says Al-Tahrir withdrew before the first leg"
+    },
+    {
+     "h": "Etoile Filante (Ouagad.)",
+     "hc": "BFa",
+     "a": "Heart of Lions (Kpando)",
+     "ac": "Gha",
+     "l1": "2-0",
+     "l2": "2-3",
+     "agg": "4-3b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Monomotapa",
+     "hc": "Zim",
+     "a": "Miembeni",
+     "ac": "Zan",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ahly (Tripoli)",
+     "hc": "Lby",
+     "a": "AS Police (Niamey)",
+     "ac": "Ngr",
+     "l1": "6-0",
+     "l2": "1-2",
+     "agg": "7-2b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "ASO Chlef",
+     "hc": "Alg",
+     "a": "Fello Star de Labé",
+     "ac": "Gui",
+     "l1": "1-0",
+     "l2": "2-1",
+     "agg": "3-1a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Stade Centrafricain",
+     "hc": "CAf",
+     "a": "Akonangui",
+     "ac": "EqG",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1z",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "1/16 Finals",
+   "meta": "Mar 15 and Apr 5",
+   "ties": [
+    {
+     "h": "Primeiro Agosto",
+     "hc": "Ang",
+     "a": "Canon (Yaoundé)",
+     "ac": "Cam",
+     "l1": "0-1",
+     "l2": "1-0",
+     "agg": "1-1f",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Hilal (Omdurman)",
+     "hc": "Sud",
+     "a": "US Stade Tamponnaise",
+     "ac": "Reu",
+     "l1": "3-1",
+     "l2": "1-2",
+     "agg": "4-3",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "AS Douanes (Dakar)",
+     "hc": "Sen",
+     "a": "Kano Pillars",
+     "ac": "Nga",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1*e",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "hc": "Egy",
+     "a": "Young Africans",
+     "ac": "Tan",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Club Africain",
+     "hc": "Tun",
+     "a": "Djoliba AC",
+     "ac": "Mli",
+     "l1": "1-2",
+     "l2": "1-0",
+     "agg": "2-2*",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Africa Sports (Abidjan)",
+     "hc": "IvC",
+     "a": "Zesco United",
+     "ac": "Zam",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Kampala City Council",
+     "hc": "Uga",
+     "a": "SuperSport United",
+     "ac": "SAf",
+     "l1": "2-1",
+     "l2": "1-1",
+     "agg": "3-2a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ittihad (Tripoli)",
+     "hc": "Lby",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "1-1",
+     "l2": "0-3",
+     "agg": "1-4a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Heartland (Owerri)",
+     "hc": "Nga",
+     "a": "FAR (Rabat)",
+     "ac": "Mor",
+     "l1": "3-1",
+     "l2": "1-1",
+     "agg": "4-2d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Cotonsport (Garoua)",
+     "hc": "Cam",
+     "a": "Mangasport (Moanda)",
+     "ac": "Gab",
+     "l1": "2-1",
+     "l2": "3-2",
+     "agg": "5-3d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "TP Mazembe (Lubumbashi)",
+     "hc": "CoK",
+     "a": "Petro Atlético (Luanda)",
+     "ac": "Ang",
+     "l1": "3-0",
+     "l2": "2-1",
+     "agg": "5-1d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Asante Kotoko (Kumasi)",
+     "hc": "Gha",
+     "a": "IZ Khémisset",
+     "ac": "Mor",
+     "l1": "3-1",
+     "l2": "0-2",
+     "agg": "3-3*",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "ASEC (Abidjan)",
+     "hc": "IvC",
+     "a": "Etoile Filante (Ouagad.)",
+     "ac": "BFa",
+     "l1": "2-0",
+     "l2": "1-0",
+     "agg": "3-0b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Ajax Cape Town",
+     "hc": "SAf",
+     "a": "Monomotapa",
+     "ac": "Zim",
+     "l1": "3-2",
+     "l2": "1-2",
+     "agg": "4-4*b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "JS Kabylie",
+     "hc": "Alg",
+     "a": "Al-Ahly (Tripoli)",
+     "ac": "Lby",
+     "l1": "1-2",
+     "l2": "0-1",
+     "agg": "1-3d",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Etoile du Sahel (Sousse)",
+     "hc": "Tun",
+     "a": "ASO Chlef",
+     "ac": "Alg",
+     "l1": "2-1",
+     "l2": "0-0",
+     "agg": "2-1c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "1/8 Finals",
+   "meta": "Apr 19 and May 2",
+   "ties": [
+    {
+     "h": "Primeiro Agosto",
+     "hc": "Ang",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "3-1",
+     "l2": "0-2",
+     "agg": "3-3*c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Kano Pillars",
+     "hc": "Nga",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "1-1",
+     "l2": "2-2",
+     "agg": "*3-3b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Djoliba AC",
+     "hc": "Mli",
+     "a": "Zesco United",
+     "ac": "Zam",
+     "l1": "0-0",
+     "l2": "1-2",
+     "agg": "1-2",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Kampala City Council",
+     "hc": "Uga",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "0-1",
+     "l2": "1-1",
+     "agg": "1-2a",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Heartland (Owerri)",
+     "hc": "Nga",
+     "a": "Cotonsport (Garoua)",
+     "ac": "Cam",
+     "l1": "2-1",
+     "l2": "1-1",
+     "agg": "3-2",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "TP Mazembe (Lubumbashi)",
+     "hc": "CoK",
+     "a": "IZ Khémisset",
+     "ac": "Mor",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "ASEC (Abidjan)",
+     "hc": "IvC",
+     "a": "Monomotapa",
+     "ac": "Zim",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2c",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Ahly (Tripoli)",
+     "hc": "Lby",
+     "a": "Etoile du Sahel (Sousse)",
+     "ac": "Tun",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2b",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "Jul 18",
+     "raw": "Zesco United-Kano Pillars",
+     "h": "Zesco United (Ndola)",
+     "a": "Kano Pillars",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 18",
+     "raw": "Al-Merreikh-Al-Hilal",
+     "h": "Al-Merreikh (Omdurman)",
+     "a": "Al-Hilal (Omdurman)",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Jul 31",
+     "raw": "Al-Hilal-Zesco United",
+     "h": "Al-Hilal (Omdurman)",
+     "a": "Zesco United (Ndola)",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 1",
+     "raw": "Kano Pillars-Al-Merreikh",
+     "h": "Kano Pillars",
+     "a": "Al-Merreikh (Omdurman)",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 14",
+     "raw": "Al-Hilal-Kano Pillars",
+     "h": "Al-Hilal (Omdurman)",
+     "a": "Kano Pillars",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 15",
+     "raw": "Al-Merreikh-Zesco United",
+     "h": "Al-Merreikh (Omdurman)",
+     "a": "Zesco United (Ndola)",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "date": "Aug 30",
+     "raw": "Zesco United-Al-Merreikh",
+     "h": "Zesco United (Ndola)",
+     "a": "Al-Merreikh (Omdurman)",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 30",
+     "raw": "Kano Pillars-Al-Hilal",
+     "h": "Kano Pillars",
+     "a": "Al-Hilal (Omdurman)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 11",
+     "raw": "Al-Hilal-Al-Merreikh",
+     "h": "Al-Hilal (Omdurman)",
+     "a": "Al-Merreikh (Omdurman)",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 13",
+     "raw": "Kano Pillars-Zesco United",
+     "h": "Kano Pillars",
+     "a": "Zesco United (Ndola)",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "date": "Sep 19",
+     "raw": "Zesco United-Al-Hilal",
+     "h": "Zesco United (Ndola)",
+     "a": "Al-Hilal (Omdurman)",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 19",
+     "raw": "Al-Merreikh-Kano Pillars",
+     "h": "Al-Merreikh (Omdurman)",
+     "a": "Kano Pillars",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Kano Pillars",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 10,
+     "ga": 8,
+     "pts": 11
+    },
+    {
+     "pos": 2,
+     "team": "Al-Hilal (Omdurman)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 5,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Zesco United (Ndola)",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 7,
+     "pts": 8
+    },
+    {
+     "pos": 4,
+     "team": "Al-Merreikh (Omdurman)",
+     "p": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "gf": 5,
+     "ga": 10,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "Jul 19",
+     "raw": "Monomotapa-Etoile du Sahel",
+     "h": "Monomotapa (Harare)",
+     "a": "Etoile du Sahel (Sousse)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 19",
+     "raw": "TP Mazembe-Heartland",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Heartland (Owerri)",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 1",
+     "raw": "Etoile du Sahel-TP Mazembe",
+     "h": "Etoile du Sahel (Sousse)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 2",
+     "raw": "Heartland-Monomotapa",
+     "h": "Heartland (Owerri)",
+     "a": "Monomotapa (Harare)",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 15",
+     "raw": "TP Mazembe-Monomotapa",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Monomotapa (Harare)",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 16",
+     "raw": "Heartland-Etoile du Sahel",
+     "h": "Heartland (Owerri)",
+     "a": "Etoile du Sahel (Sousse)",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 29",
+     "raw": "Monomotapa-TP Mazembe",
+     "h": "Monomotapa (Harare)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "date": "Aug 29",
+     "raw": "Etoile du Sahel-Heartland",
+     "h": "Etoile du Sahel (Sousse)",
+     "a": "Heartland (Owerri)",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 12",
+     "raw": "Heartland-TP Mazembe",
+     "h": "Heartland (Owerri)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 12",
+     "raw": "Etoile du Sahel-Monomotapa",
+     "h": "Etoile du Sahel (Sousse)",
+     "a": "Monomotapa (Harare)",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 20",
+     "raw": "Monomotapa-Heartland",
+     "h": "Monomotapa (Harare)",
+     "a": "Heartland (Owerri)",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 20",
+     "raw": "TP Mazembe-Etoile du Sahel",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Etoile du Sahel (Sousse)",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "TP Mazembe (Lubumbashi)",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 11,
+     "ga": 4,
+     "pts": 12
+    },
+    {
+     "pos": 2,
+     "team": "Heartland (Owerri)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 5,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Etoile du Sahel (Sousse)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 7,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "Monomotapa (Harare)",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 14,
+     "pts": 6
+    }
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "h": "Heartland (Owerri)",
+   "hc": "Nga",
+   "a": "Kano Pillars",
+   "ac": "Nga",
+   "l1": "4-0",
+   "l2": "1-0",
+   "agg": "5-0a",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Al-Hilal (Omdurman)",
+   "hc": "Sud",
+   "a": "TP Mazembe (Lubumbashi)",
+   "ac": "CoK",
+   "l1": "2-5",
+   "l2": "2-0",
+   "agg": "4-5",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  }
+ ],
+ "final": [
+  {
+   "h": "Heartland (Owerri)",
+   "hc": "Nga",
+   "a": "TP Mazembe (Lubumbashi)",
+   "ac": "CoK",
+   "l1": "2-1",
+   "l2": "0-1",
+   "agg": "2-2*",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  }
+ ]
+}
