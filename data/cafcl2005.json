@@ -1,0 +1,879 @@
+{
+ "qual": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Jan 30 and Feb 13",
+   "ties": [
+    {
+     "h": "FAR Rabat",
+     "hc": "Mor",
+     "a": "ACS Ksar (Nouakchott)",
+     "ac": "Mtn",
+     "l1": "4-0",
+     "l2": "0-1",
+     "agg": "4-1e",
+     "sc1": "Houcine Ouchella 12, 32, Mohamed Armoumen 57, Rabie Afoui 86",
+     "sc2": "Baila Sidi Diallo 90+3",
+     "note": ""
+    },
+    {
+     "h": "Djoliba AC",
+     "hc": "Mli",
+     "a": "AS Douanes",
+     "ac": "Sen",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2f",
+     "sc1": "Janvier Abouta 29pen; Baye Fall 34",
+     "sc2": "Cheikh Samb 87",
+     "note": ""
+    },
+    {
+     "h": "Racing de Bafoussam",
+     "hc": "Cam",
+     "a": "Donjo",
+     "ac": "Ben",
+     "l1": "1-0",
+     "l2": "2-0",
+     "agg": "3-0d",
+     "sc1": "Youmsi Pierre 40",
+     "sc2": "Olivier Vascomo 21, 84",
+     "note": ""
+    },
+    {
+     "h": "DC Motema Pembe",
+     "hc": "CoK",
+     "a": "Rayon Sport",
+     "ac": "Rwa",
+     "l1": "3-0",
+     "l2": "0-2",
+     "agg": "3-2",
+     "sc1": "Jean-Jacques Yemweni Ngidi 61, Mvete Luyeye 88, 90",
+     "sc2": "N. Papy 46, Sibomana Claude 63",
+     "note": ""
+    },
+    {
+     "h": "Dolphin FC",
+     "hc": "Nga",
+     "a": "Renacimiento FC",
+     "ac": "EqG",
+     "l1": "3-0",
+     "l2": "0-1",
+     "agg": "3-1",
+     "sc1": "Ochuko Ojobo 12, Victor Ezeji 43, Kelechi Osunwa 90",
+     "sc2": "Lawrence Doe 87",
+     "note": ""
+    },
+    {
+     "h": "Sagrada Esperança",
+     "hc": "Ang",
+     "a": "Mangasport",
+     "ac": "Gab",
+     "l1": "0-0",
+     "l2": "2-1",
+     "agg": "2-1c",
+     "sc1": "Nwaogu Batti S. 63; Joao Dos Santos A. 6, Jose da Silva S.C. 8",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "AS Aviação",
+     "hc": "Ang",
+     "a": "Blue Waters",
+     "ac": "Nam",
+     "l1": "3-0",
+     "l2": "1-2",
+     "agg": "4-2f",
+     "sc1": "Milex 34, Love Cabungula 57pen, 62",
+     "sc2": "Paulus Shipanga (2); Bongoli Lofo",
+     "note": ""
+    },
+    {
+     "h": "Tusker FC",
+     "hc": "Ken",
+     "a": "KMKM",
+     "ac": "Zan",
+     "l1": "4-1",
+     "l2": "3-0",
+     "agg": "7-1g",
+     "sc1": "Moses Gitau 6, Moses Odhiambo 29, 46, McDonald Mariga 84; Juma Semsue 16",
+     "sc2": "Moses Gitau 10, Erick Malanda 18, 27",
+     "note": ""
+    },
+    {
+     "h": "TP Mazembe",
+     "hc": "CoK",
+     "a": "ASFA Yennenga",
+     "ac": "BuF",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2f",
+     "sc1": "Ilunga Mukadi 51, Ngbokani Dieu 89",
+     "sc2": "Landou Makela 37og, Ibrahim Kombéogo 46pen",
+     "note": ""
+    },
+    {
+     "h": "Ajax (Cape Town)",
+     "hc": "SAf",
+     "a": "Mhlambanyatsi Rovers",
+     "ac": "Swa",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "sc1": "Nhlanhla Tshabalala 35",
+     "sc2": "Timothy Mathonsi 85pen; Cyrille Kitambala 34",
+     "note": ""
+    },
+    {
+     "h": "ASC Diaraf",
+     "hc": "Sen",
+     "a": "Fello Star Labé",
+     "ac": "Gui",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*b",
+     "sc1": "Mamadou Bâ Camara 10og, Cheikh Niang 58; Ibrahima Camara 35",
+     "sc2": "Camara Ibrahima 82",
+     "note": ""
+    },
+    {
+     "h": "Al-Hilal (Omdurman)",
+     "hc": "Sud",
+     "a": "Awassa Kenema",
+     "ac": "Eth",
+     "l1": "2-1",
+     "l2": "1-1",
+     "agg": "3-2b",
+     "sc1": "Eze Godwin 38, Osman Tahir 47; Getahun Ashamo 75",
+     "sc2": "Behaylu Demeke 1-1; Hasen Hishad 69",
+     "note": ""
+    },
+    {
+     "h": "La Passe",
+     "hc": "Sey",
+     "a": "USJF/Ravinala",
+     "ac": "Mad",
+     "l1": "2-2",
+     "l2": "1-4",
+     "agg": "3-6b",
+     "sc1": "Henry Ladouce 55, Rajaonarivelo 80og; Pamphile Rabefitia 14, 49",
+     "sc2": "F. Ralaitafika 35, Randriamihaja 41, Pamphile Rabefitia 64pen, 84; Bruno Saindina 71",
+     "note": ""
+    },
+    {
+     "h": "Kaizer Chiefs",
+     "hc": "SAf",
+     "a": "AS Port Louis 2000",
+     "ac": "Mts",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2b",
+     "sc1": "Songwe Chalwe 7, Collins Mbesuma 59pen",
+     "sc2": "Heston Mounthaly 26, 49; Arthur Zwane 32",
+     "note": ""
+    },
+    {
+     "h": "Simba SC",
+     "hc": "Tan",
+     "a": "Ferroviário (Nampula)",
+     "ac": "Moz",
+     "l1": "2-1",
+     "l2": "1-1",
+     "agg": "3-2",
+     "sc1": "Victor Costa 73pen, Said Sued 78; Nadjuco Carlos 1",
+     "sc2": "Carlos Domingos 22; Machammed Abdalla 31",
+     "note": ""
+    },
+    {
+     "h": "CAPS United",
+     "hc": "Zim",
+     "a": "Lesotho Defence Force",
+     "ac": "Les",
+     "l1": "4-1",
+     "l2": "4-3",
+     "agg": "8-4",
+     "sc1": "Leonard Tsipa 16, 19, Brian Badza 44, Cephas Chimedza 48; Thulo Ranchobe 76",
+     "sc2": "Thulo Ranchube 5, Dony Ntakha 61, Masupa Majara 80; Cephas Chimedza 13, Leonard Tsipa 48, 2-3, Brian Badza 81",
+     "note": ""
+    },
+    {
+     "h": "Red Arrows (Lusaka)",
+     "hc": "Zam",
+     "a": "Diables Noirs",
+     "ac": "CoB",
+     "l1": "0-0",
+     "l2": "0-0",
+     "agg": "0-0",
+     "sc1": "",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Olympique (Az-Zwiyah)",
+     "hc": "Lby",
+     "a": "Renaissance",
+     "ac": "Cha",
+     "l1": "2-0",
+     "l2": "2-3",
+     "agg": "4-3a",
+     "sc1": "Abdoalslam Kames 68, Omer Daood 80",
+     "sc2": "Misdongarde 70, Asde 84, Ahmat 88; Nader Kara 35pen, Serag al Sweae 68",
+     "note": ""
+    },
+    {
+     "h": "SC Villa",
+     "hc": "Uga",
+     "a": "Adulis",
+     "ac": "Eri",
+     "l1": "1-0",
+     "l2": "2-0",
+     "agg": "3-0",
+     "sc1": "Robert Ssentongo 4",
+     "sc2": "Robert Ssentongo 23, ?",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "meta": "",
+   "ties": []
+  },
+  {
+   "name": "1/16 Finals",
+   "meta": "Mar 6 and 19",
+   "ties": [
+    {
+     "h": "Asante Kotoko",
+     "hc": "Gha",
+     "a": "FAR Rabat",
+     "ac": "Mor",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "sc1": "Yusif Chipsah 77",
+     "sc2": "Ajeddou Ahmed 5, Armoumen Ahmed 42",
+     "note": ""
+    },
+    {
+     "h": "AS Douanes",
+     "hc": "Sen",
+     "a": "Etoile du Sahel",
+     "ac": "Tun",
+     "l1": "0-0",
+     "l2": "1-3",
+     "agg": "1-3b",
+     "sc1": "Chikaoui Yassine 45+, Mhadhbi Imed 50, Jedidi Mohamed 87; Vito Bdiane 90+",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Racing de Bafoussam",
+     "hc": "Cam",
+     "a": "Africa Sports",
+     "ac": "IvC",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3b",
+     "sc1": "Takoudsou Anior 54",
+     "sc2": "Labi Kassiaty 45+, Ishola Shaibu 47, Angoua Brou 74; Noudjeu Mbianda 45+",
+     "note": ""
+    },
+    {
+     "h": "DC Motema Pembe",
+     "hc": "CoK",
+     "a": "Raja Casablanca",
+     "ac": "Mor",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3",
+     "sc1": "Maninga Baribu 15pen; Soulaiman Rachid 80",
+     "sc2": "Hisham Abou Sherouane 2, Jour Mohsen 88",
+     "note": ""
+    },
+    {
+     "h": "Dolphin FC",
+     "hc": "Nga",
+     "a": "Hearts of Oak",
+     "ac": "Gha",
+     "l1": "4-0",
+     "l2": "1-2",
+     "agg": "5-2e",
+     "sc1": "Kelechi Osunwa 18, Endurance Idahor 55, Ochuho Ojobo 62, Bola Bello 79 (also given as Acquah Harrison/Daniel Oppong 79og)",
+     "sc2": "Prince Tagoe 75, 79; Kelechi Osunwa 83",
+     "note": ""
+    },
+    {
+     "h": "Sagrada Esperança",
+     "hc": "Ang",
+     "a": "ASEC Abidjan",
+     "ac": "IvC",
+     "l1": "2-2",
+     "l2": "0-1",
+     "agg": "2-3c",
+     "sc1": "Chinho 43, 80pen; Doumbia Mamadou 59, Diarra Modibo Kane 90+",
+     "sc2": "Dié Fonéyé 14",
+     "note": ""
+    },
+    {
+     "h": "AS Aviação",
+     "hc": "Ang",
+     "a": "Cotonsport de Garoua",
+     "ac": "Cam",
+     "l1": "2-0",
+     "l2": "0-1",
+     "agg": "2-1e",
+     "sc1": "Sebastien Arsenio 10, Bongoli Lofo 85",
+     "sc2": "Louis Belinga (also credited to Joseph Iwuorie)",
+     "note": ""
+    },
+    {
+     "h": "Tusker FC",
+     "hc": "Ken",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "0-1",
+     "l2": "1-3",
+     "agg": "1-4f",
+     "sc1": "Abdel Halim Ali 73",
+     "sc2": "Abdel Hamid Tarek 10, Youssef Sameh 25, Abdelhalim 60; Macdonald Mariga 90",
+     "note": ""
+    },
+    {
+     "h": "ASFA Yennenga",
+     "hc": "BuF",
+     "a": "Ajax (Cape Town)",
+     "ac": "SAf",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1e",
+     "sc1": "Sanon Issouf 87",
+     "sc2": "Enoch Shabalala 48",
+     "note": ""
+    },
+    {
+     "h": "Fello Star Labé",
+     "hc": "Gui",
+     "a": "JS Kabylie",
+     "ac": "Alg",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0d",
+     "sc1": "Leonard Tsipa 25 (also listed as Victor Correia 74)",
+     "sc2": "",
+     "note": ""
+    },
+    {
+     "h": "Al-Hilal (Omdurman)",
+     "hc": "Sud",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "2-0",
+     "l2": "1-5",
+     "agg": "3-5",
+     "sc1": "Tambal Hytham 47, Kazaz Hytham 61",
+     "sc2": "Zaiem Kamel 68, Chaabani Moyin 75, 88, Ekhosue Hi Master 77, Ltaief Amine 89; Tambal Hytham Kamel",
+     "note": ""
+    },
+    {
+     "h": "USJF/Ravinala",
+     "hc": "Mad",
+     "a": "Kaizer Chiefs",
+     "ac": "SAf",
+     "l1": "0-1",
+     "l2": "1-4",
+     "agg": "1-5",
+     "sc1": "Collins Mbesuma 75",
+     "sc2": "Collins Mbesuma 6, 22, Howard Mbambo 26, Arthur Zwane 69; Claude Ralaitafika 44",
+     "note": ""
+    },
+    {
+     "h": "Simba SC",
+     "hc": "Tan",
+     "a": "Enyimba (Aba)",
+     "ac": "Nga",
+     "l1": "1-1",
+     "l2": "0-4",
+     "agg": "1-5g",
+     "sc1": "Alex Nduka 66; Prince Olumo 42",
+     "sc2": "Prince Olomu 1, Joetex Frimpong 11, Yusuf Mohammed 84, Mutiu Adegoke 88",
+     "note": ""
+    },
+    {
+     "h": "CAPS United",
+     "hc": "Zim",
+     "a": "Red Arrows (Lusaka)",
+     "ac": "Zam",
+     "l1": "1-1",
+     "l2": "1-2",
+     "agg": "2-3",
+     "sc1": "Leonard Tsipa 28; Sam Gondwe 53",
+     "sc2": "Stanely Banda 41, Shaft Katuka 77; Cephias Chimedza 45+2",
+     "note": ""
+    },
+    {
+     "h": "Al-Olympique (Az-Zwiyah)",
+     "hc": "Lby",
+     "a": "USM Alger",
+     "ac": "Alg",
+     "l1": "0-2",
+     "l2": "0-5",
+     "agg": "0-7h",
+     "sc1": "Ammar Ammour 53, 59",
+     "sc2": "Minitou Doucoure 5, 37, Amine Belkheir 83, 90+, Michel Eneramo 68",
+     "note": ""
+    },
+    {
+     "h": "SC Villa",
+     "hc": "Uga",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "0-0",
+     "l2": "0-6",
+     "agg": "0-6a",
+     "sc1": "Ibrahim Imed 23, Ahmed Baraket 56, 90, Abou Tarika 65, 87, El Said Nahas 85 (first goal Ahmed Baraket also listed as Sammaddu Mutumba 56og)",
+     "sc2": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "1/8 Finals",
+   "meta": "Apr 10 and 23",
+   "ties": [
+    {
+     "h": "FAR Rabat",
+     "hc": "Mor",
+     "a": "Etoile du Sahel",
+     "ac": "Tun",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "sc1": "Mohamed Armoumen 57pen",
+     "sc2": "Zoubeïr Beya 18pen, Kandia Traoré 50",
+     "note": ""
+    },
+    {
+     "h": "Africa Sports",
+     "hc": "IvC",
+     "a": "Raja Casablanca",
+     "ac": "Mor",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "sc1": "Landry Djedjed 26; Mouhssine Iajour 75",
+     "sc2": "El Haimeur Redouane 90+",
+     "note": ""
+    },
+    {
+     "h": "Dolphin FC",
+     "hc": "Nga",
+     "a": "ASEC Abidjan",
+     "ac": "IvC",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2c",
+     "sc1": "Endurance Idahor 18, 87",
+     "sc2": "Dié Fonéyé Vincent 9, Koivogui Al Hassane 66",
+     "note": ""
+    },
+    {
+     "h": "AS Aviação",
+     "hc": "Ang",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3d",
+     "sc1": "Lofo 34; Gamal Hamza 12",
+     "sc2": "Abdel Ghany Wael 23pen, Abdel Halim Ali 60",
+     "note": ""
+    },
+    {
+     "h": "Ajax (Cape Town)",
+     "hc": "SAf",
+     "a": "Fello Star Labé",
+     "ac": "Gui",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2c",
+     "sc1": "Bradley August 41, 73",
+     "sc2": "Camara Ibrahima 48, Camara Alseny 88",
+     "note": ""
+    },
+    {
+     "h": "Espérance (Tunis)",
+     "hc": "Tun",
+     "a": "Kaizer Chiefs",
+     "ac": "SAf",
+     "l1": "4-0",
+     "l2": "1-2",
+     "agg": "5-2b",
+     "sc1": "Karim Zaiem 12pen, 15pen, Marcos dos Santos 20, Jawhar Mnari 83",
+     "sc2": "John Moshoeu 63, Simphiwe Mbambo 90; Marcos dos Santos 76",
+     "note": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "Red Arrows (Lusaka)",
+     "ac": "Zam",
+     "l1": "3-0",
+     "l2": "6-1",
+     "agg": "9-1",
+     "sc1": "Joetex Frimpong 17pen, 90, Atanda Sakibu 82",
+     "sc2": "Abraham Mwamba 4; Joetex Frimpong 18, Wilson Olomo 30, Muri Ogunbiyi 59, Solomon David 63, 65, Ifanyi Obeoah 77",
+     "note": ""
+    },
+    {
+     "h": "USM Alger",
+     "hc": "Alg",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "0-1",
+     "l2": "2-2",
+     "agg": "2-3a",
+     "sc1": "Mohamed Barakat 6",
+     "sc2": "Emad El Nahas 45, Emad Meteib 55; Hocine Achiou 42, Mohamed Hamdoud 94pen",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "date": "Jun 26",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Raja Casablanca",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Jun 26",
+     "h": "Ajax Cape Town",
+     "a": "Enyimba",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 9",
+     "h": "Raja Casablanca",
+     "a": "Ajax Cape Town",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 10",
+     "h": "Enyimba",
+     "a": "Al-Ahly (Cairo)",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 22",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ajax Cape Town",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Jul 23",
+     "h": "Raja Casablanca",
+     "a": "Enyimba",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 7",
+     "h": "Ajax Cape Town",
+     "a": "Al-Ahly (Cairo)",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 7",
+     "h": "Enyimba",
+     "a": "Raja Casablanca",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Aug 20",
+     "h": "Raja Casablanca",
+     "a": "Al-Ahly (Cairo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 21",
+     "h": "Enyimba",
+     "a": "Ajax Cape Town",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 11",
+     "h": "Ajax Cape Town",
+     "a": "Raja Casablanca",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "date": "Sep 11",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Enyimba",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Al-Ahly (Cairo)",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 7,
+     "ga": 2,
+     "pts": 14
+    },
+    {
+     "pos": 2,
+     "team": "Raja Casablanca",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "pts": 8
+    },
+    {
+     "pos": 3,
+     "team": "Enyimba (Aba)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 5,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "Ajax Cape Town",
+     "p": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "gf": 2,
+     "ga": 9,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "date": "Jun 26",
+     "h": "ASEC Abidjan",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 2",
+     "h": "Etoile du Sahel",
+     "a": "Espérance",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Jul 9",
+     "h": "Espérance",
+     "a": "ASEC Abidjan",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Jul 10",
+     "h": "Zamalek",
+     "a": "Etoile du Sahel",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 24",
+     "h": "ASEC Abidjan",
+     "a": "Etoile du Sahel",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Jul 24",
+     "h": "Zamalek",
+     "a": "Espérance",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 6",
+     "h": "Etoile du Sahel",
+     "a": "ASEC Abidjan",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 7",
+     "h": "Espérance",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "date": "Aug 20",
+     "h": "Espérance",
+     "a": "Etoile du Sahel",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Aug 21",
+     "h": "Zamalek",
+     "a": "ASEC Abidjan",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 10",
+     "h": "Etoile du Sahel",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 10",
+     "h": "ASEC Abidjan",
+     "a": "Espérance",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "Etoile du Sahel (Sousse)",
+     "p": 6,
+     "w": 2,
+     "d": 4,
+     "l": 0,
+     "gf": 7,
+     "ga": 5,
+     "pts": 10
+    },
+    {
+     "pos": 2,
+     "team": "Zamalek (Cairo)",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 8,
+     "ga": 7,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "ASEC Abidjan",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 5,
+     "ga": 6,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "team": "Espérance (Tunis)",
+     "p": 6,
+     "w": 0,
+     "d": 4,
+     "l": 2,
+     "gf": 3,
+     "ga": 5,
+     "pts": 4
+    }
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "h": "Zamalek",
+   "hc": "Egy",
+   "a": "Al-Ahly (Cairo)",
+   "ac": "Egy",
+   "l1": "1-2",
+   "l2": "0-2",
+   "agg": "1-4x",
+   "sc1": "Emam Hazem 75; Emad Moteab 37, Mohamed Barakat 44",
+   "sc2": "Mohammed Barakat 62, 71",
+   "note": ""
+  },
+  {
+   "h": "Raja Casablanca",
+   "hc": "Mor",
+   "a": "Etoile du Sahel",
+   "ac": "Tun",
+   "l1": "0-1",
+   "l2": "0-1",
+   "agg": "0-2",
+   "sc1": "Emeka Opara 59",
+   "sc2": "Kais Zouaghi 64",
+   "note": ""
+  }
+ ],
+ "final": [
+  {
+   "h": "Etoile du Sahel",
+   "hc": "Tun",
+   "a": "Al-Ahly (Cairo)",
+   "ac": "Egy",
+   "l1": "0-0",
+   "l2": "0-3",
+   "agg": "0-3",
+   "sc1": "Mohammed Aboutraika 20, Osamah Hosni 51, Mohammed Barakat 90+",
+   "sc2": "",
+   "note": ""
+  }
+ ]
+}
