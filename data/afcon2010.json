@@ -1,0 +1,484 @@
+{
+ "groups": [
+  {
+   "name": "Group A",
+   "venue": "",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Angola",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 6,
+     "ga": 4,
+     "pts": 5
+    },
+    {
+     "pos": 2,
+     "team": "Algeria",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 1,
+     "ga": 3,
+     "pts": 4
+    },
+    {
+     "pos": 3,
+     "team": "Mali",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Malawi",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 5,
+     "pts": 3
+    }
+   ],
+   "matches": [
+    {
+     "date": "10-1-10",
+     "h": "Angola",
+     "hs": 4,
+     "as_": 4,
+     "a": "Mali",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "11-1-10",
+     "h": "Malawi",
+     "hs": 3,
+     "as_": 0,
+     "a": "Algeria",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "14-1-10",
+     "h": "Mali",
+     "hs": 0,
+     "as_": 1,
+     "a": "Algeria",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "14-1-10",
+     "h": "Angola",
+     "hs": 2,
+     "as_": 0,
+     "a": "Malawi",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "18-1-10",
+     "h": "Angola",
+     "hs": 0,
+     "as_": 0,
+     "a": "Algeria",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "18-1-10",
+     "h": "Mali",
+     "hs": 3,
+     "as_": 1,
+     "a": "Malawi",
+     "venue": "Cabinda",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Group B",
+   "venue": "",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Ivory Coast",
+     "p": 2,
+     "w": 1,
+     "d": 1,
+     "l": 0,
+     "gf": 3,
+     "ga": 1,
+     "pts": 4
+    },
+    {
+     "pos": 2,
+     "team": "Ghana",
+     "p": 2,
+     "w": 1,
+     "d": 0,
+     "l": 1,
+     "gf": 2,
+     "ga": 3,
+     "pts": 3
+    },
+    {
+     "pos": 3,
+     "team": "Burkina Faso",
+     "p": 2,
+     "w": 0,
+     "d": 1,
+     "l": 1,
+     "gf": 0,
+     "ga": 1,
+     "pts": 1
+    }
+   ],
+   "matches": [
+    {
+     "date": "11-1-10",
+     "h": "Ivory Coast",
+     "hs": 0,
+     "as_": 0,
+     "a": "Burkina Faso",
+     "venue": "Cabinda",
+     "note": ""
+    },
+    {
+     "date": "15-1-10",
+     "h": "Ivory Coast",
+     "hs": 3,
+     "as_": 1,
+     "a": "Ghana",
+     "venue": "Cabinda",
+     "note": ""
+    },
+    {
+     "date": "19-1-10",
+     "h": "Burkina Faso",
+     "hs": 0,
+     "as_": 1,
+     "a": "Ghana",
+     "venue": "Luanda",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Group C",
+   "venue": "",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Egypt",
+     "p": 3,
+     "w": 3,
+     "d": 0,
+     "l": 0,
+     "gf": 7,
+     "ga": 1,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "Nigeria",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "Benin",
+     "p": 3,
+     "w": 0,
+     "d": 1,
+     "l": 2,
+     "gf": 2,
+     "ga": 5,
+     "pts": 1
+    },
+    {
+     "pos": 4,
+     "team": "Mozambique",
+     "p": 3,
+     "w": 0,
+     "d": 1,
+     "l": 2,
+     "gf": 2,
+     "ga": 7,
+     "pts": 1
+    }
+   ],
+   "matches": [
+    {
+     "date": "12-1-10",
+     "h": "Egypt",
+     "hs": 3,
+     "as_": 1,
+     "a": "Nigeria",
+     "venue": "Benguela",
+     "note": ""
+    },
+    {
+     "date": "12-1-10",
+     "h": "Mozambique",
+     "hs": 2,
+     "as_": 2,
+     "a": "Benin",
+     "venue": "Benguela",
+     "note": ""
+    },
+    {
+     "date": "16-1-10",
+     "h": "Nigeria",
+     "hs": 1,
+     "as_": 0,
+     "a": "Benin",
+     "venue": "Benguela",
+     "note": ""
+    },
+    {
+     "date": "16-1-10",
+     "h": "Egypt",
+     "hs": 2,
+     "as_": 0,
+     "a": "Mozambique",
+     "venue": "Benguela",
+     "note": ""
+    },
+    {
+     "date": "20-1-10",
+     "h": "Egypt",
+     "hs": 2,
+     "as_": 0,
+     "a": "Benin",
+     "venue": "Benguela",
+     "note": ""
+    },
+    {
+     "date": "20-1-10",
+     "h": "Nigeria",
+     "hs": 3,
+     "as_": 0,
+     "a": "Mozambique",
+     "venue": "Lubango",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Group D",
+   "venue": "",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Zambia",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 5,
+     "ga": 5,
+     "pts": 4
+    },
+    {
+     "pos": 2,
+     "team": "Cameroon",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 5,
+     "ga": 5,
+     "pts": 4
+    },
+    {
+     "pos": 3,
+     "team": "Gabon",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 2,
+     "ga": 2,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Tunisia",
+     "p": 3,
+     "w": 0,
+     "d": 3,
+     "l": 0,
+     "gf": 3,
+     "ga": 3,
+     "pts": 3
+    }
+   ],
+   "matches": [
+    {
+     "date": "13-1-10",
+     "h": "Cameroon",
+     "hs": 0,
+     "as_": 1,
+     "a": "Gabon",
+     "venue": "Lubango",
+     "note": ""
+    },
+    {
+     "date": "13-1-10",
+     "h": "Zambia",
+     "hs": 1,
+     "as_": 1,
+     "a": "Tunisia",
+     "venue": "Lubango",
+     "note": ""
+    },
+    {
+     "date": "17-1-10",
+     "h": "Gabon",
+     "hs": 0,
+     "as_": 0,
+     "a": "Tunisia",
+     "venue": "Lubango",
+     "note": ""
+    },
+    {
+     "date": "17-1-10",
+     "h": "Cameroon",
+     "hs": 3,
+     "as_": 2,
+     "a": "Zambia",
+     "venue": "Lubango",
+     "note": ""
+    },
+    {
+     "date": "21-1-10",
+     "h": "Cameroon",
+     "hs": 2,
+     "as_": 2,
+     "a": "Tunisia",
+     "venue": "Lubango",
+     "note": ""
+    },
+    {
+     "date": "21-1-10",
+     "h": "Gabon",
+     "hs": 1,
+     "as_": 2,
+     "a": "Zambia",
+     "venue": "Benguela",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "ko": {
+  "Final": {
+   "name": "Final",
+   "matches": [
+    {
+     "date": "31-1-10",
+     "h": "Egypt",
+     "hs": 1,
+     "as_": 0,
+     "a": "Ghana",
+     "venue": "Luanda",
+     "note": ""
+    }
+   ]
+  },
+  "Quarterfinals": {
+   "name": "Quarterfinals",
+   "matches": [
+    {
+     "date": "24-1-10",
+     "h": "Angola",
+     "hs": 0,
+     "as_": 1,
+     "a": "Ghana",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "24-1-10",
+     "h": "Ivory Coast",
+     "hs": 2,
+     "as_": 3,
+     "a": "Algeria",
+     "venue": "Cabinda",
+     "note": "aet"
+    },
+    {
+     "date": "25-1-10",
+     "h": "Egypt",
+     "hs": 3,
+     "as_": 1,
+     "a": "Cameroon",
+     "venue": "Benguela",
+     "note": "aet"
+    },
+    {
+     "date": "25-1-10",
+     "h": "Zambia",
+     "hs": 0,
+     "as_": 0,
+     "a": "Nigeria",
+     "venue": "Lubango",
+     "note": "aet, 4-5 pen"
+    }
+   ]
+  },
+  "Semifinals": {
+   "name": "Semifinals",
+   "matches": [
+    {
+     "date": "28-1-10",
+     "h": "Ghana",
+     "hs": 1,
+     "as_": 0,
+     "a": "Nigeria",
+     "venue": "Luanda",
+     "note": ""
+    },
+    {
+     "date": "28-1-10",
+     "h": "Egypt",
+     "hs": 4,
+     "as_": 0,
+     "a": "Algeria",
+     "venue": "Benguela",
+     "note": ""
+    }
+   ]
+  },
+  "Third Place Match": {
+   "name": "Third Place Match",
+   "matches": [
+    {
+     "date": "30-1-10",
+     "h": "Nigeria",
+     "hs": 1,
+     "as_": 0,
+     "a": "Algeria",
+     "venue": "Benguela",
+     "note": ""
+    }
+   ]
+  }
+ }
+}
