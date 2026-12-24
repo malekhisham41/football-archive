@@ -1,0 +1,526 @@
+{
+ "rounds": {
+  "Group A": [
+   {
+    "date": "19/01/2002",
+    "city": "Bamako",
+    "h": "Mali",
+    "a": "Liberia",
+    "hs": 1,
+    "as_": 1,
+    "sc": "Seydou Keita 87; George Weah 45",
+    "note": ""
+   },
+   {
+    "date": "21/01/2002",
+    "city": "Bamako",
+    "h": "Algeria",
+    "a": "Nigeria",
+    "hs": 0,
+    "as_": 1,
+    "sc": "Julius Aghahowa 43",
+    "note": ""
+   },
+   {
+    "date": "24/01/2002",
+    "city": "Bamako",
+    "h": "Mali",
+    "a": "Nigeria",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "25/01/2002",
+    "city": "Bamako",
+    "h": "Liberia",
+    "a": "Algeria",
+    "hs": 2,
+    "as_": 2,
+    "sc": "Prince Daye 7, Kelvin Sebwe 75; Nassim Akrour 45, Nasseredine Kraouche 90",
+    "note": ""
+   },
+   {
+    "date": "28/01/2002",
+    "city": "Bamako",
+    "h": "Mali",
+    "a": "Algeria",
+    "hs": 2,
+    "as_": 0,
+    "sc": "Mamadou Bagayoko 18, Bassala Touré 24",
+    "note": ""
+   },
+   {
+    "date": "28/01/2002",
+    "city": "Mopti",
+    "h": "Liberia",
+    "a": "Nigeria",
+    "hs": 0,
+    "as_": 1,
+    "sc": "Julius Aghahowa 63",
+    "note": ""
+   }
+  ],
+  "Group B": [
+   {
+    "date": "20/01/2002",
+    "city": "Ségou",
+    "h": "South Africa",
+    "a": "Burkina Faso",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "21/01/2002",
+    "city": "Ségou",
+    "h": "Morocco",
+    "a": "Ghana",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "24/01/2002",
+    "city": "Ségou",
+    "h": "South Africa",
+    "a": "Ghana",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "26/01/2002",
+    "city": "Ségou",
+    "h": "Burkina Faso",
+    "a": "Morocco",
+    "hs": 1,
+    "as_": 2,
+    "sc": "Moumouni Dagano 58; Hichem Zerouali 23, 85",
+    "note": ""
+   },
+   {
+    "date": "30/01/2002",
+    "city": "Ségou",
+    "h": "South Africa",
+    "a": "Morocco",
+    "hs": 3,
+    "as_": 1,
+    "sc": "Sibusiso Zuma 42, Thabo Mngomeni 48, Siyabonga Nomvete 51; Rachid Benmahmoud 77pen",
+    "note": ""
+   },
+   {
+    "date": "30/01/2002",
+    "city": "Mopti",
+    "h": "Burkina Faso",
+    "a": "Ghana",
+    "hs": 1,
+    "as_": 2,
+    "sc": "Amadou Traoré 81; Isaac Boakye 90, 90+2",
+    "note": ""
+   }
+  ],
+  "Group C": [
+   {
+    "date": "20/01/2002",
+    "city": "Sikasso",
+    "h": "Cameroon",
+    "a": "Congo-Kinshasa",
+    "hs": 1,
+    "as_": 0,
+    "sc": "Patrick Mboma 40",
+    "note": ""
+   },
+   {
+    "date": "21/01/2002",
+    "city": "Sikasso",
+    "h": "Togo",
+    "a": "Ivory Coast",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "25/01/2002",
+    "city": "Sikasso",
+    "h": "Cameroon",
+    "a": "Ivory Coast",
+    "hs": 1,
+    "as_": 0,
+    "sc": "Patrick Mboma 85",
+    "note": ""
+   },
+   {
+    "date": "26/01/2002",
+    "city": "Sikasso",
+    "h": "Congo-Kinshasa",
+    "a": "Togo",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "29/01/2002",
+    "city": "Sikasso",
+    "h": "Cameroon",
+    "a": "Togo",
+    "hs": 3,
+    "as_": 0,
+    "sc": "Lucien Mettomo 52, Samuel Eto'o 80, Salomon Olembé 89",
+    "note": ""
+   },
+   {
+    "date": "29/01/2002",
+    "city": "Kayès",
+    "h": "Congo-Kinshasa",
+    "a": "Ivory Coast",
+    "hs": 3,
+    "as_": 1,
+    "sc": "Yves Yuvuladio 28, Shabani Nonda 66, Papy Kimoto 80pen; Kandia Traoré 86",
+    "note": ""
+   }
+  ],
+  "Group D": [
+   {
+    "date": "20/01/2002",
+    "city": "Bamako",
+    "h": "Egypt",
+    "a": "Senegal",
+    "hs": 0,
+    "as_": 1,
+    "sc": "Lamine Diatta 82",
+    "note": ""
+   },
+   {
+    "date": "21/01/2002",
+    "city": "Bamako",
+    "h": "Zambia",
+    "a": "Tunisia",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "25/01/2002",
+    "city": "Bamako",
+    "h": "Egypt",
+    "a": "Tunisia",
+    "hs": 1,
+    "as_": 0,
+    "sc": "Hazem Emam 23",
+    "note": ""
+   },
+   {
+    "date": "26/01/2002",
+    "city": "Bamako",
+    "h": "Senegal",
+    "a": "Zambia",
+    "hs": 1,
+    "as_": 0,
+    "sc": "Souleymane Camara 90",
+    "note": ""
+   },
+   {
+    "date": "31/01/2002",
+    "city": "Bamako",
+    "h": "Egypt",
+    "a": "Zambia",
+    "hs": 2,
+    "as_": 1,
+    "sc": "Ahmed Hossam 35, Hazem Emam 53; Gift Kampamba 89",
+    "note": ""
+   },
+   {
+    "date": "31/01/2002",
+    "city": "Kayès",
+    "h": "Senegal",
+    "a": "Tunisia",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   }
+  ],
+  "Quarterfinals": [
+   {
+    "date": "03/02/2002",
+    "city": "Kayès",
+    "h": "South Africa",
+    "a": "Mali",
+    "hs": 0,
+    "as_": 2,
+    "sc": "Bassala Touré 60, Dramane Coulibaly 90",
+    "note": ""
+   },
+   {
+    "date": "03/02/2002",
+    "city": "Bamako",
+    "h": "Nigeria",
+    "a": "Ghana",
+    "hs": 1,
+    "as_": 0,
+    "sc": "Garba Lawal 80",
+    "note": ""
+   },
+   {
+    "date": "04/02/2002",
+    "city": "Sikasso",
+    "h": "Cameroon",
+    "a": "Egypt",
+    "hs": 1,
+    "as_": 0,
+    "sc": "Patrick Mboma 62",
+    "note": ""
+   },
+   {
+    "date": "04/02/2002",
+    "city": "Bamako",
+    "h": "Senegal",
+    "a": "Congo-Kinshasa",
+    "hs": 2,
+    "as_": 0,
+    "sc": "Salif Diao 30, El Hadj Ousseynou Diouf 86",
+    "note": ""
+   }
+  ],
+  "Semifinals": [
+   {
+    "date": "07/02/2002",
+    "city": "Bamako",
+    "h": "Senegal",
+    "a": "Nigeria",
+    "hs": 2,
+    "as_": 1,
+    "sc": "Pape Bouba Diop 54, Salif Diao 97; Julius Aghahowa 88",
+    "note": "aet"
+   },
+   {
+    "date": "07/02/2002",
+    "city": "Bamako",
+    "h": "Mali",
+    "a": "Cameroon",
+    "hs": 0,
+    "as_": 3,
+    "sc": "Salomon Olembé 39, 45, Marc-Vivien Foe 84",
+    "note": ""
+   }
+  ],
+  "Third Place Match": [
+   {
+    "date": "09/02/2002",
+    "city": "Mopti",
+    "h": "Mali",
+    "a": "Nigeria",
+    "hs": 0,
+    "as_": 1,
+    "sc": "Yakubu Aiyegbeni 29",
+    "note": ""
+   }
+  ],
+  "Final": [
+   {
+    "date": "10/02/2002",
+    "city": "Bamako",
+    "h": "Cameroon",
+    "a": "Senegal",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": "aet, 3-2 pen"
+   }
+  ]
+ },
+ "tables": {
+  "Group A": [
+   {
+    "pos": 1,
+    "team": "NIGERIA",
+    "p": 3,
+    "w": 2,
+    "d": 1,
+    "l": 0,
+    "gf": 2,
+    "ga": 0,
+    "pts": 7
+   },
+   {
+    "pos": 2,
+    "team": "MALI",
+    "p": 3,
+    "w": 1,
+    "d": 2,
+    "l": 0,
+    "gf": 3,
+    "ga": 1,
+    "pts": 5
+   },
+   {
+    "pos": 3,
+    "team": "Liberia",
+    "p": 3,
+    "w": 0,
+    "d": 2,
+    "l": 1,
+    "gf": 3,
+    "ga": 4,
+    "pts": 2
+   },
+   {
+    "pos": 4,
+    "team": "Algeria",
+    "p": 3,
+    "w": 0,
+    "d": 1,
+    "l": 2,
+    "gf": 2,
+    "ga": 5,
+    "pts": 1
+   }
+  ],
+  "Group B": [
+   {
+    "pos": 1,
+    "team": "SOUTH AFRICA",
+    "p": 3,
+    "w": 1,
+    "d": 2,
+    "l": 0,
+    "gf": 3,
+    "ga": 1,
+    "pts": 5
+   },
+   {
+    "pos": 2,
+    "team": "GHANA",
+    "p": 3,
+    "w": 1,
+    "d": 2,
+    "l": 0,
+    "gf": 2,
+    "ga": 1,
+    "pts": 5
+   },
+   {
+    "pos": 3,
+    "team": "Morocco",
+    "p": 3,
+    "w": 1,
+    "d": 1,
+    "l": 1,
+    "gf": 3,
+    "ga": 4,
+    "pts": 4
+   },
+   {
+    "pos": 4,
+    "team": "Burkina Faso",
+    "p": 3,
+    "w": 0,
+    "d": 1,
+    "l": 2,
+    "gf": 2,
+    "ga": 4,
+    "pts": 1
+   }
+  ],
+  "Group C": [
+   {
+    "pos": 1,
+    "team": "CAMEROON",
+    "p": 3,
+    "w": 3,
+    "d": 0,
+    "l": 0,
+    "gf": 5,
+    "ga": 0,
+    "pts": 9
+   },
+   {
+    "pos": 2,
+    "team": "CONGO-KINSHASA",
+    "p": 3,
+    "w": 1,
+    "d": 1,
+    "l": 1,
+    "gf": 3,
+    "ga": 2,
+    "pts": 4
+   },
+   {
+    "pos": 3,
+    "team": "Togo",
+    "p": 3,
+    "w": 0,
+    "d": 2,
+    "l": 1,
+    "gf": 0,
+    "ga": 3,
+    "pts": 2
+   },
+   {
+    "pos": 4,
+    "team": "Ivory Coast",
+    "p": 3,
+    "w": 0,
+    "d": 1,
+    "l": 2,
+    "gf": 1,
+    "ga": 4,
+    "pts": 1
+   }
+  ],
+  "Group D": [
+   {
+    "pos": 1,
+    "team": "SENEGAL",
+    "p": 3,
+    "w": 2,
+    "d": 1,
+    "l": 0,
+    "gf": 2,
+    "ga": 0,
+    "pts": 7
+   },
+   {
+    "pos": 2,
+    "team": "EGYPT",
+    "p": 3,
+    "w": 2,
+    "d": 0,
+    "l": 1,
+    "gf": 3,
+    "ga": 2,
+    "pts": 6
+   },
+   {
+    "pos": 3,
+    "team": "Tunisia",
+    "p": 3,
+    "w": 0,
+    "d": 2,
+    "l": 1,
+    "gf": 0,
+    "ga": 1,
+    "pts": 2
+   },
+   {
+    "pos": 4,
+    "team": "Zambia",
+    "p": 3,
+    "w": 0,
+    "d": 1,
+    "l": 2,
+    "gf": 1,
+    "ga": 3,
+    "pts": 1
+   }
+  ]
+ }
+}

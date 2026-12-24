@@ -1307,7 +1307,7 @@ def build_champions_league():
   {final_html}
   <p class="lede" style="margin-top:26px">Bayern Munich and Valencia had already met in the group stage, and the final went the way the whole season had: no one giving an inch. Mendieta scored a third-minute penalty, Effenberg equalised from the spot just after the hour, and nothing else went in for seventy minutes. Bayern missed three of their first four penalties in the shootout and still won it, because Valencia missed three in a row at the end.</p>
 
-  <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 32 clubs</h2><div class="fill"></div>
+  <div class="sec-head" id="clubs"><div class="no">03</div><h2>The 32 clubs</h2><div class="fill"></div>
     <div class="meta">Group stage entrants</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
@@ -2678,6 +2678,93 @@ def build_africa_cups():
 
 
 
+
+def build_afcon_2002():
+    """African Nations Cup 2002, Mali."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "afcon2002.json")))
+    R, T = d["rounds"], d["tables"]
+
+    def row(m):
+        lab = f'{m["date"]} &#183; {esc(m["city"])}'
+        note = (" &#183; " + esc(m["note"])) if m.get("note") else ""
+        return _legrow(lab + note, m["h"], m["a"], m["hs"], m["as_"], esc(m["sc"]))
+
+    def table(t):
+        rows = ""
+        for x in t:
+            gd = x["gf"] - x["ga"]
+            rows += (f'<tr><td class="ps">{x["pos"]}</td><td class="l"><span class="cnm">{crest(x["team"], root="../")}'
+                     f'<span>{esc(x["team"].title())}</span></span></td><td>{x["p"]}</td><td>{x["w"]}</td><td>{x["d"]}</td>'
+                     f'<td>{x["l"]}</td><td>{x["gf"]}</td><td>{x["ga"]}</td><td>{gd:+d}</td><td class="pts">{x["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Team</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>' + rows + '</tbody></table>')
+
+    parts, no = "", 2
+    for g in "ABCD":
+        key = "Group " + g
+        parts += (f'<div class="sec-head" id="g{g.lower()}"><div class="no">{no:02d}</div><h2>Group {g}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(R[key])} matches</div></div>'
+                  + table(T[key]) + '<div class="ko-div">Matches</div>' + "".join(row(m) for m in R[key]))
+        no += 1
+    for key, label in (("Quarterfinals", "Quarter-finals"), ("Semifinals", "Semi-finals"),
+                       ("Third Place Match", "Third place"), ("Final", "The final")):
+        ms = R.get(key, [])
+        if not ms: continue
+        parts += (f'<div class="sec-head" id="k{no}"><div class="no">{no:02d}</div><h2>{label}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(ms)} matches</div></div>'
+                  + '<div class="ko-div">Results</div>' + "".join(row(m) for m in ms))
+        no += 1
+
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Stade du 26 Mars, Bamako &#183; 10 February 2002 &#183; 50,000</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Cameroon</span>{crest("Cameroon", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">0&#8211;0</div>
+        <div class="fc-t">{crest("Senegal", root="../", cls="fc-cr")}<span>Senegal</span></div>
+      </div>
+      <div class="fc-sub">Cameroon won 3&#8211;2 on penalties after extra time</div>
+      <div class="fc-goals"><span>No goals in 120 minutes</span><span>Shoot-out: Cameroon 3, Senegal 2</span></div>
+    </div>"""
+
+    facts = [("Teams", "16"), ("Matches", "32"), ("Dates", "19 January — 10 February 2002"),
+             ("Host", "Mali"), ("Champions", "Cameroon")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2001-02.html">Season 2001/02</a> <span>/</span> <a href="../season-2001-02.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>International &#183; Africa</span></div>
+  <h1>African Nations<br>Cup</h1>
+  <div class="comp-sub">Mali &#183; 16 teams &#183; 32 matches &#183; 19 January — 10 February 2002</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Bamako &#183; 10 February 2002</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Cameroon won their fourth African title without scoring in the final: 0&#8211;0 after extra time, then 3&#8211;2 on penalties against Senegal in Bamako. It was the second successive tournament decided that way between the two, and it sent Cameroon to the World Cup that summer as African champions. Egypt had gone out in the quarter-finals, beaten 1&#8211;0 by Cameroon in Sikasso, after finishing second in their group behind Senegal.</p>
+
+  {parts}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 32 matches with date, city, score and scorers, and the four final group tables as the source prints them. The tables have not been recomputed from the matches here. Not carried: line-ups, attendances except the final's, cards, and video &#8212; no watch link is published until one is opened and checked against the fixture and score.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, venue and scorer from the RSSSF archive of the 2002 African Nations Cup finals in Mali, prepared by Karel Stokkermans. The final's attendance and the shoot-out come from the same archive's detailed match file. Single source &#8212; not yet cross-checked match by match against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2001/02</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2001-02.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("African Nations Cup 2002 — Anno Zero", body, root="../", active="season",
+               nav_season="season-2001-02.html", nav_label="Season 2001/02",
+               foot_season=FOOT_2001, foot_src=SRC_2001)
+    open(os.path.join(OUT, "c", "afcon-2002.html"), "w").write(doc)
+    print("afcon 2002 built:", sum(len(v) for v in R.values()), "matches")
+
+
 def build_wc_2002():
     """FIFA World Cup 2002, Korea and Japan."""
     import json
@@ -2748,6 +2835,11 @@ def build_wc_2002():
   <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
     <div class="meta">Yokohama &#183; 30 June 2002</div></div>
   {final_html}
+  {watch_section("02", "Watch the final", "Opened and checked, 24 December 2026", [
+     {"fix":"Germany 0&#8211;2 Brazil","ctx":"The final &#183; International Stadium Yokohama &#183; 30 June 2002",
+      "links":[("Full match &#183; FIFA's channel","","NUhOBQejuPE","full")]},
+   ], "FIFA's own upload of the full final, on the right match and the right scoreline.")}
+
   <p class="lede" style="margin-top:26px">Brazil won their fifth World Cup with two second-half goals from Ronaldo, the first after Oliver Kahn spilled Rivaldo's shot, and he finished the tournament with eight goals. Germany had reached the final with three 1&#8211;0 wins in the knockout rounds and lost Michael Ballack to suspension for the final itself. It was the first World Cup in Asia, and the first with two host countries.</p>
 
   {parts}
@@ -2842,7 +2934,6 @@ def build_uefa_2002():
   {final_html}
   <p class="lede" style="margin-top:26px">Feyenoord won the 2002 UEFA Cup in their own ground, in front of 48,500, with two goals from Pierre van Hooijdonk either side of half-time and a third from Jon Dahl Tomasson five minutes after the restart. Dortmund, who had Jurgen Kohler sent off after half an hour, came back twice through Amoroso's penalty and Jan Koller, but never levelled. It remains the last European trophy a Dutch club has won.</p>
   {lineups}
-
   {parts}
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
@@ -3155,6 +3246,11 @@ def build_fa_cup_2002():
   {final_html}
   <p class="lede" style="margin-top:26px">Arsenal won the 2002 FA Cup with two goals in the last twenty minutes, Ray Parlour's from twenty-five yards and Freddie Ljungberg's finished from a narrow angle, and completed the second double of Arsene Wenger's time at the club four days later at Old Trafford. The final was played in Cardiff for the second year running while Wembley was rebuilt.</p>
   {lineups}
+  {watch_section("02", "Watch the final", "Opened and checked, 24 December 2026", [
+     {"fix":"Arsenal 2&#8211;0 Chelsea","ctx":"The final &#183; Millennium Stadium &#183; 4 May 2002",
+      "links":[("Full match","","TZ2weAkGOx8","full"),("Highlights &#183; Arsenal's channel","","UHSOm0LCEqo","hi")]},
+   ], "Both links open on the right match and the right scoreline. The full match is a DVD transfer; the highlights are from Arsenal's own channel.")}
+
 
   {parts}
 
@@ -3296,7 +3392,12 @@ def build_cl_2002():
   {final_html}
   <p class="lede" style="margin-top:26px">Real Madrid's ninth European Cup came from the most famous goal of the season: Roberto Carlos's long ball out of the air and Zinedine Zidane's left-footed volley from the edge of the area, three minutes before half-time, to win it 2&#8211;1 against Bayer Leverkusen. Raul had scored after eight minutes, Lucio equalised six minutes later, and that was that.</p>
 
-  <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 32 clubs</h2><div class="fill"></div>
+  {watch_section("02", "Watch the final", "Opened and checked, 24 December 2026", [
+     {"fix":"Bayer Leverkusen 1&#8211;2 Real Madrid","ctx":"The final &#183; Hampden Park &#183; 15 May 2002",
+      "links":[("Highlights &#183; Real Madrid's channel","","7bXAZfRTZQk","hi")]},
+   ], "Real Madrid's own channel, on the right match and the right scoreline. No full match of this final was found on an official channel, so none is published.")}
+
+  <div class="sec-head" id="clubs"><div class="no">03</div><h2>The 32 clubs</h2><div class="fill"></div>
     <div class="meta">Group stage entrants</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
@@ -4083,7 +4184,7 @@ SEASON2_COMPS = [
   ("Copa del Rey", "Spain", "81 clubs &#183; preliminary round to the final", "open", "c/copa-del-rey-2001-02.html"),
   ("UEFA Cup", "Europe", "143 ties &#183; qualifying round to the final", "open", "c/uefa-cup-2001-02.html"),
   ("World Cup 2002", "Korea and Japan", "32 teams &#183; 64 matches", "open", "c/world-cup-2002.html"),
-  ("AFCON 2002", "Mali", "Not built yet", "mapped", ""),
+  ("AFCON 2002", "Mali", "16 teams &#183; 32 matches &#183; Cameroon champions", "open", "c/afcon-2002.html"),
 ]
 
 
@@ -4117,7 +4218,7 @@ def build_season_2002():
     <div class="meta">{open_count} open &#183; {len(SEASON2_COMPS) - open_count} to come</div></div>
   <div class="comp-group">{rows}</div>
   <div class="note" style="margin-top:44px"><div class="k">Where this season stands</div>
-    <p>Six competitions are open. The Premier League and La Liga are complete: all 380 results each, with scorers, the final tables, the table after every round, and all 20 clubs in each. The Egyptian Premier League is complete too: 26 rounds, 182 matches, and a table that reconciles exactly with those results. The Champions League carries both group stages, the knockout rounds and all 40 qualifying ties, with every group table recomputed from its matches. The CAF Champions League carries every tie of the 2002 competition, both group tables and Zamalek's fifth title. The Egypt Cup runs from the first round to the final. The rest of the season is being built in the same order as 2000/01 and each competition opens here as it lands. Nothing is listed as open until it is built &#8212; a competition that shows "In build" has no page yet, and the season page says so rather than showing an empty one.</p></div>
+    <p>All twelve competitions are open. The Premier League and La Liga are complete: all 380 results each, with scorers, the final tables, the table after every round, and all 20 clubs in each. The Egyptian Premier League is complete too: 26 rounds, 182 matches, and a table that reconciles exactly with those results. The Champions League carries both group stages, the knockout rounds and all 40 qualifying ties, with every group table recomputed from its matches. The CAF Champions League carries every tie of the 2002 competition, both group tables and Zamalek's fifth title. The FA Cup, League Cup and Copa del Rey run from their first rounds to their finals, the UEFA Cup carries all 143 ties, and the World Cup and the African Nations Cup carry all 64 and 32 matches. What is still to come for this season is the club pages: squads, managers and transfers for the 20 Premier League clubs, the 20 in La Liga, the Champions League clubs and the 14 Egyptian clubs, at the depth 2000/01 already has.</p></div>
   <div class="note"><div class="k">Sources</div>
     <p>Results and tables from the RSSSF archive: the English season, the Spanish season, the Egyptian season and the European and African club competitions of 2001/02. Each competition page carries its own source note, and says where it is single-sourced.</p></div>
   <div class="next" style="margin-top:44px">
@@ -4363,5 +4464,5 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
