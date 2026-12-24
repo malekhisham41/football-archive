@@ -1,0 +1,1746 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Sep 23",
+     "h": "Zamalek",
+     "a": "Al-Masry",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdulhalim Ali 43, 47, Mohamed Abdulwahed 88",
+     "h": "Al-Tersana",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abou-Tarikah 49; Mohamed Mohsen Abou-Greyshah 88, 90",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 57",
+     "h": "ENPPI",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hamada Shanah 35",
+     "h": "Mansoura",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ashraf Khamis 15, Ahmed Salem 67",
+     "h": "H Hodoud",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Fadhl 8",
+     "h": "Aswan",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 27",
+     "h": "Ittihad",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Hassan 29",
+     "h": "Al Ahly",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Gilberto 16, Ahmed Bilal 68, 76",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Ayman Mashali 70, Bassem Wajdi 87",
+     "h": "Goldy",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nabil Abou-Zeid 40pen; Magdi Abdul-Ati 32pen, 44",
+     "h": "Mokawloon al-Arab",
+     "a": "H Hodoud",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nabil Abou-Zeid 40pen; Magdi Abdul-Ati 32pen, 44",
+     "h": "Al-Masry",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 4",
+     "h": "Ismaily",
+     "a": "Aswan",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Oct 10",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdulaziz Ragab 90",
+     "h": "Aswan",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Shawqi 50, Walid Abou Al-Ila 86",
+     "h": "Al-Tersana",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Walid Abdullatif 7, Khaled Al-Ghandour 88",
+     "h": "ENPPI",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 11",
+     "h": "H Hodoud",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Samuel Tera 56",
+     "h": "Mansoura",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sameh Al-Saqqa 80; Sameh Youssouf 32",
+     "h": "Al Ahly",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Oct 17",
+     "h": "Ismaily",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Salah Abou-Greyshah 25",
+     "h": "Goldy",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nabil Abou-Zeid 70; Amrou Islam 65, 78",
+     "h": "Ittihad",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Youssouf Hamdi 9; Ahmed Abdulzaher 15, Hossam Mabrouk 25,"
+    },
+    {
+     "d": "Nabil Abou-Zeid 70; Amrou Islam 65, 78",
+     "h": "Ghazl Al-Mehalla",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Mokawloon al-Arab",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 6,
+     "sc": ""
+    },
+    {
+     "d": "Oct 29",
+     "h": "Al-Masry",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hassan Moussa 44",
+     "h": "Zamalek",
+     "a": "Aswan",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Oct 22",
+     "h": "Al Ahly",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 24",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oussama Nabih 90",
+     "h": "H Hodoud",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 25",
+     "h": "ENPPI",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdulhamid Hassan 90; Amrou Al-Dousouqi 31",
+     "h": "Aswan",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 5,
+     "sc": "Jamal Jihad 56pen, Oussama Ragab 66; Ahmed Abdulzaher 2,"
+    },
+    {
+     "d": "Abdulhamid Hassan 90; Amrou Al-Dousouqi 31",
+     "h": "Mansoura",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdulhamid Hassan 90; Amrou Al-Dousouqi 31",
+     "h": "Mokawloon al-Arab",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Nov 1",
+     "h": "Ismaily",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 1",
+     "h": "Goldy",
+     "a": "Mokawloon al-Arab",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 2",
+     "h": "Ittihad",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Youssouf Hamdi 77; Abdou Al-Nasr Al-Deeb 61",
+     "h": "Al-Tersana",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Zaghloul 90; Bassem Ragab 41",
+     "h": "Al-Masry",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 3",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Ekrami Abdulaziz 20, Mahmoud Sobhy 85; Ahmed Bilal 33,"
+    },
+    {
+     "d": "Dec 26",
+     "h": "Zamalek",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Nov 7",
+     "h": "ENPPI",
+     "a": "Al-Tersana",
+     "hg": 5,
+     "ag": 1,
+     "sc": "Sayyed Abdulnahim 21, Magdi Abdulati 45, 82, Samir Sabry 71,"
+    },
+    {
+     "d": "Nov 7",
+     "h": "Goldy",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nabil Abuo-Zeid 13pen",
+     "h": "Mokawloon al-Arab",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 8",
+     "h": "Al Ahly",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Ghali 71",
+     "h": "H Hodoud",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Al-Hassan Mohamed 15, Ahmed Khalaf 90; Hossam Hassan 23",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdulmajid 9, Ahmed Samir 72",
+     "h": "Mansoura",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Nov 12",
+     "h": "Al-Tersana",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Aswan",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Al-Masry",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Ittihad",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 12",
+     "h": "Ismaily",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 25",
+     "h": "Zamalek",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Nov 24",
+     "h": "ENPPI",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 28",
+     "h": "Mokawloon al-Arab",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 29",
+     "h": "Goldy",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 29",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Ittihad",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 29",
+     "h": "Mansoura",
+     "a": "Al-Tersana",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 29",
+     "h": "H Hodoud",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 30",
+     "h": "Al Ahly",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Dec 5",
+     "h": "Al-Tersana",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Dec 6",
+     "h": "Ittihad",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 6",
+     "h": "Ismaily",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 6",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 6",
+     "h": "Al-Masry",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 6",
+     "h": "Aswan",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Zamalek",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Dec 30",
+     "h": "Goldy",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 2",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 2",
+     "h": "Mansoura",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 2",
+     "h": "H Hodoud",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 2",
+     "h": "Ismaily",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 3",
+     "h": "Mokawloon al-Arab",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 3",
+     "h": "Al Ahly",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Jan 6",
+     "h": "ENPPI",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "H Hodoud",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "Al-Masry",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 7",
+     "h": "Zamalek",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 7",
+     "h": "Al-Tersana",
+     "a": "Goldy",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 7",
+     "h": "Aswan",
+     "a": "Mokawloon al-Arab",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 7",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Jan 10",
+     "h": "Goldy",
+     "a": "Aswan",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 10",
+     "h": "Ittihad",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 10",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 10",
+     "h": "Mansoura",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 10",
+     "h": "Al Ahly",
+     "a": "ENPPI",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 10",
+     "h": "Mokawloon al-Arab",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 11",
+     "h": "Ismaily",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Feb 3",
+     "h": "Goldy",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Al-Masry",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Ismaily",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Mokawloon al-Arab",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Ittihad",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Al Ahly",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Feb 7",
+     "h": "Al-Tersana",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 7",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 7",
+     "h": "Aswan",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 7",
+     "h": "ENPPI",
+     "a": "Goldy",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 7",
+     "h": "H Hodoud",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 7",
+     "h": "Mansoura",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 17",
+     "h": "Zamalek",
+     "a": "Ittihad",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Feb 16",
+     "h": "Zamalek",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Al-Masry",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Ismaily",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Ghazl Al-Mehalla",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Goldy",
+     "a": "H Hodoud",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Mokawloon al-Arab",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Ittihad",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "matches": [
+    {
+     "d": "Feb 20",
+     "h": "Al Ahly",
+     "a": "Mokawloon al-Arab",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 20",
+     "h": "Aswan",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "Al-Tersana",
+     "a": "Ittihad",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "ENPPI",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "H Hodoud",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "Mansoura",
+     "a": "Goldy",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Feb 27",
+     "h": "Ismaily",
+     "a": "H Hodoud",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 27",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 28",
+     "h": "Al-Tersana",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 28",
+     "h": "Zamalek",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 28",
+     "h": "Al-Masry",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 28",
+     "h": "Ittihad",
+     "a": "Mokawloon al-Arab",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 28",
+     "h": "Goldy",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Mar 3",
+     "h": "Mansoura",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "Al Ahly",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "Aswan",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al-Tersana",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "H Hodoud",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 4",
+     "h": "ENPPI",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 5",
+     "h": "Mokawloon al-Arab",
+     "a": "Goldy",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "Mar 8",
+     "h": "Al-Tersana",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 8",
+     "h": "Aswan",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 8",
+     "h": "Ismaily",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 8",
+     "h": "Al-Masry",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 8",
+     "h": "Zamalek",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Mokawloon al-Arab",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Ittihad",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "matches": [
+    {
+     "d": "Mar 13",
+     "h": "Mansoura",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 13",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 13",
+     "h": "Mokawloon al-Arab",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "ENPPI",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "Goldy",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "H Hodoud",
+     "a": "Al-Tersana",
+     "hg": 6,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "Al Ahly",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "Apr 19",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Al-Tersana",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Ismaily",
+     "a": "Goldy",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Aswan",
+     "a": "H Hodoud",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Al-Masry",
+     "a": "Mokawloon al-Arab",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Ittihad",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Zamalek",
+     "a": "Al Ahly",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "May 4",
+     "h": "Mokawloon al-Arab",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Goldy",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "ENPPI",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Mansoura",
+     "a": "Aswan",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "H Hodoud",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Al Ahly",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "May 8",
+     "h": "Al-Masry",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Zamalek",
+     "a": "Goldy",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Al-Tersana",
+     "a": "Mokawloon al-Arab",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "ENPPI",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Ittihad",
+     "a": "Ismaily",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Aswan",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 5,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "May 12",
+     "h": "Al Ahly",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 12",
+     "h": "Ismaily",
+     "a": "Al-Masry",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 12",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 12",
+     "h": "Goldy",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 12",
+     "h": "Mokawloon al-Arab",
+     "a": "Aswan",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 12",
+     "h": "Mansoura",
+     "a": "ENPPI",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 12",
+     "h": "Ittihad",
+     "a": "H Hodoud",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "May 23",
+     "h": "Al-Masry",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 23",
+     "h": "Zamalek",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 23",
+     "h": "Al-Tersana",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 23",
+     "h": "Aswan",
+     "a": "Goldy",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 23",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Mokawloon al-Arab",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 23",
+     "h": "ENPPI",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 23",
+     "h": "H Hodoud",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Zamalek",
+   "p": 26,
+   "w": 21,
+   "d": 4,
+   "l": 1,
+   "gf": 57,
+   "ga": 10,
+   "pts": 67
+  },
+  {
+   "pos": 2,
+   "team": "Al Ahly",
+   "p": 26,
+   "w": 21,
+   "d": 3,
+   "l": 2,
+   "gf": 53,
+   "ga": 13,
+   "pts": 66
+  },
+  {
+   "pos": 3,
+   "team": "Ismaily",
+   "p": 26,
+   "w": 13,
+   "d": 7,
+   "l": 6,
+   "gf": 35,
+   "ga": 22,
+   "pts": 46
+  },
+  {
+   "pos": 4,
+   "team": "ENPPI",
+   "p": 26,
+   "w": 11,
+   "d": 9,
+   "l": 6,
+   "gf": 33,
+   "ga": 19,
+   "pts": 42
+  },
+  {
+   "pos": 5,
+   "team": "Haras Al-Hodoud",
+   "p": 26,
+   "w": 11,
+   "d": 8,
+   "l": 7,
+   "gf": 30,
+   "ga": 21,
+   "pts": 41
+  },
+  {
+   "pos": 6,
+   "team": "Al Masry",
+   "p": 26,
+   "w": 9,
+   "d": 6,
+   "l": 11,
+   "gf": 22,
+   "ga": 26,
+   "pts": 33
+  },
+  {
+   "pos": 7,
+   "team": "Ghazl Al-Mehalla",
+   "p": 26,
+   "w": 7,
+   "d": 10,
+   "l": 9,
+   "gf": 22,
+   "ga": 25,
+   "pts": 31
+  },
+  {
+   "pos": 8,
+   "team": "Baladiyyat Al-Mehalla",
+   "p": 26,
+   "w": 8,
+   "d": 7,
+   "l": 11,
+   "gf": 21,
+   "ga": 29,
+   "pts": 31
+  },
+  {
+   "pos": 9,
+   "team": "Ittihad",
+   "p": 26,
+   "w": 9,
+   "d": 4,
+   "l": 13,
+   "gf": 24,
+   "ga": 36,
+   "pts": 31
+  },
+  {
+   "pos": 10,
+   "team": "Al Tersana",
+   "p": 26,
+   "w": 8,
+   "d": 6,
+   "l": 12,
+   "gf": 32,
+   "ga": 43,
+   "pts": 30
+  },
+  {
+   "pos": 11,
+   "team": "Mansoura",
+   "p": 26,
+   "w": 7,
+   "d": 8,
+   "l": 11,
+   "gf": 20,
+   "ga": 26,
+   "pts": 29
+  },
+  {
+   "pos": 12,
+   "team": "Mokawloon al-Arab",
+   "p": 26,
+   "w": 5,
+   "d": 13,
+   "l": 8,
+   "gf": 23,
+   "ga": 25,
+   "pts": 28
+  },
+  {
+   "pos": 13,
+   "team": "Goldy",
+   "p": 26,
+   "w": 4,
+   "d": 4,
+   "l": 18,
+   "gf": 19,
+   "ga": 43,
+   "pts": 16
+  },
+  {
+   "pos": 14,
+   "team": "Aswan",
+   "p": 26,
+   "w": 2,
+   "d": 3,
+   "l": 21,
+   "gf": 15,
+   "ga": 68,
+   "pts": 9
+  }
+ ]
+}
