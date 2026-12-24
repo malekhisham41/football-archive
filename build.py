@@ -74,6 +74,10 @@ SRC_2001 = """RSSSF archives — the 2001/02 English, Spanish and Egyptian seaso
     and the topscorer list · every group table on this site recomputed from that group's matches and checked
     against the source's own table. Watch links are opened and checked before they are published."""
 
+SRC_2002 = """RSSSF archives for the 2002/03 season, beginning with the English season; each competition page
+    carries its own source note and says where it is single-sourced. Records and splits are computed from
+    the results rather than copied. Watch links are opened and checked before they are published."""
+
 FOOT = """
 <footer>
   <div class="foot-row">
@@ -99,7 +103,7 @@ def page(title, body, root="", active="", nav_season="season-2000-01.html", nav_
 
 # ---------------------------------------------------------------- data: seasons
 SEASONS = [(y, f"{y}/{(y+1)%100:02d}") for y in range(2000, 2027)]
-OPEN = {2000}
+OPEN = {2000, 2001, 2002}
 
 # ---------------------------------------------------------------- data: clubs
 CLUBS = [
@@ -403,7 +407,7 @@ def hero_home():
       <div class="standfirst" id="selLine">The season as it began.<br>Nothing after it has happened yet.</div>
       <div class="hero-meta">
         <a class="cta" id="selCta" href="season-2000-01.html"><span id="ctaText">Open 2000/01</span><span class="arrow">&#8594;</span></a>
-        <div class="hero-note" id="selNote"><b>Two seasons are open.</b><a href="season-2001-02.html" style="color:var(--brass);margin-left:6px">2001/02 &#8594;</a><br>The rest open when their research is done.</div>
+        <div class="hero-note" id="selNote"><b>Three seasons are open.</b><a href="season-2001-02.html" style="color:var(--brass);margin-left:6px">2001/02 &#8594;</a><a href="season-2002-03.html" style="color:var(--brass);margin-left:10px">2002/03 &#8594;</a><br>The rest open when their research is done.</div>
       </div>
     </div>
   </div>
@@ -2879,12 +2883,15 @@ def build_league_club_pages_2002(key, rounds_file, table_file, comp_page, comp_n
     print(key, "club pages:", len(table))
 
 
-def build_pl_club_pages_2002():
-    """A page per Premier League club for 2001/02, from the season's own results."""
+def build_pl_club_pages_2002(rounds_file="pl2001.json", table_file="pl2001_table.json",
+                             pers_file="pl2001_personnel.json", prefix="pl2001-",
+                             season_label="2001/02", comp_page="premier-league-2001-02.html",
+                             src=SRC_2001):
+    """A page per Premier League club, from the season's own results."""
     import json
-    rounds = json.load(open(os.path.join(OUT, "data", "pl2001.json")))
-    table = json.load(open(os.path.join(OUT, "data", "pl2001_table.json")))
-    pers = json.load(open(os.path.join(OUT, "data", "pl2001_personnel.json")))
+    rounds = json.load(open(os.path.join(OUT, "data", rounds_file)))
+    table = json.load(open(os.path.join(OUT, "data", table_file)))
+    pers = json.load(open(os.path.join(OUT, "data", pers_file)))
     os.makedirs(os.path.join(OUT, "c", "club"), exist_ok=True)
 
     games = {}
@@ -2937,8 +2944,8 @@ def build_pl_club_pages_2002():
         worst_txt = (f'{esc(worst[2])} {worst[4]}&#8211;{worst[3]} {esc(worst[1])} ({worst[5]})' if worst else "none")
         body = f"""
 <section class="comp-head">
-  <div class="crumb"><a href="../../season-2001-02.html">Season 2001/02</a> <span>/</span> <a href="../../c/premier-league-2001-02.html">Premier League</a></div>
-  <div class="kicker"><div class="rule"></div><span>Premier League &#183; 2001/02</span></div>
+  <div class="crumb"><a href="../../season-{season_label.replace("/", "-")}.html">Season {season_label}</a> <span>/</span> <a href="../../c/{comp_page}">Premier League</a></div>
+  <div class="kicker"><div class="rule"></div><span>Premier League &#183; {season_label}</span></div>
   <h1>{esc(team)}</h1>
   <div class="comp-sub">Finished {row["pos"]} of 20 with {row["pts"]} points &#183; {row["w"]}W {row["d"]}D {row["l"]}L</div>
   <div class="facts-row">{facts_html}</div>
@@ -2966,10 +2973,10 @@ def build_pl_club_pages_2002():
   </div>
 </div>
 """
-        doc = page(f"{team} 2001/02 — Anno Zero", body, root="../../", active="season",
-                   nav_season="season-2001-02.html", nav_label="Season 2001/02",
-                   foot_season=FOOT_2001, foot_src=SRC_2001)
-        open(os.path.join(OUT, "c", "club", "pl2001-" + _slug(team) + ".html"), "w").write(doc)
+        doc = page(f"{team} {season_label} — Anno Zero", body, root="../../", active="season",
+                   nav_season=f"season-{season_label.replace('/', '-')}.html", nav_label="Season " + season_label,
+                   foot_season="Season " + season_label, foot_src=src)
+        open(os.path.join(OUT, "c", "club", prefix + _slug(team) + ".html"), "w").write(doc)
     print("pl 2001/02 club pages:", len(table))
 
 
@@ -4461,7 +4468,7 @@ def build_pl_season(season_label, rounds_file, table_file, out_name, season_page
     data_js = "<script>const PLDATA = " + _json.dumps(payload, ensure_ascii=False) + ";</script>"
     doc = page("Premier League %s — Anno Zero" % season_label, body + data_js + PL_JS, root="../", active="season",
                nav_season=season_page, nav_label="Season " + season_label,
-               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
+               foot_season="Season " + season_label, foot_src=(SRC_2001 if season_label == "2001/02" else (SRC_2002 if season_label == "2002/03" else None)))
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(table), "clubs")
 
@@ -4480,6 +4487,75 @@ SEASON2_COMPS = [
   ("World Cup 2002", "Korea and Japan", "32 teams &#183; 64 matches", "open", "c/world-cup-2002.html"),
   ("AFCON 2002", "Mali", "16 teams &#183; 32 matches &#183; Cameroon champions", "open", "c/afcon-2002.html"),
 ]
+
+
+
+SEASON3_COMPS = [
+  ("Premier League", "England", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/premier-league-2002-03.html"),
+  ("Champions League", "Europe", "Not built yet", "mapped", ""),
+  ("La Liga", "Spain", "Not built yet", "mapped", ""),
+  ("Egyptian Premier League", "Egypt", "Not built yet", "mapped", ""),
+  ("FA Cup", "England", "Not built yet", "mapped", ""),
+  ("League Cup", "England", "Not built yet", "mapped", ""),
+  ("Copa del Rey", "Spain", "Not built yet", "mapped", ""),
+  ("UEFA Cup", "Europe", "Not built yet", "mapped", ""),
+  ("CAF Champions League 2003", "Africa", "Not built yet", "mapped", ""),
+  ("Africa Cup of Nations 2004 qualifying", "Africa", "Not built yet", "mapped", ""),
+]
+
+
+def build_season_2003():
+    import json as _j
+    _t = _j.load(open(os.path.join(OUT, "data", "pl2002_table.json")))
+    CLUBGRID_2003 = "".join(
+        f'<a class="cglink" href="c/club/pl2002-{_slug(r["team"])}.html"><div class="cg"><div class="cn2">{crest(r["team"], root="")}'
+        f'<span>{r["team"]}</span></div><div class="g">Finished {r["pos"]}<b>{r["pts"]} pts</b></div></div></a>'
+        for r in _t)
+    rows = ""
+    for name, region, fmt, st, href in SEASON3_COMPS:
+        label = "Open" if st == "open" else "In build"
+        tag = "a" if href else "div"
+        attr = f' href="{href}"' if href else ""
+        rows += (f'<{tag} class="comp"{attr}><div class="cn">{name}</div><div class="cr">{region}</div>'
+                 f'<div class="cf">{fmt}</div><div class="st {st}">{label}</div></{tag}>')
+    open_count = sum(1 for c in SEASON3_COMPS if c[3] == "open")
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="index.html">Anno Zero</a> <span>/</span> Seasons</div>
+  <div class="kicker"><div class="rule"></div><span>Season</span></div>
+  <h1>2002<em>/03</em></h1>
+  <div class="comp-sub">The third season &#183; England is open, the rest follow</div>
+  <div class="facts-row">
+    <div class="fact"><div class="k">Competitions open</div><div class="v">{open_count} of {len(SEASON3_COMPS)}</div></div>
+    <div class="fact"><div class="k">Premier League</div><div class="v">Manchester United &#183; 83 pts</div></div>
+    <div class="fact"><div class="k">Opened</div><div class="v">17 August 2002</div></div>
+    <div class="fact"><div class="k">Final day</div><div class="v">11 May 2003</div></div>
+    <div class="fact"><div class="k">Status</div><div class="v">In build</div></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="sec-head" id="competitions"><div class="no">01</div><h2>The competitions</h2><div class="fill"></div>
+    <div class="meta">{open_count} open &#183; {len(SEASON3_COMPS) - open_count} to come</div></div>
+  <div class="comp-group">{rows}</div>
+  <div class="note" style="margin-top:44px"><div class="k">Where this season stands</div>
+    <p>The Premier League is open: all 380 results with scorers, the final table and the table after every round. The rest of the season is being built in the same order as 2000/01 and 2001/02, and each competition opens here as it lands. Nothing is listed as open until it is built.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Results and tables from the RSSSF archive of the 2002/03 English season. Each competition page carries its own source note.</p></div>
+  <div class="sec-head" id="clubpages"><div class="no">02</div><h2>The 20 Premier League clubs</h2><div class="fill"></div>
+    <div class="meta">A page each, from this season's results</div></div>
+  <p class="lede">Each club's page carries all 38 league matches with dates, scores and scorers, the home and away split worked out from them, the biggest win and heaviest defeat, and the manager and captain.</p>
+  <div class="clubgrid">{CLUBGRID_2003}</div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>All seasons</h3><p>Choose a season.</p></div>
+    <div class="lock"><b>Next</b><a href="index.html" style="color:var(--brass)">Back to the seasons &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Season 2002/03 — Anno Zero", body, root="", active="season",
+               nav_season="season-2002-03.html", nav_label="Season 2002/03",
+               foot_season="Season 2002/03", foot_src="RSSSF archives for the 2002/03 season; each competition page carries its own source note.")
+    open(os.path.join(OUT, "season-2002-03.html"), "w").write(doc)
+    print("season 2002/03 built:", open_count, "open")
 
 
 def build_season_2002():
@@ -4624,7 +4700,7 @@ def build_la_liga_season(season_label, rounds_file, out_name, season_page, champ
 """
     doc = page("La Liga %s — Anno Zero" % season_label, body, root="../", active="season",
                nav_season=season_page, nav_label="Season " + season_label,
-               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
+               foot_season="Season " + season_label, foot_src=(SRC_2001 if season_label == "2001/02" else (SRC_2002 if season_label == "2002/03" else None)))
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
@@ -4700,7 +4776,7 @@ def build_league_season(title_html, kicker, rounds_file, out_name, season_page, 
 """
     doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season",
                nav_season=season_page, nav_label="Season " + season_label,
-               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
+               foot_season="Season " + season_label, foot_src=(SRC_2001 if season_label == "2001/02" else (SRC_2002 if season_label == "2002/03" else None)))
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
@@ -4778,11 +4854,11 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 """
     doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season",
                nav_season=season_page, nav_label="Season " + season_label,
-               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
+               foot_season="Season " + season_label, foot_src=(SRC_2001 if season_label == "2001/02" else (SRC_2002 if season_label == "2002/03" else None)))
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", total + 1, "matches")
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_cl_club_pages_2002(); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_pl_club_pages_2002("pl2002.json", "pl2002_table.json", "pl2002_personnel.json", "pl2002-", "2002/03", "premier-league-2002-03.html", SRC_2002); build_cl_club_pages_2002(); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_season_2003(); build_pl_season("2002/03", "pl2002.json", "pl2002_table.json", "premier-league-2002-03", "season-2002-03.html", "17 August 2002", "11 May 2003", "Manchester United"); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))

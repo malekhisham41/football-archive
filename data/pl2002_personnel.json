@@ -1,0 +1,122 @@
+{
+ "Arsenal": {
+  "manager": "Arsène Wenger",
+  "captain": "Patrick Vieira",
+  "kit": "Nike",
+  "sponsor": "O2"
+ },
+ "Aston Villa": {
+  "manager": "Graham Taylor",
+  "captain": "Steve Staunton",
+  "kit": "Diadora",
+  "sponsor": "Rover Company"
+ },
+ "Birmingham City": {
+  "manager": "Steve Bruce",
+  "captain": "Jeff Kenna",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Phones4U"
+ },
+ "Blackburn Rovers": {
+  "manager": "Graeme Souness",
+  "captain": "Garry Flitcroft",
+  "kit": "Kappa",
+  "sponsor": "AMD Processors"
+ },
+ "Bolton Wanderers": {
+  "manager": "Sam Allardyce",
+  "captain": "Guðni Bergsson",
+  "kit": "Reebok",
+  "sponsor": "Reebok"
+ },
+ "Charlton Athletic": {
+  "manager": "Alan Curbishley",
+  "captain": "Graham Stuart",
+  "kit": "Le Coq Sportif",
+  "sponsor": "All Sport"
+ },
+ "Chelsea": {
+  "manager": "Claudio Ranieri",
+  "captain": "Marcel Desailly",
+  "kit": "Umbro",
+  "sponsor": "Fly Emirates"
+ },
+ "Everton": {
+  "manager": "David Moyes",
+  "captain": "David Weir",
+  "kit": "Puma",
+  "sponsor": "Kejian"
+ },
+ "Fulham": {
+  "manager": "Chris Coleman",
+  "captain": "Andy Melville",
+  "kit": "Adidas",
+  "sponsor": "Betfair"
+ },
+ "Leeds United": {
+  "manager": "Peter Reid",
+  "captain": "Dominic Matteo",
+  "kit": "Nike",
+  "sponsor": "Strongbow"
+ },
+ "Liverpool": {
+  "manager": "Gérard Houllier",
+  "captain": "Sami Hyypiä",
+  "kit": "Reebok",
+  "sponsor": "Carlsberg"
+ },
+ "Manchester City": {
+  "manager": "Kevin Keegan",
+  "captain": "Ali Benarbia",
+  "kit": "Le Coq Sportif",
+  "sponsor": "First Advice"
+ },
+ "Manchester United": {
+  "manager": "Sir Alex Ferguson",
+  "captain": "Roy Keane",
+  "kit": "Nike",
+  "sponsor": "Vodafone"
+ },
+ "Middlesbrough": {
+  "manager": "Steve McClaren",
+  "captain": "Gareth Southgate",
+  "kit": "Erreà",
+  "sponsor": "Dial-a-Phone"
+ },
+ "Newcastle United": {
+  "manager": "Sir Bobby Robson",
+  "captain": "Alan Shearer",
+  "kit": "Adidas",
+  "sponsor": "NTL"
+ },
+ "Southampton": {
+  "manager": "Gordon Strachan",
+  "captain": "Jason Dodd",
+  "kit": "Saints",
+  "sponsor": "Friends Provident"
+ },
+ "Sunderland": {
+  "manager": "Mick McCarthy",
+  "captain": "Michael Gray",
+  "kit": "Nike",
+  "sponsor": "Reg Vardy"
+ },
+ "Tottenham Hotspur": {
+  "manager": "Glenn Hoddle",
+  "captain": "Teddy Sheringham",
+  "kit": "Kappa",
+  "sponsor": "Thomson"
+ },
+ "West Bromwich Albion": {
+  "manager": "Gary Megson",
+  "captain": "Sean Gregan",
+  "kit": "The Baggies (by club)",
+  "sponsor": "West Bromwich Building Society"
+ },
+ "West Ham United": {
+  "manager": "Trevor Brooking <small>(caretaker)</small>",
+  "captain": "Joe Cole",
+  "kit": "Fila",
+  "sponsor": "Dr. Martens"
+ }
+}
