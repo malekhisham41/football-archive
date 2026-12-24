@@ -1,0 +1,550 @@
+{
+ "groups": [
+  {
+   "name": "A",
+   "matches": [
+    {
+     "d": "24-1-04",
+     "venue": "Rad\u00e8s",
+     "h": "Tunisia",
+     "a": "Rwanda",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ziad Jaziri 27, Francileudo dos Santos 57;",
+     "note": ""
+    },
+    {
+     "d": "25-1-04",
+     "venue": "El Menzah",
+     "h": "Congo-Kinshasa",
+     "a": "Guinea",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Alain Masudi 35; Aboubacar Titi Camara 68,",
+     "note": ""
+    },
+    {
+     "d": "28-1-04",
+     "venue": "Rad\u00e8s",
+     "h": "Tunisia",
+     "a": "Congo-Kinshasa",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Francileudo dos Santos 55, 87, Najeh Braham 65",
+     "note": ""
+    },
+    {
+     "d": "28-1-04",
+     "venue": "Bizerte",
+     "h": "Rwanda",
+     "a": "Guinea",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Karim Kamanzi 90+3; Aboubacar Titi Camara 49",
+     "note": ""
+    },
+    {
+     "d": "1-2-04",
+     "venue": "Rad\u00e8s",
+     "h": "Tunisia",
+     "a": "Guinea",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Slim Benachour 58; Aboubacar Titi Camara 84",
+     "note": ""
+    },
+    {
+     "d": "1-2-04",
+     "venue": "Bizerte",
+     "h": "Rwanda",
+     "a": "Congo-Kinshasa",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Said Abed Makasi 74",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "TUNISIA",
+     "p": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "gf": 6,
+     "ga": 2,
+     "pts": 7
+    },
+    {
+     "pos": 2,
+     "team": "GUINEA",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 4,
+     "ga": 3,
+     "pts": 5
+    },
+    {
+     "pos": 3,
+     "team": "Rwanda",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 3,
+     "ga": 3,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Congo-Kinshasa",
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 1,
+     "ga": 6,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "matches": [
+    {
+     "d": "26-1-04",
+     "venue": "El Menzah",
+     "h": "Senegal",
+     "a": "Burkina Faso",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "note": ""
+    },
+    {
+     "d": "26-1-04",
+     "venue": "Bizerte",
+     "h": "Kenya",
+     "a": "Mali",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Titus Mulama 58; Mohamed Lamin\u00e9 Sissoko 28,",
+     "note": ""
+    },
+    {
+     "d": "30-1-04",
+     "venue": "El Menzah",
+     "h": "Burkina Faso",
+     "a": "Mali",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Dieudonn\u00e9 Minoungou 50; Fr\u00e9d\u00e9ric Kanout\u00e9 34,",
+     "note": ""
+    },
+    {
+     "d": "30-1-04",
+     "venue": "Bizerte",
+     "h": "Senegal",
+     "a": "Kenya",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Mamadou Niang 4, 31, Papa Bouba Diop 19",
+     "note": ""
+    },
+    {
+     "d": "2-2-04",
+     "venue": "El Menzah",
+     "h": "Senegal",
+     "a": "Mali",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Habib Beye 45+2; Dramane Traor\u00e9 34",
+     "note": ""
+    },
+    {
+     "d": "2-2-04",
+     "venue": "Bizerte",
+     "h": "Burkina Faso",
+     "a": "Kenya",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Emmanuel Ake 54, Dennis Oliech 68, John Baraza 84",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "MALI",
+     "p": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "gf": 7,
+     "ga": 3,
+     "pts": 7
+    },
+    {
+     "pos": 2,
+     "team": "SENEGAL",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 4,
+     "ga": 1,
+     "pts": 5
+    },
+    {
+     "pos": 3,
+     "team": "Kenya",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 6,
+     "pts": 3
+    },
+    {
+     "pos": 4,
+     "team": "Burkina Faso",
+     "p": 3,
+     "w": 0,
+     "d": 1,
+     "l": 2,
+     "gf": 1,
+     "ga": 6,
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "matches": [
+    {
+     "d": "25-1-04",
+     "venue": "Sfax",
+     "h": "Zimbabwe",
+     "a": "Egypt",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Peter Ndlovu 46; Tamer Abdelhamid 58,",
+     "note": ""
+    },
+    {
+     "d": "25-1-04",
+     "venue": "Sousse",
+     "h": "Cameroon",
+     "a": "Algeria",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Patrick Mboma 43; Brahim Zafour 52",
+     "note": ""
+    },
+    {
+     "d": "29-1-04",
+     "venue": "Sfax",
+     "h": "Cameroon",
+     "a": "Zimbabwe",
+     "hg": 5,
+     "ag": 3,
+     "sc": "Patrick Mboma 31, 44, 65, Modeste Mbami 39, 67;",
+     "note": ""
+    },
+    {
+     "d": "29-1-04",
+     "venue": "Sousse",
+     "h": "Algeria",
+     "a": "Egypt",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mamar Mamouni 13, Hocine Achiou 86;",
+     "note": ""
+    },
+    {
+     "d": "3-2-04",
+     "venue": "Monastir",
+     "h": "Cameroon",
+     "a": "Egypt",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "note": ""
+    },
+    {
+     "d": "3-2-04",
+     "venue": "Sousse",
+     "h": "Algeria",
+     "a": "Zimbabwe",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Hocine Achiou 73; Joel Luphahla 65, 71",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "CAMEROON",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 6,
+     "ga": 4,
+     "pts": 5
+    },
+    {
+     "pos": 2,
+     "team": "ALGERIA",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 4,
+     "ga": 4,
+     "pts": 4
+    },
+    {
+     "pos": 3,
+     "team": "Egypt",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 3,
+     "ga": 3,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Zimbabwe",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 8,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "matches": [
+    {
+     "d": "27-1-04",
+     "venue": "Monastir",
+     "h": "Nigeria",
+     "a": "Morocco",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Youssef Hadji 77",
+     "note": ""
+    },
+    {
+     "d": "27-1-04",
+     "venue": "Sfax",
+     "h": "South Africa",
+     "a": "Benin",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Siyabonga Nomvete 58, 76",
+     "note": ""
+    },
+    {
+     "d": "31-1-04",
+     "venue": "Monastir",
+     "h": "Nigeria",
+     "a": "South Africa",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Joseph Yobo 4, Jay Jay Okocha 64pen,",
+     "note": ""
+    },
+    {
+     "d": "31-1-04",
+     "venue": "Sfax",
+     "h": "Morocco",
+     "a": "Benin",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Marouane Chammakh 17, Youssef Mokhtari 73,",
+     "note": ""
+    },
+    {
+     "d": "4-2-04",
+     "venue": "Sousse",
+     "h": "Morocco",
+     "a": "South Africa",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Youssef Safri 38pen; Patrick Mayo 29",
+     "note": ""
+    },
+    {
+     "d": "4-2-04",
+     "venue": "Sfax",
+     "h": "Nigeria",
+     "a": "Benin",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Garba Lawal 35, John Utaka 76; Moussa Latoundji 90",
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "MOROCCO",
+     "p": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "gf": 6,
+     "ga": 1,
+     "pts": 7
+    },
+    {
+     "pos": 2,
+     "team": "NIGERIA",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 2,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "South Africa",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 3,
+     "ga": 5,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Benin",
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 1,
+     "ga": 8,
+     "pts": 0
+    }
+   ]
+  }
+ ],
+ "ko": {
+  "Quarterfinals": {
+   "name": "Quarterfinals",
+   "matches": [
+    {
+     "d": "7-2-04",
+     "venue": "Rad\u00e8s",
+     "h": "Tunisia",
+     "a": "Senegal",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jawhar Mnari 65",
+     "note": ""
+    },
+    {
+     "d": "7-2-04",
+     "venue": "El Menzah",
+     "h": "Mali",
+     "a": "Guinea",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Fr\u00e9d\u00e9ric Kanout\u00e9 45+2, Mahamadou Diarra 90+1;",
+     "note": ""
+    },
+    {
+     "d": "8-2-04",
+     "venue": "Monastir",
+     "h": "Cameroon",
+     "a": "Nigeria",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Samuel Eto'o 42; Jay Jay Okocha 45+3, John Utaka 73",
+     "note": ""
+    },
+    {
+     "d": "8-2-04",
+     "venue": "Sfax",
+     "h": "Morocco",
+     "a": "Algeria",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Marouane Chammakh 90+4, Youssef Hadji 113,",
+     "note": "aet"
+    }
+   ]
+  },
+  "Semifinals": {
+   "name": "Semifinals",
+   "matches": [
+    {
+     "d": "11-2-04",
+     "venue": "Rad\u00e8s",
+     "h": "Tunisia",
+     "a": "Nigeria",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Khaled Badra 82pen; Jay Jay Okocha 67pen",
+     "note": "aet, 5-3 pen"
+    },
+    {
+     "d": "11-2-04",
+     "venue": "Sousse",
+     "h": "Morocco",
+     "a": "Mali",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Youssef Mokhtari 14, 58, Youssef Hadji 80,",
+     "note": ""
+    }
+   ]
+  },
+  "Third Place Match": {
+   "name": "Third Place Match",
+   "matches": [
+    {
+     "d": "13-2-04",
+     "venue": "Monastir",
+     "h": "Nigeria",
+     "a": "Mali",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Jay Jay Okocha 17, Osaze Odemwingie 47;",
+     "note": ""
+    }
+   ]
+  },
+  "Final": {
+   "name": "Final",
+   "matches": [
+    {
+     "d": "14-2-04",
+     "venue": "Rad\u00e8s",
+     "h": "Tunisia",
+     "a": "Morocco",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Francileudo dos Santos 5, Ziad Jaziri 52;",
+     "note": ""
+    }
+   ]
+  }
+ }
+}
