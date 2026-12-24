@@ -3547,6 +3547,104 @@ def build_league_cup_2003():
     print("league cup 2003 built:", total, "matches")
 
 
+def build_league_cup_2004():
+    """League Cup 2003/04 - Middlesbrough's first major trophy."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "leagcup2004.json")))
+    by = {r["name"]: r["matches"] for r in d}
+    titles = [("First Round", "First round"), ("Second Round", "Second round"), ("Third Round", "Third round"),
+              ("Fourth Round", "Fourth round"), ("Quarterfinals", "Quarter-finals")]
+    total = sum(len(v) for v in by.values())
+    parts, no = "", 2
+    for key, label in titles:
+        ms = by.get(key, [])
+        if not ms: continue
+        out = ""
+        for i, m in enumerate(ms, 1):
+            gh, ga = es_scorers(m["sc"], m["hs"], m["as_"])
+            lab = (m["date"] or "") + ((" &#183; " + esc(m["note"])) if m["note"] else "")
+            out += cl_row(i, lab, m["h"], m["a"], m["hs"], m["as_"], "", "", gh, ga)
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(ms)} matches</div></div>{out}')
+        no += 1
+
+    # semi-finals as ties
+    semis = by.get("Semifinals", [])
+    first = [m for m in semis if m["leg"] == "First Legs"]
+    second = [m for m in semis if m["leg"] == "Second Legs"]
+    ties = []
+    for f in first:
+        s2 = next((x for x in second if {x["h"], x["a"]} == {f["h"], f["a"]}), None)
+        if s2:
+            ties.append((f, s2))
+    semi_html = '<div class="ko-div">Two legs</div>'
+    for i, (f, s2) in enumerate(ties, 1):
+        agg = f"{f['hs']+s2['as_']}-{f['as_']+s2['hs']}"
+        gh1, ga1 = es_scorers(f["sc"], f["hs"], f["as_"])
+        gh2, ga2 = es_scorers(s2["sc"], s2["hs"], s2["as_"])
+        semi_html += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                      f'<div class="ko-t">{esc(f["h"])} v {esc(f["a"])}</div>'
+                      f'<div class="ko-agg">{agg} on aggregate</div></div>'
+                      + cl_row(1, "first leg &#183; " + (f["date"] or ""), f["h"], f["a"], f["hs"], f["as_"], "", "", gh1, ga1)
+                      + cl_row(2, "second leg &#183; " + (s2["date"] or ""), s2["h"], s2["a"], s2["hs"], s2["as_"], "", "", gh2, ga2)
+                      + '</div>')
+
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Millennium Stadium, Cardiff &#183; 29 February 2004</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Bolton Wanderers</span>{crest("Bolton Wanderers", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">1&#8211;2</div>
+        <div class="fc-t">{crest("Middlesbrough", root="../", cls="fc-cr")}<span>Middlesbrough</span></div>
+      </div>
+      <div class="fc-sub">Middlesbrough's first major trophy, in Steve McClaren's third season</div>
+      <div class="fc-goals"><span>Davies 21&#8242;</span><span>Job 2&#8242;, Zenden 7&#8242; pen</span></div>
+    </div>
+    <div style="margin-top:22px">
+      {cl_row(1, "Millennium Stadium, Cardiff &#183; 29 Feb", "Bolton Wanderers", "Middlesbrough", 1, 2, "", "", *es_scorers("Davies 21", 1, 2))}
+    </div>"""
+
+    facts = [("Winner", "Middlesbrough"), ("Final", "2&#8211;1 v Bolton Wanderers"),
+             ("Final venue", "Millennium Stadium, Cardiff"), ("Final date", "29 February 2004"),
+             ("Matches", str(total))]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2003-04.html">Season 2003/04</a> <span>/</span> <a href="../season-2003-04.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic &#183; England</span></div>
+  <h1>League<br>Cup</h1>
+  <div class="comp-sub">{total} matches &#183; first round to the final &#183; August 2003 — 29 February 2004</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Millennium Stadium, Cardiff &#183; 29 February 2004</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Middlesbrough won their first major trophy with two goals in the opening seven minutes at Cardiff: Boudewijn Zenden from the penalty spot, then Joseph-Desire Job, either side of nothing much, and Kevin Davies pulled one back for Bolton on 21 minutes. They had beaten Arsenal over two legs in the semi-final, 1&#8211;0 at Highbury and 2&#8211;1 at the Riverside.</p>
+
+  {parts}
+  <div class="sec-head" id="semis"><div class="no">07</div><h2>Semi-finals</h2><div class="fill"></div>
+    <div class="meta">2 ties &#183; two legs</div></div>
+  {semi_html}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every match of the competition from the first round to the final, with the scorers where the source gives them and the extra-time and penalty notes as printed. The first four rounds are single matches; the semi-finals were two legs and are shown as ties with the aggregate computed from them. Not carried: attendances (the source does not print one for this final), lineups, and video &#8212; no verified footage has been checked for this competition yet, so no watch link is published rather than a guess.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer and the final's attendance from the RSSSF archive of the 2003/04 English season. Single source &#8212; not yet cross-checked match by match against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2003/04</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2003-04.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("League Cup 2003/04 — Anno Zero", body, root="../", active="season",
+               nav_season="season-2003-04.html", nav_label="Season 2003/04",
+               foot_season="Season 2003/04", foot_src=SRC_2002)
+    open(os.path.join(OUT, "c", "league-cup-2003-04.html"), "w").write(doc)
+    print("league cup 2004 built:", total, "matches")
+
+
 def build_copa_2002():
     """Copa del Rey 2001/02 - Deportivo at the Bernabeu."""
     import json
@@ -5495,7 +5593,7 @@ SEASON4_COMPS = [
   ("La Liga", "Spain", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/la-liga-2003-04.html"),
   ("Egyptian Premier League", "Egypt", "14 clubs &#183; 26 rounds &#183; every result", "open", "c/egyptian-premier-league-2003-04.html"),
   ("FA Cup", "England", "Every round from the first to the final, replays and all", "open", "c/fa-cup-2003-04.html"),
-  ("League Cup", "England", "Not built yet", "mapped", ""),
+  ("League Cup", "England", "Every round from the first to the final, semi-finals as ties", "open", "c/league-cup-2003-04.html"),
   ("Copa del Rey", "Spain", "Not built yet", "mapped", ""),
   ("UEFA Cup", "Europe", "Not built yet", "mapped", ""),
   ("Africa Cup of Nations 2004", "Africa", "Not built yet", "mapped", ""),
@@ -5944,5 +6042,5 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_pl_club_pages_2002("pl2002.json", "pl2002_table.json", "pl2002_personnel.json", "pl2002-", "2002/03", "premier-league-2002-03.html", SRC_2002); build_cl_2003(); build_fa_cup_2004(); build_cl_2004(); build_cl_club_pages_2002("cl2004.json", "cl2003-", "2003/04", "champions-league-2003-04.html", SRC_2003); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2003-04.json", "egyptian-premier-league-2003-04", "season-2003-04.html", "2003/04", "Zamalek &#183; 68 pts", "August 2003 &#8212; July 2004", "All results, dates, scorers and the final table from the RSSSF archive of the 2003/04 Egyptian season. Single source for this season. The table here reconciles exactly with the 182 results."); build_league_club_pages_2002("Egyptian Premier League", "eg2003-04.json", "eg2003-04.json", "egyptian-premier-league-2003-04.html", "Egyptian Premier League", None, "eg2003-", "2003/04", SRC_2003, "RSSSF archive of the 2003/04 Egyptian season"); build_la_liga_season("2003/04", "es2003-04.json", "la-liga-2003-04", "season-2003-04.html", "Valencia &#183; 77 pts", "30 August 2003 &#8212; 23 May 2004"); build_league_club_pages_2002("La Liga", "es2003-04.json", "es2003-04.json", "la-liga-2003-04.html", "La Liga", None, "es2003-", "2003/04", SRC_2003, "RSSSF archive of the 2003/04 Spanish season"); build_season_2004(); build_pl_season("2003/04", "pl2003.json", "pl2003_table.json", "premier-league-2003-04", "season-2003-04.html", "16 August 2003", "15 May 2004", "Arsenal"); build_pl_club_pages_2002("pl2003.json", "pl2003_table.json", "pl2003_personnel.json", "pl2003-", "2003/04", "premier-league-2003-04.html", SRC_2003); build_afcon_qual_2004(); build_caf_2003(); build_uefa_2003(); build_copa_2003(); build_league_cup_2003(); build_fa_cup_2003(); build_cl_club_pages_2002(); build_cl_club_pages_2002("cl2003.json", "cl2002-", "2002/03", "champions-league-2002-03.html", SRC_2002); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2002-03.json", "eg2002-03.json", "egyptian-premier-league-2002-03.html", "Egyptian Premier League", None, "eg2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Egyptian season"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_season_2003(); build_pl_season("2002/03", "pl2002.json", "pl2002_table.json", "premier-league-2002-03", "season-2002-03.html", "17 August 2002", "11 May 2003", "Manchester United"); build_la_liga_season("2002/03", "es2002-03.json", "la-liga-2002-03", "season-2002-03.html", "Real Madrid &#183; 78 pts", "31 August 2002 &#8212; 22 June 2003"); build_league_club_pages_2002("La Liga", "es2002-03.json", "es2002-03.json", "la-liga-2002-03.html", "La Liga", None, "es2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Spanish season"); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2002-03.json", "egyptian-premier-league-2002-03", "season-2002-03.html", "2002/03", "Zamalek &#183; 67 pts", "September 2002 &#8212; May 2003", "All results, dates, scorers and the final table from the RSSSF archive of the 2002/03 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_pl_club_pages_2002("pl2002.json", "pl2002_table.json", "pl2002_personnel.json", "pl2002-", "2002/03", "premier-league-2002-03.html", SRC_2002); build_cl_2003(); build_league_cup_2004(); build_fa_cup_2004(); build_cl_2004(); build_cl_club_pages_2002("cl2004.json", "cl2003-", "2003/04", "champions-league-2003-04.html", SRC_2003); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2003-04.json", "egyptian-premier-league-2003-04", "season-2003-04.html", "2003/04", "Zamalek &#183; 68 pts", "August 2003 &#8212; July 2004", "All results, dates, scorers and the final table from the RSSSF archive of the 2003/04 Egyptian season. Single source for this season. The table here reconciles exactly with the 182 results."); build_league_club_pages_2002("Egyptian Premier League", "eg2003-04.json", "eg2003-04.json", "egyptian-premier-league-2003-04.html", "Egyptian Premier League", None, "eg2003-", "2003/04", SRC_2003, "RSSSF archive of the 2003/04 Egyptian season"); build_la_liga_season("2003/04", "es2003-04.json", "la-liga-2003-04", "season-2003-04.html", "Valencia &#183; 77 pts", "30 August 2003 &#8212; 23 May 2004"); build_league_club_pages_2002("La Liga", "es2003-04.json", "es2003-04.json", "la-liga-2003-04.html", "La Liga", None, "es2003-", "2003/04", SRC_2003, "RSSSF archive of the 2003/04 Spanish season"); build_season_2004(); build_pl_season("2003/04", "pl2003.json", "pl2003_table.json", "premier-league-2003-04", "season-2003-04.html", "16 August 2003", "15 May 2004", "Arsenal"); build_pl_club_pages_2002("pl2003.json", "pl2003_table.json", "pl2003_personnel.json", "pl2003-", "2003/04", "premier-league-2003-04.html", SRC_2003); build_afcon_qual_2004(); build_caf_2003(); build_uefa_2003(); build_copa_2003(); build_league_cup_2003(); build_fa_cup_2003(); build_cl_club_pages_2002(); build_cl_club_pages_2002("cl2003.json", "cl2002-", "2002/03", "champions-league-2002-03.html", SRC_2002); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2002-03.json", "eg2002-03.json", "egyptian-premier-league-2002-03.html", "Egyptian Premier League", None, "eg2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Egyptian season"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_season_2003(); build_pl_season("2002/03", "pl2002.json", "pl2002_table.json", "premier-league-2002-03", "season-2002-03.html", "17 August 2002", "11 May 2003", "Manchester United"); build_la_liga_season("2002/03", "es2002-03.json", "la-liga-2002-03", "season-2002-03.html", "Real Madrid &#183; 78 pts", "31 August 2002 &#8212; 22 June 2003"); build_league_club_pages_2002("La Liga", "es2002-03.json", "es2002-03.json", "la-liga-2002-03.html", "La Liga", None, "es2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Spanish season"); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2002-03.json", "egyptian-premier-league-2002-03", "season-2002-03.html", "2002/03", "Zamalek &#183; 67 pts", "September 2002 &#8212; May 2003", "All results, dates, scorers and the final table from the RSSSF archive of the 2002/03 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
