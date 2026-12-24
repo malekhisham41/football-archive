@@ -1,0 +1,122 @@
+{
+ "Arsenal": {
+  "manager": "Arsène Wenger",
+  "captain": "Patrick Vieira",
+  "kit": "Nike",
+  "sponsor": "O2"
+ },
+ "Aston Villa": {
+  "manager": "David O'Leary",
+  "captain": "Olof Mellberg",
+  "kit": "Hummel",
+  "sponsor": "DWS Investments"
+ },
+ "Birmingham City": {
+  "manager": "Steve Bruce",
+  "captain": "Kenny Cunningham",
+  "kit": "Diadora",
+  "sponsor": "Flybe"
+ },
+ "Blackburn Rovers": {
+  "manager": "Mark Hughes",
+  "captain": "Garry Flitcroft",
+  "kit": "Lonsdale",
+  "sponsor": "HSA"
+ },
+ "Bolton Wanderers": {
+  "manager": "Sam Allardyce",
+  "captain": "Jay-Jay Okocha",
+  "kit": "Reebok",
+  "sponsor": "Reebok"
+ },
+ "Charlton Athletic": {
+  "manager": "Alan Curbishley",
+  "captain": "Matt Holland",
+  "kit": "Joma",
+  "sponsor": "All:Sports"
+ },
+ "Chelsea": {
+  "manager": "José Mourinho",
+  "captain": "John Terry",
+  "kit": "Umbro",
+  "sponsor": "Emirates"
+ },
+ "Crystal Palace": {
+  "manager": "Iain Dowie",
+  "captain": "Michael Hughes",
+  "kit": "Diadora",
+  "sponsor": "Churchill"
+ },
+ "Everton": {
+  "manager": "David Moyes",
+  "captain": "David Weir",
+  "kit": "Umbro",
+  "sponsor": "Chang"
+ },
+ "Fulham": {
+  "manager": "Chris Coleman",
+  "captain": "Lee Clark",
+  "kit": "Puma",
+  "sponsor": "dabs.com"
+ },
+ "Liverpool": {
+  "manager": "Rafael Benítez",
+  "captain": "Steven Gerrard",
+  "kit": "Reebok",
+  "sponsor": "Carlsberg"
+ },
+ "Manchester City": {
+  "manager": "Stuart Pearce",
+  "captain": "Sylvain Distin",
+  "kit": "Reebok",
+  "sponsor": "Thomas Cook"
+ },
+ "Manchester United": {
+  "manager": "Alex Ferguson",
+  "captain": "Roy Keane",
+  "kit": "Nike",
+  "sponsor": "Vodafone"
+ },
+ "Middlesbrough": {
+  "manager": "Steve McClaren",
+  "captain": "Gareth Southgate",
+  "kit": "Erreà",
+  "sponsor": "888.com"
+ },
+ "Newcastle United": {
+  "manager": "Graeme Souness",
+  "captain": "Alan Shearer",
+  "kit": "Adidas",
+  "sponsor": "Northern Rock"
+ },
+ "Norwich City": {
+  "manager": "Nigel Worthington",
+  "captain": "Craig Fleming",
+  "kit": "Xara",
+  "sponsor": "Proton"
+ },
+ "Portsmouth": {
+  "manager": "Alain Perrin",
+  "captain": "Arjan De Zeeuw",
+  "kit": "Pompey Sport",
+  "sponsor": "TY"
+ },
+ "Southampton": {
+  "manager": "Harry Redknapp",
+  "captain": "Nigel Quashie",
+  "kit": "Saints",
+  "sponsor": "Friends Provident"
+ },
+ "Tottenham Hotspur": {
+  "manager": "Martin Jol",
+  "captain": "Ledley King",
+  "kit": "Kappa",
+  "sponsor": "Thomson Holidays"
+ },
+ "West Bromwich Albion": {
+  "manager": "Bryan Robson",
+  "captain": "Kevin Campbell",
+  "kit": "Diadora",
+  "sponsor": "T-Mobile"
+ }
+}
