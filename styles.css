@@ -842,3 +842,8 @@ a.cglink:hover{opacity:.72}
 .tr-tbl th,.tr-tbl td{font-size:12px;white-space:normal;word-break:break-word;padding-right:8px}
 .tr-tbl th:nth-child(3),.tr-tbl td:nth-child(3){width:86px;text-align:right;padding-right:0}
 .tr-tbl th:nth-child(4),.tr-tbl td:nth-child(4){width:78px;text-align:right;padding-right:0}
+
+/* head-to-head footnote under a group table */
+.tbl-note{font-size:11.5px;color:var(--dim);line-height:1.55;padding:10px 2px 0;max-width:70ch}
+.pl-tbl td .pm-ven{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--dim);border:1px solid rgba(255,255,255,.14);border-radius:3px;padding:2px 5px;white-space:nowrap}

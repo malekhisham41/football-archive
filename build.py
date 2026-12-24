@@ -60,30 +60,42 @@ HEAD = """<!DOCTYPE html>
 </header>
 """
 
+FOOT_2000 = """Season 2000/01 · Stage 01 — The Opening"""
+
+SRC_2000 = """Wikipedia season pages (club seasons 2000/01, Egyptian Premier League 2000/01 and 1999/2000,
+    Premier League 1999/2000, African Cup Winners' Cup 2000, Champions League 2000/01, AFCON 2000 and 2002,
+    2002 World Cup qualification) · Zamalek archive (zamalek-eg.net, footballdatabase.eu,
+    national-football-teams.com) · YouTube links opened and checked by title, channel and duration, 23 December 2026."""
+
+FOOT_2001 = """Season 2001/02 · The second season"""
+
+SRC_2001 = """RSSSF archives — the 2001/02 English, Spanish and Egyptian seasons, the European club competitions
+    2001/02 and the African club competitions 2002 · Zamalek archive (zamalek-eg.net) for the Egyptian scorers
+    and the topscorer list · every group table on this site recomputed from that group's matches and checked
+    against the source's own table. Watch links are opened and checked before they are published."""
+
 FOOT = """
 <footer>
   <div class="foot-row">
     <div class="f">Anno Zero — a football archive</div>
-    <div class="f">Season 2000/01 · Stage 01 — The Opening</div>
+    <div class="f">{foot_season}</div>
     <div class="lang"><b>EN</b><span>/</span><span>AR</span></div>
   </div>
   <div class="foot-src">
-    Sources: Wikipedia season pages (club seasons 2000/01, Egyptian Premier League 2000/01 and 1999/2000,
-    Premier League 1999/2000, African Cup Winners' Cup 2000, Champions League 2000/01, AFCON 2000 and 2002,
-    2002 World Cup qualification) · Zamalek archive (zamalek-eg.net, footballdatabase.eu,
-    national-football-teams.com) · YouTube links opened and checked by title, channel and duration, 23 December 2026.
+    Sources: {foot_src}
   </div>
 </footer>
 </body>
 </html>
 """
 
-def page(title, body, root="", active="", nav_season="season-2000-01.html", nav_label="Season 2000/01"):
+def page(title, body, root="", active="", nav_season="season-2000-01.html", nav_label="Season 2000/01",
+         foot_season=None, foot_src=None):
     head = HEAD.format(title=esc(title), root=root, cssv=_v("styles.css"),
                        n_home="on" if active == "home" else "",
                        n_season="on" if active == "season" else "",
                        nav_season=nav_season, nav_label=nav_label)
-    return head + body + FOOT
+    return head + body + FOOT.format(foot_season=foot_season or FOOT_2000, foot_src=foot_src or SRC_2000)
 
 # ---------------------------------------------------------------- data: seasons
 SEASONS = [(y, f"{y}/{(y+1)%100:02d}") for y in range(2000, 2027)]
@@ -2660,6 +2672,168 @@ def build_africa_cups():
 
 
 
+
+def build_cl_2002():
+    """UEFA Champions League 2001/02 - Real Madrid's ninth."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "cl2002.json")))
+    g1, g2, qf, sf, final = d["g1"], d["g2"], d["qf"], d["sf"], d["final"]
+
+    def grp(g):
+        rows, last_d = "", None
+        for i, m in enumerate(g["matches"], 1):
+            if m["d"] != last_d:
+                rows += f'<div class="md-div"><span>{m["d"]}</span></div>'
+                last_d = m["d"]
+            gh, ga = es_scorers(m["sc"], m["hs"], m["as_"])
+            rows += cl_row(i, m["d"], clname(m["h"]), clname(m["a"]), m["hs"], m["as_"], m["hht"], m["aht"], gh, ga)
+        trows, h2h = "", []
+        for t in g["table"]:
+            gd = t["gf"] - t["ga"]
+            note = (t.get("note") or "").strip()
+            tag = ""
+            if note and note[0].isdigit():
+                h2h.append(f'{esc(t["team"])} {esc(note)}')
+                tag = '<span class="pm-ven">level on points</span>'
+            elif note:
+                tag = f'<span class="pm-ven">{esc(note)}</span>'
+            trows += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cnm">{crest(t["team"], root="../")}'
+                      f'<span>{esc(t["team"])}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                      f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td>'
+                      f'<td class="l">{tag}</td></tr>')
+        tbl = ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th>'
+               '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th><th class="l"></th></tr></thead><tbody>'
+               + trows + '</tbody></table>')
+        if h2h:
+            tbl += ('<div class="tbl-note">Level on points, separated by the head-to-head record the source gives '
+                    '(played, won, drawn, lost, goals, points): ' + " &#183; ".join(h2h) + '</div>')
+        return (f'<div class="grp"><div class="grp-head"><h3>Group {g["name"]}</h3><div class="fill"></div>'
+                f'<div class="meta">{len(g["matches"])} matches</div></div>{tbl}'
+                f'<details class="rnd"><summary><span class="rn">The six matchdays</span><span class="rd">every result</span>'
+                f'<span class="rc">{len(g["matches"])} matches</span></summary><div class="gw-body">{rows}</div></details></div>')
+
+    def lsc(x):
+        mm = re.search(r"(\d+)-(\d+)", x)
+        return (int(mm.group(1)), int(mm.group(2))) if mm else (0, 0)
+
+    def two_legged(rows, label):
+        out = f'<div class="ko-div">{label}</div>'
+        for i, m in enumerate(rows, 1):
+            h, a = clname(m["h"]), clname(m["a"])
+            x1, y1 = lsc(m["l1"]); x2, y2 = lsc(m["l2"])
+            agg = re.sub(r"[a-z*]", "", m["agg"])
+            extra = ""
+            if m["agg"].endswith("y"): extra = " &#183; second leg a day later than scheduled"
+            if m["agg"].endswith("x"): extra = " &#183; second leg a day earlier than scheduled"
+            gh1, ga1 = es_scorers(m["sc1"], x1, y1)
+            gh2, ga2 = es_scorers(m["sc2"], y2, x2)
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(h)} v {esc(a)}</div><div class="ko-agg">{agg} on aggregate{extra}</div></div>'
+                    + cl_row(1, "first leg", h, a, x1, y1, "", "", gh1, ga1)
+                    + cl_row(2, "second leg", a, h, y2, x2, "", "", gh2, ga2) + '</div>')
+        return out
+
+    def qual_round(r):
+        out = f'<div class="ko-div">{esc(r["name"])} &#183; {len(r["ties"])} ties</div>'
+        for i, m in enumerate(r["ties"], 1):
+            x1, y1 = lsc(m["l1"]); x2, y2 = lsc(m["l2"])
+            agg = re.sub(r"[a-z*]", "", m["agg"]) if m["agg"] else ""
+            gh1, ga1 = es_scorers(m["sc1"], x1, y1)
+            gh2, ga2 = es_scorers(m["sc2"], y2, x2) if m["l2"] else ([], [])
+            body = cl_row(1, "first leg", m["h"], m["a"], x1, y1, "", "", gh1, ga1)
+            if m["l2"]:
+                body += cl_row(2, "second leg", m["a"], m["h"], y2, x2, "", "", gh2, ga2)
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(m["h"])} v {esc(m["a"])}</div><div class="ko-agg">{agg} on aggregate</div></div>'
+                    + body + '</div>')
+        return out
+
+    clubs = set()
+    for g in g1:
+        for t in g["table"]:
+            clubs.add(clname(t["team"]))
+    clubs = sorted(clubs)
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{esc(c)}</span></div></div>' for c in clubs)
+
+    gh1, ga1 = es_scorers("Raul 8, Zidane 45", final["hs"], final["as_"])
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Hampden Park, Glasgow &#183; 15 May 2002 &#183; 51,456</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>{esc(final["h"])}</span>{crest(final["h"], root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">2&#8211;1</div>
+        <div class="fc-t">{crest(final["a"], root="../", cls="fc-cr")}<span>{esc(final["a"])}</span></div>
+      </div>
+      <div class="fc-sub">Real Madrid won their ninth European Cup &#183; referee Urs Meier (Switzerland)</div>
+      <div class="fc-goals"><span>Raul 8&#8242;, Zidane 45&#8242;</span><span>Lucio 14&#8242;</span></div>
+    </div>
+    <div style="margin-top:22px">
+      {cl_row(1, "Hampden Park, Glasgow &#183; 15 May", final["h"], final["a"], final["hs"], final["as_"], "", "", gh1, ga1)}
+    </div>"""
+
+    g1html = "".join(grp(g) for g in g1)
+    g2html = "".join(grp(g) for g in g2)
+    qualhtml = "".join(qual_round(r) for r in d["qual"])
+
+    facts = [("Clubs", "32 in the group stage"), ("Format", "Two group stages, then knockout"),
+             ("Opened", "11 September 2001"), ("Final", "15 May 2002 &#183; Hampden Park"),
+             ("Champions", "Real Madrid")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2001-02.html">Season 2001/02</a> <span>/</span> <a href="../season-2001-02.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Europe</span></div>
+  <h1>Champions<br>League</h1>
+  <div class="comp-sub">32 clubs &#183; two group stages &#183; 13 knockout matches &#183; 11 September 2001 — 15 May 2002</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Hampden Park, Glasgow &#183; 15 May 2002</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Real Madrid's ninth European Cup came from the most famous goal of the season: Roberto Carlos's long ball out of the air and Zinedine Zidane's left-footed volley from the edge of the area, three minutes before half-time, to win it 2&#8211;1 against Bayer Leverkusen. Raul had scored after eight minutes, Lucio equalised six minutes later, and that was that.</p>
+
+  <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 32 clubs</h2><div class="fill"></div>
+    <div class="meta">Group stage entrants</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+
+  <div class="sec-head" id="group1"><div class="no">03</div><h2>The first group stage</h2><div class="fill"></div>
+    <div class="meta">8 groups &#183; 96 matches</div></div>
+  <p class="lede">Eight groups of four, home and away. The top two went through to the second group stage and the third-placed teams dropped into the UEFA Cup. The first matchday in groups E to H was put back from 12 September to 10 October after the attacks in the United States.</p>
+  {g1html}
+
+  <div class="sec-head" id="group2"><div class="no">04</div><h2>The second group stage</h2><div class="fill"></div>
+    <div class="meta">4 groups &#183; 48 matches</div></div>
+  <p class="lede">The sixteen survivors were drawn into four new groups of four. The top two in each went to the quarter-finals: Manchester United, Bayern Munich, Barcelona, Real Madrid, Deportivo, Arsenal, Liverpool and Bayer Leverkusen.</p>
+  {g2html}
+
+  <div class="sec-head" id="knockout"><div class="no">05</div><h2>The knockout rounds</h2><div class="fill"></div>
+    <div class="meta">Quarter-finals &#183; semi-finals</div></div>
+  {two_legged(qf, 'Quarter-finals')}
+  {two_legged(sf, 'Semi-finals')}
+
+  <div class="sec-head" id="qualifying"><div class="no">06</div><h2>Qualifying</h2><div class="fill"></div>
+    <div class="meta">3 phases &#183; 40 ties &#183; July and August 2001</div></div>
+  {qualhtml}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 96 first-stage matches, all 48 second-stage matches, both legs of every quarter-final and semi-final, the final, and all 40 qualifying ties &#8212; each with its half-time score where the source gives one, its scorers, and the group table as the source prints it. Every group table on this page was recomputed from that group's twelve matches and agrees with the source's own table exactly. Not carried: lineups (except the final, which the source prints in full), attendances except the final, and minutes played. Manchester United&#8211;Bayer Leverkusen in the semi-final finished 3&#8211;3 on aggregate, Leverkusen through on away goals; the page says so rather than calling it a draw.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, half-time score, goalscorer and group table from the RSSSF archive of the UEFA Champions League and UEFA Cup 2001/02. Single source for the results; the group tables are checked against the matches themselves as described above. Club crests are current badges from each club's Wikipedia entry, not the 2001/02 versions.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2001/02</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2001-02.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("Champions League 2001/02 — Anno Zero", body, root="../", active="season",
+               nav_season="season-2001-02.html", nav_label="Season 2001/02",
+               foot_season=FOOT_2001, foot_src=SRC_2001)
+    open(os.path.join(OUT, "c", "champions-league-2001-02.html"), "w").write(doc)
+    print("cl 2002 built:", len(clubs), "clubs,", len(g1), "+", len(g2), "groups")
+
+
 def build_caf_2002():
     """CAF Champions League 2002 - Zamalek's fifth title."""
     import json
@@ -2787,7 +2961,8 @@ def build_caf_2002():
 </div>
 """
     doc = page("CAF Champions League 2002 — Anno Zero", body, root="../", active="season",
-               nav_season="../season-2001-02.html", nav_label="Season 2001/02")
+               nav_season="season-2001-02.html", nav_label="Season 2001/02",
+               foot_season=FOOT_2001, foot_src=SRC_2001)
     open(os.path.join(OUT, "c", "caf-champions-league-2002.html"), "w").write(doc)
     print("caf 2002 built:", len(clubs), "clubs")
 
@@ -3388,14 +3563,15 @@ def build_pl_season(season_label, rounds_file, table_file, out_name, season_page
     import json as _json
     data_js = "<script>const PLDATA = " + _json.dumps(payload, ensure_ascii=False) + ";</script>"
     doc = page("Premier League %s — Anno Zero" % season_label, body + data_js + PL_JS, root="../", active="season",
-               nav_season="../" + season_page, nav_label="Season " + season_label)
+               nav_season=season_page, nav_label="Season " + season_label,
+               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(table), "clubs")
 
 
 SEASON2_COMPS = [
   ("Premier League", "England", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/premier-league-2001-02.html"),
-  ("Champions League", "Europe", "Not built yet", "mapped", ""),
+  ("Champions League", "Europe", "32 clubs &#183; two group stages &#183; final at Hampden", "open", "c/champions-league-2001-02.html"),
   ("La Liga", "Spain", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/la-liga-2001-02.html"),
   ("Egyptian Premier League", "Egypt", "14 clubs &#183; 26 rounds &#183; every result", "open", "c/egyptian-premier-league-2001-02.html"),
   ("Egypt Cup", "Egypt", "61 matches &#183; first round to the final", "open", "c/egypt-cup-2001-02.html"),
@@ -3423,12 +3599,14 @@ def build_season_2002():
   <div class="crumb"><a href="index.html">Anno Zero</a> <span>/</span> Seasons</div>
   <div class="kicker"><div class="rule"></div><span>Season</span></div>
   <h1>2001<em>/02</em></h1>
-  <div class="comp-sub">The second season &#183; England, Spain and Egypt are open, the rest follow</div>
+  <div class="comp-sub">The second season &#183; England, Spain, Egypt, Europe and Africa are open, the rest follow</div>
   <div class="facts-row">
     <div class="fact"><div class="k">Competitions open</div><div class="v">{open_count} of {len(SEASON2_COMPS)}</div></div>
-    <div class="fact"><div class="k">Champions</div><div class="v">Arsenal</div></div>
-    <div class="fact"><div class="k">Opened</div><div class="v">18 August 2001</div></div>
-    <div class="fact"><div class="k">Final day</div><div class="v">11 May 2002</div></div>
+    <div class="fact"><div class="k">Premier League</div><div class="v">Arsenal &#183; 87 pts</div></div>
+    <div class="fact"><div class="k">La Liga</div><div class="v">Valencia &#183; 75 pts</div></div>
+    <div class="fact"><div class="k">Egypt</div><div class="v">Ismaily &#183; 66 pts</div></div>
+    <div class="fact"><div class="k">Europe</div><div class="v">Real Madrid</div></div>
+    <div class="fact"><div class="k">Africa</div><div class="v">Zamalek</div></div>
     <div class="fact"><div class="k">Status</div><div class="v">In build</div></div>
   </div>
 </section>
@@ -3437,9 +3615,9 @@ def build_season_2002():
     <div class="meta">{open_count} open &#183; {len(SEASON2_COMPS) - open_count} to come</div></div>
   <div class="comp-group">{rows}</div>
   <div class="note" style="margin-top:44px"><div class="k">Where this season stands</div>
-    <p>The Premier League and La Liga are complete: all 380 results each, with scorers, the final tables, the table after every round, and all 20 clubs in each. The Egyptian Premier League is complete too: 26 rounds, 182 matches, and a table that reconciles exactly with those results. The rest of the season is being built in the same order as 2000/01 and each competition opens here as it lands. Nothing is listed as open until it is built &#8212; a competition that shows "In build" has no page yet, and the season page says so rather than showing an empty one.</p></div>
+    <p>Six competitions are open. The Premier League and La Liga are complete: all 380 results each, with scorers, the final tables, the table after every round, and all 20 clubs in each. The Egyptian Premier League is complete too: 26 rounds, 182 matches, and a table that reconciles exactly with those results. The Champions League carries both group stages, the knockout rounds and all 40 qualifying ties, with every group table recomputed from its matches. The CAF Champions League carries every tie of the 2002 competition, both group tables and Zamalek's fifth title. The Egypt Cup runs from the first round to the final. The rest of the season is being built in the same order as 2000/01 and each competition opens here as it lands. Nothing is listed as open until it is built &#8212; a competition that shows "In build" has no page yet, and the season page says so rather than showing an empty one.</p></div>
   <div class="note"><div class="k">Sources</div>
-    <p>Results and tables from the RSSSF archive of the 2001/02 English season. Single source so far for this season.</p></div>
+    <p>Results and tables from the RSSSF archive: the English season, the Spanish season, the Egyptian season and the European and African club competitions of 2001/02. Each competition page carries its own source note, and says where it is single-sourced.</p></div>
   <div class="next" style="margin-top:44px">
     <div><div class="k">Back</div><h3>All seasons</h3><p>Choose a season.</p></div>
     <div class="lock"><b>Next</b><a href="index.html" style="color:var(--brass)">Back to the seasons &#8594;</a></div>
@@ -3447,7 +3625,8 @@ def build_season_2002():
 </div>
 """
     doc = page("Season 2001/02 — Anno Zero", body, root="", active="season",
-               nav_season="season-2001-02.html", nav_label="Season 2001/02")
+               nav_season="season-2001-02.html", nav_label="Season 2001/02",
+               foot_season=FOOT_2001, foot_src=SRC_2001)
     open(os.path.join(OUT, "season-2001-02.html"), "w").write(doc)
     print("season 2001/02 built:", open_count, "open")
 
@@ -3521,7 +3700,8 @@ def build_la_liga_season(season_label, rounds_file, out_name, season_page, champ
 </div>
 """
     doc = page("La Liga %s — Anno Zero" % season_label, body, root="../", active="season",
-               nav_season="../" + season_page, nav_label="Season " + season_label)
+               nav_season=season_page, nav_label="Season " + season_label,
+               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
@@ -3596,7 +3776,8 @@ def build_league_season(title_html, kicker, rounds_file, out_name, season_page, 
 </div>
 """
     doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season",
-               nav_season="../" + season_page, nav_label="Season " + season_label)
+               nav_season=season_page, nav_label="Season " + season_label,
+               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", len(rounds), "rounds,", len(played), "matches")
 
@@ -3673,11 +3854,12 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 </div>
 """
     doc = page(title_html.replace("<br>", " ") + " %s — Anno Zero" % season_label, body, root="../", active="season",
-               nav_season="../" + season_page, nav_label="Season " + season_label)
+               nav_season=season_page, nav_label="Season " + season_label,
+               foot_season="Season " + season_label, foot_src=SRC_2001 if season_label == "2001/02" else None)
     open(os.path.join(OUT, "c", out_name + ".html"), "w").write(doc)
     print(out_name, "built:", total + 1, "matches")
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
