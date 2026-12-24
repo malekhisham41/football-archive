@@ -1,0 +1,122 @@
+{
+ "Arsenal": {
+  "manager": "Arsène Wenger",
+  "captain": "Thierry Henry",
+  "kit": "Nike",
+  "sponsor": "Fly Emirates"
+ },
+ "Aston Villa": {
+  "manager": "Martin O'Neill",
+  "captain": "Gareth Barry",
+  "kit": "Hummel",
+  "sponsor": "32red.com"
+ },
+ "Blackburn Rovers": {
+  "manager": "Mark Hughes",
+  "captain": "Ryan Nelsen",
+  "kit": "Lonsdale",
+  "sponsor": "bet24.com"
+ },
+ "Bolton Wanderers": {
+  "manager": "Sammy Lee",
+  "captain": "Kevin Nolan",
+  "kit": "Reebok",
+  "sponsor": "Reebok"
+ },
+ "Charlton Athletic": {
+  "manager": "Alan Pardew",
+  "captain": "Luke Young",
+  "kit": "Joma",
+  "sponsor": "Llanera"
+ },
+ "Chelsea": {
+  "manager": "José Mourinho",
+  "captain": "John Terry",
+  "kit": "Adidas",
+  "sponsor": "Samsung Mobile"
+ },
+ "Everton": {
+  "manager": "David Moyes",
+  "captain": "Phil Neville",
+  "kit": "Umbro",
+  "sponsor": "Chang"
+ },
+ "Fulham": {
+  "manager": "Lawrie Sanchez",
+  "captain": "Brian McBride",
+  "kit": "Airness",
+  "sponsor": "Pipex"
+ },
+ "Liverpool": {
+  "manager": "Rafael Benítez",
+  "captain": "Steven Gerrard",
+  "kit": "Adidas",
+  "sponsor": "Carlsberg"
+ },
+ "Manchester City": {
+  "manager": "Stuart Pearce",
+  "captain": "Richard Dunne",
+  "kit": "Reebok",
+  "sponsor": "Thomas Cook"
+ },
+ "Manchester United": {
+  "manager": "Sir Alex Ferguson",
+  "captain": "Gary Neville",
+  "kit": "Nike",
+  "sponsor": "AIG"
+ },
+ "Middlesbrough": {
+  "manager": "Gareth Southgate",
+  "captain": "George Boateng",
+  "kit": "Erreà",
+  "sponsor": "888.com"
+ },
+ "Newcastle United": {
+  "manager": "Nigel Pearson <small>(caretaker)</small>",
+  "captain": "Scott Parker",
+  "kit": "Adidas",
+  "sponsor": "Northern Rock"
+ },
+ "Portsmouth": {
+  "manager": "Harry Redknapp",
+  "captain": "Dejan Stefanović",
+  "kit": "Jako",
+  "sponsor": "Oki"
+ },
+ "Reading": {
+  "manager": "Steve Coppell",
+  "captain": "Graeme Murty",
+  "kit": "Puma",
+  "sponsor": "Kyocera"
+ },
+ "Sheffield United": {
+  "manager": "Neil Warnock",
+  "captain": "Chris Morgan",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Capital One"
+ },
+ "Tottenham Hotspur": {
+  "manager": "Martin Jol",
+  "captain": "Ledley King",
+  "kit": "Puma",
+  "sponsor": "Mansion.com"
+ },
+ "Watford": {
+  "manager": "Aidy Boothroyd",
+  "captain": "Gavin Mahon",
+  "kit": "Diadora",
+  "sponsor": "loans.co.uk"
+ },
+ "West Ham United": {
+  "manager": "Alan Curbishley",
+  "captain": "Nigel Reo-Coker",
+  "kit": "Reebok",
+  "sponsor": "Jobserve"
+ },
+ "Wigan Athletic": {
+  "manager": "Paul Jewell",
+  "captain": "Arjan De Zeeuw",
+  "kit": "JJB",
+  "sponsor": "JJB"
+ }
+}
