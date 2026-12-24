@@ -20,7 +20,8 @@ ALIAS = {'Ahly': 'Al-Ahly', 'Ahli': 'Al-Ahly', 'Zamalek': 'Zamalek', 'Ismaily': 
          'Ghazl Mehalla': 'Ghazl Al-Mehalla', 'Petrojet': 'Petrojet', 'Mokawloon': 'Mokawloon al-Arab',
          'Mokawleen': 'Mokawloon al-Arab', 'ENPPI': 'ENPPI', 'Masry': 'Al-Masry', 'Suez Cement': 'Suez Cement',
          'Tersana': 'Al-Tersana', 'Ittihad': 'Ittihad', 'Tanta': 'Tanta', 'Assiut Petrol': 'Assiout Petroleum',
-         'Olympic': 'Olympic'}
+         'Olympic': 'Olympic', 'Haras Hodoud': 'Haras al-Hodoud', 'B Mehalla': 'Baladiyyat Al-Mehalla',
+         'Suez Cement': 'Asmant Suez'}
 
 RND = re.compile(r'^Round (\d+)\s*(?:\[(.+?)\])?\s*$')
 DATE = re.compile(r'^\[(.+?)\]\s*$')
@@ -35,7 +36,7 @@ for ln in seg:
     m = RND.match(t)
     if m:
         cur = {'round': int(m.group(1)), 'dates': [m.group(2)] if m.group(2) else [], 'matches': []}
-        rounds.append(cur); date = ''; last = None
+        rounds.append(cur); date = m.group(2) or ''; last = None
         continue
     if cur is None:
         continue
@@ -46,7 +47,18 @@ for ln in seg:
         if last is not None and t.startswith('['):
             last['sc'] = (last['sc'] + ' ' + t.strip('[]').strip()).strip()
         continue
-    mm = MATCH.match(ln.rstrip()) or MATCH2.match(ln.rstrip())
+    awd = re.match(r'^(\S.*?)\s+awd\s+(\S.*?)\s+\[(.+)$', ln.rstrip())
+    if awd:
+        h, a, note = awd.group(1).strip(), awd.group(2).strip(), awd.group(3).strip()
+        g = re.search(r'awarded (\d+)-(\d+)', note)
+        hs, as_ = (int(g.group(1)), int(g.group(2))) if g else (0, 0)
+        last = {'h': ALIAS.get(h, h), 'a': ALIAS.get(a, a), 'hs': hs, 'as_': as_, 'hg': hs, 'ag': as_,
+                'date': date, 'd': date, 'sc': '', 'scorers': '', 'att': '',
+                'note': note}
+        cur['matches'].append(last)
+        continue
+    t2 = re.sub(r'\s+(due to .*|\].*)$', '', ln.rstrip())
+    mm = MATCH.match(t2) or MATCH2.match(t2)
     if mm:
         h, hs, as_, a = mm.groups()
         last = {'h': ALIAS.get(h.strip(), h.strip()), 'a': ALIAS.get(a.strip(), a.strip()),
