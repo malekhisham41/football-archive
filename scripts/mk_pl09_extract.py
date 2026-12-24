@@ -1,0 +1,7 @@
+lines = open('/workspace/src/eng09.txt', encoding='latin-1').read().split('\n')
+st = next(i for i, l in enumerate(lines) if l.strip() == 'Premiership')
+en = next(i for i, l in enumerate(lines) if i > st and l.strip().startswith('FA Cup 2008/09'))
+open('/workspace/src/pl09.txt', 'w').write('\n'.join(lines[st:en]))
+print('pl09 lines', en - st)
+print(sum(1 for l in lines[st:en] if l.strip().startswith('Round ')), 'round headers')
+print('\n'.join(lines[st:st + 6]))
