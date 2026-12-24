@@ -2677,6 +2677,98 @@ def build_africa_cups():
 
 
 
+
+def build_wc_2002():
+    """FIFA World Cup 2002, Korea and Japan."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "wc2002.json")))
+    ms, tables = d["matches"], d["tables"]
+
+    def row(m):
+        sc = ""
+        if m["hsc"]: sc += f'{esc(m["h"])}: {esc(m["hsc"])}'
+        if m["asc"]: sc += ("; " if sc else "") + f'{esc(m["a"])}: {esc(m["asc"])}'
+        lab = f'{m["date"]} &#183; {esc(m["city"])}'
+        if m["att"]: lab += " &#183; " + m["att"]
+        return _legrow(lab, m["h"].title(), m["a"].title(), m["hs"], m["as_"], sc)
+
+    def table(t):
+        rows = ""
+        for x in t:
+            gd = x["gf"] - x["ga"]
+            rows += (f'<tr><td class="ps">{x["pos"]}</td><td class="l"><span class="cnm">{crest(x["team"].title(), root="../")}'
+                     f'<span>{esc(x["team"].title())}</span></span></td><td>{x["p"]}</td><td>{x["w"]}</td><td>{x["d"]}</td>'
+                     f'<td>{x["l"]}</td><td>{x["gf"]}</td><td>{x["ga"]}</td><td>{gd:+d}</td><td class="pts">{x["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Team</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>' + rows + '</tbody></table>')
+
+    parts, no = "", 2
+    for g in "ABCDEFGH":
+        key = "Group " + g
+        gm = [m for m in ms if m["sect"] == key]
+        parts += (f'<div class="sec-head" id="g{g.lower()}"><div class="no">{no:02d}</div><h2>Group {g}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(gm)} matches</div></div>'
+                  + table(tables[key]) + '<div class="ko-div">Matches</div>' + "".join(row(m) for m in gm))
+        no += 1
+    for key, label in (("1/8 Finals", "Round of 16"), ("Quarterfinals", "Quarter-finals"),
+                       ("Semifinals", "Semi-finals"), ("Third Place Match", "Third place"), ("Final", "The final")):
+        gm = [m for m in ms if m["sect"] == key]
+        if not gm: continue
+        parts += (f'<div class="sec-head" id="ko{no}"><div class="no">{no:02d}</div><h2>{label}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(gm)} matches</div></div>'
+                  + '<div class="ko-div">Results</div>' + "".join(row(m) for m in gm))
+        no += 1
+
+    fin = [m for m in ms if m["sect"] == "Final"][0]
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; International Stadium Yokohama &#183; 30 June 2002 &#183; 69,029</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Germany</span>{crest("Germany", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">0&#8211;2</div>
+        <div class="fc-t">{crest("Brazil", root="../", cls="fc-cr")}<span>Brazil</span></div>
+      </div>
+      <div class="fc-sub">Brazil's fifth World Cup, and Ronaldo's tournament</div>
+      <div class="fc-goals"><span></span><span>Ronaldo 67&#8242;, 79&#8242;</span></div>
+    </div>"""
+
+    facts = [("Teams", "32"), ("Matches", str(len(ms))), ("Dates", "31 May — 30 June 2002"),
+             ("Hosts", "Korea and Japan"), ("Champions", "Brazil")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2001-02.html">Season 2001/02</a> <span>/</span> <a href="../season-2001-02.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>International</span></div>
+  <h1>World<br>Cup</h1>
+  <div class="comp-sub">Korea and Japan &#183; 32 teams &#183; 64 matches &#183; 31 May — 30 June 2002</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Yokohama &#183; 30 June 2002</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Brazil won their fifth World Cup with two second-half goals from Ronaldo, the first after Oliver Kahn spilled Rivaldo's shot, and he finished the tournament with eight goals. Germany had reached the final with three 1&#8211;0 wins in the knockout rounds and lost Michael Ballack to suspension for the final itself. It was the first World Cup in Asia, and the first with two host countries.</p>
+
+  {parts}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>All 64 matches with date, city, attendance, score and scorers, and all eight final group tables. The tables come from the source as printed and have not been recomputed from the matches here. Not carried: line-ups (the source prints both teams and the cards for every match, and they are the next thing to go on this page), and video &#8212; no watch link is published until one is opened and checked against the fixture and score.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, venue, attendance and scorer from the RSSSF archive of the 2002 World Cup match details. Single source &#8212; not yet cross-checked match by match against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2001/02</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2001-02.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("World Cup 2002 — Anno Zero", body, root="../", active="season",
+               nav_season="season-2001-02.html", nav_label="Season 2001/02",
+               foot_season=FOOT_2001, foot_src=SRC_2001)
+    open(os.path.join(OUT, "c", "world-cup-2002.html"), "w").write(doc)
+    print("world cup 2002 built:", len(ms), "matches")
+
+
 def build_uefa_2002():
     """UEFA Cup 2001/02 - Feyenoord at De Kuip."""
     import json
@@ -3990,7 +4082,7 @@ SEASON2_COMPS = [
   ("League Cup", "England", "93 matches &#183; first round to the final", "open", "c/league-cup-2001-02.html"),
   ("Copa del Rey", "Spain", "81 clubs &#183; preliminary round to the final", "open", "c/copa-del-rey-2001-02.html"),
   ("UEFA Cup", "Europe", "143 ties &#183; qualifying round to the final", "open", "c/uefa-cup-2001-02.html"),
-  ("World Cup 2002", "Korea and Japan", "Not built yet", "mapped", ""),
+  ("World Cup 2002", "Korea and Japan", "32 teams &#183; 64 matches", "open", "c/world-cup-2002.html"),
   ("AFCON 2002", "Mali", "Not built yet", "mapped", ""),
 ]
 
@@ -4271,5 +4363,5 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
