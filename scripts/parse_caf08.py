@@ -69,7 +69,7 @@ while i < len(seg):
         i += 1
         continue
     if cur_group is not None:
-        gm = re.match(r'^([A-Z][a-z]{2})\s+(\d{1,2}):\s*(.+?)\s+(\d+)-(\d+)\s*$', t)
+        gm = re.match(r'^([A-Z][a-z]{2})\s+(\d{1,2}):\s*(.+?)\s+(\d+)-(\d+)[a-z*]?\s*$', t)
         if gm:
             body = gm.group(3)
             cur_group['matches'].append({'date': gm.group(1) + ' ' + gm.group(2), 'raw': body,
@@ -81,6 +81,14 @@ while i < len(seg):
             cur_group['table'].append({'pos': int(tb.group(1)), 'team': tb.group(2).strip(), 'p': int(tb.group(3)),
                                        'w': int(tb.group(4)), 'd': int(tb.group(5)), 'l': int(tb.group(6)),
                                        'gf': int(tb.group(7)), 'ga': int(tb.group(8)), 'pts': int(tb.group(9))})
+            i += 1
+            continue
+    if cur is not None and ' w/o' in t and re.search(r'\bw/o\b', t):
+        f = re.split(r'\s{2,}', t.strip())
+        if len(f) >= 4:
+            cur['ties'].append({'h': f[0], 'hc': f[1], 'a': f[2], 'ac': f[3], 'l1': '', 'l2': '',
+                                'agg': 'walkover', 'sc1': '', 'sc2': '',
+                                'note': 'the source records this tie as a walkover; its footnote says Al-Tahrir withdrew before the first leg'})
             i += 1
             continue
     if cur is not None:
@@ -96,6 +104,9 @@ while i < len(seg):
     i += 1
 
 
+ALIAS = {'dynamo': 'Dynamos (Harare)'}
+
+
 def norm(n):
     n = unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z]', '', n.split('(')[0].lower())
@@ -105,6 +116,9 @@ def norm(n):
 for g in groups:
     tn = [r['team'] for r in g['table']]
     keys = {norm(t2): t2 for t2 in tn}
+    for short, full in ALIAS.items():
+        if full in tn:
+            keys[short] = full
     for m in g['matches']:
         body = m.get('raw', '')
         best = None

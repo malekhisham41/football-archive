@@ -431,6 +431,18 @@
      "note": ""
     },
     {
+     "h": "Al-Ahly (Cairo)",
+     "hc": "Egy",
+     "a": "Al-Tahrir",
+     "ac": "Eri",
+     "l1": "",
+     "l2": "",
+     "agg": "walkover",
+     "sc1": "",
+     "sc2": "",
+     "note": "the source records this tie as a walkover; its footnote says Al-Tahrir withdrew before the first leg"
+    },
+    {
      "h": "Platinum Stars",
      "hc": "SAf",
      "a": "US Stade Tamponnaise",
@@ -623,8 +635,8 @@
     {
      "date": "Aug 17",
      "raw": "Al-Ahly (Cairo)-Dynamo",
-     "h": "Al-Ahly (Cairo)-Dynamo",
-     "a": "?",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Dynamos (Harare)",
      "hg": 2,
      "ag": 1,
      "sc": ""
@@ -672,6 +684,15 @@
      "a": "Zamalek (Cairo)",
      "hg": 1,
      "ag": 0,
+     "sc": ""
+    },
+    {
+     "date": "Sep 21",
+     "raw": "Al-Ahly (Cairo)-ASEC",
+     "h": "Al-Ahly (Cairo)",
+     "a": "ASEC (Abidjan)",
+     "hg": 2,
+     "ag": 2,
      "sc": ""
     }
    ],
@@ -813,6 +834,15 @@
      "a": "Al-Hilal (Omdurman)",
      "hg": 4,
      "ag": 1,
+     "sc": ""
+    },
+    {
+     "date": "Sep 19",
+     "raw": "Al-Hilal (Omdurman)-TP Mazembe",
+     "h": "Al-Hilal (Omdurman)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hg": 2,
+     "ag": 2,
      "sc": ""
     },
     {
