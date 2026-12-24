@@ -1,0 +1,1733 @@
+[
+ {
+  "name": "1st Round",
+  "matches": [
+   {
+    "date": "Sat Nov 16",
+    "h": "Farnborough Town",
+    "a": "Harrogate Town",
+    "hd": "FC",
+    "ad": "NP",
+    "score": "5-1",
+    "sc": "Baptiste 2,35,Taggart 6,Charlery 13,L Piper 21;Hunter 11",
+    "att": "1,090",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Tiverton T",
+    "a": "Crawley T",
+    "hd": "DP",
+    "ad": "DP",
+    "score": "1-1",
+    "sc": "Pears 18; McDonnell 36",
+    "att": "1,840",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Dover",
+    "a": "Oxford Utd",
+    "hd": "DP",
+    "ad": "3",
+    "score": "0-1",
+    "sc": "Oldfield 22",
+    "att": "4,186",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Northwich Victoria",
+    "a": "Scunthorpe Utd",
+    "hd": "FC",
+    "ad": "3",
+    "score": "0-3",
+    "sc": "Torpey 38,48,72p",
+    "att": "1,724",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Bury",
+    "a": "Plymouth Argyle",
+    "hd": "3",
+    "ad": "2",
+    "score": "0-3",
+    "sc": "Evans 19,Nelson og 32,Wotton 86",
+    "att": "2,987",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Wycombe W",
+    "a": "Brentford",
+    "hd": "2",
+    "ad": "2",
+    "score": "2-4",
+    "sc": "Rammell 12,Brown 26; O'Connor 3,Somner 9,Vine 42,52",
+    "att": "5,673",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Yeovil",
+    "a": "Cheltenham T",
+    "hd": "FC",
+    "ad": "2",
+    "score": "0-2",
+    "sc": "Alsop 8,Devaney 64",
+    "att": "6,455",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Hull City",
+    "a": "Macclesfield T",
+    "hd": "3",
+    "ad": "3",
+    "score": "0-3",
+    "sc": "Tipton 12,Lightbourne 27,Whitaker 76",
+    "att": "7,803",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "York City",
+    "a": "Swansea City",
+    "hd": "3",
+    "ad": "3",
+    "score": "P-P",
+    "sc": "",
+    "att": "",
+    "note": "Postponed due to waterlogged pitch"
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Chesterfield",
+    "a": "Morecambe",
+    "hd": "2",
+    "ad": "FC",
+    "score": "1-2",
+    "sc": "Davies 74; Elam 43,Thompson 90",
+    "att": "3,703",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Kidderminster H",
+    "a": "Rushden & Diamonds",
+    "hd": "3",
+    "ad": "3",
+    "score": "2-2",
+    "sc": "Setchell og 58,Broughton 77; Duffy 45,71",
+    "att": "3,079",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Bournemouth",
+    "a": "Doncaster Rovers",
+    "hd": "3",
+    "ad": "FC",
+    "score": "2-1",
+    "sc": "Thomas 38,Elliott 73; Gill 71",
+    "att": "5,371",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Dag. & Redbridge",
+    "a": "Havant & Waterlooville",
+    "hd": "FC",
+    "ad": "DP",
+    "score": "3-2",
+    "sc": "McDougald 14,Shipp 18,24; Haughton 21,27",
+    "att": "1,546",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Team Bath",
+    "a": "Mansfield T",
+    "hd": "WP",
+    "ad": "2",
+    "score": "2-4",
+    "sc": "Heiniger 71,Kamara-Taylor 83; Lawrence 19,36,Tisdale og 43,Christie 56",
+    "att": "5,469",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Swindon T",
+    "a": "Huddersfield T",
+    "hd": "2",
+    "ad": "2",
+    "score": "1-0",
+    "sc": "Gurney 85",
+    "att": "4,210",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Bristol Rovers",
+    "a": "Runcorn Halton",
+    "hd": "3",
+    "ad": "NP",
+    "score": "0-0",
+    "sc": "",
+    "att": "4,135",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Barnsley",
+    "a": "Blackpool",
+    "hd": "2",
+    "ad": "2",
+    "score": "1-4",
+    "sc": "Dyer 17; Hills 37,Murphy 49,Dalglish 50,Taylor 70",
+    "att": "6,857",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Leyton Orient",
+    "a": "Margate",
+    "hd": "3",
+    "ad": "FC",
+    "score": "1-1",
+    "sc": "Martin 25; Keister 42",
+    "att": "3,605",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Oldham Athletic",
+    "a": "Burton Albion",
+    "hd": "2",
+    "ad": "FC",
+    "score": "2-2",
+    "sc": "Low 18,Hall 90; Webster 42p,Dudley 59",
+    "att": "5,802",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Barrow",
+    "a": "Moor Green",
+    "hd": "NP",
+    "ad": "DP",
+    "score": "2-0",
+    "sc": "Holt 26,Salmon 49",
+    "att": "2,650",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Shrewsbury",
+    "a": "Stafford Rangers",
+    "hd": "3",
+    "ad": "DP",
+    "score": "4-0",
+    "sc": "Jemson 32,Wilding 39,74,J Tolley 89",
+    "att": "5,114",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Southend Utd",
+    "a": "Hartlepool Utd",
+    "hd": "3",
+    "ad": "3",
+    "score": "1-1",
+    "sc": "Lee og 3; Barron 23",
+    "att": "4,984",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Hereford",
+    "a": "Wigan Athletic",
+    "hd": "FC",
+    "ad": "2",
+    "score": "0-1",
+    "sc": "Green 90",
+    "att": "4,005",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Port Vale",
+    "a": "Crewe Alexandra",
+    "hd": "2",
+    "ad": "2",
+    "score": "0-1",
+    "sc": "Ashton 85",
+    "att": "5,507",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Scarborough",
+    "a": "Cambridge Utd",
+    "hd": "FC",
+    "ad": "3",
+    "score": "0-0",
+    "sc": "",
+    "att": "2,084",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Stevenage",
+    "a": "Hastings Utd",
+    "hd": "FC",
+    "ad": "DP",
+    "score": "1-0",
+    "sc": "Howell 6",
+    "att": "1,821",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Colchester Utd",
+    "a": "Chester City",
+    "hd": "2",
+    "ad": "FC",
+    "score": "0-1",
+    "sc": "Tate 83",
+    "att": "2,901",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Torquay Utd",
+    "a": "Boreham Wood",
+    "hd": "3",
+    "ad": "RP",
+    "score": "5-0",
+    "sc": "Russell 6p,Gritton 43,62,Osei-Kuffour 76,Fowler 89",
+    "att": "2,739",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Vauxhall Motors",
+    "a": "Queens Park Rangers",
+    "hd": "NP",
+    "ad": "2",
+    "score": "0-0",
+    "sc": "",
+    "att": "3,507",
+    "note": "played at Chester City on police advice"
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Slough T",
+    "a": "Harrogate Railway",
+    "hd": "R1N",
+    "ad": "NCP",
+    "score": "1-2",
+    "sc": "Bubb 30; Smith 53,Davey 68",
+    "att": "1,687",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Carlisle Utd",
+    "a": "Lincoln City",
+    "hd": "3",
+    "ad": "3",
+    "score": "2-1",
+    "sc": "Foran 56,Farrell 67; Futcher 87",
+    "att": "4,388",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Heybridge Swifts",
+    "a": "Bristol City",
+    "hd": "RP",
+    "ad": "2",
+    "score": "0-7",
+    "sc": "Roberts 16,40,Tinnion 40p,Murray 45,61,Lita 66,82",
+    "att": "2,046",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Rochdale",
+    "a": "Peterborough Utd",
+    "hd": "3",
+    "ad": "2",
+    "score": "3-2",
+    "sc": "Connor 3,Platt 12,Beech 61; Fenn 83,A Clarke 88",
+    "att": "2,566",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Wrexham",
+    "a": "Darlington",
+    "hd": "3",
+    "ad": "3",
+    "score": "0-2",
+    "sc": "Conlon 59,Liddle 70",
+    "att": "3,442",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Luton T",
+    "a": "Guiseley",
+    "hd": "2",
+    "ad": "N1",
+    "score": "4-0",
+    "sc": "Spring 3,Brkovic 45,65,Thorpe 45",
+    "att": "5,248",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Southport",
+    "a": "Notts County",
+    "hd": "FC",
+    "ad": "2",
+    "score": "4-2",
+    "sc": "Pickford 43,60,Thomson 75,Lane 90; Allsopp 8,41",
+    "att": "3,519",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Tranmere Rovers",
+    "a": "Cardiff City",
+    "hd": "2",
+    "ad": "2",
+    "score": "2-2",
+    "sc": "Barlow 7,Haworth 62; Collins 34,Kavanagh 44",
+    "att": "5,592",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Northampton T",
+    "a": "Boston Utd",
+    "hd": "2",
+    "ad": "3",
+    "score": "3-2",
+    "sc": "Harsley 10,Gabbiadini 35,Asamoah 68; Battersby 56p,Higgins 82",
+    "att": "4,373",
+    "note": ""
+   },
+   {
+    "date": "Sat Nov 16",
+    "h": "Stockport County",
+    "a": "St Albans City",
+    "hd": "2",
+    "ad": "RP",
+    "score": "4-1",
+    "sc": "Beckett 24,Fradin 42,Burgess 57p,80; Browne 68",
+    "att": "3,303",
+    "note": ""
+   },
+   {
+    "date": "Sun Nov 17",
+    "h": "Forest Green",
+    "a": "Exeter City",
+    "hd": "FC",
+    "ad": "3",
+    "score": "0-0",
+    "sc": "",
+    "att": "2,147",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "1st Round Replay",
+  "matches": [
+   {
+    "date": "Tue Nov 26",
+    "h": "York City",
+    "a": "Swansea City",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Duffield 21,88; Murphy 80",
+    "att": "2,948",
+    "note": ""
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Cambridge Utd",
+    "a": "Scarborough",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Wanless 31, Hotte og 97; Jordan 90",
+    "att": "3,373",
+    "note": "after extra time"
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Cardiff",
+    "a": "Tranmere",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Campbell 60,Collins 68; Mellon 45",
+    "att": "6,583",
+    "note": ""
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Crawley",
+    "a": "Tiverton",
+    "hd": "",
+    "ad": "",
+    "score": "3-2",
+    "sc": "McDonnell 66,80,Bagnall 87; Pears 8,64",
+    "att": "3,907",
+    "note": ""
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Exeter",
+    "a": "Forest Green",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Sheldon 25,Lock 85; Richardson 20",
+    "att": "2,951",
+    "note": ""
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Hartlepool",
+    "a": "Southend",
+    "hd": "",
+    "ad": "",
+    "score": "1-2",
+    "sc": "Richardson 63; Bramble 88,Cort 89",
+    "att": "4,080",
+    "note": ""
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Margate",
+    "a": "Leyton Orient",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Keister 51p",
+    "att": "2,048",
+    "note": ""
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "QPR",
+    "a": "Vauxhall Motors",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Thomson 18; Brazier 22",
+    "att": "5,336",
+    "note": "aet 3-4pens"
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Runcorn",
+    "a": "Bristol Rovers",
+    "hd": "",
+    "ad": "",
+    "score": "1-3",
+    "sc": "Barrett og 19; Grazioli 17,Carlisle 108,Gilroy 119",
+    "att": "2,444",
+    "note": "after extra time"
+   },
+   {
+    "date": "Tue Nov 26",
+    "h": "Rushden",
+    "a": "Kidderminster",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Duffy 36,Wardley 67; Broughton 73",
+    "att": "3,391",
+    "note": ""
+   },
+   {
+    "date": "Wed Nov 27",
+    "h": "Burton",
+    "a": "Oldham",
+    "hd": "",
+    "ad": "",
+    "score": "2-2",
+    "sc": "Moore 84,110; Wijnhard 50,Eyres 116",
+    "att": "3,416",
+    "note": "aet 4-5pens"
+   }
+  ]
+ },
+ {
+  "name": "2nd Round",
+  "matches": [
+   {
+    "date": "Sat Dec 7",
+    "h": "Morecambe",
+    "a": "Chester",
+    "hd": "",
+    "ad": "",
+    "score": "3-2",
+    "sc": "Bentley 28,45,Rigoglioso 57; Bolland 25,Clare 42",
+    "att": "4,293",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Shrewsbury",
+    "a": "Barrow",
+    "hd": "",
+    "ad": "",
+    "score": "3-1",
+    "sc": "Van Blerk 7,Jemson 19,76; Housham 60",
+    "att": "4,210",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Darlington",
+    "a": "Stevenage",
+    "hd": "",
+    "ad": "",
+    "score": "4-1",
+    "sc": "Hodgson 2,Offiong 38,63,Conlon 46; Howell 4",
+    "att": "3,351",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Oldham",
+    "a": "Cheltenham",
+    "hd": "",
+    "ad": "",
+    "score": "1-2",
+    "sc": "Haining 83; Yates 17,Brayson 20",
+    "att": "4,416",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Macclesfield",
+    "a": "Vauxhall Motors",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Lightbourne 82,Tipton 90",
+    "att": "2,972",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Cambridge",
+    "a": "Northampton",
+    "hd": "",
+    "ad": "",
+    "score": "2-2",
+    "sc": "Tann 5,45; Stamp 55,Hargreaves 83",
+    "att": "5,076",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Exeter",
+    "a": "Rushden",
+    "hd": "",
+    "ad": "",
+    "score": "3-1",
+    "sc": "McConnell 20,Walker 62p,Moor 85; Lowe 71",
+    "att": "2,277",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Southport",
+    "a": "Farnborough",
+    "hd": "",
+    "ad": "",
+    "score": "0-3",
+    "sc": "L Piper 26,Carroll 39,Green 76",
+    "att": "2,534",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Crawley",
+    "a": "Dagenham & Redbridge",
+    "hd": "",
+    "ad": "",
+    "score": "1-2",
+    "sc": "McDonnell 3; McDougald 26,Janney 88",
+    "att": "4,516",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Bristol R",
+    "a": "Rochdale",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Allen 73; Platt 6",
+    "att": "4,369",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Wigan",
+    "a": "Luton",
+    "hd": "",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Ellington 37,64,Flynn 86",
+    "att": "4,544",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Stockport",
+    "a": "Plymouth",
+    "hd": "",
+    "ad": "",
+    "score": "0-3",
+    "sc": "Stonebridge 9,Friio 14,Wotton 72p",
+    "att": "3,571",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Southend",
+    "a": "Bournemouth",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Rawle 53; Broadhurst 41",
+    "att": "5,721",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "York",
+    "a": "Brentford",
+    "hd": "",
+    "ad": "",
+    "score": "1-2",
+    "sc": "Bullock 63; McCammon 35,Hunt 87",
+    "att": "3,517",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Margate",
+    "a": "Cardiff",
+    "hd": "",
+    "ad": "",
+    "score": "0-3",
+    "sc": "Thorne 28,Boland 34,Fortune-West 88",
+    "att": "1,362",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Scunthorpe",
+    "a": "Carlisle",
+    "hd": "",
+    "ad": "",
+    "score": "0-0",
+    "sc": "",
+    "att": "3,590",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Blackpool",
+    "a": "Torquay",
+    "hd": "",
+    "ad": "",
+    "score": "3-1",
+    "sc": "Hazell og 21,Taylor 56,Murphy 90; Gritton 8",
+    "att": "5,014",
+    "note": ""
+   },
+   {
+    "date": "Sat Dec 7",
+    "h": "Crewe",
+    "a": "Mansfield",
+    "hd": "",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Rix 6,Brammer 63p,Ashton 78",
+    "att": "4,563",
+    "note": ""
+   },
+   {
+    "date": "Sun Dec 8",
+    "h": "Harrogate Railway",
+    "a": "Bristol C",
+    "hd": "",
+    "ad": "",
+    "score": "1-3",
+    "sc": "Davy 78; Walker og 20,Murray 53,Roberts 90",
+    "att": "3,500",
+    "note": ""
+   },
+   {
+    "date": "Sun Dec 8",
+    "h": "Oxford",
+    "a": "Swindon",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Louis 65",
+    "att": "11,645",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "2nd Round Replay",
+  "matches": [
+   {
+    "date": "Tue Dec 17",
+    "h": "Northampton",
+    "a": "Cambridge",
+    "hd": "",
+    "ad": "",
+    "score": "0-1",
+    "sc": "Riza 79",
+    "att": "4,591",
+    "note": ""
+   },
+   {
+    "date": "Tue Dec 17",
+    "h": "Rochdale",
+    "a": "Bristol R",
+    "hd": "",
+    "ad": "",
+    "score": "3-2",
+    "sc": "Platt 35,Connor 48,McCourt 80; Barrett 19,Tait 51",
+    "att": "2,206",
+    "note": ""
+   },
+   {
+    "date": "Tue Dec 17",
+    "h": "Bournemouth",
+    "a": "Southend",
+    "hd": "",
+    "ad": "",
+    "score": "3-2",
+    "sc": "Fletcher 39,Holmes 80,Browning 89; Bramble 42,Rawle 45",
+    "att": "5,456",
+    "note": ""
+   },
+   {
+    "date": "Mon Dec 23",
+    "h": "Carlisle",
+    "a": "Scunthorpe",
+    "hd": "",
+    "ad": "",
+    "score": "0-1",
+    "sc": "Carruthers 25",
+    "att": "6,809",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "3rd Round",
+  "matches": [
+   {
+    "date": "Sat Jan 4",
+    "h": "Arsenal",
+    "a": "Oxford Utd",
+    "hd": "P",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Bergkamp 15, McNiven 67og",
+    "att": "35,432",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Aston Villa",
+    "a": "Blackburn Rov",
+    "hd": "P",
+    "ad": "P",
+    "score": "1-4",
+    "sc": "Angel 41; Jansen 17, 60, Yorke 52,71",
+    "att": "23,884",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Blackpool",
+    "a": "Crystal Palace",
+    "hd": "",
+    "ad": "1",
+    "score": "1-2",
+    "sc": "Popovic 10og; Black 56, 64",
+    "att": "9,062",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Bolton Wand",
+    "a": "Sunderland",
+    "hd": "P",
+    "ad": "P",
+    "score": "1-1",
+    "sc": "Ricketts 18; Phillips 63",
+    "att": "10,123",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Bournemouth",
+    "a": "Crewe Alex",
+    "hd": "",
+    "ad": "",
+    "score": "0-0",
+    "sc": "",
+    "att": "7,252",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Brentford",
+    "a": "Derby County",
+    "hd": "",
+    "ad": "1",
+    "score": "1-0",
+    "sc": "Hunt 36",
+    "att": "8,709",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Cambridge Utd",
+    "a": "Millwall",
+    "hd": "",
+    "ad": "1",
+    "score": "1-1",
+    "sc": "Youngs 49; Claridge 60",
+    "att": "6,864",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Cardiff City",
+    "a": "Coventry City",
+    "hd": "",
+    "ad": "1",
+    "score": "2-2",
+    "sc": "Earnshaw 76, Campbell 90; Mills 27, McAllister 55p",
+    "att": "16,013",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Charlton Ath",
+    "a": "Exeter City",
+    "hd": "P",
+    "ad": "",
+    "score": "3-1",
+    "sc": "Johansson 25, 61, Euell 72pen; Gala 49",
+    "att": "18,107",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Chelsea",
+    "a": "Middlesbrough",
+    "hd": "P",
+    "ad": "P",
+    "score": "1-0",
+    "sc": "Stanic 39",
+    "att": "29,796",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Darlington",
+    "a": "Farnborough",
+    "hd": "",
+    "ad": "",
+    "score": "2-3",
+    "sc": "Nicholls 13, Clark 37; Baptiste 10, Carroll 19, 60",
+    "att": "4,260",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Grimsby Town",
+    "a": "Burnley",
+    "hd": "1",
+    "ad": "1",
+    "score": "2-2",
+    "sc": "Cooke 57pen, Mansaram 87; A Moore 14, Weller 18",
+    "att": "5,350",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Ipswich Town",
+    "a": "Morecambe",
+    "hd": "1",
+    "ad": "",
+    "score": "4-0",
+    "sc": "Clapham 2, D Bent 65, 77, Ambrose 75",
+    "att": "18,529",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Leicester City",
+    "a": "Bristol City",
+    "hd": "1",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Elliott 45, Dickov 75",
+    "att": "25,858",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Macclesfield",
+    "a": "Watford",
+    "hd": "",
+    "ad": "1",
+    "score": "0-2",
+    "sc": "Helguson 24, Pennant 61",
+    "att": "4,244",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Manchester Utd",
+    "a": "Portsmouth",
+    "hd": "P",
+    "ad": "1",
+    "score": "4-1",
+    "sc": "Van Nistelrooy 5p, 81p, Beckham 17, Scholes 90; Stone 39",
+    "att": "67,222",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Plymouth Arg",
+    "a": "Dagenham and Red",
+    "hd": "",
+    "ad": "",
+    "score": "2-2",
+    "sc": "Stonebridge 44, Wotton 81; Terry 13, McDougald 67",
+    "att": "11,885",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Preston NE",
+    "a": "Rochdale",
+    "hd": "1",
+    "ad": "",
+    "score": "1-2",
+    "sc": "Anderson 48; McEvilly 39, Simpson 54",
+    "att": "8,762",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Rotherham",
+    "a": "Wimbledon",
+    "hd": "1",
+    "ad": "1",
+    "score": "0-3",
+    "sc": "Shipperley 36, McAnuff 85, Morgan 90",
+    "att": "4,527",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Scunthorpe",
+    "a": "Leeds United",
+    "hd": "",
+    "ad": "P",
+    "score": "0-2",
+    "sc": "Viduka 32pen, Bakke 68",
+    "att": "8,328",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Sheffield United",
+    "a": "Cheltenham",
+    "hd": "1",
+    "ad": "",
+    "score": "4-0",
+    "sc": "Murphy 9, McGovern 20, Kabba 62, 84",
+    "att": "9,166",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Shrewsbury",
+    "a": "Everton",
+    "hd": "",
+    "ad": "P",
+    "score": "2-1",
+    "sc": "Jemson 38, 89; Alexandersson 60",
+    "att": "7,266",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Southampton",
+    "a": "Tottenham",
+    "hd": "P",
+    "ad": "P",
+    "score": "4-0",
+    "sc": "M Svensson 13, Tessem 50, A Svensson 56, Beattie 80",
+    "att": "25,589",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Stoke City",
+    "a": "Wigan Ath",
+    "hd": "1",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Greenacre 20, 67, Iwelumo 31",
+    "att": "9,618",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "Walsall",
+    "a": "Reading",
+    "hd": "1",
+    "ad": "1",
+    "score": "0-0",
+    "sc": "",
+    "att": "5,987",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "West Bromwich Alb",
+    "a": "Bradford City",
+    "hd": "P",
+    "ad": "1",
+    "score": "3-1",
+    "sc": "Dichio 4, 11, 19; Danks 79",
+    "att": "19,909",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 4",
+    "h": "West Ham",
+    "a": "Nottingham Forest",
+    "hd": "P",
+    "ad": "1",
+    "score": "3-2",
+    "sc": "Defoe 26, 83, Cole 61; Harewood 17, Reid 50",
+    "att": "29,612",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 5",
+    "h": "Fulham",
+    "a": "Birmingham City",
+    "hd": "P",
+    "ad": "P",
+    "score": "3-1",
+    "sc": "Sava 11, Goldbaek 23, Saha 46; John 90",
+    "att": "9,203",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 5",
+    "h": "Manchester City",
+    "a": "Liverpool",
+    "hd": "P",
+    "ad": "P",
+    "score": "0-1",
+    "sc": "Murphy 47p",
+    "att": "28,586",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 5",
+    "h": "Wolverhampton Wand",
+    "a": "Newcastle United",
+    "hd": "1",
+    "ad": "P",
+    "score": "3-2",
+    "sc": "Ince 6, Kennedy 28, Ndah 49; Jenas 40, Shearer 43p",
+    "att": "27,316",
+    "note": ""
+   },
+   {
+    "date": "Tue Jan 7",
+    "h": "Gillingham",
+    "a": "Sheffield Wednesday",
+    "hd": "1",
+    "ad": "1",
+    "score": "4-1",
+    "sc": "King 12, 18pen, Ipoua 41, Hope 75; Sibon 4",
+    "att": "6,434",
+    "note": ""
+   },
+   {
+    "date": "Tue Jan 14",
+    "h": "Norwich City",
+    "a": "Brighton HA",
+    "hd": "1",
+    "ad": "1",
+    "score": "3-1",
+    "sc": "Mulryne 57, 81, McVeigh 71; Pethick 49",
+    "att": "17,205",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "3rd Round Replay",
+  "matches": [
+   {
+    "date": "Tue Jan 14",
+    "h": "Burnley",
+    "a": "Grimsby Town",
+    "hd": "",
+    "ad": "",
+    "score": "4-0",
+    "sc": "I Moore 25, 90, Little 79, Blake 86p",
+    "att": "5,436",
+    "note": ""
+   },
+   {
+    "date": "Tue Jan 14",
+    "h": "Crewe Alex",
+    "a": "Bournemouth",
+    "hd": "",
+    "ad": "",
+    "score": "2-2",
+    "sc": "Jones 29, Sodje 120; Hayter 38, Fletcher 98",
+    "att": "4,540",
+    "note": "aet 1-3 pens"
+   },
+   {
+    "date": "Tue Jan 14",
+    "h": "Dagenham and Red",
+    "a": "Plymouth Arg",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Shipp 20, McDougald 85",
+    "att": "4,530",
+    "note": ""
+   },
+   {
+    "date": "Tue Jan 14",
+    "h": "Millwall",
+    "a": "Cambridge Utd",
+    "hd": "",
+    "ad": "",
+    "score": "3-2",
+    "sc": "Claridge 60pen, Robinson 70, Ifill 77; Kitson 58, Youngs 61",
+    "att": "7,031",
+    "note": ""
+   },
+   {
+    "date": "Tue Jan 14",
+    "h": "Reading",
+    "a": "Walsall",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Aranalde 32og; Wrack 7",
+    "att": "8,767",
+    "note": "aet 1-4 pens"
+   },
+   {
+    "date": "Tue Jan 14",
+    "h": "Sunderland",
+    "a": "Bolton Wand",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Arca 99, Proctor 100",
+    "att": "14,550",
+    "note": "after extra time"
+   },
+   {
+    "date": "Wed Jan 15",
+    "h": "Coventry City",
+    "a": "Cardiff City",
+    "hd": "",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Fowler 21, Holdsworth 57, Bothroyd 89",
+    "att": "11,997",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "4th Round",
+  "matches": [
+   {
+    "date": "Sat Jan 25",
+    "h": "Blackburn Rov",
+    "a": "Sunderland",
+    "hd": "",
+    "ad": "",
+    "score": "3-3",
+    "sc": "Cole 14,73,Yorke 90; Stewart 2,Proctor 52,Phillips 70",
+    "att": "14,315",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Brentford",
+    "a": "Burnley",
+    "hd": "",
+    "ad": "",
+    "score": "0-3",
+    "sc": "Blake 52, Cook 86, Little 89",
+    "att": "9,563",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Farnborough",
+    "a": "Arsenal",
+    "hd": "",
+    "ad": "",
+    "score": "1-5",
+    "sc": "Baptiste 71; Campbell 19, Jeffers 23, 68, Bergkamp 74, Lauren 79",
+    "att": "35,108",
+    "note": "Switched to Arsenal for financial/organisational reasons"
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Gillingham",
+    "a": "Leeds Utd",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Sidibe 82; Smith 49",
+    "att": "11,093",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Norwich",
+    "a": "Dagenham and Red",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Abbey 90",
+    "att": "21,164",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Rochdale",
+    "a": "Coventry",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Connor 33, Griffiths 47",
+    "att": "9,156",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Sheffield Utd",
+    "a": "Ipswich Town",
+    "hd": "",
+    "ad": "",
+    "score": "4-3",
+    "sc": "Brown 19,64,Jagielka 31,Peschisolido 89; Miller 68p,D Bent 70,Gaardsoe 86",
+    "att": "12,757",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Southampton",
+    "a": "Millwall",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Davies 90; Claridge 17",
+    "att": "23,809",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Walsall",
+    "a": "Wimbledon",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Zdrilic 75",
+    "att": "6,693",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Watford",
+    "a": "West Bromwich Alb",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Helguson 80",
+    "att": "16,975",
+    "note": ""
+   },
+   {
+    "date": "Sat Jan 25",
+    "h": "Wolverhampton",
+    "a": "Leicester City",
+    "hd": "",
+    "ad": "",
+    "score": "4-1",
+    "sc": "Ndah 5, 45, Miller 51, 71; Dickov 29p",
+    "att": "28,164",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 26",
+    "h": "Crystal Palace",
+    "a": "Liverpool",
+    "hd": "",
+    "ad": "",
+    "score": "0-0",
+    "sc": "",
+    "att": "26,054",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 26",
+    "h": "Fulham",
+    "a": "Charlton Ath",
+    "hd": "",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Malbranque 59, 66pen, 87p",
+    "att": "12,203",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 26",
+    "h": "Manchester Utd",
+    "a": "West Ham",
+    "hd": "",
+    "ad": "",
+    "score": "6-0",
+    "sc": "Giggs 8, 29, Van Nistelrooy 49, 58, P Neville 50, Solskjaer 69",
+    "att": "67,181",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 26",
+    "h": "Shrewsbury",
+    "a": "Chelsea",
+    "hd": "",
+    "ad": "",
+    "score": "0-4",
+    "sc": "Zola 40, 75, Cole 53, Morris 80",
+    "att": "7,950",
+    "note": ""
+   },
+   {
+    "date": "Sun Jan 26",
+    "h": "Stoke City",
+    "a": "Bournemouth",
+    "hd": "",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Iwelumo 45pen, 51, Hoekstra 84",
+    "att": "12,004",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "4th Round Replay",
+  "matches": [
+   {
+    "date": "Tue Feb 4",
+    "h": "Leeds United",
+    "a": "Gillingham",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Viduka 11,Bakke 58; Ipoua 86",
+    "att": "29,355",
+    "note": ""
+   },
+   {
+    "date": "Wed Feb 5",
+    "h": "Liverpool",
+    "a": "Crystal Palace",
+    "hd": "",
+    "ad": "",
+    "score": "0-2",
+    "sc": "Gray 55,Henchoz og 79",
+    "att": "35,109",
+    "note": ""
+   },
+   {
+    "date": "Wed Feb 5",
+    "h": "Millwall",
+    "a": "Southampton",
+    "hd": "",
+    "ad": "",
+    "score": "1-2",
+    "sc": "Reid 37; Oakley 21,102",
+    "att": "10,197",
+    "note": "after extra time"
+   },
+   {
+    "date": "Wed Feb 5",
+    "h": "Sunderland",
+    "a": "Blackburn",
+    "hd": "",
+    "ad": "",
+    "score": "2-2",
+    "sc": "Phillips 10,McCann 79; Flitcroft 50,90",
+    "att": "15,745",
+    "note": "aet 3-0 pens"
+   }
+  ]
+ },
+ {
+  "name": "5th Round",
+  "matches": [
+   {
+    "date": "Sat Feb 15",
+    "h": "Manchester Utd",
+    "a": "Arsenal",
+    "hd": "",
+    "ad": "",
+    "score": "0-2",
+    "sc": "Edu 34,Wiltord 52",
+    "att": "67,209",
+    "note": ""
+   },
+   {
+    "date": "Sat Feb 15",
+    "h": "Sheffield Utd",
+    "a": "Walsall",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Mooney 37,Ndlovu 56",
+    "att": "17,510",
+    "note": ""
+   },
+   {
+    "date": "Sat Feb 15",
+    "h": "Southampton",
+    "a": "Norwich",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "A Svensson 71,Tessem 74",
+    "att": "31,103",
+    "note": ""
+   },
+   {
+    "date": "Sat Feb 15",
+    "h": "Sunderland",
+    "a": "Watford",
+    "hd": "",
+    "ad": "",
+    "score": "0-1",
+    "sc": "Smith 66p",
+    "att": "26,916",
+    "note": ""
+   },
+   {
+    "date": "Sun Feb 16",
+    "h": "Crystal P",
+    "a": "Leeds",
+    "hd": "",
+    "ad": "",
+    "score": "1-2",
+    "sc": "Gray 35; Kell 33,Kewell 73",
+    "att": "24,512",
+    "note": ""
+   },
+   {
+    "date": "Sun Feb 16",
+    "h": "Fulham",
+    "a": "Burnley",
+    "hd": "",
+    "ad": "",
+    "score": "1-1",
+    "sc": "Malbranque 45; Moore 4",
+    "att": "13,062",
+    "note": ""
+   },
+   {
+    "date": "Sun Feb 16",
+    "h": "Stoke City",
+    "a": "Chelsea",
+    "hd": "",
+    "ad": "",
+    "score": "0-2",
+    "sc": "Hasselbaink 52,Gronkjaer 76",
+    "att": "26,615",
+    "note": ""
+   },
+   {
+    "date": "Sun Feb 16",
+    "h": "Wolverhampton",
+    "a": "Rochdale",
+    "hd": "",
+    "ad": "",
+    "score": "3-1",
+    "sc": "Ndah 32,Miller 79,Proudlock 90; Melaugh 52",
+    "att": "23,921",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "5th Round Replay",
+  "matches": [
+   {
+    "date": "Wed 26 Feb",
+    "h": "Burnley",
+    "a": "Fulham",
+    "hd": "",
+    "ad": "",
+    "score": "3-0",
+    "sc": "Taylor 27,I Moore 35,Diallo 52",
+    "att": "11,635",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarter-finals",
+  "matches": [
+   {
+    "date": "Sat 8 Mar",
+    "h": "Arsenal",
+    "a": "Chelsea",
+    "hd": "",
+    "ad": "",
+    "score": "2-2",
+    "sc": "Jeffers 37,Henry 45; Terry 3,Lampard 84",
+    "att": "38,104",
+    "note": ""
+   },
+   {
+    "date": "Sun 9 Mar",
+    "h": "Sheffield Utd",
+    "a": "Leeds",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Kabba 78",
+    "att": "24,633",
+    "note": ""
+   },
+   {
+    "date": "Sun 9 Mar",
+    "h": "Watford",
+    "a": "Burnley",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Marsden 56,Butler og 81",
+    "att": "31,715",
+    "note": ""
+   },
+   {
+    "date": "Sun 9 Mar",
+    "h": "Southampton",
+    "a": "Wolves",
+    "hd": "",
+    "ad": "",
+    "score": "2-0",
+    "sc": "Smith 74,Glass 80",
+    "att": "20,336",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarter-finals Replay",
+  "matches": [
+   {
+    "date": "Tue Mar 25",
+    "h": "Chelsea",
+    "a": "Arsenal",
+    "hd": "",
+    "ad": "",
+    "score": "1-3",
+    "sc": "Terry 79; Terry og 25,Wiltord 33,Lauren 82",
+    "att": "41,456",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Semi-finals",
+  "matches": [
+   {
+    "date": "Sun 13 Apr",
+    "h": "Sheffield Utd",
+    "a": "Arsenal",
+    "hd": "",
+    "ad": "",
+    "score": "0-1",
+    "sc": "Ljungberg 34",
+    "att": "59,170",
+    "note": "at Old Trafford"
+   },
+   {
+    "date": "Sun 13 Apr",
+    "h": "Southampton",
+    "a": "Watford",
+    "hd": "",
+    "ad": "",
+    "score": "2-1",
+    "sc": "Ormerod 43,Robinson og 80; Gayle 88",
+    "att": "42,603",
+    "note": "at Villa Park"
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "matches": [
+   {
+    "date": "Sat May 17",
+    "h": "Arsenal",
+    "a": "Southampton",
+    "hd": "",
+    "ad": "",
+    "score": "1-0",
+    "sc": "Pires 38",
+    "att": "73,726",
+    "note": "at Millennium Stadium, Cardiff"
+   }
+  ]
+ }
+]
