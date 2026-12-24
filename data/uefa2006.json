@@ -1,0 +1,2584 @@
+{
+ "rounds": [
+  {
+   "name": "First Qualifying Phase",
+   "meta": "Jul 14 and 28",
+   "ties": [
+    {
+     "h": "Teuta Durrës",
+     "hc": "Alb",
+     "a": "iroki Brijeg",
+     "ac": "Bos",
+     "l1": "3-1",
+     "l2": "0-3",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "[Bledar Mancaku 32, 58, Daniel Xhafaj 48; Domagoj Abramovic 82]",
+     "sc2": "[Ivan Medvid 33, Hrvoje Erceg 42, Wagner Lago 70]"
+    },
+    {
+     "h": "Elbasani",
+     "hc": "Alb",
+     "a": "Vardar Skopje",
+     "ac": "Mac",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "[Klevis Dalipi 28; Ivan Trickovski 66]",
+     "sc2": ""
+    },
+    {
+     "h": "Bashkimi Kumanovo",
+     "hc": "Mac",
+     "a": "epce",
+     "ac": "Bos",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Mirza Mesic 80; Blagoja Gjurcevski 49]",
+     "sc2": ""
+    },
+    {
+     "h": "Ekranas Paneveys",
+     "hc": "Lit",
+     "a": "Cork City",
+     "ac": "Ire",
+     "l1": "0-2",
+     "l2": "1-0",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Roy O'Donovan 25, John O'Callaghan 90]",
+     "sc2": "[Arunas Klimavicius 59]"
+    },
+    {
+     "h": "ÍBV (Vestmannæyyjar)",
+     "hc": "Ice",
+     "a": "B 36 (Tórshavn)",
+     "ac": "Far",
+     "l1": "1-1",
+     "l2": "1-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "[Petur Sigurdsson 25; Bergur Midjord 7]",
+     "sc2": "[Allan Mørkøre 2, Bergur Midjord 59; Ian Jeffs 42]"
+    },
+    {
+     "h": "NSÍ (Runavík)",
+     "hc": "Far",
+     "a": "Metalurgs Liepaja",
+     "ac": "Lat",
+     "l1": "0-3",
+     "l2": "0-3",
+     "agg": "0-6",
+     "note": "",
+     "sc1": "[Jonstein Petersen 23og, Girts Karlsons 67, Kristaps Grebis 72]",
+     "sc2": "[Viktors Dobrecovs 4, 35, Oskars Klava 81]"
+    },
+    {
+     "h": "Etzella Ettelbruck",
+     "hc": "Lux",
+     "a": "Keflavík",
+     "ac": "Ice",
+     "l1": "0-4",
+     "l2": "0-2",
+     "agg": "0-6",
+     "note": "",
+     "sc1": "[Hördur Sveinsson 17, 59, 76, 80]",
+     "sc2": "[Hordur Sveinsson 75, Gunnar Hilmar Kristinsson 88]"
+    },
+    {
+     "h": "TVMK Tallinn",
+     "hc": "Est",
+     "a": "MyPa (Anjalankoski)",
+     "ac": "Fin",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Ingemar Teever 37; Tuomas Kuparinen 77]",
+     "sc2": "[Tomas Rimas 56]"
+    },
+    {
+     "h": "AC Allianssi (Vantaa)",
+     "hc": "Fin",
+     "a": "CS Pétange",
+     "ac": "Lux",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "[Justus Vajanne 34, Christopher Cleaver 42, Jon Poulsen 85]",
+     "sc2": "[Dejan Kefert 55; Jon Poulsen 63]"
+    },
+    {
+     "h": "UE Sant Julià",
+     "hc": "And",
+     "a": "Rapid Bucuresti",
+     "ac": "Rom",
+     "l1": "0-5",
+     "l2": "0-5",
+     "agg": "0-10",
+     "note": "",
+     "sc1": "[Daniel Niculae 10, 34, 66, Felix Alvarez 62og, Ciprian Vasilache 76]",
+     "sc2": "[Mugurel Buga 1, 14, 20, 29, Marius C. Maldarasanu 78]"
+    },
+    {
+     "h": "Banants Yerevan",
+     "hc": "Arm",
+     "a": "Lokomotivi Tbilisi",
+     "ac": "Geo",
+     "l1": "2-3",
+     "l2": "2-0",
+     "agg": "4-3",
+     "note": "",
+     "sc1": "[Aram Hakobyan 82, Tigran Gharabaghtsyan 89; George Alaverdashvili 41,",
+     "sc2": ""
+    },
+    {
+     "h": "Torpedo Kutaisi",
+     "hc": "Geo",
+     "a": "BATE Barysau",
+     "ac": "Bls",
+     "l1": "0-1",
+     "l2": "0-5",
+     "agg": "0-6",
+     "note": "",
+     "sc1": "[Aleksey Baga 26pen]",
+     "sc2": "[Dmitri Molosh 10, Aleksandr Lebedev 21, 37, Dmitri Rubnenko 39, 43]"
+    },
+    {
+     "h": "FK Baki",
+     "hc": "Aze",
+     "a": "MSK ilina",
+     "ac": "Svk",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "[Djeikhun Sultanov 78]",
+     "sc2": "[Peter Straka 7, Marian Ciovský 37, Branislav Labant 85; Andrejs tolcers 70]"
+    },
+    {
+     "h": "Esbjerg fB",
+     "hc": "Den",
+     "a": "Flora Tallinn",
+     "ac": "Est",
+     "l1": "1-2",
+     "l2": "6-0",
+     "agg": "7-2",
+     "note": "",
+     "sc1": "[Fredrik Berglund 90; Tomas Sirevicius 57, Andrey Sidorenkov 60]",
+     "sc2": "[Jakob Poulsen 15, Jan Kristiansen 16, Fredrik Berglund 23,"
+    },
+    {
+     "h": "Portadown",
+     "hc": "Nir",
+     "a": "Viking FK (Stavanger)",
+     "ac": "Nor",
+     "l1": "1-2",
+     "l2": "0-1",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "[Vincent Arkins 90+pen; Egil Østenstad 53pen, Peter Kopteff 79]",
+     "sc2": "[Nkosinathi Nhleko 57]"
+    },
+    {
+     "h": "Nistru Otaci",
+     "hc": "Mol",
+     "a": "Xazar Lenkoran",
+     "ac": "Aze",
+     "l1": "3-1",
+     "l2": "2-1",
+     "agg": "5-2",
+     "note": "",
+     "sc1": "[Florin Pancovici 12, Andrei Matiura 69pen, Alexandr Blajco 88; Zaur Ramazanov 25]",
+     "sc2": "[Samir Aliyev 73; Catalin Lichioiu 19, 41]"
+    },
+    {
+     "h": "Longford Town",
+     "hc": "Ire",
+     "a": "Carmarthen Town",
+     "ac": "Wal",
+     "l1": "2-0",
+     "l2": "1-5",
+     "agg": "3-5",
+     "note": "",
+     "sc1": "[Stephen Paisley 35, Barry Ferguson 54]",
+     "sc2": "[Daniel Thomas 16, 75, Gary Lloyd 49, 65pen, Nathan Cotterrall 80;"
+    },
+    {
+     "h": "Rhyl",
+     "hc": "Wal",
+     "a": "Atlantas Klaipeda",
+     "ac": "Lit",
+     "l1": "2-1",
+     "l2": "2-3",
+     "agg": "4-4",
+     "note": "",
+     "sc1": "[Lee Hunt 11, 70; Rimantas Zvingilas 77]",
+     "sc2": "[Dainius ernys 14pen, Aivaras Laurias 68, Andrius Petreikis 78;"
+    },
+    {
+     "h": "FC Vaduz",
+     "hc": "Lie",
+     "a": "Dacia Chisinau",
+     "ac": "Mol",
+     "l1": "2-0",
+     "l2": "0-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "[Steve Gohouri 33, Gaspar Odirlei De Souza Gaspar 72]",
+     "sc2": "[Vladimir Japalau 64]"
+    },
+    {
+     "h": "Linfield",
+     "hc": "Nir",
+     "a": "FK Ventspils",
+     "ac": "Lat",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "[Timothy Mouncey 6]",
+     "sc2": "[Aleksandr Rekhviashvili 39, Vits Rimkus 90+; Peter Thompson 8]"
+    },
+    {
+     "h": "Ferencváros",
+     "hc": "Hun",
+     "a": "MTZ-RIPA Minsk",
+     "ac": "Bls",
+     "l1": "0-2",
+     "l2": "2-1",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "[Hamlet Mkhitaryan 38, Vitali Tarashchik 90+]",
+     "sc2": "[Artyom Kontsevoy 48; Péter Lipcsei 45, Dénes Rósa 90]"
+    },
+    {
+     "h": "Omonia (Lefkosia)",
+     "hc": "Cyp",
+     "a": "Hibernians (Paola)",
+     "ac": "Mlt",
+     "l1": "3-0",
+     "l2": "3-0",
+     "agg": "6-0",
+     "note": "",
+     "sc1": "[Musawengosi Nguni 30, Jozef Kozlej 47, George Vakouftsis 85pen]",
+     "sc2": "[Vlatko Grozdanovski 5, 63, George Vakouftsis 44pen]"
+    },
+    {
+     "h": "FSV Mainz",
+     "hc": "Ger",
+     "a": "MIKA Ashtarak",
+     "ac": "Arm",
+     "l1": "4-0",
+     "l2": "0-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "[Petr Ruman 11, Benjamin Auer 36, 67, Nikolce Noveski 58]",
+     "sc2": ""
+    },
+    {
+     "h": "Domagnano",
+     "hc": "SMa",
+     "a": "Domzale",
+     "ac": "Sln",
+     "l1": "0-5",
+     "l2": "0-3",
+     "agg": "0-8",
+     "note": "",
+     "sc1": "[Dalibor Stevanovic 14, Janez Zavrl 47, Nikola Nikezic 63, 86, Ale Kacicnik 82]",
+     "sc2": "[Wilson Aparecido Xavier Junior Juninho 20, Nikola Nikezic 45+,"
+    },
+    {
+     "h": "Birkirkara",
+     "hc": "Mlt",
+     "a": "APOEL (Lefkosia)",
+     "ac": "Cyp",
+     "l1": "0-2",
+     "l2": "0-4",
+     "agg": "0-6",
+     "note": "",
+     "sc1": "[Stavros Georgiou 72, Sasa Jovanovic 80]",
+     "sc2": "[Alexandros Kaklamanos 38, 59, Marios Neophytou 53, Stavros Georgiou 90]"
+    }
+   ]
+  },
+  {
+   "name": "Second Qualifying Phase",
+   "meta": "Aug 11 and 25",
+   "ties": [
+    {
+     "h": "Halmstads BK",
+     "hc": "Swe",
+     "a": "Linfield",
+     "ac": "Nir",
+     "l1": "1-1",
+     "l2": "4-2",
+     "agg": "5-3",
+     "note": "",
+     "sc1": "[Andreas Johansson 32; Oran Kearney 73]",
+     "sc2": "[Timothy Mouncey 54, Glenn Ferguson 82; Gunnar Thorvaldsson 10,"
+    },
+    {
+     "h": "FC Midtjylland",
+     "hc": "Den",
+     "a": "B 36 (Tórshavn)",
+     "ac": "Far",
+     "l1": "2-1",
+     "l2": "2-2",
+     "agg": "4-3",
+     "note": "",
+     "sc1": "[Frank Kristensen 39, 71; Ingi Hojsted 79]",
+     "sc2": "[Bergur Midjord 3, Allan Mørkøre 85; Razak Pimpong 17, Dennis Soerensen 33]"
+    },
+    {
+     "h": "SK Brann (Bergen)",
+     "hc": "Nor",
+     "a": "AC Allianssi (Vantaa)",
+     "ac": "Fin",
+     "l1": "0-0",
+     "l2": "2-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "[Trond Fredrik Ludvigsen 62, Charlie Miller 87]",
+     "sc2": ""
+    },
+    {
+     "h": "Metalurgs Liepaja",
+     "hc": "Lat",
+     "a": "Racing Genk",
+     "ac": "Bel",
+     "l1": "2-3",
+     "l2": "0-3",
+     "agg": "2-6",
+     "note": "",
+     "sc1": "[Mindaugas Kalonas 16, Viktors Dobrecovs 83pen; Kevin Vanderbergh 47,",
+     "sc2": ""
+    },
+    {
+     "h": "Rhyl",
+     "hc": "Wal",
+     "a": "Viking FK (Stavanger)",
+     "ac": "Nor",
+     "l1": "0-1",
+     "l2": "1-2",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "[Peter Kopteff 19]",
+     "sc2": "[Nkostuathi Nhleko 7, 25; Christopher Adamson 35]"
+    },
+    {
+     "h": "MyPa (Anjalankoski)",
+     "hc": "Fin",
+     "a": "Dundee United",
+     "ac": "Sco",
+     "l1": "0-0",
+     "l2": "2-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "[ Mark Kerr 15, Colin Samuel 29; Adriano Muñoz 74pen, 81]",
+     "sc2": ""
+    },
+    {
+     "h": "FC København",
+     "hc": "Den",
+     "a": "Carmarthen Town",
+     "ac": "Wal",
+     "l1": "2-0",
+     "l2": "2-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "[Álvaro Santos 48, Michael Gravgaard 55]",
+     "sc2": "[Peter Møller 38, 40]"
+    },
+    {
+     "h": "FSV Mainz",
+     "hc": "Ger",
+     "a": "Keflavík",
+     "ac": "Ice",
+     "l1": "2-0",
+     "l2": "2-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "[Benjamin Auer 10, Christof Babatz 70pen]",
+     "sc2": "[Michael Thurk 26, Tom Geissler 85]"
+    },
+    {
+     "h": "Djurgårdens IF",
+     "hc": "Swe",
+     "a": "Cork City",
+     "ac": "Ire",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "[Patrick Amoah 80; Neale Fenn 8]",
+     "sc2": ""
+    },
+    {
+     "h": "Esbjerg fB",
+     "hc": "Den",
+     "a": "Tromsø IL",
+     "ac": "Nor",
+     "l1": "0-1",
+     "l2": "1-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "[Lars Strand 10]",
+     "sc2": "[Jerry Lucena 17]"
+    },
+    {
+     "h": "Krylia Sovetov Samara",
+     "hc": "Rus",
+     "a": "BATE Barysau",
+     "ac": "Bls",
+     "l1": "2-0",
+     "l2": "2-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "[Armando Baba Adamu 8, Andriy Husin 76pen]",
+     "sc2": "[Vitali Buliha 5, Sergey Vinogradov 50]"
+    },
+    {
+     "h": "FC Sopron",
+     "hc": "Hun",
+     "a": "Metalurh Donetsk",
+     "ac": "Ukr",
+     "l1": "0-3",
+     "l2": "1-2",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "[Serhiy Shyshchenko 52, Olexandr Oleksiienko 87, 90]",
+     "sc2": "[Olexandr Zotov 56, Olexandr Oleksiienko 90pen; Daniel Florea 88og]"
+    },
+    {
+     "h": "Grasshopper Club (Zürich)",
+     "hc": "Sui",
+     "a": "Wisla Plock",
+     "ac": "Pol",
+     "l1": "1-0",
+     "l2": "2-3",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "[Eduardo Ribeiro dos Santos 68]",
+     "sc2": "[Dariusz Gesior 35, 39, Sead Zilic 69; Antonio Dos Santos 30,"
+    },
+    {
+     "h": "Nistru Otaci",
+     "hc": "Mol",
+     "a": "Grazer AK",
+     "ac": "Aut",
+     "l1": "0-2",
+     "l2": "0-1",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "[Andreas Schrott 54, Anton Ehmann 57]",
+     "sc2": "[Zlatko Junuzovic 33]"
+    },
+    {
+     "h": "MSK ilina",
+     "hc": "Svk",
+     "a": "FK Austria Wien",
+     "ac": "Aut",
+     "l1": "1-2",
+     "l2": "2-2",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "[Ivan Barto 40; Filip Sebo 90+, Roland Linz 90+]",
+     "sc2": "[Roland Linz 65, 70; Marián Ciovský 26, Michal Gottwald 31]"
+    },
+    {
+     "h": "SV Pasching",
+     "hc": "Aut",
+     "a": "Zenit Sankt Peterburg",
+     "ac": "Rus",
+     "l1": "2-2",
+     "l2": "1-1",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "[Carlos Chaile 33, Tomasz Wisio 87; Aleksandr Kerzhakov 15,",
+     "sc2": ""
+    },
+    {
+     "h": "MTZ-RIPA Minsk",
+     "hc": "Bls",
+     "a": "FK Teplice",
+     "ac": "Cze",
+     "l1": "1-1",
+     "l2": "1-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "[Artyom Kontsevoi 70; Emil Rilke 34]",
+     "sc2": "[Emil Rilke 56, Jirí Maek 90; Hamlet Mkhitaryan 69]"
+    },
+    {
+     "h": "Groclin Grodzisk",
+     "hc": "Pol",
+     "a": "Dukla Banská Bystrica",
+     "ac": "Svk",
+     "l1": "4-1",
+     "l2": "0-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "[Piotr Rocki 46, Radim Wozniak 56og, Andrej Porazik 68,",
+     "sc2": ""
+    },
+    {
+     "h": "Banants Yerevan",
+     "hc": "Arm",
+     "a": "Dnipro Dnipropetrovsk",
+     "ac": "Ukr",
+     "l1": "2-4",
+     "l2": "0-4",
+     "agg": "2-8",
+     "note": "",
+     "sc1": "[Aram Hakobyan 24, 43; Volodymyr Yezerskyy 49, Siarhei Karnilenka 82, 83,",
+     "sc2": ""
+    },
+    {
+     "h": "Legia Warszawa",
+     "hc": "Pol",
+     "a": "FC Zürich",
+     "ac": "Sui",
+     "l1": "0-1",
+     "l2": "1-4",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "[Rafael Caetano De Araujo 90+]",
+     "sc2": "[Alhassane Keita 25, 65, Blerim Dzemaili 30, Clederson Cesar 78pen;"
+    },
+    {
+     "h": "Inter Zapresic",
+     "hc": "Cro",
+     "a": "Crvena zvezda (Beograd)",
+     "ac": "SeM",
+     "l1": "1-3",
+     "l2": "0-4",
+     "agg": "1-7",
+     "note": "",
+     "sc1": "[Srdjan Pecelj 41;Nikola igic 20, 49, Marko Pantelic 80]",
+     "sc2": "[Boko Jankovic 6, Marko Pantelic 42, 85, Nikola igic 44pen]"
+    },
+    {
+     "h": "Bashkimi Kumanovo",
+     "hc": "Mac",
+     "a": "Maccabi Petah-Tikva",
+     "ac": "Isr",
+     "l1": "0-5",
+     "l2": "0-6",
+     "agg": "0-11",
+     "note": "",
+     "sc1": "[Murad Magomedov 5, Salim Toema 13, Asaf Mashiach 22pen, Keir Ederi 70,",
+     "sc2": ""
+    },
+    {
+     "h": "Dinamo Bucuresti",
+     "hc": "Rom",
+     "a": "Omonia (Lefkosia)",
+     "ac": "Cyp",
+     "l1": "3-1",
+     "l2": "1-2",
+     "agg": "4-3",
+     "note": "",
+     "sc1": "[Vlad Munteanu 12pen, Zicu 25, 44; Petros Konnafis 4]",
+     "sc2": "[Kostas Kaiafas 28, Stelios Christou 31; Claudiu Niculescu 56]"
+    },
+    {
+     "h": "OFK Beograd",
+     "hc": "SeM",
+     "a": "Lokomotiv Plovdiv",
+     "ac": "Bul",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "[Eristijan Kirovski 32, Branislav Ivanovic 39; Martin Kamburov 55]",
+     "sc2": "[Metodi Stoinev 75]"
+    },
+    {
+     "h": "APOEL (Lefkosia)",
+     "hc": "Cyp",
+     "a": "Maccabi Tel-Aviv",
+     "ac": "Isr",
+     "l1": "1-0",
+     "l2": "2-2",
+     "agg": "3-2",
+     "note": "after extra time",
+     "sc1": "[Marios Neophytou 65]",
+     "sc2": "[Avi Nimny 63, Erez Mesika 117; Konstantinos Makridis 93, Marios Neophytou 95]"
+    },
+    {
+     "h": "Litex Lovech",
+     "hc": "Bul",
+     "a": "NK Rijeka",
+     "ac": "Cro",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "[Zhivko Zhelev 83]",
+     "sc2": "[Petar Krpan 64, Krunoslav Rendulic 90; Marc Caillet 44pen]"
+    },
+    {
+     "h": "FC Vaduz",
+     "hc": "Lie",
+     "a": "Besiktas JK",
+     "ac": "Tur",
+     "l1": "0-1",
+     "l2": "1-5",
+     "agg": "1-6",
+     "note": "",
+     "sc1": "[Okan Buruk 12]",
+     "sc2": "[Ailton Goncalves Da Silva 35, Ahmed Hassan 61, Ahmet Dursun 83,"
+    },
+    {
+     "h": "Rapid Bucuresti",
+     "hc": "Rom",
+     "a": "Vardar Skopje",
+     "ac": "Mac",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "[Daniel Niculae 44, 50, Constantin Maldarasanu 67]",
+     "sc2": "[Riste Naumov 40; Ciprian Vasilache 58]"
+    },
+    {
+     "h": "Publikum Celje",
+     "hc": "Sln",
+     "a": "Levski Sofia",
+     "ac": "Bul",
+     "l1": "1-0",
+     "l2": "0-3",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "[Dominik Bernjak 68]",
+     "sc2": "[Hristo Yovov 41, 65, Valeri Domovchiyski 69]"
+    },
+    {
+     "h": "Zeta Golubovci",
+     "hc": "SeM",
+     "a": "iroki Brijeg",
+     "ac": "Bos",
+     "l1": "0-1",
+     "l2": "2-4",
+     "agg": "2-5",
+     "note": "",
+     "sc1": "[Hrvoje Erceg 90+]",
+     "sc2": "[Josip Lukacevic 16, Nikola Juricic 18, Ronelle Gomes 26, Ivan Bubalo 65;"
+    },
+    {
+     "h": "Ashdod SC",
+     "hc": "Isr",
+     "a": "Domzale",
+     "ac": "Sln",
+     "l1": "2-2",
+     "l2": "1-1",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "[Zoran Rajovic 18, Jean Dika Dika 34; Dalibor Stevanovic 2,",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "meta": "Sep 15 and 29",
+   "ties": [
+    {
+     "h": "AJ Auxerre",
+     "hc": "Fra",
+     "a": "Levski Sofia",
+     "ac": "Bul",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "[Romain Poyet 53, Luigi Pieroni 82; Cedric Bardon 35]",
+     "sc2": "[Milan Koprivarov 26]"
+    },
+    {
+     "h": "Hamburger SV",
+     "hc": "Ger",
+     "a": "FC København",
+     "ac": "Den",
+     "l1": "1-1",
+     "l2": "1-0",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "[Rafael van der Vaart 37; Elrio Van Heerden 40]",
+     "sc2": "[Rafael van der Vaart 89pen]"
+    },
+    {
+     "h": "SK Slavia Praha",
+     "hc": "Cze",
+     "a": "Cork City",
+     "ac": "Ire",
+     "l1": "2-0",
+     "l2": "2-1",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "[Tomas Hrdlicka 62, Karel Pitak 78]",
+     "sc2": "[George O'Callaghan 73pen; Karel Piták 28, Stanislav Vlcek 59]"
+    },
+    {
+     "h": "PAOK (Thessaloniki)",
+     "hc": "Gre",
+     "a": "Metalurh Donetsk",
+     "ac": "Ukr",
+     "l1": "1-1",
+     "l2": "2-2",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "[Dimitrios Salpingidis 25; Serhiy Shyschenko 67]",
+     "sc2": "[Olexandr Kosyrin 39, Serhiy Shyshchenko 58; Dimitrios Salpingidis 42,"
+    },
+    {
+     "h": "Dinamo Bucuresti",
+     "hc": "Rom",
+     "a": "Everton",
+     "ac": "Eng",
+     "l1": "5-1",
+     "l2": "0-1",
+     "agg": "5-2",
+     "note": "",
+     "sc1": "[Claudiu Iulian Niculescu 27, Ianis Alin Zicu 51, Florentin Petre 74,",
+     "sc2": ""
+    },
+    {
+     "h": "Grasshopper Club (Zürich)",
+     "hc": "Sui",
+     "a": "MyPa (Anjalankoski)",
+     "ac": "Fin",
+     "l1": "1-1",
+     "l2": "3-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "[Veroljub Salatic 1; Marco Manso 20]",
+     "sc2": "[Demba Touré 74, Veroljub Salatic 80, Luiz Da Silva Rogerio 86]"
+    },
+    {
+     "h": "Crvena zvezda (Beograd)",
+     "hc": "SeM",
+     "a": "SC Braga",
+     "ac": "Por",
+     "l1": "0-0",
+     "l2": "1-1",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "[Jaime Júnior Da Silva Aquino 86; Milan Purovic 10]",
+     "sc2": ""
+    },
+    {
+     "h": "Germinal Beerschot Antw.",
+     "hc": "Bel",
+     "a": "Olympique Marseille",
+     "ac": "Fra",
+     "l1": "0-0",
+     "l2": "0-0",
+     "agg": "0-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Bayer Leverkusen",
+     "hc": "Ger",
+     "a": "CSKA Sofia",
+     "ac": "Bul",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2",
+     "note": "",
+     "sc1": "[Yordan Todorov 15]",
+     "sc2": "[Mourad Hdiouad 67]"
+    },
+    {
+     "h": "CSKA Moskva",
+     "hc": "Rus",
+     "a": "FC Midtjylland",
+     "ac": "Den",
+     "l1": "3-1",
+     "l2": "3-1",
+     "agg": "6-2",
+     "note": "",
+     "sc1": "[Rolan Gusev 21, Daniel Carvalho 76, 79; Razak Pimpong 23]",
+     "sc2": "[David Nielsen 14; Daniel Carvalho 61, 77, Sergey Samodin 76]"
+    },
+    {
+     "h": "Vitória FC (Setúbal)",
+     "hc": "Por",
+     "a": "Sampdoria (Genova)",
+     "ac": "Ita",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Fabio Hempel 46; Francesco Flachi 14]",
+     "sc2": "[Andrea Gasbarroni 8]"
+    },
+    {
+     "h": "Sevilla FC",
+     "hc": "Esp",
+     "a": "FSV Mainz",
+     "ac": "Ger",
+     "l1": "0-0",
+     "l2": "2-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "[Frédéric Kanouté 9, 40]",
+     "sc2": ""
+    },
+    {
+     "h": "FC Basel",
+     "hc": "Sui",
+     "a": "iroki Brijeg",
+     "ac": "Bos",
+     "l1": "5-0",
+     "l2": "1-0",
+     "agg": "6-0",
+     "note": "",
+     "sc1": "[Matias Emilio Delgado 10, 79, 88, Ivan Ergic 70, Eduardo Adelino da Dilva 85]",
+     "sc2": "[Mladen Petric 7]"
+    },
+    {
+     "h": "Feyenoord",
+     "hc": "Net",
+     "a": "Rapid Bucuresti",
+     "ac": "Rom",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Dirk Kuijt 40; Ciprian Vasilache 76pen]",
+     "sc2": "[Mugurel Buga 12]"
+    },
+    {
+     "h": "Hibernian (Edinburgh)",
+     "hc": "Sco",
+     "a": "Dnipro Dnipropetrovsk",
+     "ac": "Ukr",
+     "l1": "0-0",
+     "l2": "1-5",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "[Serhiy Nazarenko 1, Bohdan Shershun 26, Oleh Shelayev 39pen,",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Rennais",
+     "hc": "Fra",
+     "a": "CA Osasuna (Pamplona)",
+     "ac": "Esp",
+     "l1": "3-1",
+     "l2": "0-0",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "[Alexander Frei 27, 74, Youssouf Hadji 83; Savo Milosevic 50]",
+     "sc2": ""
+    },
+    {
+     "h": "Vitória SC (Guimarães)",
+     "hc": "Por",
+     "a": "Wisla Kraków",
+     "ac": "Pol",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "[Cléber Guedes de Lima 21pen, Mario Sergio 70, Selim Benachour Bena 71]",
+     "sc2": "[Marek Saganowski 82]"
+    },
+    {
+     "h": "Krylia Sovetov Samara",
+     "hc": "Rus",
+     "a": "AZ (Alkmaar)",
+     "ac": "Net",
+     "l1": "5-3",
+     "l2": "1-3",
+     "agg": "6-6",
+     "note": "",
+     "sc1": "[Silva Leilton 12, Baba Adamu 45, Denis Kovba 50, Andriy Husin 62,",
+     "sc2": ""
+    },
+    {
+     "h": "VfB Stuttgart",
+     "hc": "Ger",
+     "a": "Domzale",
+     "ac": "Sln",
+     "l1": "2-0",
+     "l2": "0-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "[Jon Dahl Tomasson 7, Christian Gentner 89]",
+     "sc2": "[Dalibor Stevanovic 16]"
+    },
+    {
+     "h": "Vålerenga IF",
+     "hc": "Nor",
+     "a": "Steaua Bucuresti",
+     "ac": "Rom",
+     "l1": "0-3",
+     "l2": "1-3",
+     "agg": "1-6",
+     "note": "",
+     "sc1": "[Mirel Matei Radoi 24, Constantin Victoras Iacob 35, Nicolae Dorin Goian 74]",
+     "sc2": "[Nicolae Dica 31, Gabriel Bostina 41, Victoras Iacob 48; Bernt Hulsker 56]"
+    },
+    {
+     "h": "Grazer AK",
+     "hc": "Aut",
+     "a": "RC Strasbourg",
+     "ac": "Fra",
+     "l1": "0-2",
+     "l2": "0-5",
+     "agg": "0-7",
+     "note": "",
+     "sc1": "[Mickael Pagis 1, Guillaume Lacour 45]",
+     "sc2": "[Karim Haggui 6, Alexander Farnerud 40, Pontus Farnerud 50,"
+    },
+    {
+     "h": "SK Brann (Bergen)",
+     "hc": "Nor",
+     "a": "Lokomotiv Moskva",
+     "ac": "Rus",
+     "l1": "1-2",
+     "l2": "2-3",
+     "agg": "3-5",
+     "note": "",
+     "sc1": "[Robbie Winters 45; Francesco Ruopolo 70, Igor Lebedenko 76]",
+     "sc2": "[Dmitri Loskov 61, Malkhaz Asatiani 77, Diniyar Bilyaletdinov 90+;"
+    },
+    {
+     "h": "Città di Palermo",
+     "hc": "Ita",
+     "a": "Anorthosis Famagusta",
+     "ac": "Cyp",
+     "l1": "2-1",
+     "l2": "4-0",
+     "agg": "6-1",
+     "note": "",
+     "sc1": "[Eugenio Corini 6, Franco Brienza 30pen; Temur Ketsbaia 76]",
+     "sc2": "[Andrea Caraccioli 5, Stephen Makinwa 46, 68, Mario Alberto Santana 53]"
+    },
+    {
+     "h": "Halmstads BK",
+     "hc": "Swe",
+     "a": "Sporting CP (Lisboa)",
+     "ac": "Por",
+     "l1": "1-2",
+     "l2": "3-2",
+     "agg": "4-4",
+     "note": "after extra time",
+     "sc1": "[Gunnar Heidar Thorvaldsson 43pen; Wenderson Arruda Said Wender 44,",
+     "sc2": ""
+    },
+    {
+     "h": "Middlesbrough",
+     "hc": "Eng",
+     "a": "AO Xanthi",
+     "ac": "Gre",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "[George Boateng 28, Mark Viduka 82]",
+     "sc2": ""
+    },
+    {
+     "h": "Maccabi Petah-Tikva",
+     "hc": "Isr",
+     "a": "Partizan Beograd",
+     "ac": "SeM",
+     "l1": "0-2",
+     "l2": "5-2",
+     "agg": "5-4",
+     "note": "",
+     "sc1": "[Simon Vukcevic 33, Srdjan Radonjic 46]",
+     "sc2": "[Srdan Radonjic 12pen, 41; Asi Mashiach 3pen, Omer Golan 20, 44, 48,"
+    },
+    {
+     "h": "AS Roma",
+     "hc": "Ita",
+     "a": "Aris (Thessaloniki)",
+     "ac": "Gre",
+     "l1": "5-1",
+     "l2": "0-0",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "[Alberto Aquilani 1, Christian Panucci 22, 44, Vincenzo Montella 28,",
+     "sc2": ""
+    },
+    {
+     "h": "Besiktas JK",
+     "hc": "Tur",
+     "a": "Malmö FF",
+     "ac": "Swe",
+     "l1": "0-1",
+     "l2": "4-1",
+     "agg": "4-2",
+     "note": "",
+     "sc1": "[Alfonso Alves 71]",
+     "sc2": "[Afonso Alves 61; Souleymane Youla 28, 34, 52, Tümer Metin 90+]"
+    },
+    {
+     "h": "Litex Lovech",
+     "hc": "Bul",
+     "a": "Racing Genk",
+     "ac": "Bel",
+     "l1": "2-2",
+     "l2": "1-0",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "[Mihail Venkov 65, Milan Novakovic 90+; Koen Daerden 55, Nenad Stojanovic 87]",
+     "sc2": "[Alessandro Correa Sandrinho 56]"
+    },
+    {
+     "h": "FC Baník Ostrava",
+     "hc": "Cze",
+     "a": "SC Heerenveen",
+     "ac": "Net",
+     "l1": "2-0",
+     "l2": "0-5",
+     "agg": "2-5",
+     "note": "",
+     "sc1": "[Maros Klimpl 28, Lukas Magera 44pen]",
+     "sc2": "[Georgios Samaras 3, Lasse Nilsson 44, Klaas Jan Huntelaar 59, 67,"
+    },
+    {
+     "h": "APOEL (Lefkosia)",
+     "hc": "Cyp",
+     "a": "Hertha BSC (Berlin)",
+     "ac": "Ger",
+     "l1": "0-1",
+     "l2": "1-3",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "[Marcelo Marcelinho 90+pen]",
+     "sc2": "[Marcelo Marcelinho 15, Nando Rafael 25, Ellery Cairo 52;"
+    },
+    {
+     "h": "FK Teplice",
+     "hc": "Cze",
+     "a": "RCD Espanyol",
+     "ac": "Esp",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "[Tomas Jirsak 48; Luis Garcia 84]",
+     "sc2": "[Fredson Camara Pereira 81, Jofre Mateu Gonzalez 89]"
+    },
+    {
+     "h": "AS Monaco",
+     "hc": "Fra",
+     "a": "Willem II (Tilburg)",
+     "ac": "Net",
+     "l1": "2-0",
+     "l2": "3-1",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "[Olivier Kapo 24, Emmanuel Adebayor 48]",
+     "sc2": "[Anouar Hadouir 84; Douglas Maicon 48, Emmanuel Adebayor 55,"
+    },
+    {
+     "h": "Viking FK (Stavanger)",
+     "hc": "Nor",
+     "a": "FK Austria Wien",
+     "ac": "Aut",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "[Robert Mumba 71]",
+     "sc2": "[Sigurd Rushfeldt 20, Andreas Lasnik 46; Trvgve Nygaard 11]"
+    },
+    {
+     "h": "Brøndby IF",
+     "hc": "Den",
+     "a": "FC Zürich",
+     "ac": "Sui",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "[Morten Skoubo 45, Dan Anton Johansen 74]",
+     "sc2": "[Rafael De Araujo 14, 80; Johan Elmander 42]"
+    },
+    {
+     "h": "RC Lens",
+     "hc": "Fra",
+     "a": "Groclin Grodzisk",
+     "ac": "Pol",
+     "l1": "1-1",
+     "l2": "4-2",
+     "agg": "5-3",
+     "note": "",
+     "sc1": "[Vitorino Hilton 12; Yoann Lachor 13og]",
+     "sc2": "[Lumír Sedlácek 57pen, Radim Sáblík 79; Daniel Cousin 23, 53,"
+    },
+    {
+     "h": "Tromsø IL",
+     "hc": "Nor",
+     "a": "Galatasaray SK",
+     "ac": "Tur",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "[Tomas Szekeres 79]",
+     "sc2": "[Hakan Sükür 78; Patrice Bernier 33]"
+    },
+    {
+     "h": "Bolton Wanderers",
+     "hc": "Eng",
+     "a": "Lokomotiv Plovdiv",
+     "ac": "Bul",
+     "l1": "2-1",
+     "l2": "2-1",
+     "agg": "4-2",
+     "note": "",
+     "sc1": "[El Hadji Diouf 72, Jared Borgetti 90+; Boban Jancevski 28]",
+     "sc2": "[Georgi Iliev 51; Alexander Tunchev 79og, Kevin Nolan 86]"
+    },
+    {
+     "h": "Shakhtar Donetsk",
+     "hc": "Ukr",
+     "a": "Debreceni VSC",
+     "ac": "Hun",
+     "l1": "4-1",
+     "l2": "2-0",
+     "agg": "6-1",
+     "note": "",
+     "sc1": "[Blumer Elano 1, Evaeverson Lemos da Silva Brandão 34, 45pen,",
+     "sc2": ""
+    },
+    {
+     "h": "Zenit Sankt Peterburg",
+     "hc": "Rus",
+     "a": "AEK (Athinai)",
+     "ac": "Gre",
+     "l1": "0-0",
+     "l2": "1-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "[Andrey Arshavin 89]",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Intermediate Round",
+   "meta": "Feb 15 and 23",
+   "ties": [
+    {
+     "h": "Litex Lovech",
+     "hc": "Bul",
+     "a": "RC Strasbourg",
+     "ac": "Fra",
+     "l1": "0-2",
+     "l2": "0-0",
+     "agg": "0-2",
+     "note": "",
+     "sc1": "[Ulrich Le Pen 2, Amara Diané 82]",
+     "sc2": ""
+    },
+    {
+     "h": "VfB Stuttgart",
+     "hc": "Ger",
+     "a": "Middlesbrough",
+     "ac": "Eng",
+     "l1": "1-2",
+     "l2": "1-0",
+     "agg": "2-2*x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Danijel Ljuboja 85; Jimmy Floyd Hasselbaink 19, Stuart Parnaby 49]",
+     "sc2": "[Christian Tiffert 13]"
+    },
+    {
+     "h": "SK Slavia Praha",
+     "hc": "Cze",
+     "a": "Città di Palermo",
+     "ac": "Ita",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2*x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Lukas Jarolim 28, Andrea Barzagli 49og; Kewullay Conteh 40]",
+     "sc2": "[Dennis Godeas 51]"
+    },
+    {
+     "h": "SC Heerenveen",
+     "hc": "Net",
+     "a": "Steaua Bucuresti",
+     "ac": "Rom",
+     "l1": "1-3",
+     "l2": "1-0",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "[Arnold Bruggink 24; Nicolae Dica 29, Nicolae Goian 76, Sorin Paraschiv 78]",
+     "sc2": "[Arnold Bruggink 85]"
+    },
+    {
+     "h": "Lokomotiv Moskva",
+     "hc": "Rus",
+     "a": "Sevilla FC",
+     "ac": "Esp",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "[Jordi López Felpeto 75]",
+     "sc2": "[Vicenzo Maresca 34, Antonio Puerta 90]"
+    },
+    {
+     "h": "Bolton Wanderers",
+     "hc": "Eng",
+     "a": "Olympique Marseille",
+     "ac": "Fra",
+     "l1": "0-0",
+     "l2": "1-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Franck Ribéry 45+, Tal Ben Haim 69og; Stylianos Giannakopoulos 25]",
+     "sc2": ""
+    },
+    {
+     "h": "Hertha BSC (Berlin)",
+     "hc": "Ger",
+     "a": "Rapid Bucuresti",
+     "ac": "Rom",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "[Valentin Marian Negru 67pen]",
+     "sc2": "[Daniel Niculae 53, Mugurel Buga 74]"
+    },
+    {
+     "h": "FC Basel",
+     "hc": "Sui",
+     "a": "AS Monaco",
+     "ac": "Fra",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "[David Degen 78]",
+     "sc2": "[Christian Vieri 21pen; Daniel Majstorovic 56]"
+    },
+    {
+     "h": "Udinese",
+     "hc": "Ita",
+     "a": "RC Lens",
+     "ac": "Fra",
+     "l1": "3-0",
+     "l2": "0-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "[Antonio di Natale 35, Paulo Barreto 61, 81]",
+     "sc2": "[Pierre-Alain Frau 55]"
+    },
+    {
+     "h": "Rosenborg BK (Trondheim)",
+     "hc": "Nor",
+     "a": "Zenit Sankt Peterburg",
+     "ac": "Rus",
+     "l1": "0-2",
+     "l2": "1-2",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "[Andrey Arshavin 22, Alexander Kerzhakov 32]",
+     "sc2": "[Alexandr Kerzhakov 55, Igor Denisov 86; Vidar Riseth 45]"
+    },
+    {
+     "h": "Club Brugge KV",
+     "hc": "Bel",
+     "a": "AS Roma",
+     "ac": "Ita",
+     "l1": "1-2",
+     "l2": "1-2",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "[Javier Portillo 61; Günther Vanaudenaerde 44og, Simone Perrotta 74]",
+     "sc2": "[Alessandro Mancini 55, Cesare Bovo 71; Gert Verheyen 60]"
+    },
+    {
+     "h": "Schalke 04",
+     "hc": "Ger",
+     "a": "RCD Espanyol",
+     "ac": "Esp",
+     "l1": "2-1",
+     "l2": "3-0",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "[Marcelo Bordon 67, Fabian Ernst 88; Luis Garcia 34]",
+     "sc2": "[Kevin Kuranyi 54, Ebbe Sand 70, Cassio Souza Soares Lincoln 73]"
+    },
+    {
+     "h": "Lille OSC",
+     "hc": "Fra",
+     "a": "Shakhtar Donetsk",
+     "ac": "Ukr",
+     "l1": "3-2",
+     "l2": "0-0",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "[Nicolas Fauvergue 19, Geoffrey Dernis 57, Peter Odemwingie 77;",
+     "sc2": ""
+    },
+    {
+     "h": "FC Thun",
+     "hc": "Sui",
+     "a": "Hamburger SV",
+     "ac": "Ger",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Adriano Pimenta 30]",
+     "sc2": "[Daniel van Buyten 2, 33]"
+    },
+    {
+     "h": "Real Betis (Sevilla)",
+     "hc": "Esp",
+     "a": "AZ (Alkmaar)",
+     "ac": "Net",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "note": "after extra time",
+     "sc1": "[Diego Tardelli 70, Robert de Pinho de Souza 79]",
+     "sc2": "[Shota Arveladze 26, Kew Jaliens 35; Juan Alberto Andreu Melli 94]"
+    },
+    {
+     "h": "Artmedia Bratislava",
+     "hc": "Svk",
+     "a": "Levski Sofia",
+     "ac": "Bul",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "[Emil Angelov 9]",
+     "sc2": "[Emil Angelov 14, 27]"
+    }
+   ]
+  },
+  {
+   "name": "1/8 Finals",
+   "meta": "Mar 9 and 16",
+   "ties": [
+    {
+     "h": "Rapid Bucuresti",
+     "hc": "Rom",
+     "a": "Hamburger SV",
+     "ac": "Ger",
+     "l1": "2-0",
+     "l2": "1-3",
+     "agg": "3-3x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Daniel Gheorghe Niculae 45+, Mugurel Mihai Buga 88]",
+     "sc2": "[Benjamin Lauth 24, Sergej Barbarez 35, Rafael van der Vaart 63;"
+    },
+    {
+     "h": "FC Basel",
+     "hc": "Sui",
+     "a": "RC Strasbourg",
+     "ac": "Fra",
+     "l1": "2-0",
+     "l2": "2-2",
+     "agg": "4-2",
+     "note": "",
+     "sc1": "[Matias Emilio Delgado 8, Zdravko Kuzmanovic 89]",
+     "sc2": "[Rudy Carlier 11, Cedric Kanté 78; Adelino Eduardo Da Silva 3, 26]"
+    },
+    {
+     "h": "Middlesbrough",
+     "hc": "Eng",
+     "a": "AS Roma",
+     "ac": "Ita",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Yakubu Ayegbeni 12pen]",
+     "sc2": "[Alessandro Mancini 43, 66pen; Jimmy Floyd Hasselbaink 32]"
+    },
+    {
+     "h": "Steaua Bucuresti",
+     "hc": "Rom",
+     "a": "Real Betis (Sevilla)",
+     "ac": "Esp",
+     "l1": "0-0",
+     "l2": "3-0",
+     "agg": "3-0",
+     "note": "",
+     "sc1": "[Banel Nicolita 54, 82, Constantin Victoras Iacob 78]",
+     "sc2": ""
+    },
+    {
+     "h": "Città di Palermo",
+     "hc": "Ita",
+     "a": "Schalke 04",
+     "ac": "Ger",
+     "l1": "1-0",
+     "l2": "0-3",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "[Franco Brienza 15]",
+     "sc2": "[Levan Kobiashvili 44pen, Søren Larsen 72, Mimoun Azaouagh 80]"
+    },
+    {
+     "h": "Olympique Marseille",
+     "hc": "Fra",
+     "a": "Zenit Sankt Peterburg",
+     "ac": "Rus",
+     "l1": "0-1",
+     "l2": "1-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Andrey Arshavin 51]",
+     "sc2": "[Alexandr Kerzhakov 69; Frédéric Déhu 74]"
+    },
+    {
+     "h": "Udinese",
+     "hc": "Ita",
+     "a": "Levski Sofia",
+     "ac": "Bul",
+     "l1": "0-0",
+     "l2": "1-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "[Daniel Borimirov 51, Igor Tomaic 63; Fernando Tissone 22]",
+     "sc2": ""
+    },
+    {
+     "h": "Lille OSC",
+     "hc": "Fra",
+     "a": "Sevilla FC",
+     "ac": "Esp",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2x",
+     "note": "decided on the away goals rule",
+     "sc1": "[Geoffrey Dernis 24]",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Quarter-Finals",
+   "meta": "Mar 30 and Apr 6",
+   "ties": [
+    {
+     "h": "Sevilla FC",
+     "hc": "Esp",
+     "a": "Zenit Sankt Peterburg",
+     "ac": "Rus",
+     "l1": "4-1",
+     "l2": "1-1",
+     "agg": "5-2",
+     "note": "",
+     "sc1": "[Javier Saviola 14, 80, José Luis Martí 56pen, Adriano Correia Claro 90;",
+     "sc2": ""
+    },
+    {
+     "h": "FC Basel",
+     "hc": "Sui",
+     "a": "Middlesbrough",
+     "ac": "Eng",
+     "l1": "2-0",
+     "l2": "1-4",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "[Matias Emilio Delgado 43, David Degen 45+]",
+     "sc2": "[Mark Viduka 33, 57, Jimmy Floyd Hasselbaink 79, Massimo Maccarone 90;"
+    },
+    {
+     "h": "Rapid Bucuresti",
+     "hc": "Rom",
+     "a": "Steaua Bucuresti",
+     "ac": "Rom",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "[Viorel Moldovan 50; Banel Nicolita 5]",
+     "sc2": ""
+    },
+    {
+     "h": "Levski Sofia",
+     "hc": "Bul",
+     "a": "Schalke 04",
+     "ac": "Ger",
+     "l1": "1-3",
+     "l2": "1-1",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "[Daniel Borimirov 6; Gustavo Varela 48, Cassio Souza Soares Lincoln 69,",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semi-Finals",
+   "meta": "Apr 20 and 27",
+   "ties": [
+    {
+     "h": "Schalke 04",
+     "hc": "Ger",
+     "a": "Sevilla FC",
+     "ac": "Esp",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "after extra time",
+     "sc1": "[Antonio Puerta 101]",
+     "sc2": ""
+    },
+    {
+     "h": "Steaua Bucuresti",
+     "hc": "Rom",
+     "a": "Middlesbrough",
+     "ac": "Eng",
+     "l1": "1-0",
+     "l2": "2-4",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "[Constantin Nicolae Dica 30]",
+     "sc2": "[Massimo Maccarone 33, 89, Mark Viduka 66, Chris Riggott 73;"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Group A",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "Viking FK (Stavanger)",
+     "hs": 1,
+     "a": "AS Monaco",
+     "as_": 0
+    },
+    {
+     "date": "Oct 20",
+     "h": "CSKA Sofia",
+     "hs": 0,
+     "a": "Hamburger SV",
+     "as_": 1
+    },
+    {
+     "date": "Nov  2",
+     "h": "Hamburger SV",
+     "hs": 2,
+     "a": "Viking FK (Stavanger)",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "SK Slavia Praha",
+     "hs": 4,
+     "a": "CSKA Sofia",
+     "as_": 2
+    },
+    {
+     "date": "Nov 24",
+     "h": "Viking FK (Stavanger)",
+     "hs": 2,
+     "a": "SK Slavia Praha",
+     "as_": 2
+    },
+    {
+     "date": "Nov 24",
+     "h": "AS Monaco",
+     "hs": 2,
+     "a": "Hamburger SV",
+     "as_": 0
+    },
+    {
+     "date": "Nov 30",
+     "h": "CSKA Sofia",
+     "hs": 2,
+     "a": "Viking FK (Stavanger)",
+     "as_": 0
+    },
+    {
+     "date": "Nov 30",
+     "h": "SK Slavia Praha",
+     "hs": 0,
+     "a": "AS Monaco",
+     "as_": 2
+    },
+    {
+     "date": "Dec 15",
+     "h": "Hamburger SV",
+     "hs": 2,
+     "a": "SK Slavia Praha",
+     "as_": 0
+    },
+    {
+     "date": "Dec 15",
+     "h": "AS Monaco",
+     "hs": 2,
+     "a": "CSKA Sofia",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "AS Monaco",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 2,
+     "pts": 9
+    },
+    {
+     "team": "Hamburger SV",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 2,
+     "pts": 9
+    },
+    {
+     "team": "SK Slavia Praha",
+     "p": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 8,
+     "pts": 4
+    },
+    {
+     "team": "Viking FK (Stavanger)",
+     "p": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "gf": 3,
+     "ga": 6,
+     "pts": 4
+    },
+    {
+     "team": "CSKA Sofia",
+     "p": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "gf": 5,
+     "ga": 7,
+     "pts": 3
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group B",
+   "matches": [
+    {
+     "date": "Oct 19",
+     "h": "Lokomotiv Moskva",
+     "hs": 0,
+     "a": "RCD Espanyol",
+     "as_": 1
+    },
+    {
+     "date": "Oct 20",
+     "h": "Maccabi Petah-Tikva",
+     "hs": 1,
+     "a": "Città di Palermo",
+     "as_": 2
+    },
+    {
+     "date": "Nov  2",
+     "h": "Brøndby IF",
+     "hs": 2,
+     "a": "Maccabi Petah-Tikva",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "Città di Palermo",
+     "hs": 0,
+     "a": "Lokomotiv Moskva",
+     "as_": 0
+    },
+    {
+     "date": "Nov 23",
+     "h": "Lokomotiv Moskva",
+     "hs": 4,
+     "a": "Brøndby IF",
+     "as_": 2
+    },
+    {
+     "date": "Nov 24",
+     "h": "RCD Espanyol",
+     "hs": 1,
+     "a": "Città di Palermo",
+     "as_": 1
+    },
+    {
+     "date": "Nov 30",
+     "h": "Maccabi Petah-Tikva",
+     "hs": 0,
+     "a": "Lokomotiv Moskva",
+     "as_": 4
+    },
+    {
+     "date": "Nov 30",
+     "h": "Brøndby IF",
+     "hs": 1,
+     "a": "RCD Espanyol",
+     "as_": 1
+    },
+    {
+     "date": "Dec 15",
+     "h": "Città di Palermo",
+     "hs": 3,
+     "a": "Brøndby IF",
+     "as_": 0
+    },
+    {
+     "date": "Dec 15",
+     "h": "RCD Espanyol",
+     "hs": 1,
+     "a": "Maccabi Petah-Tikva",
+     "as_": 0
+    }
+   ],
+   "table": [
+    {
+     "team": "Città di Palermo",
+     "p": 4,
+     "w": 2,
+     "d": 2,
+     "l": 0,
+     "gf": 6,
+     "ga": 2,
+     "pts": 8
+    },
+    {
+     "team": "RCD Espanyol",
+     "p": 4,
+     "w": 2,
+     "d": 2,
+     "l": 0,
+     "gf": 4,
+     "ga": 2,
+     "pts": 8
+    },
+    {
+     "team": "Lokomotiv Moskva",
+     "p": 4,
+     "w": 2,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 3,
+     "pts": 7
+    },
+    {
+     "team": "Brøndby IF",
+     "p": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "gf": 5,
+     "ga": 8,
+     "pts": 4
+    },
+    {
+     "team": "Maccabi Petah-Tikva",
+     "p": 4,
+     "w": 0,
+     "d": 0,
+     "l": 4,
+     "gf": 1,
+     "ga": 9,
+     "pts": 0
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group C",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "Halmstads BK",
+     "hs": 0,
+     "a": "Hertha BSC (Berlin)",
+     "as_": 1
+    },
+    {
+     "date": "Oct 20",
+     "h": "Steaua Bucuresti",
+     "hs": 4,
+     "a": "RC Lens",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "RC Lens",
+     "hs": 5,
+     "a": "Halmstads BK",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "Sampdoria (Genova)",
+     "hs": 0,
+     "a": "Steaua Bucuresti",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "Hertha BSC (Berlin)",
+     "hs": 0,
+     "a": "RC Lens",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "Halmstads BK",
+     "hs": 1,
+     "a": "Sampdoria (Genova)",
+     "as_": 3
+    },
+    {
+     "date": "Nov 30",
+     "h": "Steaua Bucuresti",
+     "hs": 3,
+     "a": "Halmstads BK",
+     "as_": 0
+    },
+    {
+     "date": "Nov 30",
+     "h": "Sampdoria (Genova)",
+     "hs": 0,
+     "a": "Hertha BSC (Berlin)",
+     "as_": 0
+    },
+    {
+     "date": "Dec 15",
+     "h": "Hertha BSC (Berlin)",
+     "hs": 0,
+     "a": "Steaua Bucuresti",
+     "as_": 0
+    },
+    {
+     "date": "Dec 15",
+     "h": "RC Lens",
+     "hs": 2,
+     "a": "Sampdoria (Genova)",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Steaua Bucuresti",
+     "p": 4,
+     "w": 2,
+     "d": 2,
+     "l": 0,
+     "gf": 7,
+     "ga": 0,
+     "pts": 8
+    },
+    {
+     "team": "RC Lens",
+     "p": 4,
+     "w": 2,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 5,
+     "pts": 7
+    },
+    {
+     "team": "Hertha BSC (Berlin)",
+     "p": 4,
+     "w": 1,
+     "d": 3,
+     "l": 0,
+     "gf": 1,
+     "ga": 0,
+     "pts": 6
+    },
+    {
+     "team": "Sampdoria (Genova)",
+     "p": 4,
+     "w": 1,
+     "d": 2,
+     "l": 1,
+     "gf": 4,
+     "ga": 3,
+     "pts": 5
+    },
+    {
+     "team": "Halmstads BK",
+     "p": 4,
+     "w": 0,
+     "d": 0,
+     "l": 4,
+     "gf": 1,
+     "ga": 12,
+     "pts": 0
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group D",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "Dnipro Dnipropetrovsk",
+     "hs": 1,
+     "a": "AZ (Alkmaar)",
+     "as_": 2
+    },
+    {
+     "date": "Oct 20",
+     "h": "Grasshopper Club (Zürich)",
+     "hs": 0,
+     "a": "Middlesbrough",
+     "as_": 1
+    },
+    {
+     "date": "Nov  2",
+     "h": "Litex Lovech",
+     "hs": 2,
+     "a": "Grasshopper Club (Zürich)",
+     "as_": 1
+    },
+    {
+     "date": "Nov  2",
+     "h": "Middlesbrough",
+     "hs": 3,
+     "a": "Dnipro Dnipropetrovsk",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "AZ (Alkmaar)",
+     "hs": 0,
+     "a": "Middlesbrough",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "Dnipro Dnipropetrovsk",
+     "hs": 0,
+     "a": "Litex Lovech",
+     "as_": 2
+    },
+    {
+     "date": "Nov 30",
+     "h": "Litex Lovech",
+     "hs": 0,
+     "a": "AZ (Alkmaar)",
+     "as_": 2
+    },
+    {
+     "date": "Nov 30",
+     "h": "Grasshopper Club (Zürich)",
+     "hs": 2,
+     "a": "Dnipro Dnipropetrovsk",
+     "as_": 3
+    },
+    {
+     "date": "Dec 15",
+     "h": "AZ (Alkmaar)",
+     "hs": 1,
+     "a": "Grasshopper Club (Zürich)",
+     "as_": 0
+    },
+    {
+     "date": "Dec 15",
+     "h": "Middlesbrough",
+     "hs": 2,
+     "a": "Litex Lovech",
+     "as_": 0
+    }
+   ],
+   "table": [
+    {
+     "team": "Middlesbrough",
+     "p": 4,
+     "w": 3,
+     "d": 1,
+     "l": 0,
+     "gf": 6,
+     "ga": 0,
+     "pts": 10
+    },
+    {
+     "team": "AZ (Alkmaar)",
+     "p": 4,
+     "w": 3,
+     "d": 1,
+     "l": 0,
+     "gf": 5,
+     "ga": 1,
+     "pts": 10
+    },
+    {
+     "team": "Litex Lovech",
+     "p": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 5,
+     "pts": 6
+    },
+    {
+     "team": "Dnipro Dnipropetrovsk",
+     "p": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "pts": 3
+    },
+    {
+     "team": "Grasshopper Club (Zürich)",
+     "p": 4,
+     "w": 0,
+     "d": 0,
+     "l": 4,
+     "gf": 3,
+     "ga": 7,
+     "pts": 0
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group E",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "FC Basel",
+     "hs": 0,
+     "a": "RC Strasbourg",
+     "as_": 2
+    },
+    {
+     "date": "Oct 20",
+     "h": "Tromsø IL",
+     "hs": 1,
+     "a": "AS Roma",
+     "as_": 2
+    },
+    {
+     "date": "Nov  2",
+     "h": "Crvena zvezda (Beograd)",
+     "hs": 1,
+     "a": "FC Basel",
+     "as_": 2
+    },
+    {
+     "date": "Nov  2",
+     "h": "RC Strasbourg",
+     "hs": 2,
+     "a": "Tromsø IL",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "Tromsø IL",
+     "hs": 3,
+     "a": "Crvena zvezda (Beograd)",
+     "as_": 1
+    },
+    {
+     "date": "Nov 24",
+     "h": "AS Roma",
+     "hs": 1,
+     "a": "RC Strasbourg",
+     "as_": 1
+    },
+    {
+     "date": "Dec  1",
+     "h": "Crvena zvezda (Beograd)",
+     "hs": 3,
+     "a": "AS Roma",
+     "as_": 1
+    },
+    {
+     "date": "Dec  1",
+     "h": "FC Basel",
+     "hs": 4,
+     "a": "Tromsø IL",
+     "as_": 3
+    },
+    {
+     "date": "Dec 14",
+     "h": "AS Roma",
+     "hs": 3,
+     "a": "FC Basel",
+     "as_": 1
+    },
+    {
+     "date": "Dec 14",
+     "h": "RC Strasbourg",
+     "hs": 2,
+     "a": "Crvena zvezda (Beograd)",
+     "as_": 2
+    }
+   ],
+   "table": [
+    {
+     "team": "RC Strasbourg",
+     "p": 4,
+     "w": 2,
+     "d": 2,
+     "l": 0,
+     "gf": 7,
+     "ga": 3,
+     "pts": 8
+    },
+    {
+     "team": "AS Roma",
+     "p": 4,
+     "w": 2,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 7
+    },
+    {
+     "team": "FC Basel",
+     "p": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "gf": 7,
+     "ga": 9,
+     "pts": 6
+    },
+    {
+     "team": "Crvena zvezda (Beograd)",
+     "p": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 8,
+     "pts": 4
+    },
+    {
+     "team": "Tromsø IL",
+     "p": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "gf": 7,
+     "ga": 9,
+     "pts": 3
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group F",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "CSKA Moskva",
+     "hs": 1,
+     "a": "Olympique Marseille",
+     "as_": 2
+    },
+    {
+     "date": "Oct 20",
+     "h": "Dinamo Bucuresti",
+     "hs": 0,
+     "a": "SC Heerenveen",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "Levski Sofia",
+     "hs": 1,
+     "a": "Dinamo Bucuresti",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "SC Heerenveen",
+     "hs": 0,
+     "a": "CSKA Moskva",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "CSKA Moskva",
+     "hs": 2,
+     "a": "Levski Sofia",
+     "as_": 1
+    },
+    {
+     "date": "Nov 24",
+     "h": "Olympique Marseille",
+     "hs": 1,
+     "a": "SC Heerenveen",
+     "as_": 0
+    },
+    {
+     "date": "Dec  1",
+     "h": "Levski Sofia",
+     "hs": 1,
+     "a": "Olympique Marseille",
+     "as_": 0
+    },
+    {
+     "date": "Dec  1",
+     "h": "Dinamo Bucuresti",
+     "hs": 1,
+     "a": "CSKA Moskva",
+     "as_": 0
+    },
+    {
+     "date": "Dec 14",
+     "h": "Olympique Marseille",
+     "hs": 2,
+     "a": "Dinamo Bucuresti",
+     "as_": 1
+    },
+    {
+     "date": "Dec 14",
+     "h": "SC Heerenveen",
+     "hs": 2,
+     "a": "Levski Sofia",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Olympique Marseille",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 3,
+     "pts": 9
+    },
+    {
+     "team": "Levski Sofia",
+     "p": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 4,
+     "pts": 6
+    },
+    {
+     "team": "SC Heerenveen",
+     "p": 4,
+     "w": 1,
+     "d": 2,
+     "l": 1,
+     "gf": 2,
+     "ga": 2,
+     "pts": 5
+    },
+    {
+     "team": "CSKA Moskva",
+     "p": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "gf": 3,
+     "ga": 4,
+     "pts": 4
+    },
+    {
+     "team": "Dinamo Bucuresti",
+     "p": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "gf": 2,
+     "ga": 3,
+     "pts": 4
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group G",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "Shakhtar Donetsk",
+     "hs": 1,
+     "a": "PAOK (Thessaloniki)",
+     "as_": 0
+    },
+    {
+     "date": "Oct 20",
+     "h": "Stade Rennais",
+     "hs": 0,
+     "a": "VfB Stuttgart",
+     "as_": 2
+    },
+    {
+     "date": "Nov  2",
+     "h": "Rapid Bucuresti",
+     "hs": 2,
+     "a": "Stade Rennais",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "VfB Stuttgart",
+     "hs": 0,
+     "a": "Shakhtar Donetsk",
+     "as_": 2
+    },
+    {
+     "date": "Nov 24",
+     "h": "PAOK (Thessaloniki)",
+     "hs": 1,
+     "a": "VfB Stuttgart",
+     "as_": 2
+    },
+    {
+     "date": "Nov 24",
+     "h": "Shakhtar Donetsk",
+     "hs": 0,
+     "a": "Rapid Bucuresti",
+     "as_": 1
+    },
+    {
+     "date": "Dec  1",
+     "h": "Rapid Bucuresti",
+     "hs": 1,
+     "a": "PAOK (Thessaloniki)",
+     "as_": 0
+    },
+    {
+     "date": "Dec  1",
+     "h": "Stade Rennais",
+     "hs": 0,
+     "a": "Shakhtar Donetsk",
+     "as_": 1
+    },
+    {
+     "date": "Dec 14",
+     "h": "PAOK (Thessaloniki)",
+     "hs": 5,
+     "a": "Stade Rennais",
+     "as_": 1
+    },
+    {
+     "date": "Dec 14",
+     "h": "VfB Stuttgart",
+     "hs": 2,
+     "a": "Rapid Bucuresti",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Rapid Bucuresti",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 2,
+     "pts": 9
+    },
+    {
+     "team": "Shakhtar Donetsk",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 4,
+     "ga": 1,
+     "pts": 9
+    },
+    {
+     "team": "VfB Stuttgart",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 4,
+     "pts": 9
+    },
+    {
+     "team": "PAOK (Thessaloniki)",
+     "p": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 5,
+     "pts": 3
+    },
+    {
+     "team": "Stade Rennais",
+     "p": 4,
+     "w": 0,
+     "d": 0,
+     "l": 4,
+     "gf": 1,
+     "ga": 10,
+     "pts": 0
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group H",
+   "matches": [
+    {
+     "date": "Oct 20",
+     "h": "Zenit Sankt Peterburg",
+     "hs": 2,
+     "a": "Vitória SC (Guimarães)",
+     "as_": 1
+    },
+    {
+     "date": "Oct 20",
+     "h": "Besiktas JK",
+     "hs": 1,
+     "a": "Bolton Wanderers",
+     "as_": 1
+    },
+    {
+     "date": "Nov  2",
+     "h": "Bolton Wanderers",
+     "hs": 1,
+     "a": "Zenit Sankt Peterburg",
+     "as_": 0
+    },
+    {
+     "date": "Nov  2",
+     "h": "Sevilla",
+     "hs": 3,
+     "a": "Besiktas JK",
+     "as_": 0
+    },
+    {
+     "date": "Nov 24",
+     "h": "Zenit Sankt Peterburg",
+     "hs": 2,
+     "a": "Sevilla",
+     "as_": 1
+    },
+    {
+     "date": "Nov 24",
+     "h": "Vitória SC (Guimarães)",
+     "hs": 1,
+     "a": "Bolton Wanderers",
+     "as_": 1
+    },
+    {
+     "date": "Dec  1",
+     "h": "Sevilla",
+     "hs": 3,
+     "a": "Vitória SC (Guimarães)",
+     "as_": 1
+    },
+    {
+     "date": "Dec  1",
+     "h": "Besiktas JK",
+     "hs": 1,
+     "a": "Zenit Sankt Peterburg",
+     "as_": 1
+    },
+    {
+     "date": "Dec 14",
+     "h": "Vitória SC (Guimarães)",
+     "hs": 1,
+     "a": "Besiktas JK",
+     "as_": 3
+    },
+    {
+     "date": "Dec 14",
+     "h": "Bolton Wanderers",
+     "hs": 1,
+     "a": "Sevilla",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Sevilla",
+     "p": 4,
+     "w": 2,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 4,
+     "pts": 7
+    },
+    {
+     "team": "Zenit Sankt Peterburg",
+     "p": 4,
+     "w": 2,
+     "d": 1,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
+     "pts": 7
+    },
+    {
+     "team": "Bolton Wanderers",
+     "p": 4,
+     "w": 1,
+     "d": 3,
+     "l": 0,
+     "gf": 4,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "team": "Besiktas JK",
+     "p": 4,
+     "w": 1,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 6,
+     "pts": 5
+    },
+    {
+     "team": "Vitória SC (Guimarães)",
+     "p": 4,
+     "w": 0,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "pts": 1
+    }
+   ],
+   "in_table": true
+  }
+ ]
+}
