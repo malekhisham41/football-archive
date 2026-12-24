@@ -2675,6 +2675,105 @@ def build_africa_cups():
 
 
 
+
+def build_league_cup_2002():
+    """League Cup 2001/02 - Blackburn's first trophy since 1995."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "leagcup2002.json")))
+    by = {r["name"]: r["matches"] for r in d}
+    titles = [("First Round", "First round"), ("Second Round", "Second round"), ("Third Round", "Third round"),
+              ("Fourth Round", "Fourth round"), ("Quarterfinals", "Quarter-finals")]
+    total = sum(len(v) for v in by.values())
+    parts, no = "", 2
+    for key, label in titles:
+        ms = by.get(key, [])
+        if not ms: continue
+        out = ""
+        for i, m in enumerate(ms, 1):
+            gh, ga = es_scorers(m["sc"], m["hs"], m["as_"])
+            lab = (m["date"] or "") + ((" &#183; " + esc(m["note"])) if m["note"] else "")
+            out += cl_row(i, lab, m["h"], m["a"], m["hs"], m["as_"], "", "", gh, ga)
+        parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2>'
+                  f'<div class="fill"></div><div class="meta">{len(ms)} matches</div></div>{out}')
+        no += 1
+
+    # semi-finals as ties
+    semis = by.get("Semifinals", [])
+    first = [m for m in semis if m["leg"] == "First Legs"]
+    second = [m for m in semis if m["leg"] == "Second Legs"]
+    ties = []
+    for f in first:
+        s2 = next((x for x in second if {x["h"], x["a"]} == {f["h"], f["a"]}), None)
+        if s2:
+            ties.append((f, s2))
+    semi_html = '<div class="ko-div">Two legs</div>'
+    for i, (f, s2) in enumerate(ties, 1):
+        agg = f"{f['hs']+s2['as_']}-{f['as_']+s2['hs']}"
+        gh1, ga1 = es_scorers(f["sc"], f["hs"], f["as_"])
+        gh2, ga2 = es_scorers(s2["sc"], s2["hs"], s2["as_"])
+        semi_html += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                      f'<div class="ko-t">{esc(f["h"])} v {esc(f["a"])}</div>'
+                      f'<div class="ko-agg">{agg} on aggregate</div></div>'
+                      + cl_row(1, "first leg &#183; " + (f["date"] or ""), f["h"], f["a"], f["hs"], f["as_"], "", "", gh1, ga1)
+                      + cl_row(2, "second leg &#183; " + (s2["date"] or ""), s2["h"], s2["a"], s2["hs"], s2["as_"], "", "", gh2, ga2)
+                      + '</div>')
+
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; Millennium Stadium, Cardiff &#183; 24 February 2002 &#183; 72,500</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Blackburn Rovers</span>{crest("Blackburn", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">2&#8211;1</div>
+        <div class="fc-t">{crest("Tottenham", root="../", cls="fc-cr")}<span>Tottenham Hotspur</span></div>
+      </div>
+      <div class="fc-sub">Blackburn's first trophy since the 1995 league title</div>
+      <div class="fc-goals"><span>Jansen 25&#8242;, Cole 69&#8242;</span><span>Ziege 33&#8242;</span></div>
+    </div>
+    <div style="margin-top:22px">
+      {cl_row(1, "Millennium Stadium, Cardiff &#183; 24 Feb &#183; att. 72,500", "Blackburn", "Tottenham", 2, 1, "", "", *es_scorers("Jansen 25, Cole 69", 2, 1))}
+    </div>"""
+
+    facts = [("Winner", "Blackburn Rovers"), ("Final", "2&#8211;1 v Tottenham Hotspur"),
+             ("Final venue", "Millennium Stadium, Cardiff"), ("Final date", "24 February 2002"),
+             ("Matches", str(total))]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2001-02.html">Season 2001/02</a> <span>/</span> <a href="../season-2001-02.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Domestic &#183; England</span></div>
+  <h1>League<br>Cup</h1>
+  <div class="comp-sub">{total} matches &#183; first round to the final &#183; August 2001 — 24 February 2002</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Millennium Stadium, Cardiff &#183; 24 February 2002</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Graeme Souness's Blackburn won the 2002 League Cup with a goal in each half from Matt Jansen and Andy Cole, either side of Christian Ziege's equaliser, and it was the club's first trophy since they won the Premier League in 1995. They had come through a semi-final against Sheffield Wednesday that turned on the second leg at Ewood Park, where Blackburn scored four.</p>
+
+  {parts}
+  <div class="sec-head" id="semis"><div class="no">07</div><h2>Semi-finals</h2><div class="fill"></div>
+    <div class="meta">2 ties &#183; two legs</div></div>
+  {semi_html}
+
+  <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every match of the competition from the first round to the final, with the scorers where the source gives them and the extra-time and penalty notes as printed. The first four rounds are single matches; the semi-finals were two legs and are shown as ties with the aggregate computed from them. Not carried: attendances except the final's, lineups, and video &#8212; no verified footage has been checked for this competition yet, so no watch link is published rather than a guess.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer and the final's attendance from the RSSSF archive of the 2001/02 English season, prepared by Ian King and Daniel Dalence Garcia. Single source &#8212; not yet cross-checked match by match against a second archive.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2001/02</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2001-02.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("League Cup 2001/02 — Anno Zero", body, root="../", active="season",
+               nav_season="season-2001-02.html", nav_label="Season 2001/02",
+               foot_season=FOOT_2001, foot_src=SRC_2001)
+    open(os.path.join(OUT, "c", "league-cup-2001-02.html"), "w").write(doc)
+    print("league cup 2002 built:", total, "matches")
+
+
 def build_copa_2002():
     """Copa del Rey 2001/02 - Deportivo at the Bernabeu."""
     import json
@@ -3794,7 +3893,7 @@ SEASON2_COMPS = [
   ("Egypt Cup", "Egypt", "61 matches &#183; first round to the final", "open", "c/egypt-cup-2001-02.html"),
   ("CAF Champions League 2002", "Africa", "Two-legged rounds &#183; two groups &#183; final", "open", "c/caf-champions-league-2002.html"),
   ("FA Cup", "England", "148 matches &#183; first round to the final", "open", "c/fa-cup-2001-02.html"),
-  ("League Cup", "England", "Not built yet", "mapped", ""),
+  ("League Cup", "England", "93 matches &#183; first round to the final", "open", "c/league-cup-2001-02.html"),
   ("Copa del Rey", "Spain", "81 clubs &#183; preliminary round to the final", "open", "c/copa-del-rey-2001-02.html"),
   ("UEFA Cup", "Europe", "Not built yet", "mapped", ""),
   ("World Cup 2002", "Korea and Japan", "Not built yet", "mapped", ""),
@@ -4078,5 +4177,5 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))

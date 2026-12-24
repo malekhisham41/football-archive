@@ -1,0 +1,967 @@
+[
+ {
+  "name": "First Round",
+  "matches": [
+   {
+    "h": "Barnsley",
+    "a": "Halifax",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Birmingham",
+    "a": "Southend",
+    "hs": 3,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Blackpool",
+    "a": "Wigan",
+    "hs": 3,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bournemouth",
+    "a": "Torquay",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Brentford",
+    "a": "Norwich",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Brighton",
+    "a": "Wimbledon",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bristol C",
+    "a": "Cheltenham",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Burnley",
+    "a": "Rushden and Diamonds",
+    "hs": 2,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bury",
+    "a": "Sheffield W",
+    "hs": 1,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Cambridge",
+    "a": "West Bromwich",
+    "hs": 1,
+    "as_": 1,
+    "note": "aet, 3-4 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Darlington",
+    "a": "Sheffield U",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Exeter",
+    "a": "Walsall",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Grimsby",
+    "a": "Lincoln",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Hartlepool",
+    "a": "Nottingham For",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Huddersfield",
+    "a": "Rochdale",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Kidderminster",
+    "a": "Preston",
+    "hs": 2,
+    "as_": 3,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Leyton Orient",
+    "a": "Crystal Palace",
+    "hs": 2,
+    "as_": 4,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Macclesfield",
+    "a": "Bradford C",
+    "hs": 1,
+    "as_": 2,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Mansfield",
+    "a": "Notts C",
+    "hs": 3,
+    "as_": 4,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Millwall",
+    "a": "Cardiff",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Northampton",
+    "a": "QPR",
+    "hs": 2,
+    "as_": 1,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Oxford",
+    "a": "Gillingham",
+    "hs": 1,
+    "as_": 2,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Portsmouth",
+    "a": "Colchester",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Port Vale",
+    "a": "Chesterfield",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Reading",
+    "a": "Luton",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Scunthorpe",
+    "a": "Rotherham",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Stockport",
+    "a": "Carlisle",
+    "hs": 3,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Stoke",
+    "a": "Oldham",
+    "hs": 0,
+    "as_": 0,
+    "note": "aet, 5-6 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Swansea",
+    "a": "Peterborough",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Tranmere",
+    "a": "Shrewsbury",
+    "hs": 3,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Plymouth",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Wolverhampton",
+    "a": "Swindon",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Wrexham",
+    "a": "Hull",
+    "hs": 2,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Wycombe",
+    "a": "Bristol R",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "York",
+    "a": "Crewe",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 5-6 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   }
+  ]
+ },
+ {
+  "name": "Second Round",
+  "matches": [
+   {
+    "h": "Blackburn",
+    "a": "Oldham",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Blackpool",
+    "a": "Leicester",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Walsall",
+    "hs": 4,
+    "as_": 3,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Brighton",
+    "a": "Southampton",
+    "hs": 0,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bristol C",
+    "a": "Watford",
+    "hs": 2,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bristol R",
+    "a": "Birmingham",
+    "hs": 0,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Port Vale",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Colchester",
+    "a": "Barnsley",
+    "hs": 1,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Crewe",
+    "a": "Rushden and Diamonds",
+    "hs": 2,
+    "as_": 0,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Derby",
+    "a": "Hull",
+    "hs": 3,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Crystal Palace",
+    "hs": 1,
+    "as_": 1,
+    "note": "aet, 4-5 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Gillingham",
+    "a": "Millwall",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Grimsby",
+    "a": "Sheffield U",
+    "hs": 3,
+    "as_": 3,
+    "note": "aet, 4-2 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Northampton",
+    "hs": 3,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Brentford",
+    "hs": 4,
+    "as_": 1,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Nottingham F",
+    "a": "Stockport",
+    "hs": 1,
+    "as_": 1,
+    "note": "aet, 8-7 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Notts C",
+    "a": "Manchester C",
+    "hs": 2,
+    "as_": 4,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Peterborough",
+    "a": "Coventry",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 2-4 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Reading",
+    "a": "West Ham",
+    "hs": 0,
+    "as_": 0,
+    "note": "aet, 6-5 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Rochdale",
+    "a": "Fulham",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 5-6 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Rotherham",
+    "a": "Bradford C",
+    "hs": 0,
+    "as_": 4,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Sheffield W",
+    "a": "Sunderland",
+    "hs": 4,
+    "as_": 2,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Torquay",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Tranmere",
+    "a": "Preston",
+    "hs": 4,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "West Bromwich",
+    "a": "Swindon",
+    "hs": 2,
+    "as_": 0,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   }
+  ]
+ },
+ {
+  "name": "Third Round",
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Manchester U",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Reading",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Barnsley",
+    "a": "Newcastle",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Middlesbrough",
+    "hs": 2,
+    "as_": 1,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Nottingham F",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Coventry",
+    "a": "Chelsea",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Crewe",
+    "a": "Ipswich",
+    "hs": 2,
+    "as_": 3,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Derby",
+    "hs": 5,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Gillingham",
+    "a": "Southampton",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Leicester",
+    "a": "Leeds",
+    "hs": 0,
+    "as_": 6,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Grimsby",
+    "hs": 1,
+    "as_": 2,
+    "note": "aet",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Manchester C",
+    "a": "Birmingham City",
+    "hs": 6,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Sheffield W",
+    "a": "Crystal Palace",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 3-1 pen",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Tranmere",
+    "a": "Tottenham Hot",
+    "hs": 0,
+    "as_": 4,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Bradford",
+    "hs": 4,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   },
+   {
+    "h": "West Bromwich",
+    "a": "Charlton Ath",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "",
+    "leg": ""
+   }
+  ]
+ },
+ {
+  "name": "Fourth Round",
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Grimsby",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "Nov 27",
+    "leg": ""
+   },
+   {
+    "h": "Bolton",
+    "a": "Southampton",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 6-5 pen",
+    "sc": "",
+    "date": "Nov 27",
+    "leg": ""
+   },
+   {
+    "h": "Newcastle",
+    "a": "Ipswich",
+    "hs": 4,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "Nov 27",
+    "leg": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Charlton",
+    "hs": 3,
+    "as_": 2,
+    "note": "aet",
+    "sc": "",
+    "date": "Nov 27",
+    "leg": ""
+   },
+   {
+    "h": "Aston Villa",
+    "a": "Sheffield W",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "Nov 28",
+    "leg": ""
+   },
+   {
+    "h": "Blackburn",
+    "a": "Manchester C",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "Nov 28",
+    "leg": ""
+   },
+   {
+    "h": "Leeds",
+    "a": "Chelsea",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "Nov 29",
+    "date": "Nov 28",
+    "leg": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Tottenham",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "",
+    "date": "Nov 28",
+    "leg": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "matches": [
+   {
+    "h": "Blackburn",
+    "a": "Arsenal",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "Jansen 11, 15, 68, Hughes 21",
+    "date": "Dec 11",
+    "leg": ""
+   },
+   {
+    "h": "Tottenham",
+    "a": "Bolton",
+    "hs": 6,
+    "as_": 0,
+    "note": "",
+    "sc": "Davies 21, Ferdinand 29, 30, 38, Barness 79og, Iversen 84",
+    "date": "Dec 11",
+    "leg": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Newcastle",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Hasselbaink 90",
+    "date": "Dec 12",
+    "leg": ""
+   },
+   {
+    "h": "Sheffield W",
+    "a": "Watford",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "Sibon 40, Hamshaw 73, O'Donnell 89, Solvedt 90",
+    "date": "Dec 19",
+    "leg": ""
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "matches": [
+   {
+    "h": "Sheffield W",
+    "a": "Blackburn",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Ekoku 52; Hignett 28, Cole 39",
+    "date": "Jan 8",
+    "leg": "First Legs"
+   },
+   {
+    "h": "Chelsea",
+    "a": "Tottenham",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Hasselbaink 10, 77; Ferdinand 65",
+    "date": "Jan 9",
+    "leg": "First Legs"
+   },
+   {
+    "h": "Blackburn",
+    "a": "Sheffield W",
+    "hs": 4,
+    "as_": 2,
+    "note": "",
+    "sc": "Jansen 35, Duff 37, Cole 82, Hignett 88; Ekoku 59pen, Soltvedt 85",
+    "date": "Jan 22",
+    "leg": "Second Legs"
+   },
+   {
+    "h": "Tottenham",
+    "a": "Chelsea",
+    "hs": 5,
+    "as_": 1,
+    "note": "",
+    "sc": "Iversen 2, Sherwood 33, Sheringham 50, Davies 76, Rebrov 87; Forssell 90",
+    "date": "Jan 23",
+    "leg": "Second Legs"
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "matches": [
+   {
+    "h": "Blackburn",
+    "a": "Tottenham",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Jansen 25, Cole 69; Ziege 33",
+    "date": "Millenium Stadium, Cardiff, Feb 24; att: 72,500",
+    "leg": ""
+   }
+  ]
+ }
+]
