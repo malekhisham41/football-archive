@@ -117,7 +117,7 @@ for g in groups:
     for r in g['table']:
         r['team'] = ALIAS.get(r['team'], r['team'])
 
-out = {'g1': groups, 'r16': buckets['r16'], 'qf': buckets['qf'], 'sf': buckets['sf'], 'final': final, 'qual': []}
+out = {'g1': groups, 'g2': [], 'r16': buckets['r16'], 'qf': buckets['qf'], 'sf': buckets['sf'], 'final': final, 'qual': []}
 json.dump(out, open('/workspace/site/data/cl2008.json', 'w'), indent=1)
 print('groups', [(g['name'], len(g['matches']), len(g['table'])) for g in groups])
 print('r16', len(buckets['r16']), 'qf', len(buckets['qf']), 'sf', len(buckets['sf']))
