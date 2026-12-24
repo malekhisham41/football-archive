@@ -2710,14 +2710,21 @@ def build_cl_club_pages_2002():
                 f'<td class="l">{"H" if home else "A"}</td><td class="pts">{hs}&#8211;{as_}</td>'
                 f'<td class="{r.lower()}">{r}</td><td class="l sc-td">{esc(m.get("sc") or "")}</td></tr>')
 
+    MON = {m: i for i, m in enumerate(["Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar","Apr","May","Jun"], 1)}
+    def dkey(m):
+        d = (m.get("d") or "").split()
+        try:
+            return (MON.get(d[0], 99), int(re.sub(r"\D", "", d[1] or "1")))
+        except Exception:
+            return (99, 99)
     for club in sorted(clubs):
         info = clubs[club]
-        parts, no = "", 2
+        parts, no = "", 1
         for phase, label in (("g1", "First group stage"), ("g2", "Second group stage")):
             ms = info.get(phase, [])
             if not ms: continue
             gname, pos, pts = info["pos_" + phase]
-            rows = "".join(res_line(m, club) for m in sorted(ms, key=lambda x: x["d"]))
+            rows = "".join(res_line(m, club) for m in sorted(ms, key=dkey))
             parts += (f'<div class="sec-head" id="{phase}"><div class="no">{no:02d}</div><h2>{label}</h2>'
                       f'<div class="fill"></div><div class="meta">Group {gname} &#183; finished {pos} with {pts} pts</div></div>'
                       f'<div class="tbl-wrap"><table class="pl-tbl"><thead><tr><th class="l">Date</th><th class="l">Opponent</th>'
