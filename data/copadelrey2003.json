@@ -1,0 +1,816 @@
+[
+ {
+  "name": "Preliminary Round",
+  "matches": [
+   {
+    "h": "H\u00e9rcules (Alicante)",
+    "hd": "",
+    "a": "Lleida",
+    "ad": "",
+    "l1": "3-0",
+    "l2": "0-1",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Tomelloso",
+    "hd": "",
+    "a": "Amurrio",
+    "ad": "",
+    "l1": "1-4",
+    "l2": "0-2",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Cultural Leonesa",
+    "hd": "",
+    "a": "Real \u00c1vila",
+    "ad": "",
+    "l1": "2-1",
+    "l2": "1-1",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Cacere\u00f1o (C\u00e1ceres)",
+    "hd": "",
+    "a": "Ceuta",
+    "ad": "",
+    "l1": "2-0",
+    "l2": "2-0",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Langreo",
+    "hd": "",
+    "a": "Jerez de los Caballeros",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "2-3",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Gramanet",
+    "hd": "",
+    "a": "Matar\u00f3",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "1-1",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Atl\u00e9tico Baleares",
+    "hd": "",
+    "a": "Novelda",
+    "ad": "",
+    "l1": "0-2",
+    "l2": "0-3",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Fraga",
+    "hd": "",
+    "a": "Real Uni\u00f3n (Ir\u00fan)",
+    "ad": "",
+    "l1": "0-4",
+    "l2": "0-3",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Lanzarote",
+    "hd": "",
+    "a": "Pontevedra",
+    "ad": "",
+    "l1": "2-1",
+    "l2": "2-3",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "S.Sebasti\u00e1n Reyes",
+    "hd": "",
+    "a": "Marino",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "1-0",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Burriana",
+    "hd": "",
+    "a": "Alicante",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "0-4",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Alondras (Cangas M.)",
+    "hd": "",
+    "a": "Corralejo              Cd.Murcia fielded suspended",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "0-3",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Lemoa",
+    "hd": "",
+    "a": "Noja                   player]",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "3-0",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Linares",
+    "hd": "",
+    "a": "UD M\u00e9rida",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "0-0",
+    "note": "4-2 pen",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Orihuela CF",
+    "hd": "",
+    "a": "Palam\u00f3s",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "1-2",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   },
+   {
+    "h": "Barakaldo",
+    "hd": "",
+    "a": "Peralta",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "1-0",
+    "note": "",
+    "date": "Aug 28 and Sep 4"
+   }
+  ]
+ },
+ {
+  "name": "First Round",
+  "matches": [
+   {
+    "h": "Salamanca",
+    "hd": "",
+    "a": "Racing Ferrol",
+    "ad": "",
+    "l1": "0-4",
+    "l2": "",
+    "note": "",
+    "date": "Sep 8"
+   },
+   {
+    "h": "Lemoa",
+    "hd": "",
+    "a": "Osasuna (Pamplona)",
+    "ad": "",
+    "l1": "0-3",
+    "l2": "",
+    "note": "",
+    "date": "Sep 10"
+   },
+   {
+    "h": "H\u00e9rcules (Alicante)",
+    "hd": "",
+    "a": "Villarreal",
+    "ad": "",
+    "l1": "2-1",
+    "l2": "",
+    "note": "",
+    "date": "Sep 10"
+   },
+   {
+    "h": "Compostela (Santiago)",
+    "hd": "",
+    "a": "R Oviedo",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "",
+    "note": "",
+    "date": "Sep 10"
+   },
+   {
+    "h": "Terrassa",
+    "hd": "",
+    "a": "Levante (Valencia)",
+    "ad": "",
+    "l1": "2-0",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Gramenet (Sta.Coloma)",
+    "hd": "",
+    "a": "R Mallorca",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Novelda",
+    "hd": "",
+    "a": "Barcelona",
+    "ad": "",
+    "l1": "3-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Palam\u00f3s",
+    "hd": "",
+    "a": "Elche",
+    "ad": "",
+    "l1": "6-1",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Barakaldo",
+    "hd": "",
+    "a": "Alav\u00e9s",
+    "ad": "",
+    "l1": "1-3",
+    "l2": "",
+    "note": "aet",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Amurrio",
+    "hd": "",
+    "a": "Athletic Bilbao",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Cacere\u00f1o (C\u00e1ceres)",
+    "hd": "",
+    "a": "Xerez ep.",
+    "ad": "",
+    "l1": "0-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Real Uni\u00f3n (Irun)",
+    "hd": "",
+    "a": "Racing Santander",
+    "ad": "",
+    "l1": "3-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Getafe CF",
+    "hd": "",
+    "a": "Las Palmas",
+    "ad": "",
+    "l1": "2-1",
+    "l2": "",
+    "note": "aet",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Lanzarote",
+    "hd": "",
+    "a": "Atl\u00e9tico Madrid",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "R Zaragoza",
+    "hd": "",
+    "a": "Real Sociedad",
+    "ad": "",
+    "l1": "3-1",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Numancia (Soria)",
+    "hd": "",
+    "a": "Tenerife",
+    "ad": "",
+    "l1": "2-0",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Sporting Gij\u00f3n",
+    "hd": "",
+    "a": "R Valladolid",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Cultural Leonesa",
+    "hd": "",
+    "a": "Rayo Vallecano",
+    "ad": "",
+    "l1": "2-1",
+    "l2": "",
+    "note": "aet",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Motril",
+    "hd": "",
+    "a": "Badajoz",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "",
+    "note": "aet, 3-4 pen",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Burgos CF",
+    "hd": "",
+    "a": "Celta (Vigo)",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Alicante",
+    "hd": "",
+    "a": "Espanyol (Barcelona)",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Real Ja\u00e9n",
+    "hd": "",
+    "a": "Sevilla",
+    "ad": "",
+    "l1": "0-3",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Gimn\u00e0stic Tarragona",
+    "hd": "",
+    "a": "Valencia",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "",
+    "note": "aet, 4-5 pen",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Extremadura",
+    "hd": "",
+    "a": "M\u00e1laga",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "",
+    "note": "aet, 1-4 pen",
+    "date": "Sep 11"
+   },
+   {
+    "h": "San Sebasti\u00e1n Reyes",
+    "hd": "",
+    "a": "Real Madrid",
+    "ad": "",
+    "l1": "1-8",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Linares",
+    "hd": "",
+    "a": "Legan\u00e9s",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Jerez Caballeros",
+    "hd": "",
+    "a": "Betis (Sevilla)",
+    "ad": "",
+    "l1": "0-3",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "UD Almer\u00eda",
+    "hd": "",
+    "a": "C\u00f3rdoba",
+    "ad": "",
+    "l1": "3-2",
+    "l2": "",
+    "note": "aet",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Albacete",
+    "hd": "",
+    "a": "Eibar",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "Corralejo",
+    "hd": "",
+    "a": "Deportivo Coru\u00f1a",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Sep 11"
+   },
+   {
+    "h": "R Murcia",
+    "hd": "",
+    "a": "Poli. Ejido",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "",
+    "note": "",
+    "date": "Sep 18"
+   },
+   {
+    "h": "Villanueva de C\u00f3rdoba",
+    "hd": "",
+    "a": "Recreativo Huelva",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Oct 9"
+   }
+  ]
+ },
+ {
+  "name": "Second Round",
+  "matches": [
+   {
+    "h": "Novelda",
+    "hd": "",
+    "a": "Terrassa",
+    "ad": "",
+    "l1": "0-3",
+    "l2": "",
+    "note": "",
+    "date": "Nov 5"
+   },
+   {
+    "h": "H\u00e9rcules (Alicante)",
+    "hd": "",
+    "a": "R Mallorca",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "",
+    "note": "aet, 3-4 pen",
+    "date": "Nov 5"
+   },
+   {
+    "h": "Racing Ferrol",
+    "hd": "",
+    "a": "Deportivo Coru\u00f1a",
+    "ad": "",
+    "l1": "3-4",
+    "l2": "",
+    "note": "",
+    "date": "Nov 5"
+   },
+   {
+    "h": "Real Uni\u00f3n Irun",
+    "hd": "",
+    "a": "Athletic Bilbao",
+    "ad": "",
+    "l1": "2-1",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Eibar",
+    "hd": "",
+    "a": "Osasuna",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "",
+    "note": "aet, 6-7 pen",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Palam\u00f3s",
+    "hd": "",
+    "a": "R Betis",
+    "ad": "",
+    "l1": "3-6",
+    "l2": "",
+    "note": "aet",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Real Oviedo",
+    "hd": "",
+    "a": "Real Madrid",
+    "ad": "",
+    "l1": "0-4",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Getafe CF",
+    "hd": "",
+    "a": "R Valladolid",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "aet",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Cultural Leonesa",
+    "hd": "",
+    "a": "Atl\u00e9tico Madrid",
+    "ad": "",
+    "l1": "0-2",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Real Murcia",
+    "hd": "",
+    "a": "Badajoz",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Xerez Dep.",
+    "hd": "",
+    "a": "M\u00e1laga CF",
+    "ad": "",
+    "l1": "2-0",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "R Zaragoza",
+    "hd": "",
+    "a": "Alav\u00e9s (Vitoria)",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Linares",
+    "hd": "",
+    "a": "Sevilla",
+    "ad": "",
+    "l1": "1-2",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "UD Almer\u00eda",
+    "hd": "",
+    "a": "Recreativo Huelva",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "",
+    "note": "",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Alicante",
+    "hd": "",
+    "a": "Valencia",
+    "ad": "",
+    "l1": "3-3",
+    "l2": "",
+    "note": "aet, 5-4 pen",
+    "date": "Nov 6"
+   },
+   {
+    "h": "Numancia (Soria)",
+    "hd": "",
+    "a": "Celta (Vigo)",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "",
+    "note": "",
+    "date": "Nov 7"
+   }
+  ]
+ },
+ {
+  "name": "1/8 Finals",
+  "matches": [
+   {
+    "h": "R Murcia",
+    "hd": "",
+    "a": "Alav\u00e9s (Vitoria)",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "2-1",
+    "note": "",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "Alicante",
+    "hd": "",
+    "a": "Deportivo Coru\u00f1a",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "1-4",
+    "note": "1st leg Jan 7",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "R Betis",
+    "hd": "",
+    "a": "Recreativo Huelva",
+    "ad": "",
+    "l1": "0-0",
+    "l2": "0-1",
+    "note": "",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "Terrassa",
+    "hd": "",
+    "a": "Real Madrid",
+    "ad": "",
+    "l1": "3-3",
+    "l2": "2-4",
+    "note": "2nd leg Jan 14",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "R Mallorca",
+    "hd": "",
+    "a": "R Valladolid",
+    "ad": "",
+    "l1": "2-2",
+    "l2": "4-1",
+    "note": "",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "Real Uni\u00f3n Irun",
+    "hd": "",
+    "a": "Osasuna (Pamplona)",
+    "ad": "",
+    "l1": "0-4",
+    "l2": "1-1",
+    "note": "",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "Numancia (Soria)",
+    "hd": "",
+    "a": "Sevilla",
+    "ad": "",
+    "l1": "1-3",
+    "l2": "1-2",
+    "note": "",
+    "date": "Jan 8 and 15"
+   },
+   {
+    "h": "Xerez Dep.",
+    "hd": "",
+    "a": "Atl\u00e9tico Madrid",
+    "ad": "",
+    "l1": "0-1",
+    "l2": "0-3",
+    "note": "",
+    "date": "Jan 8 and 15"
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "matches": [
+   {
+    "h": "Deportivo Coru\u00f1a",
+    "hd": "",
+    "a": "R Murcia",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "3-4",
+    "note": "2nd leg Jan 30",
+    "date": "Jan 22 and 29"
+   },
+   {
+    "h": "Recreativo Huelva",
+    "hd": "",
+    "a": "Atl\u00e9tico Madrid",
+    "ad": "",
+    "l1": "1-0",
+    "l2": "0-0",
+    "note": "2nd leg Jan 28",
+    "date": "Jan 22 and 29"
+   },
+   {
+    "h": "Sevilla",
+    "hd": "",
+    "a": "Osasuna (Pamplona)",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "2-3",
+    "note": "aet",
+    "date": "Jan 22 and 29"
+   },
+   {
+    "h": "Real Madrid",
+    "hd": "",
+    "a": "R Mallorca",
+    "ad": "",
+    "l1": "1-1",
+    "l2": "0-4",
+    "note": "1st leg Jan 23",
+    "date": "Jan 22 and 29"
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "matches": [
+   {
+    "h": "Deportivo Coru\u00f1a",
+    "hd": "",
+    "a": "R Mallorca",
+    "ad": "",
+    "l1": "2-3",
+    "l2": "1-1",
+    "note": "",
+    "date": "Feb 5 and Mar 5"
+   },
+   {
+    "h": "Recreativo Huelva",
+    "hd": "",
+    "a": "Osasuna (Pamplona)",
+    "ad": "",
+    "l1": "2-0",
+    "l2": "2-2",
+    "note": "1st leg Feb 6",
+    "date": "Feb 5 and Mar 5"
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "matches": []
+ }
+]
