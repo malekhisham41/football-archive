@@ -1,0 +1,122 @@
+{
+ "Arsenal": {
+  "manager": "Arsène Wenger",
+  "captain": "William Gallas",
+  "kit": "Nike",
+  "sponsor": "Emirates"
+ },
+ "Aston Villa": {
+  "manager": "Martin O'Neill",
+  "captain": "Gareth Barry",
+  "kit": "Nike",
+  "sponsor": "32red"
+ },
+ "Birmingham City": {
+  "manager": "Alex McLeish",
+  "captain": "Damien Johnson",
+  "kit": "Umbro",
+  "sponsor": "F&C Investments"
+ },
+ "Blackburn Rovers": {
+  "manager": "Mark Hughes",
+  "captain": "Ryan Nelsen",
+  "kit": "Umbro",
+  "sponsor": "Bet 24"
+ },
+ "Bolton Wanderers": {
+  "manager": "Gary Megson",
+  "captain": "Kevin Davies",
+  "kit": "Reebok",
+  "sponsor": "Reebok"
+ },
+ "Chelsea": {
+  "manager": "Avram Grant",
+  "captain": "John Terry",
+  "kit": "Adidas",
+  "sponsor": "Samsung Mobile"
+ },
+ "Derby County": {
+  "manager": "Paul Jewell",
+  "captain": "Robbie Savage",
+  "kit": "Adidas",
+  "sponsor": "Derbyshire Building Society"
+ },
+ "Everton": {
+  "manager": "David Moyes",
+  "captain": "Phil Neville",
+  "kit": "Umbro",
+  "sponsor": "Chang Beer"
+ },
+ "Fulham": {
+  "manager": "Roy Hodgson",
+  "captain": "Brian McBride",
+  "kit": "Nike",
+  "sponsor": "LG"
+ },
+ "Liverpool": {
+  "manager": "Rafael Benítez",
+  "captain": "Steven Gerrard",
+  "kit": "Adidas",
+  "sponsor": "Carlsberg"
+ },
+ "Manchester City": {
+  "manager": "Sven-Göran Eriksson",
+  "captain": "Richard Dunne",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Thomas Cook.com"
+ },
+ "Manchester United": {
+  "manager": "Sir Alex Ferguson",
+  "captain": "Gary Neville",
+  "kit": "Nike",
+  "sponsor": "AIG"
+ },
+ "Middlesbrough": {
+  "manager": "Gareth Southgate",
+  "captain": "George Boateng",
+  "kit": "Erreà",
+  "sponsor": "Garmin"
+ },
+ "Newcastle United": {
+  "manager": "Kevin Keegan",
+  "captain": "Nicky Butt",
+  "kit": "Adidas",
+  "sponsor": "Northern Rock"
+ },
+ "Portsmouth": {
+  "manager": "Harry Redknapp",
+  "captain": "Sol Campbell",
+  "kit": "Canterbury",
+  "sponsor": "Oki"
+ },
+ "Reading": {
+  "manager": "Steve Coppell",
+  "captain": "Graeme Murty",
+  "kit": "Puma",
+  "sponsor": "Kyocera"
+ },
+ "Sunderland": {
+  "manager": "Roy Keane",
+  "captain": "Dean Whitehead",
+  "kit": "Umbro",
+  "sponsor": "boylesports.com"
+ },
+ "Tottenham Hotspur": {
+  "manager": "Juande Ramos",
+  "captain": "Ledley King",
+  "kit": "Puma",
+  "sponsor": "Mansion Casino"
+ },
+ "West Ham United": {
+  "manager": "Alan Curbishley",
+  "captain": "Lucas Neill",
+  "kit": "Umbro",
+  "sponsor": "XL Airways"
+ },
+ "Wigan Athletic": {
+  "manager": "Steve Bruce",
+  "captain": "Mario Melchiot",
+  "kit": "Umbro",
+  "sponsor": "JJB"
+ }
+}
