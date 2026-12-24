@@ -1,0 +1,1533 @@
+[
+ {
+  "name": "Group 1",
+  "table": [
+   {
+    "pos": 1,
+    "team": "IVORY COAST",
+    "p": 4,
+    "w": 3,
+    "d": 1,
+    "l": 0,
+    "gf": 13,
+    "ga": 0,
+    "pts": 10
+   },
+   {
+    "pos": 2,
+    "team": "Gabon",
+    "p": 4,
+    "w": 2,
+    "d": 1,
+    "l": 1,
+    "gf": 6,
+    "ga": 5,
+    "pts": 7
+   },
+   {
+    "pos": 3,
+    "team": "Madagascar",
+    "p": 4,
+    "w": 0,
+    "d": 0,
+    "l": 4,
+    "gf": 0,
+    "ga": 14,
+    "pts": 0
+   }
+  ],
+  "matches": [
+   {
+    "h": "Gabon",
+    "hs": 4,
+    "as_": 0,
+    "a": "Madagascar",
+    "sc": "Henri Antchouet 38, Daniel Cousin 70pen, Chiva Star Nzigou 76, 82"
+   },
+   {
+    "h": "IVORY COAST",
+    "hs": 5,
+    "as_": 0,
+    "a": "Gabon",
+    "sc": "Kolo Touré 11, Arouna Koné 22, 55, 70, Aruna Dindane 32"
+   },
+   {
+    "h": "Madagascar",
+    "hs": 0,
+    "as_": 3,
+    "a": "IVORY COAST",
+    "sc": "Gohouri Steve 28, Aruna Dindane 35, Diane Amara 81"
+   },
+   {
+    "h": "IVORY COAST",
+    "hs": 5,
+    "as_": 0,
+    "a": "Madagascar",
+    "sc": ""
+   },
+   {
+    "h": "Madagascar",
+    "hs": 0,
+    "as_": 2,
+    "a": "Gabon",
+    "sc": "Akiremy Owondo Stéphane 25, Meye Roguy 87"
+   },
+   {
+    "h": "Gabon",
+    "hs": 0,
+    "as_": 0,
+    "a": "IVORY COAST",
+    "sc": ""
+   }
+  ],
+  "withdrawn": [
+   {
+    "team": "Djibouti",
+    "note": "withdrew on Aug 21, 2006"
+   }
+  ]
+ },
+ {
+  "name": "Group 2",
+  "table": [
+   {
+    "pos": 1,
+    "team": "EGYPT",
+    "p": 6,
+    "w": 3,
+    "d": 3,
+    "l": 0,
+    "gf": 9,
+    "ga": 2,
+    "pts": 12
+   },
+   {
+    "pos": 2,
+    "team": "Mauritania",
+    "p": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf": 9,
+    "ga": 10,
+    "pts": 7
+   },
+   {
+    "pos": 3,
+    "team": "Burundi",
+    "p": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf": 6,
+    "ga": 8,
+    "pts": 7
+   },
+   {
+    "pos": 4,
+    "team": "Botswana",
+    "p": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf": 3,
+    "ga": 7,
+    "pts": 7
+   }
+  ],
+  "matches": [
+   {
+    "h": "EGYPT",
+    "hs": 4,
+    "as_": 1,
+    "a": "Burundi",
+    "sc": "Mohammed Zidan 5, Hosni Abd Rabbou 28, Mohammed Abutreika 39,"
+   },
+   {
+    "h": "Mauritania",
+    "hs": 4,
+    "as_": 0,
+    "a": "Botswana",
+    "sc": "Saidou M'Bodj 2, Karamoko Moussa 10, 23, Yohan Langlet 31"
+   },
+   {
+    "h": "Botswana",
+    "hs": 0,
+    "as_": 0,
+    "a": "EGYPT",
+    "sc": "Oct 8"
+   },
+   {
+    "h": "Burundi",
+    "hs": 3,
+    "as_": 1,
+    "a": "Mauritania",
+    "sc": "Yamin Selemani 3, 30, Henry Mbazumutima 44; Buha Ibrahim 7"
+   },
+   {
+    "h": "EGYPT",
+    "hs": 3,
+    "as_": 0,
+    "a": "Mauritania",
+    "sc": ""
+   },
+   {
+    "h": "Botswana",
+    "hs": 1,
+    "as_": 0,
+    "a": "Burundi",
+    "sc": ""
+   },
+   {
+    "h": "Mauritania",
+    "hs": 1,
+    "as_": 1,
+    "a": "EGYPT",
+    "sc": ""
+   },
+   {
+    "h": "Burundi",
+    "hs": 1,
+    "as_": 0,
+    "a": "Botswana                 [in Kigali]",
+    "sc": ""
+   },
+   {
+    "h": "Botswana",
+    "hs": 2,
+    "as_": 1,
+    "a": "Mauritania",
+    "sc": "Sep 9"
+   },
+   {
+    "h": "Burundi",
+    "hs": 0,
+    "as_": 0,
+    "a": "Egypt                    [in Kigali]",
+    "sc": ""
+   },
+   {
+    "h": "EGYPT",
+    "hs": 1,
+    "as_": 0,
+    "a": "Botswana",
+    "sc": ""
+   },
+   {
+    "h": "Mauritania",
+    "hs": 2,
+    "as_": 1,
+    "a": "Burundi",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 3",
+  "table": [
+   {
+    "pos": 1,
+    "team": "NIGERIA",
+    "p": 6,
+    "w": 5,
+    "d": 0,
+    "l": 1,
+    "gf": 10,
+    "ga": 3,
+    "pts": 15
+   },
+   {
+    "pos": 2,
+    "team": "Uganda",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 8,
+    "ga": 3,
+    "pts": 11
+   },
+   {
+    "pos": 3,
+    "team": "Niger",
+    "p": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf": 5,
+    "ga": 11,
+    "pts": 4
+   },
+   {
+    "pos": 4,
+    "team": "Lesotho",
+    "p": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf": 3,
+    "ga": 9,
+    "pts": 4
+   }
+  ],
+  "matches": [
+   {
+    "h": "Uganda",
+    "hs": 3,
+    "as_": 0,
+    "a": "Lesotho",
+    "sc": "Godfrey Massa 28, 40, David Obua 58pen"
+   },
+   {
+    "h": "NIGERIA",
+    "hs": 2,
+    "as_": 0,
+    "a": "Niger",
+    "sc": "Yakubu Aiyegbeni 27, Christian Obodo 60"
+   },
+   {
+    "h": "Lesotho",
+    "hs": 0,
+    "as_": 1,
+    "a": "NIGERIA",
+    "sc": "Yakubu Aiyegbeni 48"
+   },
+   {
+    "h": "Niger",
+    "hs": 0,
+    "as_": 0,
+    "a": "Uganda",
+    "sc": ""
+   },
+   {
+    "h": "NIGERIA",
+    "hs": 1,
+    "as_": 0,
+    "a": "Uganda",
+    "sc": "Mar 24"
+   },
+   {
+    "h": "Lesotho",
+    "hs": 3,
+    "as_": 1,
+    "a": "Niger",
+    "sc": ""
+   },
+   {
+    "h": "Uganda",
+    "hs": 2,
+    "as_": 1,
+    "a": "NIGERIA",
+    "sc": "Jun 3"
+   },
+   {
+    "h": "Niger",
+    "hs": 2,
+    "as_": 0,
+    "a": "Lesotho",
+    "sc": ""
+   },
+   {
+    "h": "Niger",
+    "hs": 1,
+    "as_": 3,
+    "a": "NIGERIA",
+    "sc": "Jun 19"
+   },
+   {
+    "h": "Lesotho",
+    "hs": 0,
+    "as_": 0,
+    "a": "Uganda",
+    "sc": ""
+   },
+   {
+    "h": "NIGERIA",
+    "hs": 2,
+    "as_": 0,
+    "a": "Lesotho",
+    "sc": ""
+   },
+   {
+    "h": "Uganda",
+    "hs": 3,
+    "as_": 1,
+    "a": "Niger",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 4",
+  "table": [
+   {
+    "pos": 1,
+    "team": "SUDAN",
+    "p": 6,
+    "w": 5,
+    "d": 0,
+    "l": 1,
+    "gf": 13,
+    "ga": 4,
+    "pts": 15
+   },
+   {
+    "pos": 2,
+    "team": "TUNISIA",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 12,
+    "ga": 3,
+    "pts": 13
+   },
+   {
+    "pos": 3,
+    "team": "Seychelles",
+    "p": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf": 3,
+    "ga": 14,
+    "pts": 4
+   },
+   {
+    "pos": 4,
+    "team": "Mauritius",
+    "p": 6,
+    "w": 0,
+    "d": 2,
+    "l": 4,
+    "gf": 3,
+    "ga": 10,
+    "pts": 2
+   }
+  ],
+  "matches": [
+   {
+    "h": "SUDAN",
+    "hs": 3,
+    "as_": 0,
+    "a": "Seychelles",
+    "sc": "Badr Aldeen Galag 20, Haitham Kamal Tambal 77pen, 90"
+   },
+   {
+    "h": "Mauritius",
+    "hs": 0,
+    "as_": 0,
+    "a": "TUNISIA",
+    "sc": ""
+   },
+   {
+    "h": "Seychelles",
+    "hs": 2,
+    "as_": 1,
+    "a": "Mauritius",
+    "sc": "Wilnes Brutus 22, 81; Kervin Godon 50"
+   },
+   {
+    "h": "TUNISIA",
+    "hs": 1,
+    "as_": 0,
+    "a": "SUDAN",
+    "sc": "Richard Lado 79og"
+   },
+   {
+    "h": "Seychelles",
+    "hs": 0,
+    "as_": 3,
+    "a": "TUNISIA",
+    "sc": "Issam Jemaa 13, 76, 80 Mar 25"
+   },
+   {
+    "h": "Mauritius",
+    "hs": 1,
+    "as_": 2,
+    "a": "SUDAN",
+    "sc": ""
+   },
+   {
+    "h": "SUDAN",
+    "hs": 3,
+    "as_": 0,
+    "a": "Mauritius",
+    "sc": ""
+   },
+   {
+    "h": "TUNISIA",
+    "hs": 4,
+    "as_": 0,
+    "a": "Seychelles",
+    "sc": ""
+   },
+   {
+    "h": "Seychelles",
+    "hs": 0,
+    "as_": 2,
+    "a": "SUDAN",
+    "sc": ""
+   },
+   {
+    "h": "TUNISIA",
+    "hs": 2,
+    "as_": 0,
+    "a": "Mauritius",
+    "sc": "Issam Jemaa 44, Nafti 50"
+   },
+   {
+    "h": "Mauritius",
+    "hs": 1,
+    "as_": 1,
+    "a": "Seychelles",
+    "sc": ""
+   },
+   {
+    "h": "SUDAN",
+    "hs": 3,
+    "as_": 2,
+    "a": "TUNISIA",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 5",
+  "table": [
+   {
+    "pos": 1,
+    "team": "CAMEROON",
+    "p": 6,
+    "w": 5,
+    "d": 0,
+    "l": 1,
+    "gf": 13,
+    "ga": 4,
+    "pts": 15
+   },
+   {
+    "pos": 2,
+    "team": "Eq. Guinea",
+    "p": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf": 6,
+    "ga": 7,
+    "pts": 10
+   },
+   {
+    "pos": 3,
+    "team": "Rwanda",
+    "p": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf": 10,
+    "ga": 11,
+    "pts": 6
+   },
+   {
+    "pos": 4,
+    "team": "Liberia",
+    "p": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf": 6,
+    "ga": 13,
+    "pts": 4
+   }
+  ],
+  "matches": [
+   {
+    "h": "Rwanda",
+    "hs": 0,
+    "as_": 3,
+    "a": "CAMEROON",
+    "sc": "Guy Feutchine 55, Geremi Njitap 62, Landry Nguemo 84"
+   },
+   {
+    "h": "Equatorial Guinea",
+    "hs": 2,
+    "as_": 1,
+    "a": "Liberia",
+    "sc": "Juan Ramon Epitie 24, Rodolfo Bodipo 88; Zah Kringar 35"
+   },
+   {
+    "h": "CAMEROON",
+    "hs": 3,
+    "as_": 0,
+    "a": "Equatorial Guinea",
+    "sc": "Mohamadou Idrissou 72, 89, Achille Webo 80 Oct 8"
+   },
+   {
+    "h": "Liberia",
+    "hs": 3,
+    "as_": 2,
+    "a": "Rwanda",
+    "sc": "Francis Doe 24, Oliver Makor 68, Dioh Williams 76;"
+   },
+   {
+    "h": "CAMEROON",
+    "hs": 3,
+    "as_": 1,
+    "a": "Liberia",
+    "sc": "Mar 25"
+   },
+   {
+    "h": "Equatorial Guinea",
+    "hs": 3,
+    "as_": 1,
+    "a": "Rwanda",
+    "sc": ""
+   },
+   {
+    "h": "Rwanda",
+    "hs": 2,
+    "as_": 0,
+    "a": "Equatorial Guinea",
+    "sc": "Jun 3"
+   },
+   {
+    "h": "Liberia",
+    "hs": 1,
+    "as_": 2,
+    "a": "CAMEROON",
+    "sc": ""
+   },
+   {
+    "h": "CAMEROON",
+    "hs": 2,
+    "as_": 1,
+    "a": "Rwanda",
+    "sc": ""
+   },
+   {
+    "h": "Liberia",
+    "hs": 0,
+    "as_": 0,
+    "a": "Equatorial Guinea",
+    "sc": ""
+   },
+   {
+    "h": "Rwanda",
+    "hs": 4,
+    "as_": 0,
+    "a": "Liberia",
+    "sc": "Sep 9"
+   },
+   {
+    "h": "Equatorial Guinea",
+    "hs": 1,
+    "as_": 0,
+    "a": "CAMEROON",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 6",
+  "table": [
+   {
+    "pos": 1,
+    "team": "ANGOLA",
+    "p": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf": 16,
+    "ga": 5,
+    "pts": 13
+   },
+   {
+    "pos": 2,
+    "team": "Eritrea",
+    "p": 6,
+    "w": 2,
+    "d": 3,
+    "l": 1,
+    "gf": 5,
+    "ga": 8,
+    "pts": 9
+   },
+   {
+    "pos": 3,
+    "team": "Kenya",
+    "p": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf": 6,
+    "ga": 7,
+    "pts": 7
+   },
+   {
+    "pos": 4,
+    "team": "Swaziland",
+    "p": 6,
+    "w": 0,
+    "d": 3,
+    "l": 3,
+    "gf": 0,
+    "ga": 7,
+    "pts": 3
+   }
+  ],
+  "matches": [
+   {
+    "h": "Kenya",
+    "hs": 1,
+    "as_": 2,
+    "a": "Eritrea",
+    "sc": "Robert Mambo 64; Arnold Origi 59og, Yednekachew Shimanugus 67 Sep 3"
+   },
+   {
+    "h": "Swaziland",
+    "hs": 0,
+    "as_": 2,
+    "a": "ANGOLA",
+    "sc": "Joao 'Jamba' Pereira 21, Manuel 'Loco' Cange 80"
+   },
+   {
+    "h": "Eritrea",
+    "hs": 0,
+    "as_": 0,
+    "a": "Swaziland",
+    "sc": "Oct 8"
+   },
+   {
+    "h": "ANGOLA",
+    "hs": 3,
+    "as_": 1,
+    "a": "Kenya",
+    "sc": "Flavio Amado 27, 68, Mateus 60; Boniface Abani 81"
+   },
+   {
+    "h": "Kenya",
+    "hs": 2,
+    "as_": 0,
+    "a": "Swaziland",
+    "sc": ""
+   },
+   {
+    "h": "ANGOLA",
+    "hs": 6,
+    "as_": 1,
+    "a": "Eritrea",
+    "sc": ""
+   },
+   {
+    "h": "Eritrea",
+    "hs": 1,
+    "as_": 1,
+    "a": "ANGOLA",
+    "sc": "Jun 3"
+   },
+   {
+    "h": "Swaziland",
+    "hs": 0,
+    "as_": 0,
+    "a": "Kenya",
+    "sc": ""
+   },
+   {
+    "h": "Eritrea",
+    "hs": 1,
+    "as_": 0,
+    "a": "Kenya",
+    "sc": "Jun 17"
+   },
+   {
+    "h": "ANGOLA",
+    "hs": 3,
+    "as_": 0,
+    "a": "Swaziland",
+    "sc": ""
+   },
+   {
+    "h": "Kenya",
+    "hs": 2,
+    "as_": 1,
+    "a": "ANGOLA",
+    "sc": "Sep 9"
+   },
+   {
+    "h": "Swaziland",
+    "hs": 0,
+    "as_": 0,
+    "a": "Eritrea",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 7",
+  "table": [
+   {
+    "pos": 1,
+    "team": "SENEGAL",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 12,
+    "ga": 3,
+    "pts": 11
+   },
+   {
+    "pos": 2,
+    "team": "Mozambique",
+    "p": 6,
+    "w": 2,
+    "d": 3,
+    "l": 1,
+    "gf": 5,
+    "ga": 3,
+    "pts": 9
+   },
+   {
+    "pos": 3,
+    "team": "Tanzania",
+    "p": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf": 4,
+    "ga": 7,
+    "pts": 8
+   },
+   {
+    "pos": 4,
+    "team": "Burkina Faso",
+    "p": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf": 4,
+    "ga": 12,
+    "pts": 4
+   }
+  ],
+  "matches": [
+   {
+    "h": "Tanzania",
+    "hs": 2,
+    "as_": 1,
+    "a": "Burkina Faso",
+    "sc": "Harouna Bamogo 27og, Nizar Halfan 65; Abdulaye Cissé 37"
+   },
+   {
+    "h": "SENEGAL",
+    "hs": 2,
+    "as_": 0,
+    "a": "Mozambique",
+    "sc": "Moussa Ndiaye 33 (also given as Fernando Matolo 33og), Nguirane Ndao 61"
+   },
+   {
+    "h": "Burkina Faso",
+    "hs": 1,
+    "as_": 0,
+    "a": "SENEGAL",
+    "sc": "Narcisse Yameogo 63pen Oct 8"
+   },
+   {
+    "h": "Mozambique",
+    "hs": 0,
+    "as_": 0,
+    "a": "Tanzania",
+    "sc": ""
+   },
+   {
+    "h": "SENEGAL",
+    "hs": 4,
+    "as_": 0,
+    "a": "Tanzania",
+    "sc": ""
+   },
+   {
+    "h": "Burkina Faso",
+    "hs": 1,
+    "as_": 1,
+    "a": "Mozambique",
+    "sc": ""
+   },
+   {
+    "h": "Tanzania",
+    "hs": 1,
+    "as_": 1,
+    "a": "SENEGAL",
+    "sc": "Jun 3"
+   },
+   {
+    "h": "Mozambique",
+    "hs": 3,
+    "as_": 0,
+    "a": "Burkina Faso",
+    "sc": ""
+   },
+   {
+    "h": "Burkina Faso",
+    "hs": 0,
+    "as_": 1,
+    "a": "Tanzania",
+    "sc": "Jun 17"
+   },
+   {
+    "h": "Mozambique",
+    "hs": 0,
+    "as_": 0,
+    "a": "SENEGAL",
+    "sc": ""
+   },
+   {
+    "h": "SENEGAL",
+    "hs": 5,
+    "as_": 1,
+    "a": "Burkina Faso",
+    "sc": ""
+   },
+   {
+    "h": "Tanzania",
+    "hs": 0,
+    "as_": 1,
+    "a": "Mozambique",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 8",
+  "table": [
+   {
+    "pos": 1,
+    "team": "GUINEA",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 10,
+    "ga": 3,
+    "pts": 11
+   },
+   {
+    "pos": 2,
+    "team": "Algeria",
+    "p": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf": 6,
+    "ga": 6,
+    "pts": 8
+   },
+   {
+    "pos": 3,
+    "team": "Gambia",
+    "p": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf": 6,
+    "ga": 6,
+    "pts": 8
+   },
+   {
+    "pos": 4,
+    "team": "Cape Verde",
+    "p": 6,
+    "w": 1,
+    "d": 2,
+    "l": 3,
+    "gf": 3,
+    "ga": 10,
+    "pts": 5
+   }
+  ],
+  "matches": [
+   {
+    "h": "GUINEA",
+    "hs": 0,
+    "as_": 0,
+    "a": "Algeria",
+    "sc": ""
+   },
+   {
+    "h": "Gambia",
+    "hs": 2,
+    "as_": 0,
+    "a": "Cape Verde",
+    "sc": "Jatto Ceesay 8pen, Assan Jatta 88"
+   },
+   {
+    "h": "Algeria",
+    "hs": 1,
+    "as_": 0,
+    "a": "Gambia",
+    "sc": "Karim Ziani 75pen"
+   },
+   {
+    "h": "Cape Verde",
+    "hs": 1,
+    "as_": 0,
+    "a": "GUINEA",
+    "sc": "'Lito' 52"
+   },
+   {
+    "h": "Gambia",
+    "hs": 0,
+    "as_": 2,
+    "a": "GUINEA",
+    "sc": ""
+   },
+   {
+    "h": "Algeria",
+    "hs": 2,
+    "as_": 0,
+    "a": "Cape Verde",
+    "sc": ""
+   },
+   {
+    "h": "Cape Verde",
+    "hs": 2,
+    "as_": 2,
+    "a": "Algeria",
+    "sc": "Jun 3"
+   },
+   {
+    "h": "GUINEA",
+    "hs": 2,
+    "as_": 2,
+    "a": "Gambia",
+    "sc": ""
+   },
+   {
+    "h": "Algeria",
+    "hs": 0,
+    "as_": 2,
+    "a": "GUINEA",
+    "sc": ""
+   },
+   {
+    "h": "Cape Verde",
+    "hs": 0,
+    "as_": 0,
+    "a": "Gambia",
+    "sc": ""
+   },
+   {
+    "h": "Gambia",
+    "hs": 2,
+    "as_": 1,
+    "a": "Algeria",
+    "sc": ""
+   },
+   {
+    "h": "GUINEA",
+    "hs": 4,
+    "as_": 0,
+    "a": "Cape Verde",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 9",
+  "table": [
+   {
+    "pos": 1,
+    "team": "MALI",
+    "p": 6,
+    "w": 3,
+    "d": 3,
+    "l": 0,
+    "gf": 10,
+    "ga": 1,
+    "pts": 12
+   },
+   {
+    "pos": 2,
+    "team": "BENIN",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 10,
+    "ga": 4,
+    "pts": 11
+   },
+   {
+    "pos": 3,
+    "team": "Togo",
+    "p": 6,
+    "w": 3,
+    "d": 0,
+    "l": 3,
+    "gf": 7,
+    "ga": 9,
+    "pts": 9
+   },
+   {
+    "pos": 4,
+    "team": "Sierra Leone",
+    "p": 6,
+    "w": 0,
+    "d": 1,
+    "l": 5,
+    "gf": 1,
+    "ga": 14,
+    "pts": 1
+   }
+  ],
+  "matches": [
+   {
+    "h": "Sierra Leone",
+    "hs": 0,
+    "as_": 0,
+    "a": "MALI",
+    "sc": ""
+   },
+   {
+    "h": "Togo",
+    "hs": 2,
+    "as_": 1,
+    "a": "BENIN",
+    "sc": "Thomas Dossevi 15, Komlan Amewou 75; Abou Maiga 85"
+   },
+   {
+    "h": "MALI",
+    "hs": 1,
+    "as_": 0,
+    "a": "Togo",
+    "sc": "Dramane Traore 90+1"
+   },
+   {
+    "h": "BENIN",
+    "hs": 2,
+    "as_": 0,
+    "a": "Sierra Leone",
+    "sc": "Rachad Chitou 22, Mouri Ogoubiyi 77"
+   },
+   {
+    "h": "Togo",
+    "hs": 3,
+    "as_": 1,
+    "a": "Sierra Leone",
+    "sc": "Mar 25"
+   },
+   {
+    "h": "MALI",
+    "hs": 1,
+    "as_": 1,
+    "a": "BENIN",
+    "sc": ""
+   },
+   {
+    "h": "Sierra Leone",
+    "hs": 0,
+    "as_": 1,
+    "a": "Togo",
+    "sc": ""
+   },
+   {
+    "h": "BENIN",
+    "hs": 0,
+    "as_": 0,
+    "a": "MALI",
+    "sc": ""
+   },
+   {
+    "h": "MALI",
+    "hs": 6,
+    "as_": 0,
+    "a": "Sierra Leone",
+    "sc": ""
+   },
+   {
+    "h": "BENIN",
+    "hs": 4,
+    "as_": 1,
+    "a": "Togo",
+    "sc": ""
+   },
+   {
+    "h": "Togo",
+    "hs": 0,
+    "as_": 2,
+    "a": "MALI",
+    "sc": ""
+   },
+   {
+    "h": "Sierra Leone",
+    "hs": 0,
+    "as_": 2,
+    "a": "BENIN",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 10",
+  "table": [
+   {
+    "pos": 1,
+    "team": "NAMIBIA",
+    "p": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf": 9,
+    "ga": 8,
+    "pts": 10
+   },
+   {
+    "pos": 2,
+    "team": "Congo-Kinsh.",
+    "p": 6,
+    "w": 2,
+    "d": 3,
+    "l": 1,
+    "gf": 8,
+    "ga": 6,
+    "pts": 9
+   },
+   {
+    "pos": 3,
+    "team": "Libya",
+    "p": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf": 7,
+    "ga": 6,
+    "pts": 8
+   },
+   {
+    "pos": 4,
+    "team": "Ethiopia",
+    "p": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf": 5,
+    "ga": 9,
+    "pts": 6
+   }
+  ],
+  "matches": [
+   {
+    "h": "Ethiopia",
+    "hs": 1,
+    "as_": 0,
+    "a": "Libya",
+    "sc": "Dawit Meberahtu 15"
+   },
+   {
+    "h": "Congo-Kinshasa",
+    "hs": 3,
+    "as_": 2,
+    "a": "NAMIBIA",
+    "sc": "Blaise Lelo Mbele 32, Dieudonné Kalulika 62, Fuanda Kinkela 82;"
+   },
+   {
+    "h": "NAMIBIA",
+    "hs": 1,
+    "as_": 0,
+    "a": "Ethiopia",
+    "sc": "Quinton Jacobs 18pen Oct 8"
+   },
+   {
+    "h": "Lybia",
+    "hs": 1,
+    "as_": 1,
+    "a": "Congo-Kinshasa",
+    "sc": "Khaled Hussein 57; Serge Bageta Dikilu 37"
+   },
+   {
+    "h": "Libya",
+    "hs": 2,
+    "as_": 1,
+    "a": "NAMIBIA",
+    "sc": "Apr 29"
+   },
+   {
+    "h": "Congo-Kinshasa",
+    "hs": 2,
+    "as_": 0,
+    "a": "Ethiopia",
+    "sc": ""
+   },
+   {
+    "h": "Ethiopia",
+    "hs": 1,
+    "as_": 0,
+    "a": "Congo-Kinshasa",
+    "sc": "Jun 2"
+   },
+   {
+    "h": "NAMIBIA",
+    "hs": 1,
+    "as_": 0,
+    "a": "Libya",
+    "sc": ""
+   },
+   {
+    "h": "NAMIBIA",
+    "hs": 1,
+    "as_": 1,
+    "a": "Congo-Kinshasa",
+    "sc": "Jun 17"
+   },
+   {
+    "h": "Libya",
+    "hs": 3,
+    "as_": 1,
+    "a": "Ethiopia",
+    "sc": ""
+   },
+   {
+    "h": "Congo-Kinshasa",
+    "hs": 1,
+    "as_": 1,
+    "a": "Libya",
+    "sc": ""
+   },
+   {
+    "h": "Ethiopia",
+    "hs": 2,
+    "as_": 3,
+    "a": "NAMIBIA",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 11",
+  "table": [
+   {
+    "pos": 1,
+    "team": "ZAMBIA",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 9,
+    "ga": 3,
+    "pts": 11
+   },
+   {
+    "pos": 2,
+    "team": "SOUTH AFRICA",
+    "p": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf": 10,
+    "ga": 4,
+    "pts": 11
+   },
+   {
+    "pos": 3,
+    "team": "Congo-Brazz.",
+    "p": 6,
+    "w": 1,
+    "d": 4,
+    "l": 1,
+    "gf": 5,
+    "ga": 6,
+    "pts": 7
+   },
+   {
+    "pos": 4,
+    "team": "Chad",
+    "p": 6,
+    "w": 0,
+    "d": 2,
+    "l": 4,
+    "gf": 3,
+    "ga": 14,
+    "pts": 2
+   }
+  ],
+  "matches": [
+   {
+    "h": "SOUTH AFRICA",
+    "hs": 0,
+    "as_": 0,
+    "a": "Congo-Brazzaville",
+    "sc": "Sep 3"
+   },
+   {
+    "h": "Chad",
+    "hs": 0,
+    "as_": 2,
+    "a": "ZAMBIA",
+    "sc": "James Chamanga 47, Dube Phiri 69"
+   },
+   {
+    "h": "Congo-Brazzaville",
+    "hs": 3,
+    "as_": 1,
+    "a": "Chad",
+    "sc": "Abdoulaye Brice 25, Christ Malonga 32, Ondama 46; Mostonga 89"
+   },
+   {
+    "h": "ZAMBIA",
+    "hs": 0,
+    "as_": 1,
+    "a": "SOUTH AFRICA",
+    "sc": "Aaron Mokoena 28"
+   },
+   {
+    "h": "Chad",
+    "hs": 0,
+    "as_": 3,
+    "a": "SOUTH AFRICA",
+    "sc": "Surprise Moriri 32, Delron Buckley 45+1, Sibusiso Zuma 78 Mar 25"
+   },
+   {
+    "h": "Congo-Brazzaville",
+    "hs": 0,
+    "as_": 0,
+    "a": "ZAMBIA",
+    "sc": ""
+   },
+   {
+    "h": "SOUTH AFRICA",
+    "hs": 4,
+    "as_": 0,
+    "a": "Chad",
+    "sc": ""
+   },
+   {
+    "h": "ZAMBIA",
+    "hs": 3,
+    "as_": 0,
+    "a": "Congo-Brazzaville",
+    "sc": ""
+   },
+   {
+    "h": "ZAMBIA",
+    "hs": 1,
+    "as_": 1,
+    "a": "Chad",
+    "sc": "Collins Mbesuma 50; Hillaire Kedgui 18 Jun 17"
+   },
+   {
+    "h": "Congo-Brazzaville",
+    "hs": 1,
+    "as_": 1,
+    "a": "SOUTH AFRICA",
+    "sc": "Jean-Vivien Bantimba 65; Sibusiso Zuma 46"
+   },
+   {
+    "h": "Chad",
+    "hs": 1,
+    "as_": 1,
+    "a": "Congo-Brazzaville",
+    "sc": ""
+   },
+   {
+    "h": "SOUTH AFRICA",
+    "hs": 1,
+    "as_": 3,
+    "a": "ZAMBIA",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ },
+ {
+  "name": "Group 12",
+  "table": [
+   {
+    "pos": 1,
+    "team": "MOROCCO",
+    "p": 4,
+    "w": 3,
+    "d": 1,
+    "l": 0,
+    "gf": 6,
+    "ga": 1,
+    "pts": 10
+   },
+   {
+    "pos": 2,
+    "team": "Zimbabwe",
+    "p": 4,
+    "w": 1,
+    "d": 1,
+    "l": 2,
+    "gf": 4,
+    "ga": 5,
+    "pts": 4
+   },
+   {
+    "pos": 3,
+    "team": "Malawi",
+    "p": 4,
+    "w": 1,
+    "d": 0,
+    "l": 3,
+    "gf": 2,
+    "ga": 6,
+    "pts": 3
+   }
+  ],
+  "matches": [
+   {
+    "h": "MOROCCO",
+    "hs": 2,
+    "as_": 0,
+    "a": "Malawi",
+    "sc": "Marouane Chamakh 53, Mbarek Boussoufa 76"
+   },
+   {
+    "h": "Malawi",
+    "hs": 1,
+    "as_": 0,
+    "a": "Zimbabwe",
+    "sc": "Moses Chavula 78"
+   },
+   {
+    "h": "Zimbabwe",
+    "hs": 1,
+    "as_": 1,
+    "a": "MOROCCO",
+    "sc": ""
+   },
+   {
+    "h": "MOROCCO",
+    "hs": 2,
+    "as_": 0,
+    "a": "Zimbabwe",
+    "sc": ""
+   },
+   {
+    "h": "Malawi",
+    "hs": 0,
+    "as_": 1,
+    "a": "MOROCCO",
+    "sc": ""
+   },
+   {
+    "h": "Zimbabwe",
+    "hs": 3,
+    "as_": 1,
+    "a": "Malawi",
+    "sc": ""
+   }
+  ],
+  "withdrawn": []
+ }
+]
