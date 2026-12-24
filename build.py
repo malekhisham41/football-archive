@@ -2789,7 +2789,7 @@ def build_wc_2002():
         return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Team</th><th>P</th><th>W</th><th>D</th>'
                 '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>' + rows + '</tbody></table>')
 
-    parts, no = "", 2
+    parts, no = "", 3
     for g in "ABCDEFGH":
         key = "Group " + g
         gm = [m for m in ms if m["sect"] == key]
@@ -3182,7 +3182,7 @@ def build_fa_cup_2002():
               "4th Round": "Fourth Round", "5th Round": "Fifth Round", "Quarter-finals": "Quarter-finals",
               "Semi-finals": "Semi-finals"}
     total = sum(len(v) for v in by.values()) + sum(len(v) for v in reps.values())
-    parts, no = "", 2
+    parts, no = "", 3
     for nm in order:
         ms = by.get(nm, [])
         if not ms: continue
@@ -3401,22 +3401,22 @@ def build_cl_2002():
     <div class="meta">Group stage entrants</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
-  <div class="sec-head" id="group1"><div class="no">03</div><h2>The first group stage</h2><div class="fill"></div>
+  <div class="sec-head" id="group1"><div class="no">04</div><h2>The first group stage</h2><div class="fill"></div>
     <div class="meta">8 groups &#183; 96 matches</div></div>
   <p class="lede">Eight groups of four, home and away. The top two went through to the second group stage and the third-placed teams dropped into the UEFA Cup. The first matchday in groups E to H was put back from 12 September to 10 October after the attacks in the United States.</p>
   {g1html}
 
-  <div class="sec-head" id="group2"><div class="no">04</div><h2>The second group stage</h2><div class="fill"></div>
+  <div class="sec-head" id="group2"><div class="no">05</div><h2>The second group stage</h2><div class="fill"></div>
     <div class="meta">4 groups &#183; 48 matches</div></div>
   <p class="lede">The sixteen survivors were drawn into four new groups of four. The top two in each went to the quarter-finals: Manchester United, Bayern Munich, Barcelona, Real Madrid, Deportivo, Arsenal, Liverpool and Bayer Leverkusen.</p>
   {g2html}
 
-  <div class="sec-head" id="knockout"><div class="no">05</div><h2>The knockout rounds</h2><div class="fill"></div>
+  <div class="sec-head" id="knockout"><div class="no">06</div><h2>The knockout rounds</h2><div class="fill"></div>
     <div class="meta">Quarter-finals &#183; semi-finals</div></div>
   {two_legged(qf, 'Quarter-finals')}
   {two_legged(sf, 'Semi-finals')}
 
-  <div class="sec-head" id="qualifying"><div class="no">06</div><h2>Qualifying</h2><div class="fill"></div>
+  <div class="sec-head" id="qualifying"><div class="no">07</div><h2>Qualifying</h2><div class="fill"></div>
     <div class="meta">3 phases &#183; 40 ties &#183; July and August 2001</div></div>
   {qualhtml}
 
