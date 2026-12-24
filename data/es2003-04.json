@@ -1,0 +1,3451 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Aug 30",
+     "h": "Real Madrid",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Beckham 2, Ronaldo 61; Juanito 34",
+     "h": "Athletic Bilbao",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Cocu 12",
+     "h": "Espanyol",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "López Rekarte 22og; Kovacevic 67",
+     "h": "Albacete",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Valdo 41, Puñal 90pen",
+     "h": "Málaga",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Valdo 41, Puñal 90pen",
+     "h": "Valencia",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aug 31",
+     "h": "Racing",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Benayoun 11, Javi Guerrero 69; Eto'o 91pen",
+     "h": "Celta Vigo",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Milosevic 31; Luis García 74pen",
+     "h": "Real Zaragoza",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Pandiani 67",
+     "h": "Sevilla",
+     "a": "Atlético",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 2",
+     "h": "Real Sociedad",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Kovacevic 37; Milosevic 63",
+     "h": "Osasuna",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Baraja 49",
+     "h": "Villarreal",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 3",
+     "h": "Barcelona",
+     "a": "Sevilla         [start at 5 past midnight]",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldinho 58; Reyes 9pen",
+     "h": "Atlético",
+     "a": "Albacete",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jorge 50",
+     "h": "Real Betis",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Joaquín 30, Palermo 38; Raúl Molina 68, Lopo 93",
+     "h": "Deportivo La Coruña",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Valerón 12, Pandiani 57",
+     "h": "Real Valladolid",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jesús 42pen",
+     "h": "Mallorca",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Bruggink 43, Eto'o 52pen",
+     "h": "Murcia",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Sep 13",
+     "h": "Real Madrid",
+     "a": "Real Valladolid",
+     "hg": 7,
+     "ag": 2,
+     "sc": "Julio César 20og, Raúl 31, 34, 75, Zidane 53, Figo 59pen, Ronaldo 69;"
+    },
+    {
+     "d": "Sep 13",
+     "h": "Celta Vigo",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Marcos Assunção 37, Fernando 86pen",
+     "h": "Racing",
+     "a": "Real Sociedad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "De Paula 31",
+     "h": "Sevilla",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 14",
+     "h": "Osasuna",
+     "a": "Atlético",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Pablo García 36",
+     "h": "Espanyol",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Maxi 13; Víctor 24, Riquelme 90pen",
+     "h": "Valencia",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Marchena 44",
+     "h": "Real Zaragoza",
+     "a": "Murcia",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sávio 2, Villa 7pen, Galletti 31",
+     "h": "Athletic Bilbao",
+     "a": "Mallorca",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Urzaiz 37, 43, Etxeberria 75, 88pen",
+     "h": "Albacete",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Sep 20",
+     "h": "Barcelona",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldinho 70; Cruchaga 54",
+     "h": "Atlético",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Sep 21",
+     "h": "Deportivo La Coruña",
+     "a": "Albacete",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Naybet 49, Luque 51, Pandiani 91",
+     "h": "Mallorca",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Bruggink 39; Dario Silva 17",
+     "h": "Villarreal",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Berizzo 76og; Mostovoi 74",
+     "h": "Real Valladolid",
+     "a": "Espanyol",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Zapata 3, Jesús 9, Ciric 81pen; Bobson 34",
+     "h": "Real Sociedad",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nihat 56, De Paula 82, 88",
+     "h": "Real Betis",
+     "a": "Racing",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nihat 56, De Paula 82, 88",
+     "h": "Murcia",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Michel 13, Luis García 66pen; Etxeberria 39, Tiko 61",
+     "h": "Málaga",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Sep 27",
+     "h": "Celta Vigo",
+     "a": "Real Valladolid",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jesuli 56, Milosevic 72, Mostovoi 82; Makukula 3, 49",
+     "h": "Osasuna",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "(Puñal 21pen, Iván Rosado 23, Héctor 25og; Luque 28, Pandiani 94",
+     "h": "Athletic Bilbao",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Tiko 81",
+     "h": "Valencia",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 28",
+     "h": "Albacete",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Parri 16, Mikel 79",
+     "h": "Espanyol",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Tamudo 57; Romero 36, Salva 85",
+     "h": "Racing",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Anderson 68, Riquelme 88",
+     "h": "Real Zaragoza",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Marcos Assunção 81",
+     "h": "Sevilla",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Antoñito 93",
+     "h": "Atlético",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Oct 4",
+     "h": "Deportivo La Coruña",
+     "a": "Atlético",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fran 6, Romero 35, Sergio 51, Pandiani 56, Scaloni 91; Lequi 11",
+     "h": "Villarreal",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Víctor 4; Villa 22",
+     "h": "Real Betis",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 5",
+     "h": "Real Sociedad",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Kovacevic 3; Dario Silva 13",
+     "h": "Real Valladolid",
+     "a": "Racing",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Bodipo 14, 83, Regueiro 57, Nafti 84",
+     "h": "Mallorca",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nadal 83; Webo 84",
+     "h": "Murcia",
+     "a": "Albacete",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Michel 5",
+     "h": "Málaga",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Sanz 14, Miguel Angel 79; Milosevic 70",
+     "h": "Real Madrid",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldo 52, 82; Alex Fernández 93",
+     "h": "Barcelona",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Oct 18",
+     "h": "Celta Vigo",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldo 24, Roberto Carlos 65",
+     "h": "Barcelona",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Luque 40, Sergio 70",
+     "h": "Albacete",
+     "a": "Real Sociedad",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 19",
+     "h": "Athletic Bilbao",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Urzaiz 51, Etxeberria 81",
+     "h": "Real Zaragoza",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sávio 15",
+     "h": "Racing",
+     "a": "Málaga",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Morán 55, Benayoun 58, Jonatan 68, Bodipo 81; Salva 19, Leko 89",
+     "h": "Valencia",
+     "a": "Espanyol",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mista 7, 45, Baraja 44, Vicente 78",
+     "h": "Atlético",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Torres 27, Jorge 92; Eto'o 38",
+     "h": "Osasuna",
+     "a": "Murcia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Bakayoko 11, 84; Luis García 18",
+     "h": "Sevilla",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Oct 25",
+     "h": "Málaga",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Litos 28, Salva 45pen; Villa 88",
+     "h": "Real Madrid",
+     "a": "Racing",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Zidane 27, Raúl 79, 91; Benayoun 16",
+     "h": "Deportivo La Coruña",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 26",
+     "h": "Real Valladolid",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Chema 16, Makukula 53",
+     "h": "Espanyol",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Luccin 16pen, Milosevic 59, Mostovoi 77, Jandro 89",
+     "h": "Real Sociedad",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Kovacevic 75",
+     "h": "Real Betis",
+     "a": "Albacete",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Tote 43, Fernando 45pen, Capi 50; Mikel 12, Parri 66",
+     "h": "Villarreal",
+     "a": "Sevilla",
+     "hg": 3,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Anderson 10, 68, Arruabarrena 94; Casquero 3, Reyes 23pen, Carlos 84",
+     "h": "Mallorca",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Correa 87; Saviola 9, Ronaldinho 23, Cocu 50",
+     "h": "Murcia",
+     "a": "Atlético",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Oct 28",
+     "h": "Real Zaragoza",
+     "a": "Real Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 29",
+     "h": "Barcelona",
+     "a": "Murcia",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Saviola 39, Xavi 57, Ronaldinho 66",
+     "h": "Osasuna",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Moha 51, Muñoz 82",
+     "h": "Racing",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oscar 84",
+     "h": "Sevilla",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dario Silva 16; Makukula 51",
+     "h": "Valencia",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Aimar 41, Canobbio 67; Berizzo 56, Jesuli 65",
+     "h": "Albacete",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Parri 68, Basti 72",
+     "h": "Deportivo La Coruña",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Eto'o 75pen, Bruggink 88",
+     "h": "Athletic Bilbao",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 30",
+     "h": "Atlético",
+     "a": "Real Sociedad",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Nov 1",
+     "h": "Murcia",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 1",
+     "h": "Celta Vigo",
+     "a": "Racing",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Benayoun 2",
+     "h": "Real Madrid",
+     "a": "Athletic Bilbao",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 2",
+     "h": "Real Betis",
+     "a": "Atlético",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Marcos Assunção 20; Fernando Torres 40, 50pen",
+     "h": "Málaga",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Duda 1, Salva 22pen",
+     "h": "Villarreal",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Guayre 23",
+     "h": "Espanyol",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Galletti 11, Alvaro 23",
+     "h": "Real Valladolid",
+     "a": "Albacete",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Makukula 34, Losada 92pen",
+     "h": "Real Sociedad",
+     "a": "Barcelona",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Jauregui 58, De Pedro 60pen, Karpin 75; Motta 33, Overmars 71,"
+    },
+    {
+     "d": "Makukula 34, Losada 92pen",
+     "h": "Mallorca",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 5,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Nov 8",
+     "h": "Real Zaragoza",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ponzio 7; José Ignacio 4",
+     "h": "Athletic Bilbao",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Iraola 14",
+     "h": "Deportivo La Coruña",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 9",
+     "h": "Valencia",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Baraja 24; Bodipo 22, 48",
+     "h": "Albacete",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Salva 62",
+     "h": "Osasuna",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Valdo 45; Fernando Sales 29",
+     "h": "Atlético",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Novo 55",
+     "h": "Mallorca",
+     "a": "Murcia",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Colsa 8, Correa 39, 45, Eto'o 69; Karanka 30",
+     "h": "Barcelona",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Kluivert 43, Márquez 83; Fernando 53",
+     "h": "Sevilla",
+     "a": "Real Madrid",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Nov 22",
+     "h": "Real Sociedad",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Eto'o 17",
+     "h": "Real Betis",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Eto'o 17",
+     "h": "Villarreal",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 23",
+     "h": "Real Valladolid",
+     "a": "Atlético",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Makukula 21, Zapata 37, Sousa 65; Musampa 14",
+     "h": "Málaga",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Makukula 21, Zapata 37, Sousa 65; Musampa 14",
+     "h": "Espanyol",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Domoraud 90",
+     "h": "Celta Vigo",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Lacruz 58, Iraola 90",
+     "h": "Racing",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Rebosio 39og; Alvaro 45, Soriano 85",
+     "h": "Real Madrid",
+     "a": "Albacete",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Beckham 38, Zidane 81; Parri 39",
+     "h": "Murcia",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Nov 29",
+     "h": "Murcia",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Luis García 47, Karanka 68; Gabilondo 29, De Paula 48",
+     "h": "Osasuna",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Bakayoko 11; Ronaldo 74",
+     "h": "Valencia",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jorge López 19, Vicente 26, Aimar 44; Villa 48, Cani 78",
+     "h": "Atlético",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 30",
+     "h": "Albacete",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aranda 44pen, 67; Tamudo 14",
+     "h": "Mallorca",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Campano 25, 83; Niño 37og",
+     "h": "Athletic Bilbao",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jonan García 7; Bodipo 42, Regueiro 66",
+     "h": "Sevilla",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jesuli 34",
+     "h": "Barcelona",
+     "a": "Real Valladolid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jesuli 34",
+     "h": "Deportivo La Coruña",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Dec 2",
+     "h": "Real Sociedad",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 3",
+     "h": "Real Valladolid",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oscar 65; Jonathan 50og",
+     "h": "Málaga",
+     "a": "Barcelona",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Salva 10, 14, 69, Diego Alonso 74, Canabal 85; Fernando Sanz 79og",
+     "h": "Real Madrid",
+     "a": "Atlético",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldo 1, Raúl 20",
+     "h": "Espanyol",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Webo 87",
+     "h": "Celta Vigo",
+     "a": "Albacete",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "José Ignacio 19, Contreras 60; Pacheco 45, Aranda 52",
+     "h": "Real Betis",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ismael 48; Luis García 93pen",
+     "h": "Villarreal",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 4",
+     "h": "Racing",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Baptista 12, 45, Dario Silva 22, Reyes 46",
+     "h": "Real Zaragoza",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Dec 6",
+     "h": "Real Sociedad",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Capi 4, Joaquín 15, 58, Juanito 49",
+     "h": "Deportivo La Coruña",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Capdevila 59",
+     "h": "Osasuna",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Aloisi 28, 49, Bakayoko 74; José Ignacio 37, Catanha 92",
+     "h": "Barcelona",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 7",
+     "h": "Murcia",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Karanka 12; Xisco 95",
+     "h": "Mallorca",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Correa 15",
+     "h": "Albacete",
+     "a": "Racing",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Aranda 40pen, Pacheco 59, Delporte 72, Juanma 87og",
+     "h": "Sevilla",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Podestá 33, 47, Antoñito 71; David 22og, Villa 29pen",
+     "h": "Atlético",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Torres 21, 74pen",
+     "h": "Valencia",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Dec 13",
+     "h": "Espanyol",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Jordi Cruyff 8; Ronaldinho 10, Kluivert 21, 35",
+     "h": "Villarreal",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Riquelme 12, Anderson 33",
+     "h": "Celta Vigo",
+     "a": "Atlético",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 14",
+     "h": "Real Valladolid",
+     "a": "Murcia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 14",
+     "h": "Málaga",
+     "a": "Mallorca",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Sanz 11, Duda 71, Salva 91pen; Eto'o 30",
+     "h": "Racing",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": "between minutes 65 and 68, Racing played with 5 non-EU"
+    },
+    {
+     "d": "Fernando Sanz 11, Duda 71, Salva 91pen; Eto'o 30",
+     "h": "Real Zaragoza",
+     "a": "Albacete",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mikel 77",
+     "h": "Real Betis",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Juanito 18og",
+     "h": "Real Madrid",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldo 45, Raúl 85; Pandiani 64",
+     "h": "Athletic Bilbao",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "matches": [
+    {
+     "d": "Dec 20",
+     "h": "Real Sociedad",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nihat 6; Makukula 29, Oscar 73, Losada 85",
+     "h": "Atlético",
+     "a": "Racing",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Paunovic 63, Musampa 70; Matabuena 53, Jonatan 80pen",
+     "h": "Valencia",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 21",
+     "h": "Deportivo La Coruña",
+     "a": "Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Luque 45, Torricelli 65og; Jordi Cruyff 17",
+     "h": "Albacete",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aranda 13; Ezquerro 40",
+     "h": "Real Betis",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Juanito 80; Anderson 74, Guayre 88, 92",
+     "h": "Osasuna",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Villa 35pen",
+     "h": "Murcia",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Karanka 22; Insúa 16, Canabal 91",
+     "h": "Mallorca",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Correa 11; Raúl 45, Ronaldo 55, Figo 68pen",
+     "h": "Barcelona",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Jan 3",
+     "h": "Real Madrid",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Raúl 8",
+     "h": "Real Zaragoza",
+     "a": "Atlético",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Raúl 8",
+     "h": "Celta Vigo",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "Jan 4",
+     "h": "Athletic Bilbao",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Del Horno 45; Izquierdo 41",
+     "h": "Sevilla",
+     "a": "Albacete",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Baptista 40, Antoñito 94",
+     "h": "Real Valladolid",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Baptista 40, Antoñito 94",
+     "h": "Espanyol",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Tamudo 1, 75",
+     "h": "Málaga",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Litos 25; Karpin 37, Nihat 45",
+     "h": "Racing",
+     "a": "Barcelona",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Juanma 6, Regueiro 80, Javi Guerrero 84",
+     "h": "Valencia",
+     "a": "Villarreal",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Jan 10",
+     "h": "Albacete",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jorge López 18pen",
+     "h": "Mallorca",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 4,
+     "sc": "Bruggink 12, 45pen; José Ignacio 16, Jesuli 71, Luccin 85pen,"
+    },
+    {
+     "d": "Jorge López 18pen",
+     "h": "Real Sociedad",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 11",
+     "h": "Real Betis",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Alfonso 8, Joaquín 48, Romero 60og",
+     "h": "Murcia",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Maxi 10",
+     "h": "Deportivo La Coruña",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Luque 43; Javi Guerrero 80",
+     "h": "Osasuna",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Pablo Garcia 83; Baptista 47",
+     "h": "Villarreal",
+     "a": "Real Valladolid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jose Mari 38, Víctor 72, Roger 84; Makukula 65",
+     "h": "Barcelona",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Saviola 24, Ronaldinho 45pen, Xavi 66",
+     "h": "Atlético",
+     "a": "Athletic Bilbao",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "Jan 17",
+     "h": "Murcia",
+     "a": "Celta Vigo",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Quintana 68, Karanka 81; Luccin 7, Milosevic 45",
+     "h": "Real Valladolid",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Quintana 68, Karanka 81; Luccin 7, Milosevic 45",
+     "h": "Barcelona",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 18",
+     "h": "Osasuna",
+     "a": "Albacete",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aloisi 33; Viaud 5",
+     "h": "Real Sociedad",
+     "a": "Espanyol",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Karpin 7, Gabilondo 85, Nihat 89; Jordi Cruyff 92",
+     "h": "Mallorca",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Colsa 48; Regueiro 74",
+     "h": "Deportivo La Coruña",
+     "a": "Real Zaragoza",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Tristán 22, 74, Valerón 50, Sergio 84; Valerón 4og",
+     "h": "Villarreal",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Arruabarrena 67, Anderson 83",
+     "h": "Atlético",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Torres 42, Nikolaidis 71; Reyes 77pen",
+     "h": "Real Betis",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "matches": [
+    {
+     "d": "Jan 24",
+     "h": "Real Madrid",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Solari 14, Ronaldo 53; Ballesteros 87",
+     "h": "Albacete",
+     "a": "Atlético",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 25",
+     "h": "Espanyol",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Tamudo 64pen; Mingo 9, Fernando 29pen",
+     "h": "Celta Vigo",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 5,
+     "sc": "Gustavo López 1, Luccin 51pen; Kovacevic 23, Milosevic 43og,"
+    },
+    {
+     "d": "Tamudo 64pen; Mingo 9, Fernando 29pen",
+     "h": "Málaga",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Salva 24, 79; Oscar González 41, 68, Julio 78",
+     "h": "Real Zaragoza",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Ponzio 66; Delibasic 41, Bruggink 44, Nené 92",
+     "h": "Valencia",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Pelegrino 45og",
+     "h": "Racing",
+     "a": "Murcia",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Javi Guerrero 33, 73, 93; Esnaider 43, Karanka 91",
+     "h": "Sevilla",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Kluivert 31",
+     "h": "Athletic Bilbao",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "Jan 31",
+     "h": "Atlético",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nikolaidis 93; Valdo 23",
+     "h": "Málaga",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 6,
+     "sc": ""
+    },
+    {
+     "d": "Salva 74; Mista 4, Oliveira 15, 58, 66, Marchena 48, Albelda 72",
+     "h": "Real Betis",
+     "a": "Celta Vigo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 1",
+     "h": "Real Sociedad",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Karpin 63",
+     "h": "Real Valladolid",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Óscar González 33, 42; Ronaldo 47, 90, Figo 62pen",
+     "h": "Villarreal",
+     "a": "Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Raducanu 89",
+     "h": "Murcia",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Richi 35",
+     "h": "Mallorca",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Gurpegui 38og; Yeste 18, Etxeberria 57, Leo Franco 84og",
+     "h": "Barcelona",
+     "a": "Albacete",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Xavi 15, Saviola 49, Ricardo Quaresma 53, Davids 54, Luis Enrique 91",
+     "h": "Deportivo La Coruña",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "Feb 7",
+     "h": "Valencia",
+     "a": "Atlético",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mista 30, 71, Vicente 66",
+     "h": "Real Madrid",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 8",
+     "h": "Sevilla",
+     "a": "Mallorca",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Baptista 50, Gallardo 55, Martí 84",
+     "h": "Albacete",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Scaloni 60, Luque 61",
+     "h": "Racing",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Benjamín 6og; Benjamín 32, Joaquín 94",
+     "h": "Celta Vigo",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Milosevic 19, 48; Anderson 84",
+     "h": "Espanyol",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Tamudo 56, Fredson 58",
+     "h": "Athletic Bilbao",
+     "a": "Murcia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Urzaiz 11, Yeste 44pen; Luis García 14",
+     "h": "Osasuna",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Puñal 66pen; Saviola 42, Ronaldinho 76",
+     "h": "Real Zaragoza",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "Feb 14",
+     "h": "Murcia",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Luis García 94pen; Baptista 4pen, 72pen, 95",
+     "h": "Real Sociedad",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 15",
+     "h": "Real Valladolid",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mostovoi 46, Jesuli 87",
+     "h": "Real Betis",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Denilson 33, Alfonso 37; Cani 2",
+     "h": "Deportivo La Coruña",
+     "a": "Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Víctor 22, 36",
+     "h": "Villarreal",
+     "a": "Racing",
+     "hg": 6,
+     "ag": 3,
+     "sc": "Belleti 6, 35, Riquelme 32pen, Jose Mari 68, Anderson 72,"
+    },
+    {
+     "d": "Víctor 22, 36",
+     "h": "Mallorca",
+     "a": "Albacete",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Víctor 22, 36",
+     "h": "Málaga",
+     "a": "Espanyol",
+     "hg": 5,
+     "ag": 2,
+     "sc": "Miguel Ángel 35, Manu 42, Juanito 45, Salva 60, Insúa 84;"
+    },
+    {
+     "d": "Víctor 22, 36",
+     "h": "Barcelona",
+     "a": "Atlético",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Saviola 11, Ronaldinho 24, Luis García 43; Nikolaidis 22",
+     "h": "Real Madrid",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "Feb 21",
+     "h": "Espanyol",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 4,
+     "sc": "Tamudo 31pen, Lopo 84; Ronaldo 26pen, 69, Roberto Carlos 52,"
+    },
+    {
+     "d": "Feb 21",
+     "h": "Atlético",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 21",
+     "h": "Celta Vigo",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Salva 15pen, Diego Alonso 93",
+     "h": "Sevilla",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hornos 92",
+     "h": "Valencia",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 22",
+     "h": "Albacete",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Cuadrado 9og",
+     "h": "Racing",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Bodipo 67",
+     "h": "Osasuna",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aloisi 17; Delibasic 6",
+     "h": "Real Zaragoza",
+     "a": "Villarreal",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ponzio 2, Cani 20, Dani 38, Villa 78; Riquelme 63pen",
+     "h": "Athletic Bilbao",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "Feb 28",
+     "h": "Real Valladolid",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Óscar González 33; Generelo 8, Galleti 81",
+     "h": "Real Betis",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 29",
+     "h": "Real Sociedad",
+     "a": "Albacete",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Redondo 48",
+     "h": "Murcia",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Webo 30",
+     "h": "Mallorca",
+     "a": "Atlético",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Torres 12",
+     "h": "Málaga",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Salva 37",
+     "h": "Villarreal",
+     "a": "Athletic Bilbao",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jonan 44",
+     "h": "Espanyol",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Tamudo 38, 75; Mista 77",
+     "h": "Real Madrid",
+     "a": "Celta Vigo",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldo 54, Zidane 63, 93, Figo 71; Ilic 17, Milosevic 90",
+     "h": "Deportivo La Coruña",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "matches": [
+    {
+     "d": "Mar 6",
+     "h": "Racing",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Benayoun 32; Solari 28",
+     "h": "Osasuna",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Webo 15; Kovacevic 87",
+     "h": "Celta Vigo",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "Edu 92; Tamudo 30, 65pen, Hadji 43, Sergio 81og, Vignal 87",
+     "h": "Valencia",
+     "a": "Deportivo La Coruña",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 7",
+     "h": "Athletic Bilbao",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Guerrero 80; Losada 2, 75, Óscar González 15, Jesús 38",
+     "h": "Real Zaragoza",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Villa 72",
+     "h": "Barcelona",
+     "a": "Mallorca",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Luis García 2, 57, Luis Enrique 17; Eto'o 89, Delibasic 92",
+     "h": "Albacete",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Pacheco 27",
+     "h": "Sevilla",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Carlos 56, 76",
+     "h": "Atlético",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "matches": [
+    {
+     "d": "Mar 13",
+     "h": "Real Madrid",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Portillo 27; Toledo 32",
+     "h": "Real Sociedad",
+     "a": "Atlético",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "Real Betis",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Benjamín 42; Aloisi 45",
+     "h": "Espanyol",
+     "a": "Racing",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Morán 57",
+     "h": "Real Valladolid",
+     "a": "Sevilla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jonathan 52, Jesús 63pen",
+     "h": "Mallorca",
+     "a": "Deportivo La Coruña",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Correa 6, Ramis 35, Eto'o 59pen, Jesús Perera 84; Munitis 22,"
+    },
+    {
+     "d": "Jonathan 52, Jesús 63pen",
+     "h": "Villarreal",
+     "a": "Albacete",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Coloccini 50, Anderson 57; Pacheco 5",
+     "h": "Málaga",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Luque 47, Salva 95; Larrazabal 38pen",
+     "h": "Murcia",
+     "a": "Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Saviola 4, Ronaldinho 61",
+     "h": "Celta Vigo",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "matches": [
+    {
+     "d": "Mar 20",
+     "h": "Athletic Bilbao",
+     "a": "Real Madrid",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Yeste 40, Urzaiz 44, Del Horno 75, 76; Raúl 46, 61",
+     "h": "Deportivo La Coruña",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Capdevila 39",
+     "h": "Atlético",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 21",
+     "h": "Albacete",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Aranda 10, Mikel 56",
+     "h": "Sevilla",
+     "a": "Málaga",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Salva 78pen",
+     "h": "Real Zaragoza",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Villa 21; Fredson 30",
+     "h": "Racing",
+     "a": "Celta Vigo",
+     "hg": 4,
+     "ag": 4,
+     "sc": "Álvarez 18pen, 82pen, Javi Guerrero 38, 85; Milosevic 28, 72pen,"
+    },
+    {
+     "d": "Villa 21; Fredson 30",
+     "h": "Osasuna",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aloisi 33, Quique Alvarez 72og; Riquelme 77pen",
+     "h": "Valencia",
+     "a": "Mallorca",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mista 44, 67, 68, Baraja 57, Angulo 60; Etoo 83pen",
+     "h": "Barcelona",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "matches": [
+    {
+     "d": "Mar 27",
+     "h": "Real Sociedad",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nihat 43; Pandiani 10, López Rekarte 92og",
+     "h": "Espanyol",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 28",
+     "h": "Celta Vigo",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Álvaro 76, Yordi 91",
+     "h": "Racing",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Ayoze 8og, Vicente 45, 75",
+     "h": "Real Valladolid",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Losada 23; Morales 75",
+     "h": "Villarreal",
+     "a": "Atlético",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Losada 23; Morales 75",
+     "h": "Murcia",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Acciari 18, Etoo 50og",
+     "h": "Málaga",
+     "a": "Albacete",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Diego Alonso 81; Fabiano 28",
+     "h": "Real Madrid",
+     "a": "Sevilla",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 14",
+     "h": "Real Betis",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "matches": [
+    {
+     "d": "Apr 3",
+     "h": "Sevilla",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Antoñito 51",
+     "h": "Albacete",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Parri 81; Roberto Carlos 19, 71",
+     "h": "Barcelona",
+     "a": "Villarreal",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 4",
+     "h": "Osasuna",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Morales 22; Insúa 89",
+     "h": "Athletic Bilbao",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Morales 22; Insúa 89",
+     "h": "Real Zaragoza",
+     "a": "Racing",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dani 38, Villa 49; Casar 53, Morán 82",
+     "h": "Mallorca",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jesús Perera 58; Gabilondo 33",
+     "h": "Deportivo La Coruña",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Luque 13, Víctor 17; Marcos Assunção 32, Dani 72",
+     "h": "Atlético",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Torres 24, Paunovic 45; Richetti 65",
+     "h": "Valencia",
+     "a": "Murcia",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "matches": [
+    {
+     "d": "Apr 10",
+     "h": "Real Valladolid",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Óscar González 66; Saviola 2, Ronaldinho 30, Iniesta 84",
+     "h": "Málaga",
+     "a": "Atlético",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Leko 31, Diego Alonso 44, 50; Nano 45",
+     "h": "Celta Vigo",
+     "a": "Sevilla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 11",
+     "h": "Real Betis",
+     "a": "Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Etoo 14, Jesús Perera 50",
+     "h": "Espanyol",
+     "a": "Albacete",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Maxi 70; Redondo 20",
+     "h": "Racing",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Javi Guerrero 75; Iraola 50, Yeste 92",
+     "h": "Real Sociedad",
+     "a": "Murcia",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nihat 63, 87",
+     "h": "Villarreal",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Pandiani 37, Tristán 93",
+     "h": "Real Zaragoza",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Angulo 69",
+     "h": "Real Madrid",
+     "a": "Osasuna",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "matches": [
+    {
+     "d": "Apr 17",
+     "h": "Deportivo La Coruña",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Djalminha 56pen; Óscar González 44",
+     "h": "Athletic Bilbao",
+     "a": "Real Zaragoza",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Etxeberria 33, Del Horno 57, Yeste 77, 91",
+     "h": "Atlético",
+     "a": "Real Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 18",
+     "h": "Osasuna",
+     "a": "Espanyol",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Pablo García 46; Tamudo 43, Alex 63, Maxi 72",
+     "h": "Albacete",
+     "a": "Celta Vigo",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Juanfran 21, Gustavo López 46",
+     "h": "Sevilla",
+     "a": "Racing",
+     "hg": 5,
+     "ag": 2,
+     "sc": "Baptista 4, 7, 48, 60pen, Magallanes 91; Javi Guerrero 71pen,"
+    },
+    {
+     "d": "Juanfran 21, Gustavo López 46",
+     "h": "Murcia",
+     "a": "Real Betis",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Marcos Assunção 4",
+     "h": "Mallorca",
+     "a": "Villarreal",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Etoo 45pen; Quique Álvarez 38, Martí 77",
+     "h": "Valencia",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Vicente 71, Mista 93; Xabi Alonso 64, Karpin 68pen",
+     "h": "Barcelona",
+     "a": "Málaga",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "matches": [
+    {
+     "d": "Apr 24",
+     "h": "Espanyol",
+     "a": "Atlético",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Fredson 63, Raducanu 82, 87; Fernando Torres 92",
+     "h": "Málaga",
+     "a": "Deportivo La Coruña",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 25",
+     "h": "Celta Vigo",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Muñoz 48og",
+     "h": "Real Betis",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Benjamín 14, Dani 20; Nihat 45",
+     "h": "Racing",
+     "a": "Albacete",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Pacheco 41, Redondo 54",
+     "h": "Real Valladolid",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Chema 59; Delibasic 16, Correa 70, 85",
+     "h": "Real Zaragoza",
+     "a": "Sevilla",
+     "hg": 4,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Villa 26, 42, 54, 58pen; Casquero 5, 47, Baptista 67pen, Carlos 95",
+     "h": "Villarreal",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Quique Álvarez 68",
+     "h": "Real Madrid",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Solari 54; Kluivert 58, Xavi 86",
+     "h": "Athletic Bilbao",
+     "a": "Valencia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "matches": [
+    {
+     "d": "May 1",
+     "h": "Atlético",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nano 1, Fernando Torres 5, García Calvo 38; Milosevic 31, Edú 68",
+     "h": "Deportivo La Coruña",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 2",
+     "h": "Real Sociedad",
+     "a": "Villarreal",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Schurrer 40, Gabilondo 60; José Mari 11, 46",
+     "h": "Murcia",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Acciari 33, Luis García 89; Jonathan 31",
+     "h": "Mallorca",
+     "a": "Málaga",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Etoo 24, 67; Salva 60",
+     "h": "Albacete",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aranda 3, Pacheco 55, Mikel 79; Rebosio 74",
+     "h": "Sevilla",
+     "a": "Athletic Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Baptista 39, 63pen",
+     "h": "Osasuna",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Puñal 56pen; Álvarez 64, Afek 91",
+     "h": "Valencia",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Curro Torres 35, Baraja 48",
+     "h": "Barcelona",
+     "a": "Espanyol",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "matches": [
+    {
+     "d": "May 8",
+     "h": "Celta Vigo",
+     "a": "Barcelona",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Edú 42",
+     "h": "Real Madrid",
+     "a": "Mallorca",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 9",
+     "h": "Athletic Bilbao",
+     "a": "Albacete",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Iraola 88pen; Pacheco 55pen",
+     "h": "Espanyol",
+     "a": "Deportivo La Coruña",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Pochettino 7, De la Peña 74",
+     "h": "Real Valladolid",
+     "a": "Real Sociedad",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Fernando Sales 22, 71; Gabilondo 19, Nihat 42",
+     "h": "Real Zaragoza",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Álvaro 92",
+     "h": "Villarreal",
+     "a": "Real Betis",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "José Mari 66",
+     "h": "Málaga",
+     "a": "Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Miguel Ángel 65",
+     "h": "Sevilla",
+     "a": "Valencia",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Vicente 11, Baraja 89",
+     "h": "Racing",
+     "a": "Atlético",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "matches": [
+    {
+     "d": "May 14",
+     "h": "Villarreal",
+     "a": "Valencia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 15",
+     "h": "Deportivo La Coruña",
+     "a": "Celta Vigo",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Silvinho 12og, Pandiani 23, Munitis 24",
+     "h": "Real Betis",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 16",
+     "h": "Atlético",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nano 64; Toledo 91, 93",
+     "h": "Real Sociedad",
+     "a": "Málaga",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Kovacevic 71; Duda 64",
+     "h": "Mallorca",
+     "a": "Espanyol",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jesús Perera 64, 86, Bruggink 73, Colsa 92; Tamudo 7pen, 27",
+     "h": "Osasuna",
+     "a": "Athletic Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Valdo 84; Yeste 47, Urzaiz 61",
+     "h": "Albacete",
+     "a": "Sevilla",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Parri 68; Dario Silva 38, Baptista 51pen, Casquero 52, Hornos 89",
+     "h": "Barcelona",
+     "a": "Racing",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ronaldinho 15pen",
+     "h": "Murcia",
+     "a": "Real Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Luis García 2, 33pen; Guti 91",
+     "h": "Málaga",
+     "a": "Real Betis",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Salva 20, Canabal 45; Dani 62, 89, Juanito 70",
+     "h": "Racing",
+     "a": "Deportivo La Coruña",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Pandiani 22",
+     "h": "Valencia",
+     "a": "Albacete",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Aranda 60",
+     "h": "Real Valladolid",
+     "a": "Villarreal",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Losada 31, 81, Caminero 86",
+     "h": "Real Madrid",
+     "a": "Real Sociedad",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Figo 39pen; Kovacevic 13, Xabier Prieto 28, 60pen, De Paula 32",
+     "h": "Espanyol",
+     "a": "Murcia",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Tamudo 71, Lopo 79",
+     "h": "Celta Vigo",
+     "a": "Mallorca",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jandro 92; Nené 89, Jesús Perera 91",
+     "h": "Real Zaragoza",
+     "a": "Barcelona",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Cani 42, Soriano 59; Saviola 9",
+     "h": "Athletic Bilbao",
+     "a": "Atlético",
+     "hg": 3,
+     "ag": 4,
+     "sc": "Iraola 19, Arriaga 53, 89; Ibagaza 25, De los Santos 32,"
+    },
+    {
+     "d": "Cani 42, Soriano 59; Saviola 9",
+     "h": "Sevilla",
+     "a": "Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": "*] Racing have 1 point deducted for having one non-EU player Marcos 39; Baraja 63; abandoned in 83' after referee was hit by Barragán 87; Darío Silva 13, 60, Javi Navarro 34, David Beckham 23, Roberto Carlos 47; Dani 28, Villa 44pen,"
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Valencia",
+   "p": 38,
+   "w": 23,
+   "d": 8,
+   "l": 7,
+   "gf": 71,
+   "ga": 27,
+   "pts": 77
+  },
+  {
+   "pos": 2,
+   "team": "Barcelona",
+   "p": 38,
+   "w": 21,
+   "d": 9,
+   "l": 8,
+   "gf": 63,
+   "ga": 39,
+   "pts": 72
+  },
+  {
+   "pos": 3,
+   "team": "Deportivo La Coruña",
+   "p": 38,
+   "w": 21,
+   "d": 8,
+   "l": 9,
+   "gf": 60,
+   "ga": 34,
+   "pts": 71
+  },
+  {
+   "pos": 4,
+   "team": "Real Madrid",
+   "p": 38,
+   "w": 21,
+   "d": 7,
+   "l": 10,
+   "gf": 72,
+   "ga": 54,
+   "pts": 70
+  },
+  {
+   "pos": 5,
+   "team": "Athletic Bilbao",
+   "p": 38,
+   "w": 15,
+   "d": 11,
+   "l": 12,
+   "gf": 53,
+   "ga": 49,
+   "pts": 56
+  },
+  {
+   "pos": 6,
+   "team": "Sevilla",
+   "p": 38,
+   "w": 15,
+   "d": 10,
+   "l": 13,
+   "gf": 56,
+   "ga": 45,
+   "pts": 55
+  },
+  {
+   "pos": 7,
+   "team": "Atlético de Madrid",
+   "p": 38,
+   "w": 15,
+   "d": 10,
+   "l": 13,
+   "gf": 51,
+   "ga": 53,
+   "pts": 55
+  },
+  {
+   "pos": 8,
+   "team": "Villarreal",
+   "p": 38,
+   "w": 15,
+   "d": 9,
+   "l": 14,
+   "gf": 47,
+   "ga": 49,
+   "pts": 54
+  },
+  {
+   "pos": 9,
+   "team": "Real Betis",
+   "p": 38,
+   "w": 13,
+   "d": 13,
+   "l": 12,
+   "gf": 46,
+   "ga": 43,
+   "pts": 52
+  },
+  {
+   "pos": 10,
+   "team": "Málaga",
+   "p": 38,
+   "w": 15,
+   "d": 6,
+   "l": 17,
+   "gf": 50,
+   "ga": 55,
+   "pts": 51
+  },
+  {
+   "pos": 11,
+   "team": "RCD Mallorca (Palma de M.)",
+   "p": 38,
+   "w": 15,
+   "d": 6,
+   "l": 17,
+   "gf": 54,
+   "ga": 66,
+   "pts": 51
+  },
+  {
+   "pos": 12,
+   "team": "Real Zaragoza",
+   "p": 38,
+   "w": 13,
+   "d": 9,
+   "l": 16,
+   "gf": 46,
+   "ga": 55,
+   "pts": 48
+  },
+  {
+   "pos": 13,
+   "team": "Osasuna",
+   "p": 38,
+   "w": 11,
+   "d": 15,
+   "l": 12,
+   "gf": 38,
+   "ga": 37,
+   "pts": 48
+  },
+  {
+   "pos": 14,
+   "team": "Albacete Balompié",
+   "p": 38,
+   "w": 13,
+   "d": 8,
+   "l": 17,
+   "gf": 40,
+   "ga": 48,
+   "pts": 47
+  },
+  {
+   "pos": 15,
+   "team": "Real Sociedad",
+   "p": 38,
+   "w": 11,
+   "d": 13,
+   "l": 14,
+   "gf": 49,
+   "ga": 53,
+   "pts": 46
+  },
+  {
+   "pos": 16,
+   "team": "Espanyol",
+   "p": 38,
+   "w": 13,
+   "d": 4,
+   "l": 21,
+   "gf": 48,
+   "ga": 64,
+   "pts": 43
+  },
+  {
+   "pos": 17,
+   "team": "Racing de Santander",
+   "p": 38,
+   "w": 11,
+   "d": 10,
+   "l": 17,
+   "gf": 48,
+   "ga": 63,
+   "pts": 42
+  },
+  {
+   "pos": 18,
+   "team": "Real Valladolid",
+   "p": 38,
+   "w": 10,
+   "d": 11,
+   "l": 17,
+   "gf": 46,
+   "ga": 56,
+   "pts": 41
+  },
+  {
+   "pos": 19,
+   "team": "Celta Vigo",
+   "p": 38,
+   "w": 9,
+   "d": 12,
+   "l": 17,
+   "gf": 48,
+   "ga": 68,
+   "pts": 39
+  },
+  {
+   "pos": 20,
+   "team": "Real Murcia CF",
+   "p": 38,
+   "w": 5,
+   "d": 11,
+   "l": 22,
+   "gf": 29,
+   "ga": 57,
+   "pts": 26
+  }
+ ]
+}

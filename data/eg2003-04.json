@@ -1,0 +1,1658 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "matches": [
+    {
+     "d": "Aug 29",
+     "h": "Mansoura",
+     "a": "H Hodoud",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Amr El-Dali (pen)",
+     "h": "Al-Tersana",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Haytham Farouk (pen); Ayman Kamal, Cherno Mensaria",
+     "h": "Koroum",
+     "a": "Al-Masry",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Walid Aboul Ela",
+     "h": "Aswan",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Hamid Hassan, Adel Fathi (pen)",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 1",
+     "h": "Zamalek",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 5,
+     "ag": 0,
+     "sc": "Tarek El-Sayed, Gamal Hamza, Tamer Abdel Hamid, Sameh Youssef,"
+    },
+    {
+     "d": "Sep 1",
+     "h": "Ismaily",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "matches": [
+    {
+     "d": "Sep 5",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Ikrami Abdel Aziz. Abdel Latif El-Doumany; Abdel Rahman Fahmi,"
+    },
+    {
+     "d": "Sep 5",
+     "h": "Qanah",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Emad Ayoub; Besheer El-Tabei, Hazem Emam, Sameh Youssef ",
+     "h": "H Hodoud",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Hassan Moussa, Mohamed Kamouna; Hossam Mabrouk, Moemen Abdel Ghaffar",
+     "h": "Ittihad",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Walid Salah El-Din, Ayman Kamal (2); Mohamed Clay",
+     "h": "Al-Masry",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "ENPPI",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 3",
+     "h": "Al Ahly",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "matches": [
+    {
+     "d": "Sep 12",
+     "h": "Al-Tersana",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Haytham Farouq 84pen; Muhsin Hindawi 55, 61",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Thabet Saroukh 82",
+     "h": "Aswan",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Issam Makki 45; Mohamed Al-Houloua 38",
+     "h": "Mansoura",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Hazem Emam 38, Gamal Hamza 71, 87",
+     "h": "Koroum",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Klay 28pen; Ahmed Ayyoub 43",
+     "h": "Ismaily",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Fathi 45, Abdulrahman Traoré 49; Walid Abou Al-Ila 63pen",
+     "h": "Al Ahly",
+     "a": "Qanah",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "matches": [
+    {
+     "d": "Sep 15",
+     "h": "Ittihad",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Imad Al-Nahas 62og; Mohamed Muhsin Abou-Greyshah 9",
+     "h": "Al-Masry",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Alaa Ibrahim 54, 74, Mohamed Khari 62; Akram Abdulmajid 90",
+     "h": "ENPPI",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "H Hodoud",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Amrou Al-Dali 37pen, Abdulhamid Bassiouny 47",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Koroum",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdullatif Al-Doumany 70, 75",
+     "h": "Zamalek",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Tareq Al-Sayyed 90",
+     "h": "Qanah",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "matches": [
+    {
+     "d": "Sep 26",
+     "h": "Aswan",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ashraf Abdel Wahab 36; Wael Mohamed 76og",
+     "h": "Koroum",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Said Molode 45; Hazem Emam 9, Sameh Youssef 42, Abdel Halim Ali 77, 85",
+     "h": "Al Ahly",
+     "a": "Al-Masry",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sayed Abdel Hafiz 9, Osama Hosni 33, Ahmed Belal 37; Yasser Mohamed 78",
+     "h": "Ismaily",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 27",
+     "h": "ENPPI",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Adel Fathi, Abdel Hamid Hassan; Emad Ayoub",
+     "h": "Al-Tersana",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 25",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "matches": [
+    {
+     "d": "Oct 31",
+     "h": "H Hodoud",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hesham Hanafi, Samuel Tyra",
+     "h": "Zamalek",
+     "a": "Aswan",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Halim Ali, Tamer Abdel Hamid, Hazem Emam, Wael El-Quabbani",
+     "h": "Mansoura",
+     "a": "Koroum",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mahmoud Selim, Sherif Fathi",
+     "h": "Qanah",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Emad Ayoub; Ahmed Hassan, Hossam Mabrouk",
+     "h": "Al-Masry",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Emad Ayoub; Ahmed Hassan, Hossam Mabrouk",
+     "h": "Ittihad",
+     "a": "Al Ahly",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Mohamed Sharaf, Hassan Moustafa, Khaled El-Adawy; Ahmed El-Sayed,"
+    },
+    {
+     "d": "Jul 9",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "matches": [
+    {
+     "d": "Nov 5",
+     "h": "ENPPI",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Gaber",
+     "h": "Aswan",
+     "a": "Mansoura",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ashraf Abdel Wahab, Harbi Tawfik, Ahmed Eid Abdel Malek, Alaa Abouzaid",
+     "h": "Koroum",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 5,
+     "sc": "Omar Khattab; Hossam Mabrouk (2), Haytham Farouk,"
+    },
+    {
+     "d": "Ashraf Abdel Wahab, Harbi Tawfik, Ahmed Eid Abdel Malek, Alaa Abouzaid",
+     "h": "Al-Masry",
+     "a": "Qanah",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 6",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Latif El-Doumany, Ikrami Abdel Aziz, Hossam El-Sherbini",
+     "h": "Al Ahly",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Ismaily",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "matches": [
+    {
+     "d": "Nov 9",
+     "h": "Al-Tersana",
+     "a": "Aswan",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Amr Samaka, Haytham Farouk, Mohamed Aboutraika; Harbi Tawfik,"
+    },
+    {
+     "d": "Nov 9",
+     "h": "Qanah",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Emad Ayoub",
+     "h": "H Hodoud",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Emad Ayoub",
+     "h": "Zamalek",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Halim Ali",
+     "h": "Ittihad",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 28",
+     "h": "Mansoura",
+     "a": "Ismaily",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Rahman Traoré",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "matches": [
+    {
+     "d": "Nov 20",
+     "h": "Ismaily",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Hommos, Mohamed Mohsen Abougreisha; Medhat Ramadan",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Mansoura",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdel Maguid, Abdel Aziz Ragab; Sherif Fathi, Ashraf Khamis",
+     "h": "Aswan",
+     "a": "Koroum",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Akram Abdel Maguid, Abdel Aziz Ragab; Sherif Fathi, Ashraf Khamis",
+     "h": "Al-Masry",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Walid Aboul Ela; Mohamed Salah Abougreisha, Hesham Hanafi",
+     "h": "ENPPI",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hossam El-Sherbini",
+     "h": "Ittihad",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 21",
+     "h": "Al Ahly",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "matches": [
+    {
+     "d": "Nov 27",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Latif El-Doumany",
+     "h": "Mansoura",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Fadl",
+     "h": "Al-Tersana",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Zaghloul; Basem Wagdy",
+     "h": "Qanah",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Emad Ayoub; Harbi Tawfik, Ahmed Eid Abdel Malek",
+     "h": "H Hodoud",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 28",
+     "h": "Zamalek",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "Koroum",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "matches": [
+    {
+     "d": "Feb 13",
+     "h": "Ittihad",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Cherno Mensaria; Abdel Latif El-Doumany, Karam Gaber",
+     "h": "Al-Masry",
+     "a": "Zamalek",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Abdel Monem; Abdel Halim Ali",
+     "h": "ENPPI",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Abdel Monem; Abdel Halim Ali",
+     "h": "Al Ahly",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Aboutraika, Ahmed Aboumessalem",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Koroum",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Farghali, Moustafa Marei; Mohamed Abdel Rahman \"Henkesh\"",
+     "h": "Ismaily",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Youssef Gamal, Omar Gamal; Ahmed Eid Abdel Malek",
+     "h": "H Hodoud",
+     "a": "Qanah",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "matches": [
+    {
+     "d": "Feb 27",
+     "h": "Ghazl Al-Mehalla",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Latif El-Doumany",
+     "h": "Zamalek",
+     "a": "Ittihad",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Sedeek, Abdel Halim Ali, Gamal Hamza; Cherno Mensaria (2)",
+     "h": "Mansoura",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ibrahim El-Arabi, Sameh El-Saqua; Ahmed Youssef",
+     "h": "Al-Tersana",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Amr Zaki (2), Adel Fathi",
+     "h": "Koroum",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Wael Gomaa, Ahmed Belal",
+     "h": "Aswan",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Eid Abdel Malek, Hani El-Sodany",
+     "h": "Ismaily",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "matches": [
+    {
+     "d": "Mar 5",
+     "h": "Qanah",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Gaafar, Emad Ayoub (2)",
+     "h": "ENPPI",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Hani Abdullah, Foad Salama, Adel Fathi; Ekrami Yousry,"
+    },
+    {
+     "d": "Mohamed Gaafar, Emad Ayoub (2)",
+     "h": "Ittihad",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Cherno Mensaria",
+     "h": "Al-Masry",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 7",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Farghali",
+     "h": "H Hodoud",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Hassan",
+     "h": "Al Ahly",
+     "a": "Aswan",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "matches": [
+    {
+     "d": "Mar 12",
+     "h": "ENPPI",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hani Abdullah",
+     "h": "Ittihad",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Samir Ibrahim \"Kamouna\"",
+     "h": "Qanah",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Yasser Ali",
+     "h": "H Hodoud",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 14",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "matches": [
+    {
+     "d": "Mar 19",
+     "h": "Al-Tersana",
+     "a": "H Hodoud",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mahmoud Abdel Hamid (og), Hani Hassan; Amr El-Dali",
+     "h": "Koroum",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "matches": [
+    {
+     "d": "Mohamed Aboutraika",
+     "h": "ENPPI",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Abdel Monem (pen); Hosni Abd Rabbou (pen)",
+     "h": "H Hodoud",
+     "a": "Koroum",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Abdel Monem (pen); Hosni Abd Rabbou (pen)",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "matches": [
+    {
+     "d": "Mar 29",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al-Masry",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Tamer Abdel Hakim, Ayman Mashali (2), Ahmed Farghali 2; Alaa Ibrahim ",
+     "h": "Aswan",
+     "a": "H Hodoud",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Islam Gad, Harbi Tawfik, Essam Mekki; Abdel Hamid Bassiouny,"
+    },
+    {
+     "d": "Tamer Abdel Hakim, Ayman Mashali (2), Ahmed Farghali 2; Alaa Ibrahim ",
+     "h": "Koroum",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ikrami Abdel Aziz",
+     "h": "Al-Tersana",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Tarek El-Sayed, Abdel Halim Ali",
+     "h": "Mansoura",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sayed Amer",
+     "h": "Ismaily",
+     "a": "Ittihad",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Ahmed El-Gamal, Hosni Abd Rabbou, Mohamed Abdel Sattar,"
+    },
+    {
+     "d": "Sayed Amer",
+     "h": "Al Ahly",
+     "a": "ENPPI",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "matches": [
+    {
+     "d": "Apr 2",
+     "h": "H Hodoud",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Aswan",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ikrami Abdel Aziz, Bassiouny Mohamed, Mohsen Hindawi",
+     "h": "Mansoura",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Yasser Farouk; Khaled El-Ghandour",
+     "h": "Ittihad",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Youssef Hamdi; Akram Abdel Maguid",
+     "h": "Qanah",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Youssef Hamdi; Akram Abdel Maguid",
+     "h": "Zamalek",
+     "a": "Koroum",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Al-Masry",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "matches": [
+    {
+     "d": "Apr 14",
+     "h": "Al-Tersana",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Hassan",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "H Hodoud",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Gamal, Tamer Abdel Hakim; Mohamed Farouk",
+     "h": "Koroum",
+     "a": "Mansoura",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Ismaily",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Aswan",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Halim Ali (2), Gamal Hamza (2), Mohamed Abdel Wahed",
+     "h": "Al Ahly",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Aboutraika, Khaled Bebo",
+     "h": "ENPPI",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "matches": [
+    {
+     "d": "May 2",
+     "h": "Al-Tersana",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Hassan; Omar Khattab",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Hassan; Omar Khattab",
+     "h": "Mansoura",
+     "a": "Aswan",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ibrahim El-Arabi",
+     "h": "Ittihad",
+     "a": "ENBE",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Fadl, Wakil Salama; Abdel Hamid Hassan",
+     "h": "Qanah",
+     "a": "Al-Masry",
+     "hg": 1,
+     "ag": 5,
+     "sc": "Mohamed Aboul Hadid; Alaa Ibrahim (2), Akouti Mansah, Ahmed Hafez,"
+    },
+    {
+     "d": "May 4",
+     "h": "H Hodoud",
+     "a": "Al Ahly",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 5",
+     "h": "Zamalek",
+     "a": "Ismaily",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "matches": [
+    {
+     "d": "May 7",
+     "h": "Aswan",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abdel Raouf, Ali El-Aswani; Hoosam Mabrouk",
+     "h": "ENPPI",
+     "a": "H Hodoud",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hani Abdullah, Mohamed Abdel Wahab; Abdel Hamid Bassiouny",
+     "h": "Koroum",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abdel Rahman \"Henkesh\", Ahmed Abdel Zaher",
+     "h": "Al-Masry",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Hafez; Mohamed Fadl (pen)",
+     "h": "Al Ahly",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 11",
+     "h": "Ismaily",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Omar Gamal, Mohamed Mohsen Abougreisha, Mohamed Hommos;"
+    },
+    {
+     "d": "May 11",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Zamalek",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "matches": [
+    {
+     "d": "May 14",
+     "h": "Ghazl Al-Mehalla",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 14",
+     "h": "Koroum",
+     "a": "Aswan",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Ahmed Abdel Zaher, Said Melode, Mohamed Abdel Fattah \"Henkesh\";"
+    },
+    {
+     "d": "May 14",
+     "h": "H Hodoud",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Samir El-Mahdi, Samuel Tyra; Salah Amin \"Maradona\", Alaa Ibrahim",
+     "h": "Qanah",
+     "a": "Ittihad",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 15",
+     "h": "Mansoura",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 15",
+     "h": "Al-Tersana",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Ahmed Zaghloul; Omar Gamal",
+     "h": "Zamalek",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "matches": [
+    {
+     "d": "May 19",
+     "h": "Al-Masry",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdullah Ragab; Ikrami Abdel Aziz",
+     "h": "ENPPI",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Hamid Hassan, Amr Zaki; Abdel Halim Ali, Wael El-Quabbani",
+     "h": "Al Ahly",
+     "a": "Mansoura",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": " Mohamed Aboutraika (2), Mohamed Abd Rabbou \"Felix\"",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Al-Tersana",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Tamer Abdel Hakim; Hossam Mabrouk",
+     "h": "Ismaily",
+     "a": "Koroum",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Hommos",
+     "h": "Aswan",
+     "a": "Qanah",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abdel Raouf",
+     "h": "Ittihad",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "matches": [
+    {
+     "d": "Jun 10",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Ittihad",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Bassiouny Mohamed; Mohamed Fadl",
+     "h": "Zamalek",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Halim Ali 38, 68; Alaa Ibrahim 26",
+     "h": "Mansoura",
+     "a": "ENPPI",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sameh Eidarous",
+     "h": "Al-Tersana",
+     "a": "Al Ahly",
+     "hg": 2,
+     "ag": 4,
+     "sc": "Hossam Mabrouk, Hani Hassan; Mohamed Aboutraika (2),"
+    },
+    {
+     "d": "Sameh Eidarous",
+     "h": "Koroum",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Said Molode, Ahmed Abdel Zaher; Ahyme Farghali",
+     "h": "Aswan",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Harbi Tawfik; Ashraf Ateya, Mohamed Mohsen Abourgeisha,"
+    },
+    {
+     "d": "Said Molode, Ahmed Abdel Zaher; Ahyme Farghali",
+     "h": "Qanah",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "matches": [
+    {
+     "d": "Jul 12",
+     "h": "H Hodoud",
+     "a": "Ghazl Al-Mehalla",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Hamid Bassiouny, Samuel Tyra, Aboul Magd Moustafa",
+     "h": "Ittihad",
+     "a": "Zamalek",
+     "hg": 2,
+     "ag": 4,
+     "sc": "Walid Salah El-Din 71, Youssef Hamdi 73; Wael El-Quabbani 57, 82, 94,"
+    },
+    {
+     "d": "Abdel Hamid Bassiouny, Samuel Tyra, Aboul Magd Moustafa",
+     "h": "Al-Masry",
+     "a": "Mansoura",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sameh Eidaroas",
+     "h": "ENPPI",
+     "a": "Al-Tersana",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Magdi Abdel Aaty (2); Moamen Abdel Ghaffar, Ahed Abdel Maguid",
+     "h": "Al Ahly",
+     "a": "Koroum",
+     "hg": 6,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Osama Hosni (5), Mohamed Shawki; Mohamed Mahmoud",
+     "h": "Baladiyyat Al-Mehalla",
+     "a": "Aswan",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Sallam, Ahmed Abdel Zaher",
+     "h": "Qanah",
+     "a": "Ismaily",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "matches": [
+    {
+     "d": "Jul 16",
+     "h": "Ghazl Al-Mehalla",
+     "a": "Qanah",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Ayman Said, Ikrami Abdel Aziz",
+     "h": "Zamalek",
+     "a": "H Hodoud",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Abdel Halim Ali 76pen; Abdel Hamid Bassiouny 23",
+     "h": "Mansoura",
+     "a": "Ittihad",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mohamed Abou Mahdy, Mohamed El-Shafei",
+     "h": "Al-Tersana",
+     "a": "Al-Masry",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Hossam Mabrouk, Moustafa El-Sharkawy; Hossam Abdel Monem",
+     "h": "Koroum",
+     "a": "ENPPI",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Amr Zaki",
+     "h": "Aswan",
+     "a": "Al Ahly",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Harbi Tawfik; Mohamed Aboutraika, Khaled Bebo",
+     "h": "Ismaily",
+     "a": "Baladiyyat Al-Mehalla",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Zamalek",
+   "p": 26,
+   "w": 21,
+   "d": 5,
+   "l": 0,
+   "gf": 59,
+   "ga": 16,
+   "pts": 68
+  },
+  {
+   "pos": 2,
+   "team": "Al Ahly",
+   "p": 26,
+   "w": 19,
+   "d": 2,
+   "l": 5,
+   "gf": 56,
+   "ga": 20,
+   "pts": 59
+  },
+  {
+   "pos": 3,
+   "team": "Ismaily",
+   "p": 26,
+   "w": 15,
+   "d": 6,
+   "l": 5,
+   "gf": 37,
+   "ga": 25,
+   "pts": 51
+  },
+  {
+   "pos": 4,
+   "team": "Ghazl Al-Mehalla",
+   "p": 26,
+   "w": 12,
+   "d": 7,
+   "l": 7,
+   "gf": 28,
+   "ga": 28,
+   "pts": 43
+  },
+  {
+   "pos": 5,
+   "team": "Ittihad",
+   "p": 26,
+   "w": 12,
+   "d": 6,
+   "l": 8,
+   "gf": 36,
+   "ga": 34,
+   "pts": 42
+  },
+  {
+   "pos": 6,
+   "team": "ENPPI",
+   "p": 26,
+   "w": 10,
+   "d": 10,
+   "l": 6,
+   "gf": 28,
+   "ga": 22,
+   "pts": 39
+  },
+  {
+   "pos": 7,
+   "team": "Haras al-Hodoud",
+   "p": 26,
+   "w": 8,
+   "d": 10,
+   "l": 8,
+   "gf": 33,
+   "ga": 26,
+   "pts": 34
+  },
+  {
+   "pos": 8,
+   "team": "Al-Masry",
+   "p": 26,
+   "w": 8,
+   "d": 8,
+   "l": 10,
+   "gf": 31,
+   "ga": 31,
+   "pts": 32
+  },
+  {
+   "pos": 9,
+   "team": "Mansoura",
+   "p": 26,
+   "w": 8,
+   "d": 7,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "pts": 31
+  },
+  {
+   "pos": 10,
+   "team": "Baladiyyat Al-Mehalla",
+   "p": 26,
+   "w": 8,
+   "d": 6,
+   "l": 12,
+   "gf": 24,
+   "ga": 33,
+   "pts": 30
+  },
+  {
+   "pos": 11,
+   "team": "Al-Tersana",
+   "p": 26,
+   "w": 6,
+   "d": 8,
+   "l": 12,
+   "gf": 31,
+   "ga": 39,
+   "pts": 26
+  },
+  {
+   "pos": 12,
+   "team": "Aswan",
+   "p": 26,
+   "w": 6,
+   "d": 4,
+   "l": 16,
+   "gf": 25,
+   "ga": 47,
+   "pts": 22
+  },
+  {
+   "pos": 13,
+   "team": "Qanah",
+   "p": 26,
+   "w": 3,
+   "d": 3,
+   "l": 20,
+   "gf": 16,
+   "ga": 42,
+   "pts": 12
+  },
+  {
+   "pos": 14,
+   "team": "Koroum",
+   "p": 26,
+   "w": 2,
+   "d": 6,
+   "l": 18,
+   "gf": 20,
+   "ga": 51,
+   "pts": 12
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "Arsenal": {
+  "manager": "Arsène Wenger",
+  "captain": "Patrick Vieira",
+  "kit": "Nike",
+  "sponsor": "O2"
+ },
+ "Aston Villa": {
+  "manager": "David O'Leary",
+  "captain": "Olof Mellberg",
+  "kit": "Diadora",
+  "sponsor": "Rover"
+ },
+ "Birmingham City": {
+  "manager": "Steve Bruce",
+  "captain": "Kenny Cunningham",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Flybe"
+ },
+ "Blackburn Rovers": {
+  "manager": "Graeme Souness",
+  "captain": "Garry Flitcroft",
+  "kit": "Kappa",
+  "sponsor": "HSA"
+ },
+ "Bolton Wanderers": {
+  "manager": "Sam Allardyce",
+  "captain": "Jay-Jay Okocha",
+  "kit": "Reebok",
+  "sponsor": "Reebok"
+ },
+ "Charlton Athletic": {
+  "manager": "Alan Curbishley",
+  "captain": "Matt Holland",
+  "kit": "Joma",
+  "sponsor": "All:Sports"
+ },
+ "Chelsea": {
+  "manager": "Claudio Ranieri",
+  "captain": "Marcel Desailly",
+  "kit": "Umbro",
+  "sponsor": "Fly Emirates"
+ },
+ "Everton": {
+  "manager": "David Moyes",
+  "captain": "David Weir",
+  "kit": "Puma",
+  "sponsor": "Kejian"
+ },
+ "Fulham": {
+  "manager": "Chris Coleman",
+  "captain": "Lee Clark",
+  "kit": "Puma",
+  "sponsor": "dabs.com"
+ },
+ "Leeds United": {
+  "manager": "Kevin Blackwell",
+  "captain": "Dominic Matteo",
+  "kit": "Nike",
+  "sponsor": "Whyte and Mackay"
+ },
+ "Leicester City": {
+  "manager": "Micky Adams",
+  "captain": "Matt Elliott",
+  "kit": "Le Coq Sportif",
+  "sponsor": "Alliance & Leicester"
+ },
+ "Liverpool": {
+  "manager": "Gérard Houllier",
+  "captain": "Steven Gerrard",
+  "kit": "Reebok",
+  "sponsor": "Carlsberg"
+ },
+ "Manchester City": {
+  "manager": "Kevin Keegan",
+  "captain": "Sylvain Distin",
+  "kit": "Reebok",
+  "sponsor": "First Advice"
+ },
+ "Manchester United": {
+  "manager": "Sir Alex Ferguson",
+  "captain": "Roy Keane",
+  "kit": "Nike",
+  "sponsor": "Vodafone"
+ },
+ "Middlesbrough": {
+  "manager": "Steve McClaren",
+  "captain": "Gareth Southgate",
+  "kit": "Erreà",
+  "sponsor": "Dial-a-Phone"
+ },
+ "Newcastle United": {
+  "manager": "Sir Bobby Robson",
+  "captain": "Alan Shearer",
+  "kit": "Adidas",
+  "sponsor": "Northern Rock"
+ },
+ "Portsmouth": {
+  "manager": "Harry Redknapp",
+  "captain": "Teddy Sheringham",
+  "kit": "Pompey Sport",
+  "sponsor": "ty"
+ },
+ "Southampton": {
+  "manager": "Paul Sturrock",
+  "captain": "Claus Lundekvam",
+  "kit": "Saints",
+  "sponsor": "Friends Provident"
+ },
+ "Tottenham Hotspur": {
+  "manager": "David Pleat <small>(caretaker)</small>",
+  "captain": "Jamie Redknapp",
+  "kit": "Kappa",
+  "sponsor": "Thomson Holidays"
+ },
+ "Wolverhampton Wanderers": {
+  "manager": "Dave Jones",
+  "captain": "Paul Ince",
+  "kit": "Admiral",
+  "sponsor": "Doritos"
+ }
+}
