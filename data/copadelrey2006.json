@@ -1,0 +1,990 @@
+[
+ {
+  "name": "Preliminary Round",
+  "meta": "",
+  "ties": [
+   {
+    "h": "A.D. Ceuta",
+    "a": "Algeciras C.F.",
+    "l1": "1-0",
+    "l2": "1-0",
+    "agg": "1-1",
+    "sc1": "Aug 12",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "C.F. Gandia",
+    "a": "Villajoyosa",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Aug 13",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "C.D. Las Rozas",
+    "a": "R.S.D. Alcalá",
+    "l1": "0-2",
+    "l2": "1-1",
+    "agg": "1-3",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Rápido De Bouzas C.F.",
+    "a": "Rayo Vallecano",
+    "l1": "1-0",
+    "l2": "2-0",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "C.D. Valle De Egüés",
+    "a": "C.D. Recreación De La Rioja",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "U.D. Almansa",
+    "a": "C.D. Villanueva",
+    "l1": "1-0",
+    "l2": "1-1",
+    "agg": "2-1",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Águilas C.F.(Murcia)",
+    "a": "C.D. Leganés Sad.",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "Universidad L.P. G.C.",
+    "a": "U.D. Las Palmas Sad.",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "Aug 14",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "C. Portugalete",
+    "a": "S.D. Ponferradina",
+    "l1": "0-1",
+    "l2": "1-2",
+    "agg": "2-2",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Barakaldo C.F.",
+    "a": "S.D. Lemona",
+    "l1": "1-1",
+    "l2": "1-0",
+    "agg": "1-2",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "U.M. Escobedo",
+    "a": "Real Oviedo Sad.",
+    "l1": "0-2",
+    "l2": "2-0",
+    "agg": "0-4",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "C.D. Calahorra",
+    "a": "C.E. L'hospitalet",
+    "l1": "1-3",
+    "l2": "3-0",
+    "agg": "1-6",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "U.D. Barbastro",
+    "a": "C.D. Alcoyano",
+    "l1": "1-3",
+    "l2": "3-0",
+    "agg": "1-6",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "C.D. Constancia",
+    "a": "Alicante C.F.",
+    "l1": "0-5",
+    "l2": "4-1",
+    "agg": "1-9",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "U.D. Mérida",
+    "a": "U.B. Conquense",
+    "l1": "2-0",
+    "l2": "0-0",
+    "agg": "2-0",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "C.D. Baza",
+    "a": "U.D. Marbella",
+    "l1": "0-0",
+    "l2": "2-3",
+    "agg": "3-2",
+    "sc1": "Aug 15",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "S.D. Tenisca",
+    "a": "C.D. Ourense Sad",
+    "l1": "0-0",
+    "l2": "1-2",
+    "agg": "2-1",
+    "sc1": "",
+    "sc2": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 1",
+  "meta": "Aug 31",
+  "ties": [
+   {
+    "h": "Real Murcia C.F. SAD",
+    "a": "C.D. Tenerife SAD               [aet]",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Daniel Ivan Alonso 103pen",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Daniel Ivan Alonso 103pen",
+    "sc2": ""
+   },
+   {
+    "h": "Lorca Deportiva C.F.",
+    "a": "C.F. Ciudad de Murcia SAD",
+    "hs": 1,
+    "as_": 2,
+    "leg": "",
+    "sc": "Alexandre Alves 64; Iván Espadas 14, Jose Juan Luque 80 Jose Manuel Ortiz Cheli 8, 85, Emilio Jose Viqueira 55;",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "1-2",
+    "sc1": "Alexandre Alves 64; Iván Espadas 14, Jose Juan Luque 80 Jose Manuel Ortiz Cheli 8, 85, Emilio Jose Viqueira 55;",
+    "sc2": ""
+   },
+   {
+    "h": "R.C. Ferrol SAD",
+    "a": "R. Sporting de Gijón SAD",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Nabil Baha 72, Juan Carlos Sanz 90",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Nabil Baha 72, Juan Carlos Sanz 90",
+    "sc2": ""
+   },
+   {
+    "h": "C.D. Castellón SAD",
+    "a": "U.E. Lleida SAD",
+    "hs": 0,
+    "as_": 2,
+    "leg": "",
+    "sc": "Diego Carrillo 1, Mate Bilic 65",
+    "l1": "0-2",
+    "l2": "",
+    "agg": "0-2",
+    "sc1": "Diego Carrillo 1, Mate Bilic 65",
+    "sc2": ""
+   },
+   {
+    "h": "Xerez C.D. SAD",
+    "a": "Real Valladolid C.F. SAD        [aet, 4-2 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Javier Camuñas 37; Joseba Llorente 21",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Javier Camuñas 37; Joseba Llorente 21",
+    "sc2": ""
+   },
+   {
+    "h": "Levante U.D. SAD",
+    "a": "S.D. Eibar SAD",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Manuel Hidalgo Manolo 89",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Manuel Hidalgo Manolo 89",
+    "sc2": ""
+   },
+   {
+    "h": "Hércules C.F. SAD",
+    "a": "C. Gimnastic de Tarragona SAD",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Cristian Omar Lupidio 90og",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Cristian Omar Lupidio 90og",
+    "sc2": ""
+   },
+   {
+    "h": "Albacete Balompié SAD",
+    "a": "C. Polideportivo Ejido SAD",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "Carlos Aranda 66, Manuel Gato 83; Mariano Ramon Toedtli 67",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "Carlos Aranda 66, Manuel Gato 83; Mariano Ramon Toedtli 67",
+    "sc2": ""
+   },
+   {
+    "h": "U.D. Almería SAD",
+    "a": "C.D. Numancia de Soria SAD      [aet, 4-5 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 2",
+  "meta": "",
+  "ties": [
+   {
+    "h": "C.D. Baza",
+    "a": "Ciudad Murcia",
+    "hs": 2,
+    "as_": 1,
+    "leg": "",
+    "sc": "Aldo Omar Adorno 13, 82; Mario Gibanel Raluy 90",
+    "l1": "2-1",
+    "l2": "",
+    "agg": "2-1",
+    "sc1": "Aldo Omar Adorno 13, 82; Mario Gibanel Raluy 90",
+    "sc2": ""
+   },
+   {
+    "h": "Córdoba",
+    "a": "Nástic",
+    "hs": 0,
+    "as_": 3,
+    "leg": "",
+    "sc": "Diego Torres 19, Luis Codina 56, Jon Andoni Perez Bolo 90+ Sep 15",
+    "l1": "0-3",
+    "l2": "",
+    "agg": "0-3",
+    "sc1": "Diego Torres 19, Luis Codina 56, Jon Andoni Perez Bolo 90+ Sep 15",
+    "sc2": ""
+   },
+   {
+    "h": "Lemona",
+    "a": "Lleida",
+    "hs": 0,
+    "as_": 2,
+    "leg": "",
+    "sc": "Eneko Romo 66, Luiz Carlos 90+",
+    "l1": "0-2",
+    "l2": "",
+    "agg": "0-2",
+    "sc1": "Eneko Romo 66, Luiz Carlos 90+",
+    "sc2": ""
+   },
+   {
+    "h": "Mérida",
+    "a": "Albacete",
+    "hs": 2,
+    "as_": 3,
+    "leg": "",
+    "sc": "Georges Papadopoulos 45, Juan Carlos Belencoso 48;",
+    "l1": "2-3",
+    "l2": "",
+    "agg": "2-3",
+    "sc1": "Georges Papadopoulos 45, Juan Carlos Belencoso 48;",
+    "sc2": ""
+   },
+   {
+    "h": "Alcoyano",
+    "a": "Racing Ferrol",
+    "hs": 3,
+    "as_": 0,
+    "leg": "",
+    "sc": "Juan José Martínez Juanjo 78, 80,",
+    "l1": "3-0",
+    "l2": "",
+    "agg": "3-0",
+    "sc1": "Juan José Martínez Juanjo 78, 80,",
+    "sc2": ""
+   },
+   {
+    "h": "Alcalá",
+    "a": "Xerez",
+    "hs": 2,
+    "as_": 4,
+    "leg": "",
+    "sc": "Carlos Isach 30pen, Sergio Oya 40; Pedro Rios 8,",
+    "l1": "2-4",
+    "l2": "",
+    "agg": "2-4",
+    "sc1": "Carlos Isach 30pen, Sergio Oya 40; Pedro Rios 8,",
+    "sc2": ""
+   },
+   {
+    "h": "Aguilas",
+    "a": "Numancia                        [aet, 2-4 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "José Antonio Rivas Antoñan 85; Luis Tevenet 3",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "José Antonio Rivas Antoñan 85; Luis Tevenet 3",
+    "sc2": ""
+   },
+   {
+    "h": "Ceuta",
+    "a": "Eibar                           [aet]",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Aritz Solabarrieta 112",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Aritz Solabarrieta 112",
+    "sc2": ""
+   },
+   {
+    "h": "Rayo",
+    "a": "Oviedo",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Eugenio Suárez Santos Geni 90+",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Eugenio Suárez Santos Geni 90+",
+    "sc2": ""
+   },
+   {
+    "h": "Zamora",
+    "a": "Villajoyosa",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Joaquín Gómez Cela Xaco 38",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Joaquín Gómez Cela Xaco 38",
+    "sc2": ""
+   },
+   {
+    "h": "Portugalete",
+    "a": "Real Unión",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Sergio Francisco 7",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Sergio Francisco 7",
+    "sc2": ""
+   },
+   {
+    "h": "Burgos",
+    "a": "Salamanca",
+    "hs": 3,
+    "as_": 1,
+    "leg": "",
+    "sc": "Diego Tártara 13pen, José A. Gómez 22pen, Mauro Iván Óbolo 68; Víctor Blanco 85",
+    "l1": "3-1",
+    "l2": "",
+    "agg": "3-1",
+    "sc1": "Diego Tártara 13pen, José A. Gómez 22pen, Mauro Iván Óbolo 68; Víctor Blanco 85",
+    "sc2": ""
+   },
+   {
+    "h": "Hospitalet",
+    "a": "Pontevedra",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Antonio Úbeda 24pen, Toni Mora 55",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Antonio Úbeda 24pen, Toni Mora 55",
+    "sc2": ""
+   },
+   {
+    "h": "Terrassa",
+    "a": "Logroñés C.F. [aka C.D. Recreación De La Rioja]",
+    "hs": 2,
+    "as_": 3,
+    "leg": "",
+    "sc": "Andrés Ramos 15, Jonathan Torrés 90+pen; Adrián 32, Martín Furiga 52,",
+    "l1": "2-3",
+    "l2": "",
+    "agg": "2-3",
+    "sc1": "Andrés Ramos 15, Jonathan Torrés 90+pen; Adrián 32, Martín Furiga 52,",
+    "sc2": ""
+   },
+   {
+    "h": "Almansa",
+    "a": "Las Palmas                      [aet]",
+    "hs": 1,
+    "as_": 2,
+    "leg": "",
+    "sc": "José Tortosa Pepín 44; Nauzet Alemán 90+, Javi Martel 115",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "1-2",
+    "sc1": "José Tortosa Pepín 44; Nauzet Alemán 90+, Javi Martel 115",
+    "sc2": ""
+   },
+   {
+    "h": "Tenisca",
+    "a": "Murcia                          [aet, 3-2 pen]",
+    "hs": 0,
+    "as_": 0,
+    "leg": "",
+    "sc": "",
+    "l1": "0-0",
+    "l2": "",
+    "agg": "0-0",
+    "sc1": "",
+    "sc2": ""
+   },
+   {
+    "h": "Alicante",
+    "a": "Recreativo                      [aet]",
+    "hs": 2,
+    "as_": 0,
+    "leg": "",
+    "sc": "Álvaro Garcia 99, Carlos E. Ferrari Cacá 101",
+    "l1": "2-0",
+    "l2": "",
+    "agg": "2-0",
+    "sc1": "Álvaro Garcia 99, Carlos E. Ferrari Cacá 101",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 3",
+  "meta": "",
+  "ties": [
+   {
+    "h": "SD Eibar",
+    "a": "Deportivo Alavés",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Joseba Arriaga Dosantos 1 Oct 20",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Joseba Arriaga Dosantos 1 Oct 20",
+    "sc2": ""
+   },
+   {
+    "h": "Rayo Vallecano",
+    "a": "Getafe CF",
+    "hs": 1,
+    "as_": 2,
+    "leg": "",
+    "sc": "Eugenio Suárez Santos Geni 90; Jaime Gavilán Martinez 29,",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "1-2",
+    "sc1": "Eugenio Suárez Santos Geni 90; Jaime Gavilán Martinez 29,",
+    "sc2": ""
+   },
+   {
+    "h": "SD Tenisca",
+    "a": "Celta de Vigo",
+    "hs": 1,
+    "as_": 3,
+    "leg": "",
+    "sc": "Ivan Rodriguez Gonzalez 26; Jose Jesus Perera 1, 25, 55",
+    "l1": "1-3",
+    "l2": "",
+    "agg": "1-3",
+    "sc1": "Ivan Rodriguez Gonzalez 26; Jose Jesus Perera 1, 25, 55",
+    "sc2": ""
+   },
+   {
+    "h": "UD Las Palmas",
+    "a": "Atlético de Madrid",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Mateja Kezman 86",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Mateja Kezman 86",
+    "sc2": ""
+   },
+   {
+    "h": "Real Unión Irún",
+    "a": "Athletic de Bilbao",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Javi González 50",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Javi González 50",
+    "sc2": ""
+   },
+   {
+    "h": "Burgos CF",
+    "a": "Racing de Santander",
+    "hs": 1,
+    "as_": 0,
+    "leg": "",
+    "sc": "Raul Aguilar Felix 80",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Raul Aguilar Felix 80",
+    "sc2": ""
+   },
+   {
+    "h": "Zamora CF",
+    "a": "Real Sociedad                   [aet, 2-0 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "San Miguel 37; Oscar De Paula 58",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "San Miguel 37; Oscar De Paula 58",
+    "sc2": ""
+   },
+   {
+    "h": "Alicante CF",
+    "a": "Real Zaragoza                   [aet, 5-6 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Alvaro Garcia 106; Juan Jose Camacho 110",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Alvaro Garcia 106; Juan Jose Camacho 110",
+    "sc2": ""
+   },
+   {
+    "h": "CE LHospitalet",
+    "a": "C.Gimnástic Tarragona",
+    "hs": 4,
+    "as_": 3,
+    "leg": "",
+    "sc": "Rubén Soler 53, 84, Roger 71, Paco Varela 90+; Pep Pages 6og,",
+    "l1": "4-3",
+    "l2": "",
+    "agg": "4-3",
+    "sc1": "Rubén Soler 53, 84, Roger 71, Paco Varela 90+; Pep Pages 6og,",
+    "sc2": ""
+   },
+   {
+    "h": "CD Alcoyano",
+    "a": "Mallorca",
+    "hs": 4,
+    "as_": 1,
+    "leg": "",
+    "sc": "José Parrado 15, Sergio Mesa 44pen, Aitor Antoñana 64, 87; Yoshito Okubo 69",
+    "l1": "4-1",
+    "l2": "",
+    "agg": "4-1",
+    "sc1": "José Parrado 15, Sergio Mesa 44pen, Aitor Antoñana 64, 87; Yoshito Okubo 69",
+    "sc2": ""
+   },
+   {
+    "h": "CD Baza",
+    "a": "Málaga CF                       [aet, 4-3 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Sergio Porras 5; Richard Javier Morales Chengue Morales 19",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Sergio Porras 5; Richard Javier Morales Chengue Morales 19",
+    "sc2": ""
+   },
+   {
+    "h": "Albacete",
+    "a": "Cádiz CF                        [aet]",
+    "hs": 1,
+    "as_": 3,
+    "leg": "",
+    "sc": "Antonio Pacheco 45pen; Ivan Ania 22, Alvarez Oli 95, Nenad Mirosavljevic 112",
+    "l1": "1-3",
+    "l2": "",
+    "agg": "1-3",
+    "sc1": "Antonio Pacheco 45pen; Ivan Ania 22, Alvarez Oli 95, Nenad Mirosavljevic 112",
+    "sc2": ""
+   },
+   {
+    "h": "Xerez CD",
+    "a": "CD Numancia",
+    "hs": 3,
+    "as_": 2,
+    "leg": "",
+    "sc": "Guillermo Escribano Guille 9, Pedro Ríos 60, Guzmán Casaseca 66;",
+    "l1": "3-2",
+    "l2": "",
+    "agg": "3-2",
+    "sc1": "Guillermo Escribano Guille 9, Pedro Ríos 60, Guzmán Casaseca 66;",
+    "sc2": ""
+   },
+   {
+    "h": "Logroñés CF",
+    "a": "UE Lleida                       [aet]",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Sergio Rodriguez 118",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Sergio Rodriguez 118",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 4",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Baza",
+    "a": "Celta                           [aet]",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Fernando Baiano 120+",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Fernando Baiano 120+",
+    "sc2": ""
+   },
+   {
+    "h": "Lleida",
+    "a": "Getafe                          [aet]",
+    "hs": 2,
+    "as_": 4,
+    "leg": "",
+    "sc": "Luiz Carlos 27, 35; Veljko Paunovic 32, 83, 99, Daniel Guiza'' Gonzalez 95",
+    "l1": "2-4",
+    "l2": "",
+    "agg": "2-4",
+    "sc1": "Luiz Carlos 27, 35; Veljko Paunovic 32, 83, 99, Daniel Guiza'' Gonzalez 95",
+    "sc2": ""
+   },
+   {
+    "h": "Hospitalet",
+    "a": "Athletic",
+    "hs": 1,
+    "as_": 3,
+    "leg": "",
+    "sc": "Quique Cárcel 38; Francisco Yeste 56, Fernando Llorente 60, 64",
+    "l1": "1-3",
+    "l2": "",
+    "agg": "1-3",
+    "sc1": "Quique Cárcel 38; Francisco Yeste 56, Fernando Llorente 60, 64",
+    "sc2": ""
+   },
+   {
+    "h": "Burgos",
+    "a": "Cádiz",
+    "hs": 0,
+    "as_": 2,
+    "leg": "",
+    "sc": "Benjamín Zarandonza 3, Jose Julián De la Cuesta 42",
+    "l1": "0-2",
+    "l2": "",
+    "agg": "0-2",
+    "sc1": "Benjamín Zarandonza 3, Jose Julián De la Cuesta 42",
+    "sc2": ""
+   },
+   {
+    "h": "Zamora",
+    "a": "Eibar                           [aet, 4-3 pen]",
+    "hs": 1,
+    "as_": 1,
+    "leg": "",
+    "sc": "Chus Herrera 55pen; Iñigo Vélez de Mendizábal 16 Nov 30",
+    "l1": "1-1",
+    "l2": "",
+    "agg": "1-1",
+    "sc1": "Chus Herrera 55pen; Iñigo Vélez de Mendizábal 16 Nov 30",
+    "sc2": ""
+   },
+   {
+    "h": "Xerez",
+    "a": "Zaragoza                        [aet, 6-7 pen]",
+    "hs": 2,
+    "as_": 2,
+    "leg": "",
+    "sc": "Alex Colorado 50, Guillermo Escribano Carrillo \"Guille\" 90+;",
+    "l1": "2-2",
+    "l2": "",
+    "agg": "2-2",
+    "sc1": "Alex Colorado 50, Guillermo Escribano Carrillo \"Guille\" 90+;",
+    "sc2": ""
+   },
+   {
+    "h": "Alcoyano",
+    "a": "Atlético",
+    "hs": 0,
+    "as_": 1,
+    "leg": "",
+    "sc": "Maximiliano Rodriguez 63",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "0-1",
+    "sc1": "Maximiliano Rodriguez 63",
+    "sc2": ""
+   }
+  ]
+ },
+ {
+  "name": "1/8 Finals",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Athletic",
+    "a": "Real Madrid",
+    "l1": "0-1",
+    "l2": "4-0",
+    "agg": "0-5",
+    "sc1": "David Beckham 70",
+    "sc2": "Robson de Souza \"Robinho\" 30, 90, Sergio Ramos 66, Roberto Soldado 87 Jan 18",
+    "note": ""
+   },
+   {
+    "h": "Zamora",
+    "a": "Barcelona",
+    "l1": "1-3",
+    "l2": "6-0",
+    "agg": "1-9",
+    "sc1": "Joaquín Gómez Cela Xaco 4; Giovanni Van Bronckhorst 36, Jan 4",
+    "sc2": "Santiago Ezquerro 1, Henrik Larsson 19, 20, Thiago Motta 34,",
+    "note": ""
+   },
+   {
+    "h": "Villarreal",
+    "a": "Valencia",
+    "l1": "0-2",
+    "l2": "1-0",
+    "agg": "0-3",
+    "sc1": "Mario Regueiro 54, David Villa 67pen",
+    "sc2": "Luis Miguel Brito Garcia 59",
+    "note": ""
+   },
+   {
+    "h": "Celta",
+    "a": "Betis",
+    "l1": "1-1",
+    "l2": "0-0",
+    "agg": "1-1",
+    "sc1": "Jose Jesus Perera 22pen; Matías Lequi 79og",
+    "sc2": "",
+    "note": ""
+   },
+   {
+    "h": "Getafe",
+    "a": "Espanyol",
+    "l1": "0-1",
+    "l2": "3-3",
+    "agg": "3-4",
+    "sc1": "Daniel Jarque 85",
+    "sc2": "Eduardo Costa 25, Jonathan Soriano 52, 66;",
+    "note": ""
+   },
+   {
+    "h": "Deportivo",
+    "a": "Osasuna",
+    "l1": "3-0",
+    "l2": "2-1",
+    "agg": "4-2",
+    "sc1": "Pedro Munitis 11, Juan Carlos Valerón 44, Lionel Scaloni 85",
+    "sc2": "Inaki Muñoz 80pen, Bernardo Daniel Romeo 90+; Víctor Sánchez Del Amo 56pen",
+    "note": ""
+   },
+   {
+    "h": "Cádiz",
+    "a": "Sevilla",
+    "l1": "3-2",
+    "l2": "0-0",
+    "agg": "3-2",
+    "sc1": "Nenad Mirosavljevic 25, Alexander Medina 27, Josep Lluís Martí 59og; Jan 11",
+    "sc2": "Jan 12",
+    "note": ""
+   },
+   {
+    "h": "Atlético",
+    "a": "Zaragoza",
+    "l1": "0-1",
+    "l2": "2-2",
+    "agg": "2-3",
+    "sc1": "Henrique de Souza Ewerthon 58",
+    "sc2": "Rubén García Calamache Cani 9, Óscar González 26; Mateja Kezman 32,",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Betis",
+    "a": "Real Madrid",
+    "l1": "0-1",
+    "l2": "1-0",
+    "agg": "0-2",
+    "sc1": "Antonio Cassano 64",
+    "sc2": "Robson de Souza \"Robinho\" 44",
+    "note": ""
+   },
+   {
+    "h": "Cádiz",
+    "a": "Espanyol",
+    "l1": "0-2",
+    "l2": "2-0",
+    "agg": "0-4",
+    "sc1": "Walter Pandiani 50, Fredson Cámara Pereira 88 Jan 19",
+    "sc2": "Jofre Mateu González 73, 76pen David Villa 44]                                            hit by object thrown from crowd Feb 1",
+    "note": ""
+   },
+   {
+    "h": "Deportivo",
+    "a": "Valencia",
+    "l1": "1-0",
+    "l2": "",
+    "agg": "1-0",
+    "sc1": "Sergio González Soriano 78pen Jan 26",
+    "sc2": "",
+    "note": "the source gives only one leg for this tie"
+   },
+   {
+    "h": "Zaragoza",
+    "a": "Barcelona",
+    "l1": "4-2",
+    "l2": "2-1",
+    "agg": "5-4",
+    "sc1": "Diego Milito 23, 90+pen, Henrique de Souza Ewerthon 25, 27;",
+    "sc2": "Leonardo Andrés Messi 41, Henrik Larsson 90+; Óscar González 65",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "meta": "",
+  "ties": [
+   {
+    "h": "Zaragoza",
+    "a": "Real Madrid",
+    "l1": "6-1",
+    "l2": "4-0",
+    "agg": "6-5",
+    "sc1": "Diego Milito 15, 22, 34, 56, Henrique de Souza Ewerthon 60, 83; Feb 9",
+    "sc2": "Cícero João de Cezare Cicinho 1, Róbson de Souza Robinho 5, Mar 15",
+    "note": ""
+   },
+   {
+    "h": "Espanyol",
+    "a": "Deportivo",
+    "l1": "2-1",
+    "l2": "0-0",
+    "agg": "2-1",
+    "sc1": "Luis García 57pen, Walter Pandiani 90; Rubén Castro 5pen",
+    "sc2": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "meta": "Apr 12, Estadio Santiago Bernabeu, Madrid; att: 78,500",
+  "ties": [
+   {
+    "h": "Espanyol",
+    "a": "Zaragoza",
+    "hs": 4,
+    "as_": 1,
+    "leg": "",
+    "sc": "Tamudo 2, Luis García 33, 86, Coro 71; Ewerthon 28",
+    "l1": "4-1",
+    "l2": "",
+    "agg": "4-1",
+    "sc1": "Tamudo 2, Luis García 33, 86, Coro 71; Ewerthon 28",
+    "sc2": ""
+   }
+  ]
+ }
+]
