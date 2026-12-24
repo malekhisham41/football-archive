@@ -1,0 +1,15 @@
+lines = open('/workspace/src/eng2010.txt', encoding='latin-1').read().split('\n')
+st = next(i for i, l in enumerate(lines) if l.strip() == 'Premiership')
+en = next(i for i, l in enumerate(lines) if i > st and l.strip() == 'FA Cup')
+open('/workspace/src/pl10.txt', 'w').write('\n'.join(lines[st:en]))
+print('pl10 lines', en - st, 'round headers', sum(1 for l in lines[st:en] if l.strip().startswith('Round ')))
+print('\n'.join(lines[st:st + 8]))
+
+s = open('/workspace/site/scripts/parse_pl09.py').read()
+s = s.replace('data/pl2009.json', 'data/pl2010.json')
+open('/workspace/site/scripts/parse_pl10.py', 'w').write(s)
+
+t = open('/workspace/site/scripts/mk_pl09_table.py').read()
+t = t.replace('pl09.txt', 'pl10.txt').replace('pl2009_table.json', 'pl2010_table.json').replace('data/pl2009.json', 'data/pl2010.json')
+open('/workspace/site/scripts/mk_pl10_table.py', 'w').write(t)
+print('scripts written')
