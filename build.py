@@ -3825,14 +3825,14 @@ def build_cl_2003():
 
     gh1, ga1 = es_scorers("", 0, 0)
     final_html = f"""<div class="final-card">
-      <div class="fc-k">Final &#183; Old Trafford, Manchester &#183; 28 May 2003 &#183; 63,000</div>
+      <div class="fc-k">Final &#183; Old Trafford, Manchester &#183; 28 May 2003</div>
       <div class="fc-line">
         <div class="fc-t"><span>Juventus</span>{crest("Juventus", root="../", cls="fc-cr")}</div>
         <div class="fc-sc">0&#8211;0</div>
         <div class="fc-t">{crest("Milan AC", root="../", cls="fc-cr")}<span>Milan</span></div>
       </div>
-      <div class="fc-sub">Milan won 3&#8211;2 on penalties after extra time &#183; referee Markus Merk (Germany)</div>
-      <div class="fc-goals"><span>No goals in 120 minutes</span><span>Shoot-out: Milan 3, Juventus 2</span></div>
+      <div class="fc-sub">Milan won 3&#8211;2 on penalties after extra time</div>
+      <div class="fc-goals"><span>No goals in 120 minutes</span><span>Juventus missed Trezeguet, Zalayeta and Montero; Milan missed Seedorf and Kaladze</span></div>
     </div>
     <div style="margin-top:22px">
       {cl_row(1, "Old Trafford, Manchester &#183; 28 May", "Juventus", "Milan AC", 0, 0, "", "", gh1, ga1)}
@@ -3858,9 +3858,9 @@ def build_cl_2003():
 <div class="wrap">
 
   <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
-    <div class="meta">Hampden Park, Glasgow &#183; 15 May 2002</div></div>
+    <div class="meta">Old Trafford, Manchester &#183; 28 May 2003</div></div>
   {final_html}
-  <p class="lede" style="margin-top:26px">The first European Cup final between two Italian clubs finished goalless after 120 minutes at Old Trafford, and Milan won the shoot-out 3&#8211;2, Andriy Shevchenko scoring the last penalty after Juventus had missed three of their four. Milan had knocked out both Milan rivals and Real Madrid on the way: Inter in the semi-final on away goals, after a 1&#8211;1 draw at San Siro.</p>
+  <p class="lede" style="margin-top:26px">The first European Cup final between two Italian clubs finished goalless after 120 minutes at Old Trafford, and Milan won the shoot-out 3&#8211;2, Andriy Shevchenko scoring the last penalty after Juventus had missed three of their four. Milan had beaten Ajax 3&#8211;2 in the quarter-final, then Internazionale on away goals in the semi-final, the derby 1&#8211;1 on aggregate with Shevchenko scoring at San Siro. Juventus put out Real Madrid 4&#8211;3 in the other semi-final.</p>
 
   <div class="sec-head" id="clubs"><div class="no">02</div><h2>The 32 clubs</h2><div class="fill"></div>
     <div class="meta">Group stage entrants</div></div>
@@ -3868,7 +3868,7 @@ def build_cl_2003():
 
   <div class="sec-head" id="group1"><div class="no">03</div><h2>The first group stage</h2><div class="fill"></div>
     <div class="meta">8 groups &#183; 96 matches</div></div>
-  <p class="lede">Eight groups of four, home and away. The top two went through to the second group stage and the third-placed teams dropped into the UEFA Cup. Two matches were played at neutral venues for security reasons, and the source marks them.</p>
+  <p class="lede">Eight groups of four, home and away. The top two went through to the second group stage and the third-placed teams dropped into the UEFA Cup. Maccabi Haifa played all their home matches in Lefkosia (Nicosia), as the source notes; its home matches are marked x.</p>
   {g1html}
 
   <div class="sec-head" id="group2"><div class="no">04</div><h2>The second group stage</h2><div class="fill"></div>
