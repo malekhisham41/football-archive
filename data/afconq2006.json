@@ -1,0 +1,2006 @@
+{
+ "ties": [
+  {
+   "h": "G.Bissau",
+   "a": "Mali",
+   "l1": "1-2",
+   "l2": "2-0",
+   "agg": "1-4",
+   "date1": "10-10-03",
+   "date2": "14-11-03",
+   "venue1": "Bissau",
+   "venue2": "Bamako",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Eq. Guinea",
+   "a": "Togo",
+   "l1": "1-0",
+   "l2": "2-0",
+   "agg": "1-2",
+   "date1": "11-10-03",
+   "date2": "16-11-03",
+   "venue1": "Bata",
+   "venue2": "Lomé",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Seychelles",
+   "a": "Zambia",
+   "l1": "0-4",
+   "l2": "1-1",
+   "agg": "1-5",
+   "date1": "11-10-03",
+   "date2": "15-11-03",
+   "venue1": "Victoria",
+   "venue2": "Lusaka",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "São Tomé/P.",
+   "a": "Libya",
+   "l1": "0-1",
+   "l2": "",
+   "agg": "0-1",
+   "date1": "11-10-03",
+   "date2": "",
+   "venue1": "São Tomé",
+   "venue2": "",
+   "sc1": "",
+   "sc2": "",
+   "note": "the source gives only one leg for this tie"
+  },
+  {
+   "h": "Niger",
+   "a": "Algeria",
+   "l1": "0-1",
+   "l2": "6-0",
+   "agg": "0-7",
+   "date1": "11-10-03",
+   "date2": "14-11-03",
+   "venue1": "Niamey",
+   "venue2": "Alger",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Tanzania",
+   "a": "Kenya",
+   "l1": "0-0",
+   "l2": "3-0",
+   "agg": "0-3",
+   "date1": "11-10-03",
+   "date2": "15-11-03",
+   "venue1": "Dar-es-Salaam",
+   "venue2": "Nairobi",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Madagascar",
+   "a": "Benin",
+   "l1": "1-1",
+   "l2": "3-2",
+   "agg": "3-4",
+   "date1": "11-10-03",
+   "date2": "16-11-03",
+   "venue1": "Antananarivo",
+   "venue2": "Cotonou",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Botswana",
+   "a": "Lesotho",
+   "l1": "4-1",
+   "l2": "0-0",
+   "agg": "4-1",
+   "date1": "11-10-03",
+   "date2": "16-11-03",
+   "venue1": "Gaborone",
+   "venue2": "Maseru",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Uganda",
+   "a": "Mauritius",
+   "l1": "3-0",
+   "l2": "3-1",
+   "agg": "4-3",
+   "date1": "11-10-03",
+   "date2": "16-11-03",
+   "venue1": "Kampala",
+   "venue2": "Curepipe",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Zimbabwe",
+   "a": "Mauritania",
+   "l1": "3-0",
+   "l2": "2-1",
+   "agg": "4-2",
+   "date1": "12-10-03",
+   "date2": "14-11-03",
+   "venue1": "Harare",
+   "venue2": "Nouakchott",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Chad",
+   "a": "Angola",
+   "l1": "3-1",
+   "l2": "2-0",
+   "agg": "3-3",
+   "date1": "12-10-03",
+   "date2": "16-11-03",
+   "venue1": "N'Djamena",
+   "venue2": "Luanda",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Ethiopia",
+   "a": "Malawi",
+   "l1": "1-3",
+   "l2": "0-0",
+   "agg": "1-3",
+   "date1": "12-10-03",
+   "date2": "15-11-03",
+   "venue1": "Addis Abeba",
+   "venue2": "Lilongwe",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Guinea",
+   "a": "Mozambique",
+   "l1": "1-0",
+   "l2": "3-4",
+   "agg": "5-3",
+   "date1": "12-10-03",
+   "date2": "16-11-03",
+   "venue1": "Conakry",
+   "venue2": "Maputo",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Congo-Braz.",
+   "a": "Sierra Leone",
+   "l1": "1-0",
+   "l2": "",
+   "agg": "1-0",
+   "date1": "12-10-03",
+   "date2": "",
+   "venue1": "Brazzaville",
+   "venue2": "",
+   "sc1": "",
+   "sc2": "",
+   "note": "the source gives only one leg for this tie"
+  },
+  {
+   "h": "Sudan",
+   "a": "Eritrea",
+   "l1": "3-0",
+   "l2": "0-0",
+   "agg": "3-0",
+   "date1": "12-10-03",
+   "date2": "16-11-03",
+   "venue1": "Khartoum",
+   "venue2": "Asmara",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Swaziland",
+   "a": "Cape Verde",
+   "l1": "1-1",
+   "l2": "3-0",
+   "agg": "1-4",
+   "date1": "12-10-03",
+   "date2": "16-11-03",
+   "venue1": "Mbabane",
+   "venue2": "Praia",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Rwanda",
+   "a": "Namibia",
+   "l1": "3-0",
+   "l2": "1-1",
+   "agg": "4-1",
+   "date1": "12-10-03",
+   "date2": "15-11-03",
+   "venue1": "Kigali",
+   "venue2": "Windhoek",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Gambia",
+   "a": "Liberia",
+   "l1": "2-0",
+   "l2": "3-0",
+   "agg": "2-3",
+   "date1": "12-10-03",
+   "date2": "16-11-03",
+   "venue1": "Bakau",
+   "venue2": "Monrovia",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Burundi",
+   "a": "Gabon",
+   "l1": "0-0",
+   "l2": "4-1",
+   "agg": "1-4",
+   "date1": "12-10-03",
+   "date2": "15-11-03",
+   "venue1": "Bujumbura",
+   "venue2": "Libreville",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  },
+  {
+   "h": "Somalia",
+   "a": "Ghana",
+   "l1": "0-5",
+   "l2": "2-0",
+   "agg": "0-7",
+   "date1": "16-11-03",
+   "date2": "19-11-03",
+   "venue1": "Accra",
+   "venue2": "Kumasi",
+   "sc1": "",
+   "sc2": "",
+   "note": ""
+  }
+ ],
+ "groups": [
+  {
+   "name": "Group 1",
+   "matches": [
+    {
+     "date": "5-6-04",
+     "venue": "Lusaka",
+     "h": "Zambia",
+     "a": "Togo",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-6-04",
+     "venue": "Dakar",
+     "h": "Senegal",
+     "a": "Congo-Brazzaville",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "6-6-04",
+     "venue": "Monrovia",
+     "h": "Liberia",
+     "a": "Mali",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "19-6-04",
+     "venue": "Bamako",
+     "h": "Mali",
+     "a": "Zambia",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Brazzaville",
+     "h": "Congo-Braz.",
+     "a": "Liberia",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Lomé",
+     "h": "Togo",
+     "a": "Senegal",
+     "hs": 3,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Dakar",
+     "h": "Senegal",
+     "a": "Zambia",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-7-04",
+     "venue": "Brazzaville",
+     "h": "Congo-Braz.",
+     "a": "Mali",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-7-04",
+     "venue": "Monrovia",
+     "h": "Liberia",
+     "a": "Togo",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-9-04",
+     "venue": "Lusaka",
+     "h": "Zambia",
+     "a": "Liberia",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Bamako",
+     "h": "Mali",
+     "a": "Senegal",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Lomé",
+     "h": "Togo",
+     "a": "Congo-Brazzaville",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Brazzaville",
+     "h": "Congo-Braz.",
+     "a": "Zambia",
+     "hs": 2,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Monrovia",
+     "h": "Liberia",
+     "a": "Senegal",
+     "hs": 0,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Lomé",
+     "h": "Togo",
+     "a": "Mali",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Dakar",
+     "h": "Senegal",
+     "a": "Liberia",
+     "hs": 6,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Chililabombwe",
+     "h": "Zambia",
+     "a": "Congo-Brazzaville",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Bamako",
+     "h": "Mali",
+     "a": "Togo",
+     "hs": 1,
+     "as_": 2,
+     "note": "abandoned at 1-2 in 90' due"
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Brazzaville",
+     "h": "Congo-Braz.",
+     "a": "Senegal",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Ségou",
+     "h": "Mali",
+     "a": "Liberia",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Lomé",
+     "h": "Togo",
+     "a": "Zambia",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Dakar",
+     "h": "Senegal",
+     "a": "Togo",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Chililabombwe",
+     "h": "Zambia",
+     "a": "Mali",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "19-6-05",
+     "venue": "Paynesville",
+     "h": "Liberia",
+     "a": "Congo-Brazzaville",
+     "hs": 0,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "3-9-05",
+     "venue": "Bamako",
+     "h": "Mali",
+     "a": "Congo",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "3-9-05",
+     "venue": "Chililabombwe",
+     "h": "Zambia",
+     "a": "Senegal",
+     "hs": 0,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Lomé",
+     "h": "Togo",
+     "a": "Liberia",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "1-10-05",
+     "venue": "Monrovia",
+     "h": "Liberia",
+     "a": "Zambia",
+     "hs": 0,
+     "as_": 5,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Dakar",
+     "h": "Senegal",
+     "a": "Mali",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Brazzaville",
+     "h": "Congo-Braz.",
+     "a": "Togo",
+     "hs": 2,
+     "as_": 3,
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "TOGO",
+     "p": 10,
+     "w": 7,
+     "d": 2,
+     "l": 1,
+     "gf": 20,
+     "ga": 8,
+     "pts": 23
+    },
+    {
+     "pos": 2,
+     "team": "SENEGAL",
+     "p": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "gf": 21,
+     "ga": 8,
+     "pts": 21
+    },
+    {
+     "pos": 3,
+     "team": "ZAMBIA",
+     "p": 10,
+     "w": 6,
+     "d": 1,
+     "l": 3,
+     "gf": 16,
+     "ga": 10,
+     "pts": 19
+    },
+    {
+     "pos": 4,
+     "team": "Congo-Brazz.",
+     "p": 10,
+     "w": 3,
+     "d": 1,
+     "l": 6,
+     "gf": 10,
+     "ga": 14,
+     "pts": 10
+    },
+    {
+     "pos": 5,
+     "team": "Mali",
+     "p": 10,
+     "w": 2,
+     "d": 2,
+     "l": 6,
+     "gf": 11,
+     "ga": 14,
+     "pts": 8
+    },
+    {
+     "pos": 6,
+     "team": "Liberia",
+     "p": 10,
+     "w": 1,
+     "d": 1,
+     "l": 8,
+     "gf": 3,
+     "ga": 27,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "Group 2",
+   "matches": [
+    {
+     "date": "5-6-04",
+     "venue": "Bloemfontein",
+     "h": "S. Africa",
+     "a": "Cape Verde",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-6-04",
+     "venue": "Ouagadougou",
+     "h": "Burkina F.",
+     "a": "Ghana",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "6-6-04",
+     "venue": "Kampala",
+     "h": "Uganda",
+     "a": "Congo-Kinshasa",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "19-6-04",
+     "venue": "Praia",
+     "h": "Cape Verde",
+     "a": "Uganda",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Kumasi",
+     "h": "Ghana",
+     "a": "South Africa",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Kinshasa",
+     "h": "Congo-K.",
+     "a": "Burkina Faso",
+     "hs": 3,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Praia",
+     "h": "Cape Verde",
+     "a": "Congo-Kinshasa",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Johannesburg",
+     "h": "S. Africa",
+     "a": "Burkina Faso",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Kampala",
+     "h": "Uganda",
+     "a": "Ghana",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-9-04",
+     "venue": "Ouagadougou",
+     "h": "Burkina F.",
+     "a": "Uganda",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Kinshasa",
+     "h": "Congo-K.",
+     "a": "South Africa",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Kumasi",
+     "h": "Ghana",
+     "a": "Cape Verde",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "9-10-04",
+     "venue": "Praia",
+     "h": "Cape Verde",
+     "a": "Burkina Faso",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Kumasi",
+     "h": "Ghana",
+     "a": "Congo-Kinshasa",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Kampala",
+     "h": "Uganda",
+     "a": "South Africa",
+     "hs": 0,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Ouagadougou",
+     "h": "Burkina F.",
+     "a": "Cape Verde",
+     "hs": 1,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Johannesburg",
+     "h": "S. Africa",
+     "a": "Uganda",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Kinshasa",
+     "h": "Congo-K.",
+     "a": "Ghana",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-6-05",
+     "venue": "Praia",
+     "h": "Cape Verde",
+     "a": "South Africa",
+     "hs": 1,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Kinshasa",
+     "h": "Congo-K.",
+     "a": "Uganda",
+     "hs": 4,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Kumasi",
+     "h": "Ghana",
+     "a": "Burkina Faso",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Ouagadougou",
+     "h": "Burkina F.",
+     "a": "Congo-Kinshasa",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Johannesburg",
+     "h": "S. Africa",
+     "a": "Ghana",
+     "hs": 0,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Kampala",
+     "h": "Uganda",
+     "a": "Cape Verde",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "3-9-05",
+     "venue": "Ouagadougou",
+     "h": "Burkina F.",
+     "a": "South Africa",
+     "hs": 3,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Kinshasa",
+     "h": "Congo-K.",
+     "a": "Cape Verde",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Kumasi",
+     "h": "Ghana",
+     "a": "Uganda",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Praia",
+     "h": "Cape Verde",
+     "a": "Ghana",
+     "hs": 0,
+     "as_": 4,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Johannesburg",
+     "h": "S. Africa",
+     "a": "Congo-Kinshasa",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Kampala",
+     "h": "Uganda",
+     "a": "Burkina Faso",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "GHANA",
+     "p": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "gf": 17,
+     "ga": 4,
+     "pts": 21
+    },
+    {
+     "pos": 2,
+     "team": "CONGO-KINSH.",
+     "p": 10,
+     "w": 4,
+     "d": 4,
+     "l": 2,
+     "gf": 14,
+     "ga": 10,
+     "pts": 16
+    },
+    {
+     "pos": 3,
+     "team": "SOUTH AFRICA",
+     "p": 10,
+     "w": 5,
+     "d": 1,
+     "l": 4,
+     "gf": 12,
+     "ga": 14,
+     "pts": 16
+    },
+    {
+     "pos": 4,
+     "team": "Burkina Faso",
+     "p": 10,
+     "w": 4,
+     "d": 1,
+     "l": 5,
+     "gf": 14,
+     "ga": 13,
+     "pts": 13
+    },
+    {
+     "pos": 5,
+     "team": "Cape Verde",
+     "p": 10,
+     "w": 3,
+     "d": 1,
+     "l": 6,
+     "gf": 8,
+     "ga": 15,
+     "pts": 10
+    },
+    {
+     "pos": 6,
+     "team": "Uganda",
+     "p": 10,
+     "w": 2,
+     "d": 2,
+     "l": 6,
+     "gf": 6,
+     "ga": 15,
+     "pts": 8
+    }
+   ]
+  },
+  {
+   "name": "Group 3",
+   "matches": [
+    {
+     "date": "6-6-04",
+     "venue": "Yaoundé",
+     "h": "Cameroon",
+     "a": "Benin",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "6-6-04",
+     "venue": "Abidjan",
+     "h": "Ivory Coast",
+     "a": "Libya",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "6-6-04",
+     "venue": "Omdurman",
+     "h": "Sudan",
+     "a": "Egypt",
+     "hs": 0,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "18-6-04",
+     "venue": "Misurata",
+     "h": "Libya",
+     "a": "Cameroon",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Cotonou",
+     "h": "Benin",
+     "a": "Sudan",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Alexandria",
+     "h": "Egypt",
+     "a": "Ivory Coast",
+     "hs": 1,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Omdurman",
+     "h": "Sudan",
+     "a": "Libya",
+     "hs": 0,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-7-04",
+     "venue": "Cotonou",
+     "h": "Benin",
+     "a": "Egypt",
+     "hs": 3,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "4-7-04",
+     "venue": "Yaoundé",
+     "h": "Cameroon",
+     "a": "Ivory Coast",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "3-9-04",
+     "venue": "Tripoli",
+     "h": "Libya",
+     "a": "Benin",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Abidjan",
+     "h": "Ivory Coast",
+     "a": "Sudan",
+     "hs": 5,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Cairo",
+     "h": "Egypt",
+     "a": "Cameroon",
+     "hs": 3,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "8-10-04",
+     "venue": "Tripoli",
+     "h": "Libya",
+     "a": "Egypt",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "9-10-04",
+     "venue": "Omdurman",
+     "h": "Sudan",
+     "a": "Cameroon",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Cotonou",
+     "h": "Benin",
+     "a": "Ivory Coast",
+     "hs": 0,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Yaoundé",
+     "h": "Cameroon",
+     "a": "Sudan",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Abidjan",
+     "h": "Ivory Coast",
+     "a": "Benin",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Cairo",
+     "h": "Egypt",
+     "a": "Libya",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "3-6-05",
+     "venue": "Tripoli",
+     "h": "Libya",
+     "a": "Ivory Coast",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-6-05",
+     "venue": "Cotonou",
+     "h": "Benin",
+     "a": "Cameroon",
+     "hs": 1,
+     "as_": 4,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Cairo",
+     "h": "Egypt",
+     "a": "Sudan",
+     "hs": 6,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "19-6-05",
+     "venue": "Yaoundé",
+     "h": "Cameroon",
+     "a": "Libya",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "19-6-05",
+     "venue": "Abidjan",
+     "h": "Ivory Coast",
+     "a": "Egypt",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "17-8-05",
+     "venue": "",
+     "h": "Sudan",
+     "a": "Benin",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "2-9-05",
+     "venue": "Tripoli",
+     "h": "Libya",
+     "a": "Sudan",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Abidjan",
+     "h": "Ivory Coast",
+     "a": "Cameroon",
+     "hs": 2,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Cairo",
+     "h": "Egypt",
+     "a": "Benin",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Omdurman",
+     "h": "Sudan",
+     "a": "Ivory Coast",
+     "hs": 1,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Yaoundé",
+     "h": "Cameroon",
+     "a": "Egypt",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "9-10-05",
+     "venue": "Cotonou",
+     "h": "Benin",
+     "a": "Libya",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "IVORY COAST",
+     "p": 10,
+     "w": 7,
+     "d": 1,
+     "l": 2,
+     "gf": 20,
+     "ga": 7,
+     "pts": 22
+    },
+    {
+     "pos": 2,
+     "team": "CAMEROON",
+     "p": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "gf": 18,
+     "ga": 10,
+     "pts": 21
+    },
+    {
+     "pos": 3,
+     "team": "EGYPT",
+     "p": 10,
+     "w": 5,
+     "d": 2,
+     "l": 3,
+     "gf": 26,
+     "ga": 15,
+     "pts": 17
+    },
+    {
+     "pos": 4,
+     "team": "LIBYA",
+     "p": 10,
+     "w": 3,
+     "d": 3,
+     "l": 4,
+     "gf": 8,
+     "ga": 10,
+     "pts": 12
+    },
+    {
+     "pos": 5,
+     "team": "Sudan",
+     "p": 10,
+     "w": 1,
+     "d": 3,
+     "l": 6,
+     "gf": 6,
+     "ga": 22,
+     "pts": 6
+    },
+    {
+     "pos": 6,
+     "team": "Benin",
+     "p": 10,
+     "w": 1,
+     "d": 2,
+     "l": 7,
+     "gf": 9,
+     "ga": 23,
+     "pts": 5
+    }
+   ]
+  },
+  {
+   "name": "Group 4",
+   "matches": [
+    {
+     "date": "5-6-04",
+     "venue": "Libreville",
+     "h": "Gabon",
+     "a": "Zimbabwe",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-6-04",
+     "venue": "Abuja",
+     "h": "Nigeria",
+     "a": "Rwanda",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-6-04",
+     "venue": "Annaba",
+     "h": "Algeria",
+     "a": "Angola",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "19-6-04",
+     "venue": "Kigali",
+     "h": "Rwanda",
+     "a": "Gabon",
+     "hs": 3,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Luanda",
+     "h": "Angola",
+     "a": "Nigeria",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Harare",
+     "h": "Zimbabwe",
+     "a": "Algeria",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Libreville",
+     "h": "Gabon",
+     "a": "Angola",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Abuja",
+     "h": "Nigeria",
+     "a": "Algeria",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Kigali",
+     "h": "Rwanda",
+     "a": "Zimbabwe",
+     "hs": 0,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Annaba",
+     "h": "Algeria",
+     "a": "Gabon",
+     "hs": 0,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Luanda",
+     "h": "Angola",
+     "a": "Rwanda",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Harare",
+     "h": "Zimbabwe",
+     "a": "Nigeria",
+     "hs": 0,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "9-10-04",
+     "venue": "Libreville",
+     "h": "Gabon",
+     "a": "Nigeria",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "9-10-04",
+     "venue": "Kigali",
+     "h": "Rwanda",
+     "a": "Algeria",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Luanda",
+     "h": "Angola",
+     "a": "Zimbabwe",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Port Harcourt",
+     "h": "Nigeria",
+     "a": "Gabon",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Oran",
+     "h": "Algeria",
+     "a": "Rwanda",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "27-3-05",
+     "venue": "Harare",
+     "h": "Zimbabwe",
+     "a": "Angola",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Kigali",
+     "h": "Rwanda",
+     "a": "Nigeria",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Harare",
+     "h": "Zimbabwe",
+     "a": "Gabon",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Luanda",
+     "h": "Angola",
+     "a": "Algeria",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Franceville",
+     "h": "Gabon",
+     "a": "Rwanda",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Kano",
+     "h": "Nigeria",
+     "a": "Angola",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "19-6-05",
+     "venue": "Oran",
+     "h": "Algeria",
+     "a": "Zimbabwe",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Oran",
+     "h": "Algeria",
+     "a": "Nigeria",
+     "hs": 2,
+     "as_": 5,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Luanda",
+     "h": "Angola",
+     "a": "Gabon",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Harare",
+     "h": "Zimbabwe",
+     "a": "Rwanda",
+     "hs": 3,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Franceville",
+     "h": "Gabon",
+     "a": "Algeria",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Lagos",
+     "h": "Nigeria",
+     "a": "Zimbabwe",
+     "hs": 5,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Kigali",
+     "h": "Rwanda",
+     "a": "Angola",
+     "hs": 0,
+     "as_": 1,
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "ANGOLA",
+     "p": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "gf": 12,
+     "ga": 6,
+     "pts": 21
+    },
+    {
+     "pos": 2,
+     "team": "NIGERIA",
+     "p": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "gf": 21,
+     "ga": 7,
+     "pts": 21
+    },
+    {
+     "pos": 3,
+     "team": "ZIMBABWE",
+     "p": 10,
+     "w": 4,
+     "d": 3,
+     "l": 3,
+     "gf": 13,
+     "ga": 14,
+     "pts": 15
+    },
+    {
+     "pos": 4,
+     "team": "Gabon",
+     "p": 10,
+     "w": 2,
+     "d": 4,
+     "l": 4,
+     "gf": 11,
+     "ga": 13,
+     "pts": 10
+    },
+    {
+     "pos": 5,
+     "team": "Algeria",
+     "p": 10,
+     "w": 1,
+     "d": 5,
+     "l": 4,
+     "gf": 8,
+     "ga": 15,
+     "pts": 8
+    },
+    {
+     "pos": 6,
+     "team": "Rwanda",
+     "p": 10,
+     "w": 1,
+     "d": 2,
+     "l": 7,
+     "gf": 6,
+     "ga": 16,
+     "pts": 5
+    }
+   ]
+  },
+  {
+   "name": "Group 5",
+   "matches": [
+    {
+     "date": "5-6-04",
+     "venue": "Blantyre",
+     "h": "Malawi",
+     "a": "Morocco",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-6-04",
+     "venue": "Tunis",
+     "h": "Tunisia",
+     "a": "Botswana",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "19-6-04",
+     "venue": "Gaborone",
+     "h": "Botswana",
+     "a": "Malawi",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "20-6-04",
+     "venue": "Conakry",
+     "h": "Guinea",
+     "a": "Tunisia",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Gaborone",
+     "h": "Botswana",
+     "a": "Morocco",
+     "hs": 0,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "3-7-04",
+     "venue": "Lilongwe",
+     "h": "Malawi",
+     "a": "Guinea",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "4-9-04",
+     "venue": "Nairobi",
+     "h": "Kenya",
+     "a": "Malawi",
+     "hs": 3,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "4-9-04",
+     "venue": "Rabat",
+     "h": "Morocco",
+     "a": "Tunisia",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-9-04",
+     "venue": "Conakry",
+     "h": "Guinea",
+     "a": "Botswana",
+     "hs": 4,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "9-10-04",
+     "venue": "Gaborone",
+     "h": "Botswana",
+     "a": "Kenya",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "9-10-04",
+     "venue": "Blantyre",
+     "h": "Malawi",
+     "a": "Tunisia",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "10-10-04",
+     "venue": "Conakry",
+     "h": "Guinea",
+     "a": "Morocco",
+     "hs": 1,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "17-11-04",
+     "venue": "Nairobi",
+     "h": "Kenya",
+     "a": "Guinea",
+     "hs": 2,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "9-2-05",
+     "venue": "Rabat",
+     "h": "Morocco",
+     "a": "Kenya",
+     "hs": 5,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Nairobi",
+     "h": "Kenya",
+     "a": "Botswana",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Rabat",
+     "h": "Morocco",
+     "a": "Guinea",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "26-3-05",
+     "venue": "Tunis",
+     "h": "Tunisia",
+     "a": "Malawi",
+     "hs": 7,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-6-05",
+     "venue": "Gaborone",
+     "h": "Botswana",
+     "a": "Tunisia",
+     "hs": 1,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "4-6-05",
+     "venue": "Rabat",
+     "h": "Morocco",
+     "a": "Malawi",
+     "hs": 4,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "5-6-05",
+     "venue": "Conakry",
+     "h": "Guinea",
+     "a": "Kenya",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "11-6-05",
+     "venue": "Radès",
+     "h": "Tunisia",
+     "a": "Guinea",
+     "hs": 2,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Nairobi",
+     "h": "Kenya",
+     "a": "Morocco",
+     "hs": 0,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "18-6-05",
+     "venue": "Blantyre",
+     "h": "Malawi",
+     "a": "Botswana",
+     "hs": 1,
+     "as_": 3,
+     "note": ""
+    },
+    {
+     "date": "17-8-05",
+     "venue": "",
+     "h": "Tunisia",
+     "a": "Kenya",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "3-9-05",
+     "venue": "Nairobi",
+     "h": "Kenya",
+     "a": "Tunisia",
+     "hs": 0,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "3-9-05",
+     "venue": "Rabat",
+     "h": "Morocco",
+     "a": "Botswana",
+     "hs": 1,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "4-9-05",
+     "venue": "Conakry",
+     "h": "Guinea",
+     "a": "Malawi",
+     "hs": 3,
+     "as_": 1,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Gaborone",
+     "h": "Botswana",
+     "a": "Guinea",
+     "hs": 1,
+     "as_": 2,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Blantyre",
+     "h": "Malawi",
+     "a": "Kenya",
+     "hs": 3,
+     "as_": 0,
+     "note": ""
+    },
+    {
+     "date": "8-10-05",
+     "venue": "Radès",
+     "h": "Tunisia",
+     "a": "Morocco",
+     "hs": 2,
+     "as_": 2,
+     "note": ""
+    }
+   ],
+   "table": [
+    {
+     "pos": 1,
+     "team": "TUNISIA",
+     "p": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "gf": 25,
+     "ga": 9,
+     "pts": 21
+    },
+    {
+     "pos": 2,
+     "team": "MOROCCO",
+     "p": 10,
+     "w": 5,
+     "d": 5,
+     "l": 0,
+     "gf": 17,
+     "ga": 7,
+     "pts": 20
+    },
+    {
+     "pos": 3,
+     "team": "GUINEA",
+     "p": 10,
+     "w": 5,
+     "d": 2,
+     "l": 3,
+     "gf": 15,
+     "ga": 10,
+     "pts": 17
+    },
+    {
+     "pos": 4,
+     "team": "Kenya",
+     "p": 10,
+     "w": 3,
+     "d": 1,
+     "l": 6,
+     "gf": 8,
+     "ga": 17,
+     "pts": 10
+    },
+    {
+     "pos": 5,
+     "team": "Botswana",
+     "p": 10,
+     "w": 3,
+     "d": 0,
+     "l": 7,
+     "gf": 10,
+     "ga": 18,
+     "pts": 9
+    },
+    {
+     "pos": 6,
+     "team": "Malawi",
+     "p": 10,
+     "w": 1,
+     "d": 3,
+     "l": 6,
+     "gf": 12,
+     "ga": 26,
+     "pts": 6
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "first_legs": 20,
+  "second_legs": 20,
+  "orphan_seconds": 2
+ }
+}
