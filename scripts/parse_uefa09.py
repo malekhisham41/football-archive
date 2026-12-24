@@ -81,7 +81,12 @@ while i < len(seg):
             continue
     i += 1
 
-ALIAS = {'Hertha BSC': 'Hertha BSC (Berlin)', 'Grasshopper Club': 'Grasshopper Club (Zürich)'}
+ALIAS = {'Hertha BSC': 'Hertha BSC (Berlin)', 'Grasshopper Club': 'Grasshopper Club (Zürich)',
+         'FC Twente': 'FC Twente (Enschede)', 'Olympiakos': 'Olympiakos (Piraeus)',
+         'SL Benfica': 'SL Benfica (Lisboa)', 'Standard CL': 'Standard CL (Liège)',
+         'Sampdoria': 'Sampdoria UC', 'Sevilla': 'Sevilla FC', 'Partizan': 'Partizan (Beograd)',
+         'NEC': 'NEC (Nijmegen)', 'Club Brugge': 'Club Brugge KV',
+         'Rosenborg': 'Rosenborg BK (Trondheim)', 'AS Nancy': 'AS Nancy Lorraine'}
 for g in groups:
     for m in g['matches']:
         m['h'] = ALIAS.get(m['h'], m['h']); m['a'] = ALIAS.get(m['a'], m['a'])
