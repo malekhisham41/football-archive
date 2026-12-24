@@ -600,6 +600,24 @@
      "venue": ""
     },
     {
+     "date": "Aug 22",
+     "h": "USM Alger",
+     "a": "Esp\u00e9rance",
+     "hg": 0,
+     "ag": 1,
+     "sc": "DIAKY Amuah Ibrahim 44",
+     "venue": "Blida"
+    },
+    {
+     "date": "Aug 24",
+     "h": "Canon de Yaound\u00e9",
+     "a": "AS Avia\u00e7\u00e3o",
+     "hg": 2,
+     "ag": 1,
+     "sc": "BELONGA Oumar 15, 56pen; ALVES Antonio 30",
+     "venue": "Douala"
+    },
+    {
      "date": "Sep 5",
      "h": "USM Alger",
      "a": "Canon de Yaound\u00e9",
@@ -627,6 +645,15 @@
      "venue": ""
     },
     {
+     "date": "Sep 21",
+     "h": "Canon de Yaound\u00e9",
+     "a": "USM Alger",
+     "hg": 0,
+     "ag": 2,
+     "sc": "HAMOUD Mohamed 46, ARIBI Salim 90+",
+     "venue": "Douala"
+    },
+    {
      "date": "Oct 3",
      "h": "USM Alger",
      "a": "AS Avia\u00e7\u00e3o",
@@ -634,6 +661,15 @@
      "ag": 0,
      "sc": "BENCHERGUI Abed 31, DZIRI Billel 42",
      "venue": ""
+    },
+    {
+     "date": "Oct 5",
+     "h": "Canon de Yaound\u00e9",
+     "a": "Esp\u00e9rance",
+     "hg": 1,
+     "ag": 1,
+     "sc": "OUMAR Francis 8; MELKI Mourad 32",
+     "venue": "Douala"
     },
     {
      "date": "Oct 18",
@@ -687,6 +723,17 @@
      "gf": 6,
      "ga": 10,
      "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "Atl\u00e9tico Sport Avia\u00e7\u00e3o (Luanda)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 7,
+     "pts": 4
     }
    ]
   }
@@ -717,18 +764,17 @@
    "note": ""
   }
  ],
- "final": [
-  {
-   "h": "Enyimba (Aba)",
-   "hc": "Nga",
-   "a": "Ismaily",
-   "ac": "Egy",
-   "l1": "2-0",
-   "l2": "0-1",
-   "agg": "2-1",
-   "sc1": "NWANNA Emeka 28, ANUMUNU Ndidi 49",
-   "sc2": "ABD RABBOU Hosni 27pen",
-   "note": ""
-  }
- ]
+ "final": {
+  "h": "Enyimba (Aba)",
+  "hc": "Nga",
+  "a": "Ismaily",
+  "ac": "Egy",
+  "l1": "2-0",
+  "l2": "0-1",
+  "agg": "2-1",
+  "sc1": "NWANNA Emeka 28, ANUMUNU Ndidi 49",
+  "sc2": "ABD RABBOU Hosni 27pen",
+  "note": ""
+ },
+ "topscorers": []
 }

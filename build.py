@@ -4440,6 +4440,135 @@ def build_caf_2002():
     print("caf 2002 built:", len(clubs), "clubs")
 
 
+def build_caf_2003():
+    """CAF Champions League 2003 - Enyimba, the first Nigerian winners."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", "cafcl2003.json")))
+
+    def gtbl(g):
+        rows = ""
+        for t in g["table"]:
+            gd = t["gf"] - t["ga"]
+            rows += (f'<tr><td class="ps">{t["pos"]}</td><td class="l"><span class="cn3">{crest(t["team"], root="../")}'
+                     f'<span>{esc(t["team"])}</span></span></td><td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td>'
+                     f'<td>{t["l"]}</td><td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td></tr>')
+        return ('<table class="pl-tbl"><thead><tr><th></th><th class="l">Club</th><th>P</th><th>W</th><th>D</th>'
+                '<th>L</th><th>GF</th><th>GA</th><th>GD</th><th class="pts">Pts</th></tr></thead><tbody>'
+                + rows + '</tbody></table>')
+
+    def grp(g, no):
+        ms = ""
+        for i, m in enumerate(g["matches"], 1):
+            gh, ga = es_scorers(m["sc"], m["hg"], m["ag"])
+            extra = f' <span class="pm-ven">({esc(m["venue"])})</span>' if m.get("venue") else ""
+            ms += cl_row(i, m["date"] + extra, m["h"], m["a"], m["hg"], m["ag"], "", "", gh, ga)
+        return (f'<div class="sec-head" id="g{g["name"].lower()}"><div class="no">{no:02d}</div>'
+                f'<h2>Group {g["name"]}</h2><div class="fill"></div><div class="meta">{len(g["matches"])} matches</div></div>'
+                f'<div class="tbl-wrap">{gtbl(g)}</div>'
+                f'<div class="ko-div">Matches</div>{ms}')
+
+    def two_legged(ties, label):
+        out = f'<div class="ko-div">{label}</div>'
+        for i, m in enumerate(ties, 1):
+            l1, l2 = m["l1"], m["l2"]
+            note = f' &#183; {esc(m["note"])}' if m.get("note") else ""
+            if not l2:
+                body = _legrow("only leg", m["h"], m["a"], l1[0], l1[2])
+            else:
+                body = (_legrow("first leg", m["h"], m["a"], l1[0], l1[2])
+                        + _legrow("second leg", m["a"], m["h"], l2[0], l2[2]))
+            out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
+                    f'<div class="ko-t">{esc(m["h"])} v {esc(m["a"])}</div>'
+                    f'<div class="ko-agg">{esc(m["agg"])} on aggregate{note}</div></div>'
+                    + body + '</div>')
+        return out
+
+    f = d["final"]
+    final_html = f"""<div class="final-card">
+      <div class="fc-k">Final &#183; two legs &#183; Aba and Ismailia</div>
+      <div class="fc-line">
+        <div class="fc-t"><span>Enyimba</span>{crest("Enyimba", root="../", cls="fc-cr")}</div>
+        <div class="fc-sc">2&#8211;1</div>
+        <div class="fc-t">{crest("Ismaily", root="../", cls="fc-cr")}<span>Ismaily</span></div>
+      </div>
+      <div class="fc-sub">Enyimba won 2&#8211;1 on aggregate &#183; 30 November and 12 December 2003</div>
+      <div class="fc-goals"><span>First leg: Nwanna Emeka 28&#8242;, Anumunu Ndidi 49&#8242;</span><span>Second leg: Abd Rabbou Hosni 27&#8242; pen</span></div>
+    </div>
+    <div style="margin-top:22px">
+      {cl_row(1, "First leg &#183; Aba &#183; 30 Nov", "Enyimba", "Ismaily", 2, 0, "", "", *es_scorers("Nwanna Emeka 28, Anumunu Ndidi 49", 2, 0))}
+      {cl_row(2, "Second leg &#183; Ismailia &#183; 12 Dec", "Ismaily", "Enyimba", 1, 0, "", "", *es_scorers("Abd Rabbou Hosni 27pen", 1, 0))}
+    </div>"""
+
+    groups_html = "".join(grp(g, i) for i, g in enumerate(d["groups"], 2))
+    semis_html = two_legged(d["semis"], "Semi-finals")
+    qual_html = "".join(two_legged(r["ties"], r["name"] + " &#183; " + str(len(r["ties"])) + " ties") for r in d["qual"])
+
+    clubs = set()
+    for r in d["qual"]:
+        for t in r["ties"]:
+            clubs.add(t["h"]); clubs.add(t["a"])
+    for g in d["groups"]:
+        for t in g["table"]:
+            clubs.add(t["team"])
+    for t in d["semis"]:
+        clubs.add(t["h"]); clubs.add(t["a"])
+    clubs = sorted(clubs)
+    clubgrid = "".join(f'<div class="cg"><div class="cn2">{crest(c, root="../")}<span>{esc(c)}</span></div></div>' for c in clubs)
+
+    srows = ""
+    for i, (goals, who) in enumerate(d.get("topscorers", []), 1):
+        m = re.match(r"^(.*?) \((.*)\)$", who)
+        nm, club = (m.group(1), m.group(2)) if m else (who, "")
+        srows += (f'<div class="scorer-row"><div class="n">{i}</div>'
+                  f'<div><div class="p">{esc(nm)}</div><div class="c">{esc(club)}</div></div>'
+                  f'<div class="g">{goals}</div></div>')
+
+    facts = [("Clubs", str(len(clubs))), ("Format", "Two-legged rounds, then two groups of four"),
+             ("Champion", "Enyimba"), ("Final", "2&#8211;0 and 0&#8211;1 v Ismaily"),
+             ("Egypt", "Ismaily reached the final")]
+    facts_html = "".join(f'<div class="fact"><div class="k">{k}</div><div class="v">{v}</div></div>' for k, v in facts)
+
+    body = f"""
+<section class="comp-head">
+  <div class="crumb"><a href="../season-2002-03.html">Season 2002/03</a> <span>/</span> <a href="../season-2002-03.html#competitions">Competitions</a></div>
+  <div class="kicker"><div class="rule"></div><span>Africa</span></div>
+  <h1>CAF Champions<br>League</h1>
+  <div class="comp-sub">Two-legged rounds, two groups of four, then a two-legged final &#183; 2003 calendar year</div>
+  <div class="facts-row">{facts_html}</div>
+</section>
+<div class="wrap">
+
+  <div class="sec-head" id="final"><div class="no">01</div><h2>The final</h2><div class="fill"></div>
+    <div class="meta">Aba &#183; 30 November 2003 &#183; Ismailia &#183; 12 December 2003</div></div>
+  {final_html}
+  <p class="lede" style="margin-top:26px">Enyimba became the first Nigerian club to win the African Champions League, beating Ismaily 2&#8211;1 over two legs: Nwanna Emeka and Anumunu Ndidi scored in Aba on 30 November, and although Abd Rabbou Hosni's penalty won the second leg in Ismailia, it was not enough. Ismaily then protested that Enyimba had fielded Ahmed Garba, who they said was registered with Kano Pillars; the source records that CAF rejected the protest on 7 June 2004, months after the final.</p>
+
+  {groups_html}
+  <div class="sec-head" id="semis"><div class="no">04</div><h2>Semi-finals</h2><div class="fill"></div><div class="meta">2 ties</div></div>
+  {semis_html}
+  <div class="sec-head" id="qual"><div class="no">05</div><h2>The rounds before the groups</h2><div class="fill"></div>
+    <div class="meta">33 ties &#183; February to April 2002</div></div>
+  {qual_html}
+  <div class="sec-head" id="clubs"><div class="no">06</div><h2>The clubs</h2><div class="fill"></div>
+    <div class="meta">{len(clubs)} clubs</div></div>
+  <div class="clubgrid">{clubgrid}</div>
+<div class="note" style="margin-top:44px"><div class="k">What is not here</div>
+    <p>Every tie the source prints, with both legs and the aggregate, all 24 group matches with dates and scorers, and both group tables &#8212; each table recomputed from its 12 matches and matching the source's own table exactly. The source lists nine ties in the preliminary round, sixteen in the first round and eight in the second; the page carries exactly those. Not carried: attendances, lineups, and video &#8212; no verified footage of either leg of this final has been checked, so no watch link is published rather than a guess.</p></div>
+  <div class="note"><div class="k">Sources</div>
+    <p>Every result, date, scorer and both group tables from the RSSSF archive of the African club competitions 2003, prepared by Karel Stokkermans. Single source &#8212; not cross-checked match by match against a second archive. The Ismaily protest over Ahmed Garba's registration is reported as the source records it, including its own note that CAF's stated ground for rejection rests on a date the source says is wrong.</p></div>
+  <div class="next" style="margin-top:44px">
+    <div><div class="k">Back</div><h3>Season 2002/03</h3><p>Every competition of the season.</p></div>
+    <div class="lock"><b>Next</b><a href="../season-2002-03.html" style="color:var(--brass)">Back to the season &#8594;</a></div>
+  </div>
+</div>
+"""
+    doc = page("CAF Champions League 2003 — Anno Zero", body, root="../", active="season",
+               nav_season="season-2002-03.html", nav_label="Season 2002/03",
+               foot_season="Season 2002/03", foot_src=SRC_2002)
+    open(os.path.join(OUT, "c", "caf-champions-league-2002-03.html"), "w").write(doc)
+    print("caf 2003 built:", len(clubs), "clubs")
+
+
 def build_caf_super_cup():
     body = f"""
 <section class="comp-head">
@@ -5068,7 +5197,7 @@ SEASON3_COMPS = [
   ("League Cup", "England", "Every round from the first to the final, semi-finals as ties", "open", "c/league-cup-2002-03.html"),
   ("Copa del Rey", "Spain", "81 clubs &#183; preliminary round to the final", "open", "c/copa-del-rey-2002-03.html"),
   ("UEFA Cup", "Europe", "143 ties &#183; qualifying round to the final", "open", "c/uefa-cup-2002-03.html"),
-  ("CAF Champions League 2003", "Africa", "Not built yet", "mapped", ""),
+  ("CAF Champions League 2003", "Africa", "Enyimba's title &#183; qualifying, two groups, two-legged final", "open", "c/caf-champions-league-2002-03.html"),
   ("Africa Cup of Nations 2004 qualifying", "Africa", "Not built yet", "mapped", ""),
 ]
 
@@ -5445,5 +5574,5 @@ def build_cup_season(rounds_file, out_name, season_page, season_label, title_htm
 
 
 if __name__ == "__main__":
-    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_pl_club_pages_2002("pl2002.json", "pl2002_table.json", "pl2002_personnel.json", "pl2002-", "2002/03", "premier-league-2002-03.html", SRC_2002); build_cl_2003(); build_uefa_2003(); build_copa_2003(); build_league_cup_2003(); build_fa_cup_2003(); build_cl_club_pages_2002(); build_cl_club_pages_2002("cl2003.json", "cl2002-", "2002/03", "champions-league-2002-03.html", SRC_2002); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2002-03.json", "eg2002-03.json", "egyptian-premier-league-2002-03.html", "Egyptian Premier League", None, "eg2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Egyptian season"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_season_2003(); build_pl_season("2002/03", "pl2002.json", "pl2002_table.json", "premier-league-2002-03", "season-2002-03.html", "17 August 2002", "11 May 2003", "Manchester United"); build_la_liga_season("2002/03", "es2002-03.json", "la-liga-2002-03", "season-2002-03.html", "Real Madrid &#183; 78 pts", "31 August 2002 &#8212; 22 June 2003"); build_league_club_pages_2002("La Liga", "es2002-03.json", "es2002-03.json", "la-liga-2002-03.html", "La Liga", None, "es2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Spanish season"); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2002-03.json", "egyptian-premier-league-2002-03", "season-2002-03.html", "2002/03", "Zamalek &#183; 67 pts", "September 2002 &#8212; May 2003", "All results, dates, scorers and the final table from the RSSSF archive of the 2002/03 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
+    build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_pl_club_pages_2002("pl2002.json", "pl2002_table.json", "pl2002_personnel.json", "pl2002-", "2002/03", "premier-league-2002-03.html", SRC_2002); build_cl_2003(); build_caf_2003(); build_uefa_2003(); build_copa_2003(); build_league_cup_2003(); build_fa_cup_2003(); build_cl_club_pages_2002(); build_cl_club_pages_2002("cl2003.json", "cl2002-", "2002/03", "champions-league-2002-03.html", SRC_2002); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2002-03.json", "eg2002-03.json", "egyptian-premier-league-2002-03.html", "Egyptian Premier League", None, "eg2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Egyptian season"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_season_2003(); build_pl_season("2002/03", "pl2002.json", "pl2002_table.json", "premier-league-2002-03", "season-2002-03.html", "17 August 2002", "11 May 2003", "Manchester United"); build_la_liga_season("2002/03", "es2002-03.json", "la-liga-2002-03", "season-2002-03.html", "Real Madrid &#183; 78 pts", "31 August 2002 &#8212; 22 June 2003"); build_league_club_pages_2002("La Liga", "es2002-03.json", "es2002-03.json", "la-liga-2002-03.html", "La Liga", None, "es2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Spanish season"); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2002-03.json", "egyptian-premier-league-2002-03", "season-2002-03.html", "2002/03", "Zamalek &#183; 67 pts", "September 2002 &#8212; May 2003", "All results, dates, scorers and the final table from the RSSSF archive of the 2002/03 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))
