@@ -5909,7 +5909,7 @@ def build_cl_2004():
     """UEFA Champions League 2003/04 - Porto's year."""
     import json
     d = json.load(open(os.path.join(OUT, "data", "cl2004.json")))
-    g1, qf, sf, final = d["g1"], d["qf"], d["sf"], d["final"]
+    g1, r16, qf, sf, final = d["g1"], d["r16"], d["qf"], d["sf"], d["final"]
 
     def grp(g, no):
         rows, last_d = "", None
@@ -5932,14 +5932,16 @@ def build_cl_2004():
         out = f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2><div class="fill"></div>' \
               f'<div class="meta">{len(ts)} ties</div></div><div class="ko-div">{len(ts)} ties</div>'
         for i, m in enumerate(ts, 1):
-            agg = m["agg"].replace("*", "")
+            agg = re.sub(r"[*a-z]", "", m["agg"]) + " on aggregate"
+            if m.get("pens"):
+                agg += " · " + m["pens"] + " on penalties"
             gh1, ga1 = es_scorers(m.get("sc1", ""), 0, 0)
             gh2, ga2 = es_scorers(m.get("sc2", ""), 0, 0)
             x1, y1 = (m["l1"].split("-") + ["0", "0"])[:2]
             x2, y2 = (m["l2"].split("-") + ["0", "0"])[:2]
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(clname(m["h"]))} ({esc(m["hc"])}) v {esc(clname(m["a"]))} ({esc(m["ac"])})</div>'
-                    f'<div class="ko-agg">{esc(agg)} on aggregate</div></div>'
+                    f'<div class="ko-agg">{esc(agg)}</div></div>'
                     + cl_row(1, "first leg", clname(m["h"]), clname(m["a"]), x1, y1, "", "", gh1, ga1)
                     + cl_row(2, "second leg", clname(m["a"]), clname(m["h"]), y2, x2, "", "", gh2, ga2) + '</div>')
         return out
@@ -5983,14 +5985,15 @@ def build_cl_2004():
   <p class="lede" style="margin-top:26px">Jose Mourinho's Porto won the European Cup a year after taking the UEFA Cup, and they did it the hard way: Monaco had knocked out Real Madrid and Chelsea, but Porto scored three times in the second half through Carlos Alberto, Deco and Alenichev. The season was the first with a single group stage: sixteen teams went straight from the groups to the last sixteen, and the second group phase of the previous four years was gone.</p>
 
   {''.join(grp(g, i) for i, g in enumerate(g1, 2))}
-  {ties(qf, "Quarter-finals", 10)}
-  {ties(sf, "Semi-finals", 11)}
-  <div class="sec-head" id="clubs"><div class="no">12</div><h2>The clubs</h2><div class="fill"></div>
+  {ties(r16, "Round of 16", 10)}
+  {ties(qf, "Quarter-finals", 11)}
+  {ties(sf, "Semi-finals", 12)}
+  <div class="sec-head" id="clubs"><div class="no">13</div><h2>The clubs</h2><div class="fill"></div>
     <div class="meta">{len(clubs)} clubs</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
-    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
+    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts from the round of 16 to the final with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
   <div class="note"><div class="k">Sources</div>
     <p>Every result, date, table and the final's goals from the RSSSF archive of the UEFA Champions League and UEFA Cup 2003/04. Single source &#8212; not cross-checked match by match against a second archive.</p></div>
   <div class="next" style="margin-top:44px">
@@ -6010,7 +6013,7 @@ def build_cl_2005():
     """UEFA Champions League 2004/05 - Liverpool in Istanbul."""
     import json
     d = json.load(open(os.path.join(OUT, "data", "cl2005.json")))
-    g1, qf, sf, final = d["g1"], d["qf"], d["sf"], d["final"]
+    g1, r16, qf, sf, final = d["g1"], d["r16"], d["qf"], d["sf"], d["final"]
 
     def grp(g, no):
         rows, last_d = "", None
@@ -6033,14 +6036,16 @@ def build_cl_2005():
         out = f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2><div class="fill"></div>' \
               f'<div class="meta">{len(ts)} ties</div></div><div class="ko-div">{len(ts)} ties</div>'
         for i, m in enumerate(ts, 1):
-            agg = m["agg"].replace("*", "")
+            agg = re.sub(r"[*a-z]", "", m["agg"]) + " on aggregate"
+            if m.get("pens"):
+                agg += " · " + m["pens"] + " on penalties"
             gh1, ga1 = es_scorers(m.get("sc1", ""), 0, 0)
             gh2, ga2 = es_scorers(m.get("sc2", ""), 0, 0)
             x1, y1 = (m["l1"].split("-") + ["0", "0"])[:2]
             x2, y2 = (m["l2"].split("-") + ["0", "0"])[:2]
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(clname(m["h"]))} ({esc(m["hc"])}) v {esc(clname(m["a"]))} ({esc(m["ac"])})</div>'
-                    f'<div class="ko-agg">{esc(agg)} on aggregate</div></div>'
+                    f'<div class="ko-agg">{esc(agg)}</div></div>'
                     + cl_row(1, "first leg", clname(m["h"]), clname(m["a"]), x1, y1, "", "", gh1, ga1)
                     + cl_row(2, "second leg", clname(m["a"]), clname(m["h"]), y2, x2, "", "", gh2, ga2) + '</div>')
         return out
@@ -6084,14 +6089,15 @@ def build_cl_2005():
   <p class="lede" style="margin-top:26px">Liverpool won their fifth European Cup from three goals down at half-time. Paolo Maldini scored after a minute, Hernan Crespo twice before the break, and then Steven Gerrard, Vladimir Smicer and Xabi Alonso, from the rebound of his own saved penalty, levelled inside seven second-half minutes. Jerzy Dudek saved from Andriy Shevchenko in the shoot-out, which Liverpool won 3&#8211;2.</p>
 
   {''.join(grp(g, i) for i, g in enumerate(g1, 2))}
-  {ties(qf, "Quarter-finals", 10)}
-  {ties(sf, "Semi-finals", 11)}
-  <div class="sec-head" id="clubs"><div class="no">12</div><h2>The clubs</h2><div class="fill"></div>
+  {ties(r16, "Round of 16", 10)}
+  {ties(qf, "Quarter-finals", 11)}
+  {ties(sf, "Semi-finals", 12)}
+  <div class="sec-head" id="clubs"><div class="no">13</div><h2>The clubs</h2><div class="fill"></div>
     <div class="meta">{len(clubs)} clubs</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
-    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
+    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts from the round of 16 to the final with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
   <div class="note"><div class="k">Sources</div>
     <p>Every result, date, table and the final's goals from the RSSSF archive of the UEFA Champions League and UEFA Cup 2004/05. Single source &#8212; not cross-checked match by match against a second archive.</p></div>
   <div class="next" style="margin-top:44px">
@@ -6111,7 +6117,7 @@ def build_cl_2006():
     """UEFA Champions League 2005/06 - Barcelona beat ten-man Arsenal in Paris."""
     import json
     d = json.load(open(os.path.join(OUT, "data", "cl2006.json")))
-    g1, qf, sf, final = d["g1"], d["qf"], d["sf"], d["final"]
+    g1, r16, qf, sf, final = d["g1"], d["r16"], d["qf"], d["sf"], d["final"]
 
     def grp(g, no):
         rows, last_d = "", None
@@ -6134,14 +6140,16 @@ def build_cl_2006():
         out = f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2><div class="fill"></div>' \
               f'<div class="meta">{len(ts)} ties</div></div><div class="ko-div">{len(ts)} ties</div>'
         for i, m in enumerate(ts, 1):
-            agg = m["agg"].replace("*", "")
+            agg = re.sub(r"[*a-z]", "", m["agg"]) + " on aggregate"
+            if m.get("pens"):
+                agg += " · " + m["pens"] + " on penalties"
             gh1, ga1 = es_scorers(m.get("sc1", ""), 0, 0)
             gh2, ga2 = es_scorers(m.get("sc2", ""), 0, 0)
             x1, y1 = (m["l1"].split("-") + ["0", "0"])[:2]
             x2, y2 = (m["l2"].split("-") + ["0", "0"])[:2]
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(clname(m["h"]))} ({esc(m["hc"])}) v {esc(clname(m["a"]))} ({esc(m["ac"])})</div>'
-                    f'<div class="ko-agg">{esc(agg)} on aggregate</div></div>'
+                    f'<div class="ko-agg">{esc(agg)}</div></div>'
                     + cl_row(1, "first leg", clname(m["h"]), clname(m["a"]), x1, y1, "", "", gh1, ga1)
                     + cl_row(2, "second leg", clname(m["a"]), clname(m["h"]), y2, x2, "", "", gh2, ga2) + '</div>')
         return out
@@ -6185,14 +6193,15 @@ def build_cl_2006():
   <p class="lede" style="margin-top:26px">Liverpool won their fifth European Cup from three goals down at half-time. Paolo Maldini scored after a minute, Hernan Crespo twice before the break, and then Steven Gerrard, Vladimir Smicer and Xabi Alonso, from the rebound of his own saved penalty, levelled inside seven second-half minutes. Jerzy Dudek saved from Andriy Shevchenko in the shoot-out, which Liverpool won 3&#8211;2.</p>
 
   {''.join(grp(g, i) for i, g in enumerate(g1, 2))}
-  {ties(qf, "Quarter-finals", 10)}
-  {ties(sf, "Semi-finals", 11)}
-  <div class="sec-head" id="clubs"><div class="no">12</div><h2>The clubs</h2><div class="fill"></div>
+  {ties(r16, "Round of 16", 10)}
+  {ties(qf, "Quarter-finals", 11)}
+  {ties(sf, "Semi-finals", 12)}
+  <div class="sec-head" id="clubs"><div class="no">13</div><h2>The clubs</h2><div class="fill"></div>
     <div class="meta">{len(clubs)} clubs</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
-    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
+    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts from the round of 16 to the final with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
   <div class="note"><div class="k">Sources</div>
     <p>Every result, date, table and the final's goals from the RSSSF archive of the UEFA Champions League and UEFA Cup 2005/06. Single source &#8212; not cross-checked match by match against a second archive.</p></div>
   <div class="next" style="margin-top:44px">
@@ -6211,7 +6220,7 @@ def build_cl_2007():
     """UEFA Champions League 2006/07 - Milan beat Liverpool in Athens."""
     import json
     d = json.load(open(os.path.join(OUT, "data", "cl2007.json")))
-    g1, qf, sf, final = d["g1"], d["qf"], d["sf"], d["final"]
+    g1, r16, qf, sf, final = d["g1"], d["r16"], d["qf"], d["sf"], d["final"]
 
     def grp(g, no):
         rows, last_d = "", None
@@ -6234,14 +6243,16 @@ def build_cl_2007():
         out = f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2><div class="fill"></div>' \
               f'<div class="meta">{len(ts)} ties</div></div><div class="ko-div">{len(ts)} ties</div>'
         for i, m in enumerate(ts, 1):
-            agg = m["agg"].replace("*", "")
+            agg = re.sub(r"[*a-z]", "", m["agg"]) + " on aggregate"
+            if m.get("pens"):
+                agg += " · " + m["pens"] + " on penalties"
             gh1, ga1 = es_scorers(m.get("sc1", ""), 0, 0)
             gh2, ga2 = es_scorers(m.get("sc2", ""), 0, 0)
             x1, y1 = (m["l1"].split("-") + ["0", "0"])[:2]
             x2, y2 = (m["l2"].split("-") + ["0", "0"])[:2]
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(clname(m["h"]))} ({esc(m["hc"])}) v {esc(clname(m["a"]))} ({esc(m["ac"])})</div>'
-                    f'<div class="ko-agg">{esc(agg)} on aggregate</div></div>'
+                    f'<div class="ko-agg">{esc(agg)}</div></div>'
                     + cl_row(1, "first leg", clname(m["h"]), clname(m["a"]), x1, y1, "", "", gh1, ga1)
                     + cl_row(2, "second leg", clname(m["a"]), clname(m["h"]), y2, x2, "", "", gh2, ga2) + '</div>')
         return out
@@ -6285,14 +6296,15 @@ def build_cl_2007():
   <p class="lede" style="margin-top:26px">Milan won the 2007 Champions League 2&#8211;1 against Liverpool in Athens, Filippo Inzaghi scoring in first-half stoppage time and again on 82 minutes before Dirk Kuyt pulled one back. It was Milan&#8217;s seventh European Cup and a rematch of the 2005 final in Istanbul, which Liverpool had won on penalties.</p>
 
   {''.join(grp(g, i) for i, g in enumerate(g1, 2))}
-  {ties(qf, "Quarter-finals", 10)}
-  {ties(sf, "Semi-finals", 11)}
-  <div class="sec-head" id="clubs"><div class="no">12</div><h2>The clubs</h2><div class="fill"></div>
+  {ties(r16, "Round of 16", 10)}
+  {ties(qf, "Quarter-finals", 11)}
+  {ties(sf, "Semi-finals", 12)}
+  <div class="sec-head" id="clubs"><div class="no">13</div><h2>The clubs</h2><div class="fill"></div>
     <div class="meta">{len(clubs)} clubs</div></div>
   <div class="clubgrid">{clubgrid}</div>
 
   <div class="note" style="margin-top:44px"><div class="k">What is not here</div>
-    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
+    <p>All eight groups with every match, each group table recomputed from its twelve matches and matching the source's own table exactly, the knockouts from the round of 16 to the final with both legs and the aggregate, and the final. Not carried: the qualifying rounds before the group stage, attendances, lineups and video &#8212; no verified footage of this final has been checked, so no watch link is published rather than a guess.</p></div>
   <div class="note"><div class="k">Sources</div>
     <p>Every result, date, table and the final's goals from the RSSSF archive of the UEFA Champions League and UEFA Cup 2006/07. Single source &#8212; not cross-checked match by match against a second archive.</p></div>
   <div class="next" style="margin-top:44px">
@@ -6333,14 +6345,16 @@ def build_cl_2008():
         out = f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>{label}</h2><div class="fill"></div>' \
               f'<div class="meta">{len(ts)} ties</div></div><div class="ko-div">{len(ts)} ties</div>'
         for i, m in enumerate(ts, 1):
-            agg = m["agg"].replace("*", "")
+            agg = re.sub(r"[*a-z]", "", m["agg"]) + " on aggregate"
+            if m.get("pens"):
+                agg += " · " + m["pens"] + " on penalties"
             gh1, ga1 = es_scorers(m.get("sc1", ""), 0, 0)
             gh2, ga2 = es_scorers(m.get("sc2", ""), 0, 0)
             x1, y1 = (m["l1"].split("-") + ["0", "0"])[:2]
             x2, y2 = (m["l2"].split("-") + ["0", "0"])[:2]
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'
                     f'<div class="ko-t">{esc(clname(m["h"]))} ({esc(m["hc"])}) v {esc(clname(m["a"]))} ({esc(m["ac"])})</div>'
-                    f'<div class="ko-agg">{esc(agg)} on aggregate</div></div>'
+                    f'<div class="ko-agg">{esc(agg)}</div></div>'
                     + cl_row(1, "first leg", clname(m["h"]), clname(m["a"]), x1, y1, "", "", gh1, ga1)
                     + cl_row(2, "second leg", clname(m["a"]), clname(m["h"]), y2, x2, "", "", gh2, ga2) + '</div>')
         return out

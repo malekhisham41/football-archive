@@ -1489,5 +1489,111 @@
   "att": "",
   "sc": "Filippo Inzaghi 45, 82; Dirk Kuyt 89"
  },
- "qual": []
+ "qual": [],
+ "r16": [
+  {
+   "h": "Celtic (Glasgow)",
+   "hc": "Sco",
+   "a": "Milan AC",
+   "ac": "Ita",
+   "l1": "0-0",
+   "l2": "0-1",
+   "agg": "0-1",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "PSV (Eindhoven)",
+   "hc": "Net",
+   "a": "Arsenal",
+   "ac": "Eng",
+   "l1": "1-0",
+   "l2": "1-1",
+   "agg": "2-1",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Lille OSC",
+   "hc": "Fra",
+   "a": "Manchester United",
+   "ac": "Eng",
+   "l1": "0-1",
+   "l2": "0-1",
+   "agg": "0-2",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Real Madrid",
+   "hc": "Esp",
+   "a": "Bayern M\u00fcnchen",
+   "ac": "Ger",
+   "l1": "3-2",
+   "l2": "1-2",
+   "agg": "4-4*",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "FC Porto",
+   "hc": "Por",
+   "a": "Chelsea",
+   "ac": "Eng",
+   "l1": "1-1",
+   "l2": "1-2",
+   "agg": "2-3x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Internazionale",
+   "hc": "Ita",
+   "a": "Valencia CF",
+   "ac": "Esp",
+   "l1": "2-2",
+   "l2": "0-0",
+   "agg": "2-2*x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "FC Barcelona",
+   "hc": "Esp",
+   "a": "Liverpool",
+   "ac": "Eng",
+   "l1": "1-2",
+   "l2": "1-0",
+   "agg": "2-2*x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "AS Roma",
+   "hc": "Ita",
+   "a": "Olympique Lyonnais",
+   "ac": "Fra",
+   "l1": "0-0",
+   "l2": "2-0",
+   "agg": "2-0x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  }
+ ]
 }

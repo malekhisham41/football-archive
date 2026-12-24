@@ -21,7 +21,7 @@ def parse_tie(t):
     sc = SCORE.findall(tail)
     if len(sc) < 3:
         return None
-    return h, hc, a, ac, sc[0], sc[1], sc[2]
+    return h, hc, a, ac, sc[0], sc[1], sc[2], (sc[3] if len(sc) > 3 else '')
 
 start = next(k for k, l in enumerate(lines) if l.strip() == 'Group A')
 end = next(k for k, l in enumerate(lines) if k > start and l.strip().startswith('1/8 Finals'))
@@ -81,7 +81,7 @@ while i < len(lines):
     if curk is not None and re.search(r'\d-\d', t) and not t.startswith(('x ', 'y ')):
         tie = parse_tie(t)
         if tie:
-            h, hc, a, ac, l1, l2, agg = tie
+            h, hc, a, ac, l1, l2, agg, pens = tie
             sc1 = sc2 = ''
             j = i + 1
             got = 0
@@ -93,7 +93,7 @@ while i < len(lines):
                     sc2 = txt
                 got += 1
                 j += 1
-            curk.append({'h': h, 'hc': hc, 'a': a, 'ac': ac, 'l1': l1, 'l2': l2, 'agg': agg,
+            curk.append({'h': h, 'hc': hc, 'a': a, 'ac': ac, 'l1': l1, 'l2': l2, 'agg': agg, 'pens': pens.rstrip('p*'),
                          'extra': '', 'sc1': sc1, 'sc2': sc2})
             i = j
             continue

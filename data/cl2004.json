@@ -1489,5 +1489,111 @@
   "att": "",
   "sc": "39 Carlos Alberto, 71 Deco, 75 Alenichev"
  },
- "qual": []
+ "qual": [],
+ "r16": [
+  {
+   "h": "VfB Stuttgart",
+   "hc": "Ger",
+   "a": "Chelsea",
+   "ac": "Eng",
+   "l1": "0-1",
+   "l2": "0-0",
+   "agg": "0-1",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "FC Porto",
+   "hc": "Por",
+   "a": "Manchester United",
+   "ac": "Eng",
+   "l1": "2-1",
+   "l2": "1-1",
+   "agg": "3-2",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Real Sociedad",
+   "hc": "Esp",
+   "a": "Olympique Lyon",
+   "ac": "Fra",
+   "l1": "0-1",
+   "l2": "0-1",
+   "agg": "0-2",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "RC Celta (Vigo)",
+   "hc": "Esp",
+   "a": "Arsenal",
+   "ac": "Eng",
+   "l1": "2-3",
+   "l2": "0-2",
+   "agg": "2-5x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Bayern M\u00fcnchen",
+   "hc": "Ger",
+   "a": "Real Madrid",
+   "ac": "Esp",
+   "l1": "1-1",
+   "l2": "0-1",
+   "agg": "1-2x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "AC Sparta Praha",
+   "hc": "Cze",
+   "a": "Milan AC",
+   "ac": "Ita",
+   "l1": "0-0",
+   "l2": "1-4",
+   "agg": "1-4x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Deportivo (La Coru\u00f1a)",
+   "hc": "Esp",
+   "a": "Juventus FC",
+   "ac": "Ita",
+   "l1": "1-0",
+   "l2": "1-0",
+   "agg": "2-0",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Lokomotiv Moskva",
+   "hc": "Rus",
+   "a": "AS Monaco",
+   "ac": "Fra",
+   "l1": "2-1",
+   "l2": "0-1",
+   "agg": "2-2*x",
+   "pens": "",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  }
+ ]
 }

@@ -1489,5 +1489,111 @@
   "att": "80,000",
   "sc": "Samuel Eto'o 76, Juliano Belletti 81; Sol Campbell 37"
  },
- "qual": []
+ "qual": [],
+ "r16": [
+  {
+   "h": "Chelsea",
+   "hc": "Eng",
+   "a": "FC Barcelona",
+   "ac": "Esp",
+   "l1": "1-2",
+   "l2": "1-1",
+   "agg": "2-3x",
+   "pens": "",
+   "extra": "",
+   "sc1": "Thiago Motta 59og; John Terry 72og, Samuel Eto'o 80",
+   "sc2": "Ronaldo de Assis Moreira \u0093Ronaldinho\u0094 78; Frank Lampard 90+pen"
+  },
+  {
+   "h": "Real Madrid",
+   "hc": "Esp",
+   "a": "Arsenal",
+   "ac": "Eng",
+   "l1": "0-1",
+   "l2": "0-0",
+   "agg": "0-1",
+   "pens": "",
+   "extra": "",
+   "sc1": "Thierry Henry 47",
+   "sc2": ""
+  },
+  {
+   "h": "Werder Bremen",
+   "hc": "Ger",
+   "a": "Juventus FC",
+   "ac": "Ita",
+   "l1": "3-2",
+   "l2": "1-2",
+   "agg": "4-4*x",
+   "pens": "",
+   "extra": "",
+   "sc1": "Christian Schulz 39, Tim Borowski 87, Johan Micoud 90+; Pavel Nedved 73,",
+   "sc2": ""
+  },
+  {
+   "h": "Bayern M\u00fcnchen",
+   "hc": "Ger",
+   "a": "Milan AC",
+   "ac": "Ita",
+   "l1": "1-1",
+   "l2": "1-4",
+   "agg": "2-5",
+   "pens": "",
+   "extra": "",
+   "sc1": "Michael Ballack 24; Andrey Shevchenko 57pen",
+   "sc2": "Filippo Inzaghi 8, 47, Andrey Shevchenko 25,"
+  },
+  {
+   "h": "PSV (Eindhoven)",
+   "hc": "Net",
+   "a": "Olympique Lyonnais",
+   "ac": "Fra",
+   "l1": "0-1",
+   "l2": "0-4",
+   "agg": "0-5",
+   "pens": "",
+   "extra": "",
+   "sc1": "Juninho Pernambucano 65",
+   "sc2": "Cardoso Tiago Mendes 26, 45+, Sylvain Wiltord 71,"
+  },
+  {
+   "h": "Ajax",
+   "hc": "Net",
+   "a": "Internazionale",
+   "ac": "Ita",
+   "l1": "2-2",
+   "l2": "0-1",
+   "agg": "2-3y",
+   "pens": "",
+   "extra": "",
+   "sc1": "Klaas Jan Huntelaar 16, Mauro Rosales 20; Dejan Stankovic 49,",
+   "sc2": ""
+  },
+  {
+   "h": "SL Benfica (Lisboa)",
+   "hc": "Por",
+   "a": "Liverpool",
+   "ac": "Eng",
+   "l1": "1-0",
+   "l2": "2-0",
+   "agg": "3-0",
+   "pens": "",
+   "extra": "",
+   "sc1": "Anderson Luis Silva \u0093Luis\u00e3o\u0094 84",
+   "sc2": "Sim\u00e3o Fonseca Sabrosa 36, Fabrizio Miccoli 89"
+  },
+  {
+   "h": "Rangers (Glasgow)",
+   "hc": "Sco",
+   "a": "Villarreal CF",
+   "ac": "Esp",
+   "l1": "2-2",
+   "l2": "1-1",
+   "agg": "3-3*x",
+   "pens": "",
+   "extra": "",
+   "sc1": "Peter L\u00f8venkrands 22, Juan Manuel Pe\u00f1a 82og; Juan Roman Riquelme 7pen,",
+   "sc2": ""
+  }
+ ]
 }
