@@ -1,14 +1,17 @@
 [
  {
   "name": "First Round",
-  "ties": [
+  "matches": [
    {
     "h": "Badalona",
     "a": "Sabadell",
     "l1": "1-3",
     "l2": "2-0",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Benidorm",
@@ -16,15 +19,21 @@
     "l1": "1-2",
     "l2": "1-1",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Caudal (Mieres)",
-    "a": "Real Uni\u00c3\u00b3n Irun",
+    "a": "Real Uni\u00f3n Irun",
     "l1": "2-2",
     "l2": "1-3",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Cerceda",
@@ -32,7 +41,10 @@
     "l1": "0-0",
     "l2": "0-2",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Cerro Reyes (Badajoz)",
@@ -40,7 +52,10 @@
     "l1": "2-1",
     "l2": "1-0",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Conquense (Cuenca)",
@@ -48,55 +63,87 @@
     "l1": "0-0",
     "l2": "2-1",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Fraga",
-    "a": "Mirand\u00c3\u00a9s (Miranda de Ebro)",
+    "a": "Mirand\u00e9s (Miranda de Ebro)",
     "l1": "1-3",
     "l2": "0-1",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Granada 74",
-    "a": "Cacere\u00c3\u00b1o (C\u00c3\u00a1ceres)",
+    "a": "Cacere\u00f1o (C\u00e1ceres)",
     "l1": "0-0",
     "l2": "0-1",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Hell\u00c3\u00adn",
-    "a": "San Sebasti\u00c3\u00a1n Reyes",
+    "h": "Hell\u00edn",
+    "a": "San Sebasti\u00e1n Reyes",
     "l1": "0-3",
     "l2": "0-2",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Lanzarote (Arrecife)",
-    "a": "Logro\u00c3\u00b1\u00c3\u00a9s",
+    "a": "Logro\u00f1\u00e9s",
     "l1": "2-0",
     "l2": "2-3",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Palencia",
-    "a": "Cultural Leonesa (Le\u00c3\u00b3n)",
+    "a": "Cultural Leonesa (Le\u00f3n)",
     "l1": "1-1",
     "l2": "1-2",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Vecindario",
+    "a": "Extremadura (Almendralejo)",
+    "l1": "1-0",
+    "l2": "1-2",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Velarde",
-    "a": "RS Gimn\u00c3\u00a1stica Torrelavega",
+    "a": "RS Gimn\u00e1stica Torrelavega",
     "l1": "0-1",
     "l2": "0-2",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Vilafranca de Bonany",
@@ -104,7 +151,21 @@
     "l1": "0-0",
     "l2": "0-3",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Villanueva de C\u00f3rdoba",
+    "a": "AD Ceuta",
+    "l1": "0-1",
+    "l2": "1-1",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Zalla",
@@ -112,23 +173,37 @@
     "l1": "1-2",
     "l2": "0-4",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Zamora",
-    "a": "Alcorc\u00c3\u00b3n",
+    "a": "Alcorc\u00f3n",
     "l1": "1-1",
     "l2": "4-1",
     "agg": "",
-    "note": ""
-   },
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   }
+  ]
+ },
+ {
+  "name": "Second Round",
+  "matches": [
    {
     "h": "Elche",
     "a": "Espanyol (Barcelona)",
     "l1": "2-3",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Alicante",
@@ -136,7 +211,10 @@
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Badajoz",
@@ -144,7 +222,10 @@
     "l1": "1-4",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Barakaldo",
@@ -152,31 +233,76 @@
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Compostela",
-    "a": "Deportivo Coru\u00c3\u00b1a",
+    "h": "Castell\u00f3n",
+    "a": "Valencia",
+    "l1": "abd",
+    "l2": "",
+    "agg": "",
+    "note": "n - Valencia                    abd (at 1-1)",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Castell\u00f3n",
+    "a": "Valencia",
+    "l1": "1-3",
+    "l2": "",
+    "agg": "",
+    "note": "replay",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "AD Ceuta",
+    "a": "M\u00e1laga CF",
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Compostela",
+    "a": "Deportivo Coru\u00f1a",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Conquense (Cuenca)",
-    "a": "Atl\u00c3\u00a9tico Madrid",
+    "a": "Atl\u00e9tico Madrid",
     "l1": "2-3",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Gimn\u00c3\u00a1stica Torrelavega",
+    "h": "Gimn\u00e1stica Torrelavega",
     "a": "Athletic",
     "l1": "2-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Gramenet",
@@ -184,7 +310,10 @@
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Cultural Leonesa",
@@ -192,7 +321,10 @@
     "l1": "1-0",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Lorca Dep.",
@@ -200,23 +332,43 @@
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Mirand\u00c3\u00a9s (Miranda Ebro)",
+    "h": "Mirand\u00e9s (Miranda Ebro)",
     "a": "R Zaragoza",
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Real Uni\u00c3\u00b3n Irun",
+    "h": "Pontevedra",
+    "a": "Celta (Vigo)",
+    "l1": "1-1",
+    "l2": "4-5",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Real Uni\u00f3n Irun",
     "a": "Osasuna (Pamplona)",
     "l1": "0-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Sabadell",
@@ -224,15 +376,21 @@
     "l1": "2-4",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "San Sebasti\u00c3\u00a1n Reyes",
+    "h": "San Sebasti\u00e1n Reyes",
     "a": "Real Madrid",
     "l1": "0-3",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Zamora",
@@ -240,7 +398,10 @@
     "l1": "0-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Cerro Reyes (Badajoz)",
@@ -248,7 +409,10 @@
     "l1": "1-7",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "R Oviedo",
@@ -256,15 +420,43 @@
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Getafe CF",
-    "a": "Legan\u00c3\u00a9s",
+    "a": "Legan\u00e9s",
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Recreativo Huelva",
+    "a": "UD Almer\u00eda",
+    "l1": "0-0",
+    "l2": "2-3",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Las Palmas",
+    "a": "C\u00f3rdoba CF",
+    "l1": "1-2",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Numancia (Soria)",
@@ -272,7 +464,10 @@
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Salamanca",
@@ -280,15 +475,32 @@
     "l1": "1-0",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Sporting Gij\u00c3\u00b3n",
+    "h": "Sporting Gij\u00f3n",
     "a": "Eibar",
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Tenerife",
+    "a": "C\u00e1diz",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Terrassa",
@@ -296,15 +508,32 @@
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Cacere\u00c3\u00b1o (C\u00c3\u00a1ceres)",
+    "h": "Cacere\u00f1o (C\u00e1ceres)",
     "a": "Xerez Dep.",
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Racing Ferrol",
+    "a": "D Alav\u00e9s (Vitoria)",
+    "l1": "1-1",
+    "l2": "1-2",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Lanzarote",
@@ -312,20 +541,37 @@
     "l1": "4-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Vecindario",
+    "a": "Algeciras",
+    "l1": "0-1",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    }
   ]
  },
  {
   "name": "Third Round",
-  "ties": [
+  "matches": [
    {
-    "h": "D Alav\u00c3\u00a9s (Vitoria)",
+    "h": "D Alav\u00e9s (Vitoria)",
     "a": "Real Sociedad",
     "l1": "2-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Algeciras",
@@ -333,7 +579,10 @@
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Celta Vigo",
@@ -341,31 +590,43 @@
     "l1": "3-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Cultural Leonesa",
-    "a": "Atl\u00c3\u00a9tico Madrid",
+    "a": "Atl\u00e9tico Madrid",
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "UD Almer\u00c3\u00ada",
+    "h": "UD Almer\u00eda",
     "a": "Valladolid",
     "l1": "1-3",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "C\u00c3\u00a1diz",
+    "h": "C\u00e1diz",
     "a": "Osasuna",
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Ciudad de Murcia",
@@ -373,23 +634,43 @@
     "l1": "0-4",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "C\u00c3\u00b3rdoba CF",
+    "h": "C\u00f3rdoba CF",
     "a": "R Betis (Sevilla)",
     "l1": "1-3",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Gimn\u00c3\u00a1stica Torrelavega",
-    "a": "Dep. Coru\u00c3\u00b1a",
+    "h": "Eibar",
+    "a": "Racing Santander",
+    "l1": "0-0",
+    "l2": "3-2",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Gimn\u00e1stica Torrelavega",
+    "a": "Dep. Coru\u00f1a",
     "l1": "1-2",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Lanzarote",
@@ -397,7 +678,10 @@
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Levante UD (Valencia)",
@@ -405,7 +689,21 @@
     "l1": "2-0",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Salamanca",
+    "a": "R Zaragoza",
+    "l1": "2-3",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Valencia",
@@ -413,259 +711,218 @@
     "l1": "2-0",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Xerez Dep.",
-    "a": "M\u00c3\u00a1laga CF",
+    "a": "M\u00e1laga CF",
     "l1": "0-1",
     "l2": "",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   },
+   {
+    "h": "Legan\u00e9s",
+    "a": "R Madrid",
+    "l1": "3-4",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    }
   ]
  },
  {
   "name": "1/8 Finals",
-  "ties": [
+  "matches": [
    {
-    "h": "Atl\u00c3\u00a9tico Madrid",
-    "a": "Deportivo La Coru\u00c3\u00b1a",
+    "h": "Atl\u00e9tico Madrid",
+    "a": "Deportivo La Coru\u00f1a",
     "l1": "0-0",
-    "l2": "",
+    "l2": "0-0",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "D Alav\u00c3\u00a9s (Vitoria)",
-    "a": "Valladolid",
-    "l1": "0-0",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Eibar",
     "a": "Real Madrid",
     "l1": "1-1",
-    "l2": "",
+    "l2": "0-1",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "M\u00c3\u00a1laga CF",
-    "a": "Celta Vigo",
-    "l1": "0-1",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Real Zaragoza",
     "a": "Real Betis",
     "l1": "3-1",
-    "l2": "",
+    "l2": "2-2",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Valencia",
-    "a": "Osasuna",
-    "l1": "2-2",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Levante UD (Valencia)",
     "a": "Barcelona",
     "l1": "1-0",
-    "l2": "",
+    "l2": "1-3",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Villarreal",
-    "a": "Sevilla",
-    "l1": "1-3",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Real Madrid",
     "a": "Eibar",
     "l1": "2-0",
-    "l2": "",
+    "l2": "1-1",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Valladolid",
-    "a": "D Alav\u00c3\u00a9s (Vitoria)",
-    "l1": "1-1",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Celta Vigo",
-    "a": "M\u00c3\u00a1laga CF",
+    "a": "M\u00e1laga CF",
     "l1": "2-2",
-    "l2": "",
+    "l2": "1-1",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Real Betis",
-    "a": "Real Zaragoza",
-    "l1": "1-1",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Barcelona",
     "a": "Levante UD (Valencia)",
     "l1": "3-1",
-    "l2": "",
+    "l2": "0-2",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Osasuna",
-    "a": "Valencia",
-    "l1": "0-2",
-    "l2": "",
-    "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Deportivo La Coru\u00c3\u00b1a",
-    "a": "Atl\u00c3\u00a9tico Madrid",
+    "h": "Deportivo La Coru\u00f1a",
+    "a": "Atl\u00e9tico Madrid",
     "l1": "1-1",
-    "l2": "",
+    "l2": "0-2",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Sevilla",
-    "a": "Villarreal",
-    "l1": "0-2",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    }
   ]
  },
  {
   "name": "Quarterfinals",
-  "ties": [
+  "matches": [
    {
     "h": "Real Madrid",
     "a": "Valencia",
     "l1": "3-0",
-    "l2": "",
+    "l2": "4-0",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Sevilla",
-    "a": "Atl\u00c3\u00a9tico Madrid",
-    "l1": "4-0",
-    "l2": "",
-    "agg": "",
-    "note": ""
-   },
-   {
-    "h": "D Alav\u00c3\u00a9s (Vitoria)",
+    "h": "D Alav\u00e9s (Vitoria)",
     "a": "Celta Vigo",
     "l1": "4-2",
-    "l2": "",
+    "l2": "0-1",
     "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
-    "h": "Barcelona",
-    "a": "Real Zaragoza",
-    "l1": "0-1",
-    "l2": "",
-    "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Atl\u00c3\u00a9tico Madrid",
+    "h": "Atl\u00e9tico Madrid",
     "a": "Sevilla",
     "l1": "1-2",
-    "l2": "",
+    "l2": "1-0",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Celta Vigo",
-    "a": "D Alav\u00c3\u00a9s (Vitoria)",
-    "l1": "1-0",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Valencia",
     "a": "Real Madrid",
     "l1": "1-2",
-    "l2": "",
+    "l2": "1-1",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Real Zaragoza",
-    "a": "Barcelona",
-    "l1": "1-1",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    }
   ]
  },
  {
   "name": "Semifinals",
-  "ties": [
+  "matches": [
    {
     "h": "Real Madrid",
     "a": "Sevilla",
     "l1": "2-0",
-    "l2": "",
+    "l2": "1-1",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "D Alav\u00c3\u00a9s (Vitoria)",
-    "a": "Real Zaragoza",
-    "l1": "1-1",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    },
    {
     "h": "Sevilla",
     "a": "Real Madrid",
     "l1": "1-0",
-    "l2": "",
+    "l2": "0-0",
     "agg": "",
-    "note": ""
-   },
-   {
-    "h": "Real Zaragoza",
-    "a": "D Alav\u00c3\u00a9s (Vitoria)",
-    "l1": "0-0",
-    "l2": "",
-    "agg": "",
-    "note": ""
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
    }
   ]
  },
  {
-  "name": "Final [Mar 17, Barcelona]",
-  "ties": []
+  "name": "Final",
+  "matches": [
+   {
+    "h": "Real Madrid",
+    "a": "Real Zaragoza",
+    "l1": "2-3",
+    "l2": "",
+    "agg": "",
+    "note": "",
+    "hd": "",
+    "ad": "",
+    "date": ""
+   }
+  ]
  }
 ]
