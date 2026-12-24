@@ -1,0 +1,1493 @@
+{
+ "g1": [
+  {
+   "name": "A",
+   "table": [
+    {
+     "team": "Olympique Lyonnais",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 7,
+     "pts": 10,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Bayern M\u00fcnchen",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 6,
+     "ga": 5,
+     "pts": 9,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Celtic (Glasgow)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 7,
+     "pts": 7,
+     "note": "2 1 0 1 3-2 3",
+     "pos": 3
+    },
+    {
+     "team": "RSC Anderlecht",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 6,
+     "pts": 7,
+     "note": "2 1 0 1 2-3 3",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "Olympique Lyonnais",
+     "hht": "1",
+     "hs": 1,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "Bayern M\u00fcnchen",
+     "hht": "0",
+     "hs": 2,
+     "a": "Celtic (Glasgow)",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Celtic (Glasgow)",
+     "hht": "0",
+     "hs": 2,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 1,
+     "a": "Bayern M\u00fcnchen",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 1,
+     "a": "Celtic (Glasgow)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Olympique Lyonnais",
+     "hht": "0",
+     "hs": 1,
+     "a": "Bayern M\u00fcnchen",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "Celtic (Glasgow)",
+     "hht": "3",
+     "hs": 3,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "Bayern M\u00fcnchen",
+     "hht": "1",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "RSC Anderlecht",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympique Lyonnais",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Celtic (Glasgow)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Bayern M\u00fcnchen",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "Olympique Lyonnais",
+     "hht": "1",
+     "hs": 3,
+     "a": "Celtic (Glasgow)",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "Bayern M\u00fcnchen",
+     "hht": "1",
+     "hs": 1,
+     "a": "RSC Anderlecht",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "table": [
+    {
+     "team": "Arsenal",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 6,
+     "pts": 10,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Lokomotiv Moskva",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 7,
+     "ga": 7,
+     "pts": 8,
+     "note": "2 1 1 0 4-1 4",
+     "pos": 2
+    },
+    {
+     "team": "Internazionale FC",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 11,
+     "pts": 8,
+     "note": "2 0 1 1 1-4 1",
+     "pos": 3
+    },
+    {
+     "team": "Dynamo Kyiv",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 8,
+     "pts": 7,
+     "note": "",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "Dynamo Kyiv",
+     "hht": "0",
+     "hs": 2,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "Arsenal",
+     "hht": "0",
+     "hs": 0,
+     "a": "Internazionale FC",
+     "aht": "3",
+     "as_": 3,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Internazionale FC",
+     "hht": "1",
+     "hs": 2,
+     "a": "Dynamo Kyiv",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Lokomotiv Moskva",
+     "hht": "0",
+     "hs": 0,
+     "a": "Arsenal",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Lokomotiv Moskva",
+     "hht": "1",
+     "hs": 3,
+     "a": "Internazionale FC",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Dynamo Kyiv",
+     "hht": "1",
+     "hs": 2,
+     "a": "Arsenal",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "Internazionale FC",
+     "hht": "1",
+     "hs": 1,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "Arsenal",
+     "hht": "0",
+     "hs": 1,
+     "a": "Dynamo Kyiv",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Lokomotiv Moskva",
+     "hht": "2",
+     "hs": 3,
+     "a": "Dynamo Kyiv",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Internazionale FC",
+     "hht": "1",
+     "hs": 1,
+     "a": "Arsenal",
+     "aht": "1",
+     "as_": 5,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "Dynamo Kyiv",
+     "hht": "0",
+     "hs": 1,
+     "a": "Internazionale FC",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "Arsenal",
+     "hht": "1",
+     "hs": 2,
+     "a": "Lokomotiv Moskva",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "table": [
+    {
+     "team": "AS Monaco",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 15,
+     "ga": 6,
+     "pts": 11,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Deportivo (La Coru\u00f1a)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 12,
+     "ga": 12,
+     "pts": 10,
+     "note": "2 1 0 1 4-3 3",
+     "pos": 2
+    },
+    {
+     "team": "PSV (Eindhoven)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 7,
+     "pts": 10,
+     "note": "2 1 0 1 3-4 3",
+     "pos": 3
+    },
+    {
+     "team": "AEK (Ath\u00ednai)",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 1,
+     "ga": 11,
+     "pts": 2,
+     "note": "",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "AEK (Ath\u00ednai)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Deportivo (La Coru\u00f1a)",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "PSV (Eindhoven)",
+     "hht": "0",
+     "hs": 1,
+     "a": "AS Monaco",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "AS Monaco",
+     "hht": "2",
+     "hs": 4,
+     "a": "AEK (Ath\u00ednai)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Deportivo (La Coru\u00f1a)",
+     "hht": "1",
+     "hs": 2,
+     "a": "PSV (Eindhoven)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Deportivo (La Coru\u00f1a)",
+     "hht": "0",
+     "hs": 1,
+     "a": "AS Monaco",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "AEK (Ath\u00ednai)",
+     "hht": "0",
+     "hs": 0,
+     "a": "PSV (Eindhoven)",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "AS Monaco",
+     "hht": "5",
+     "hs": 8,
+     "a": "Deportivo (La Coru\u00f1a)",
+     "aht": "2",
+     "as_": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "PSV (Eindhoven)",
+     "hht": "0",
+     "hs": 2,
+     "a": "AEK (Ath\u00ednai)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Deportivo (La Coru\u00f1a)",
+     "hht": "1",
+     "hs": 3,
+     "a": "AEK (Ath\u00ednai)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "AS Monaco",
+     "hht": "1",
+     "hs": 1,
+     "a": "PSV (Eindhoven)",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "AEK (Ath\u00ednai)",
+     "hht": "0",
+     "hs": 0,
+     "a": "AS Monaco",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "PSV (Eindhoven)",
+     "hht": "1",
+     "hs": 3,
+     "a": "Deportivo (La Coru\u00f1a)",
+     "aht": "0",
+     "as_": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "table": [
+    {
+     "team": "Juventus FC",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 15,
+     "ga": 6,
+     "pts": 13,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "Real Sociedad",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 8,
+     "ga": 8,
+     "pts": 9,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Galatasaray",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 8,
+     "pts": 7,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "Olympiakos (Pireus)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 6,
+     "ga": 13,
+     "pts": 4,
+     "note": "",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 17",
+     "h": "Juventus FC",
+     "hht": "1",
+     "hs": 2,
+     "a": "Galatasaray",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 17",
+     "h": "Real Sociedad",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympiakos (Pireus)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Olympiakos (Pireus)",
+     "hht": "1",
+     "hs": 1,
+     "a": "Juventus FC",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 30",
+     "h": "Galatasaray",
+     "hht": "0",
+     "hs": 1,
+     "a": "Real Sociedad",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Galatasaray",
+     "hht": "1",
+     "hs": 1,
+     "a": "Olympiakos (Pireus)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 21",
+     "h": "Juventus FC",
+     "hht": "3",
+     "hs": 4,
+     "a": "Real Sociedad",
+     "aht": "0",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "Olympiakos (Pireus)",
+     "hht": "2",
+     "hs": 3,
+     "a": "Galatasaray",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 5",
+     "h": "Real Sociedad",
+     "hht": "0",
+     "hs": 0,
+     "a": "Juventus FC",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 25",
+     "h": "Olympiakos (Pireus)",
+     "hht": "0",
+     "hs": 2,
+     "a": "Real Sociedad",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 2",
+     "h": "Galatasaray",
+     "hht": "0",
+     "hs": 2,
+     "a": "Juventus FC",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "Juventus FC",
+     "hht": "4",
+     "hs": 7,
+     "a": "Olympiakos (Pireus)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 10",
+     "h": "Real Sociedad",
+     "hht": "0",
+     "hs": 1,
+     "a": "Galatasaray",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "E",
+   "table": [
+    {
+     "team": "Manchester United",
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 13,
+     "ga": 2,
+     "pts": 15,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "VfB Stuttgart",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 9,
+     "ga": 6,
+     "pts": 12,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Panathinaikos",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 13,
+     "pts": 4,
+     "note": "2 1 1 0 4-2 4",
+     "pos": 3
+    },
+    {
+     "team": "Rangers (Glasgow)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 4,
+     "ga": 10,
+     "pts": 4,
+     "note": "2 0 1 1 2-4 1",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 16",
+     "h": "Rangers (Glasgow)",
+     "hht": "0",
+     "hs": 2,
+     "a": "VfB Stuttgart",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Manchester United",
+     "hht": "4",
+     "hs": 5,
+     "a": "Panathinaikos",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Panathinaikos",
+     "hht": "0",
+     "hs": 1,
+     "a": "Rangers (Glasgow)",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "VfB Stuttgart",
+     "hht": "0",
+     "hs": 2,
+     "a": "Manchester United",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "VfB Stuttgart",
+     "hht": "2",
+     "hs": 2,
+     "a": "Panathinaikos",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Rangers (Glasgow)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Manchester United",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Panathinaikos",
+     "hht": "0",
+     "hs": 1,
+     "a": "VfB Stuttgart",
+     "aht": "0",
+     "as_": 3,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Manchester United",
+     "hht": "2",
+     "hs": 3,
+     "a": "Rangers (Glasgow)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "VfB Stuttgart",
+     "hht": "1",
+     "hs": 1,
+     "a": "Rangers (Glasgow)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "Panathinaikos",
+     "hht": "0",
+     "hs": 0,
+     "a": "Manchester United",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Rangers (Glasgow)",
+     "hht": "1",
+     "hs": 1,
+     "a": "Panathinaikos",
+     "aht": "1",
+     "as_": 3,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Manchester United",
+     "hht": "1",
+     "hs": 2,
+     "a": "VfB Stuttgart",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "F",
+   "table": [
+    {
+     "team": "Real Madrid",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 11,
+     "ga": 5,
+     "pts": 14,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "FC Porto",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 8,
+     "pts": 11,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Olympique de Marseille",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 11,
+     "pts": 4,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "Partizan Beograd",
+     "p": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "gf": 3,
+     "ga": 8,
+     "pts": 3,
+     "note": "",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 16",
+     "h": "Real Madrid",
+     "hht": "2",
+     "hs": 4,
+     "a": "Olympique de Marseille",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Partizan Beograd",
+     "hht": "0",
+     "hs": 1,
+     "a": "FC Porto",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "FC Porto",
+     "hht": "1",
+     "hs": 1,
+     "a": "Real Madrid",
+     "aht": "2",
+     "as_": 3,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Olympique de Marseille",
+     "hht": "0",
+     "hs": 3,
+     "a": "Partizan Beograd",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Olympique de Marseille",
+     "hht": "1",
+     "hs": 2,
+     "a": "FC Porto",
+     "aht": "2",
+     "as_": 3,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Real Madrid",
+     "hht": "1",
+     "hs": 1,
+     "a": "Partizan Beograd",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "FC Porto",
+     "hht": "1",
+     "hs": 1,
+     "a": "Olympique de Marseille",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Partizan Beograd",
+     "hht": "0",
+     "hs": 0,
+     "a": "Real Madrid",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "Olympique de Marseille",
+     "hht": "0",
+     "hs": 1,
+     "a": "Real Madrid",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "FC Porto",
+     "hht": "1",
+     "hs": 2,
+     "a": "Partizan Beograd",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Real Madrid",
+     "hht": "1",
+     "hs": 1,
+     "a": "FC Porto",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Partizan Beograd",
+     "hht": "0",
+     "hs": 1,
+     "a": "Olympique de Marseille",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "G",
+   "table": [
+    {
+     "team": "Chelsea",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 9,
+     "ga": 3,
+     "pts": 13,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "AC Sparta Praha",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 5,
+     "pts": 8,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Besiktas",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 7,
+     "pts": 7,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "SS Lazio (Roma)",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 6,
+     "ga": 10,
+     "pts": 5,
+     "note": "",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 16",
+     "h": "AC Sparta Praha",
+     "hht": "0",
+     "hs": 0,
+     "a": "Chelsea",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Besiktas",
+     "hht": "0",
+     "hs": 0,
+     "a": "SS Lazio (Roma)",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "SS Lazio (Roma)",
+     "hht": "0",
+     "hs": 2,
+     "a": "AC Sparta Praha",
+     "aht": "2",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Chelsea",
+     "hht": "0",
+     "hs": 0,
+     "a": "Besiktas",
+     "aht": "2",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Chelsea",
+     "hht": "0",
+     "hs": 2,
+     "a": "SS Lazio (Roma)",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "AC Sparta Praha",
+     "hht": "0",
+     "hs": 2,
+     "a": "Besiktas",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "SS Lazio (Roma)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Chelsea",
+     "aht": "1",
+     "as_": 4,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Besiktas",
+     "hht": "0",
+     "hs": 1,
+     "a": "AC Sparta Praha",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "Chelsea",
+     "hht": "0",
+     "hs": 0,
+     "a": "AC Sparta Praha",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "SS Lazio (Roma)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Besiktas",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "AC Sparta Praha",
+     "hht": "0",
+     "hs": 1,
+     "a": "SS Lazio (Roma)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Besiktas",
+     "hht": "0",
+     "hs": 0,
+     "a": "Chelsea",
+     "aht": "0",
+     "as_": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "name": "H",
+   "table": [
+    {
+     "team": "Milan AC",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 4,
+     "ga": 3,
+     "pts": 10,
+     "note": "",
+     "pos": 1
+    },
+    {
+     "team": "RC Celta (Vigo)",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 9,
+     "note": "",
+     "pos": 2
+    },
+    {
+     "team": "Club Brugge KV",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 6,
+     "pts": 8,
+     "note": "",
+     "pos": 3
+    },
+    {
+     "team": "Ajax",
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 6,
+     "ga": 7,
+     "pts": 6,
+     "note": "",
+     "pos": 4
+    }
+   ],
+   "matches": [
+    {
+     "d": "Sep 16",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 1,
+     "a": "Ajax",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 16",
+     "h": "Club Brugge KV",
+     "hht": "0",
+     "hs": 1,
+     "a": "RC Celta (Vigo)",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "RC Celta (Vigo)",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 1",
+     "h": "Ajax",
+     "hht": "1",
+     "hs": 2,
+     "a": "Club Brugge KV",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Ajax",
+     "hht": "0",
+     "hs": 1,
+     "a": "RC Celta (Vigo)",
+     "aht": "0",
+     "as_": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 22",
+     "h": "Milan AC",
+     "hht": "0",
+     "hs": 0,
+     "a": "Club Brugge KV",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "RC Celta (Vigo)",
+     "hht": "2",
+     "hs": 3,
+     "a": "Ajax",
+     "aht": "0",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Nov 4",
+     "h": "Club Brugge KV",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "Ajax",
+     "hht": "0",
+     "hs": 0,
+     "a": "Milan AC",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Nov 26",
+     "h": "RC Celta (Vigo)",
+     "hht": "0",
+     "hs": 1,
+     "a": "Club Brugge KV",
+     "aht": "0",
+     "as_": 1,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Milan AC",
+     "hht": "1",
+     "hs": 1,
+     "a": "RC Celta (Vigo)",
+     "aht": "1",
+     "as_": 2,
+     "sc": ""
+    },
+    {
+     "d": "Dec 9",
+     "h": "Club Brugge KV",
+     "hht": "1",
+     "hs": 2,
+     "a": "Ajax",
+     "aht": "1",
+     "as_": 1,
+     "sc": ""
+    }
+   ]
+  }
+ ],
+ "g2": [],
+ "qf": [
+  {
+   "h": "FC Porto",
+   "hc": "Por",
+   "a": "Olympique Lyon",
+   "ac": "Fra",
+   "l1": "2-0",
+   "l2": "2-2",
+   "agg": "4-2x",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Real Madrid",
+   "hc": "Esp",
+   "a": "AS Monaco",
+   "ac": "Fra",
+   "l1": "4-2",
+   "l2": "1-3",
+   "agg": "5-5*",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Chelsea",
+   "hc": "Eng",
+   "a": "Arsenal",
+   "ac": "Eng",
+   "l1": "1-1",
+   "l2": "2-1",
+   "agg": "3-2",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "Milan AC",
+   "hc": "Ita",
+   "a": "Deportivo (La Coru\u00f1a)",
+   "ac": "Esp",
+   "l1": "4-1",
+   "l2": "0-4",
+   "agg": "4-5x",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  }
+ ],
+ "sf": [
+  {
+   "h": "AS Monaco",
+   "hc": "Fra",
+   "a": "Chelsea",
+   "ac": "Eng",
+   "l1": "3-1",
+   "l2": "2-2",
+   "agg": "5-3x",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  },
+  {
+   "h": "FC Porto",
+   "hc": "Por",
+   "a": "Deportivo (La Coru\u00f1a)",
+   "ac": "Esp",
+   "l1": "0-0",
+   "l2": "1-0",
+   "agg": "1-0",
+   "extra": "",
+   "sc1": "",
+   "sc2": ""
+  }
+ ],
+ "final": {
+  "h": "AS Monaco",
+  "a": "FC Porto",
+  "hs": 0,
+  "as_": 3,
+  "pens": "",
+  "venue": "Arena auf Schalke, Gelsenkirchen",
+  "date": "May 26 2004",
+  "att": "",
+  "sc": "39 Carlos Alberto, 71 Deco, 75 Alenichev"
+ },
+ "qual": []
+}
