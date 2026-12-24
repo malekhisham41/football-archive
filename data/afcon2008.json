@@ -1,0 +1,522 @@
+{
+ "groups": [
+  {
+   "name": "Group A",
+   "venue": "Accra",
+   "table": [
+    {
+     "pos": 1,
+     "team": "GHANA",
+     "p": 3,
+     "w": 3,
+     "d": 0,
+     "l": 0,
+     "gf": 5,
+     "ga": 1,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "GUINEA",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 5,
+     "ga": 5,
+     "pts": 4
+    },
+    {
+     "pos": 3,
+     "team": "Morocco",
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 7,
+     "ga": 6,
+     "pts": 3
+    },
+    {
+     "pos": 4,
+     "team": "Namibia",
+     "p": 3,
+     "w": 0,
+     "d": 1,
+     "l": 2,
+     "gf": 2,
+     "ga": 7,
+     "pts": 1
+    }
+   ],
+   "matches": [
+    {
+     "date": "20-1-08",
+     "h": "Ghana",
+     "hs": 2,
+     "as_": 1,
+     "a": "Guinea",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "21-1-08",
+     "h": "Namibia",
+     "hs": 1,
+     "as_": 5,
+     "a": "Morocco",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "24-1-08",
+     "h": "Guinea",
+     "hs": 3,
+     "as_": 2,
+     "a": "Morocco",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "24-1-08",
+     "h": "Ghana",
+     "hs": 1,
+     "as_": 0,
+     "a": "Namibia",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "28-1-08",
+     "h": "Guinea",
+     "hs": 1,
+     "as_": 1,
+     "a": "Namibia",
+     "venue": "Sekondi-Takoradi",
+     "note": ""
+    },
+    {
+     "date": "28-1-08",
+     "h": "Ghana",
+     "hs": 2,
+     "as_": 0,
+     "a": "Morocco",
+     "venue": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Group B",
+   "venue": "Sekondi-Takoradi",
+   "table": [
+    {
+     "pos": 1,
+     "team": "IVORY COAST",
+     "p": 3,
+     "w": 3,
+     "d": 0,
+     "l": 0,
+     "gf": 8,
+     "ga": 1,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "NIGERIA",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 2,
+     "ga": 1,
+     "pts": 4
+    },
+    {
+     "pos": 3,
+     "team": "Mali",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 1,
+     "ga": 3,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Benin",
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 1,
+     "ga": 7,
+     "pts": 0
+    }
+   ],
+   "matches": [
+    {
+     "date": "21-1-08",
+     "h": "Nigeria",
+     "hs": 0,
+     "as_": 1,
+     "a": "Ivory Coast",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "21-1-08",
+     "h": "Mali",
+     "hs": 1,
+     "as_": 0,
+     "a": "Benin",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "25-1-08",
+     "h": "Ivory Coast",
+     "hs": 4,
+     "as_": 1,
+     "a": "Benin",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "25-1-08",
+     "h": "Nigeria",
+     "hs": 0,
+     "as_": 0,
+     "a": "Mali",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "29-1-08",
+     "h": "Ivory Coast",
+     "hs": 3,
+     "as_": 0,
+     "a": "Mali",
+     "venue": "Accra",
+     "note": ""
+    },
+    {
+     "date": "29-1-08",
+     "h": "Nigeria",
+     "hs": 2,
+     "as_": 0,
+     "a": "Benin",
+     "venue": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Group C",
+   "venue": "Kumasi",
+   "table": [
+    {
+     "pos": 1,
+     "team": "EGYPT",
+     "p": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "gf": 8,
+     "ga": 3,
+     "pts": 7
+    },
+    {
+     "pos": 2,
+     "team": "CAMEROON",
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 10,
+     "ga": 5,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "Zambia",
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 5,
+     "ga": 6,
+     "pts": 4
+    },
+    {
+     "pos": 4,
+     "team": "Sudan",
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 0,
+     "ga": 9,
+     "pts": 0
+    }
+   ],
+   "matches": [
+    {
+     "date": "22-1-08",
+     "h": "Egypt",
+     "hs": 4,
+     "as_": 2,
+     "a": "Cameroon",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "22-1-08",
+     "h": "Sudan",
+     "hs": 0,
+     "as_": 3,
+     "a": "Zambia",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "26-1-08",
+     "h": "Cameroon",
+     "hs": 5,
+     "as_": 1,
+     "a": "Zambia",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "26-1-08",
+     "h": "Egypt",
+     "hs": 3,
+     "as_": 0,
+     "a": "Sudan",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "30-1-08",
+     "h": "Cameroon",
+     "hs": 3,
+     "as_": 0,
+     "a": "Sudan",
+     "venue": "Tamale",
+     "note": ""
+    },
+    {
+     "date": "30-1-08",
+     "h": "Egypt",
+     "hs": 1,
+     "as_": 1,
+     "a": "Zambia",
+     "venue": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Group D",
+   "venue": "Tamale",
+   "table": [
+    {
+     "pos": 1,
+     "team": "TUNISIA",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 5,
+     "ga": 3,
+     "pts": 5
+    },
+    {
+     "pos": 2,
+     "team": "ANGOLA",
+     "p": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "gf": 4,
+     "ga": 2,
+     "pts": 5
+    },
+    {
+     "pos": 3,
+     "team": "Senegal",
+     "p": 3,
+     "w": 0,
+     "d": 2,
+     "l": 1,
+     "gf": 4,
+     "ga": 6,
+     "pts": 2
+    },
+    {
+     "pos": 4,
+     "team": "South Africa",
+     "p": 3,
+     "w": 0,
+     "d": 2,
+     "l": 1,
+     "gf": 3,
+     "ga": 5,
+     "pts": 2
+    }
+   ],
+   "matches": [
+    {
+     "date": "23-1-08",
+     "h": "Tunisia",
+     "hs": 2,
+     "as_": 2,
+     "a": "Senegal",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "23-1-08",
+     "h": "South Africa",
+     "hs": 1,
+     "as_": 1,
+     "a": "Angola",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "27-1-08",
+     "h": "Senegal",
+     "hs": 1,
+     "as_": 3,
+     "a": "Angola",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "27-1-08",
+     "h": "Tunisia",
+     "hs": 3,
+     "as_": 1,
+     "a": "South Africa",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "31-1-08",
+     "h": "Senegal",
+     "hs": 1,
+     "as_": 1,
+     "a": "South Africa",
+     "venue": "",
+     "note": ""
+    },
+    {
+     "date": "31-1-08",
+     "h": "Tunisia",
+     "hs": 0,
+     "as_": 0,
+     "a": "Angola",
+     "venue": "Kumasi",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "ko": {
+  "Final": {
+   "name": "Final",
+   "matches": [
+    {
+     "date": "10-2-08",
+     "h": "Cameroon",
+     "hs": 0,
+     "as_": 1,
+     "a": "Egypt",
+     "venue": "Accra",
+     "note": ""
+    }
+   ]
+  },
+  "Quarterfinals": {
+   "name": "Quarterfinals",
+   "matches": [
+    {
+     "date": "3-2-08",
+     "h": "Ghana",
+     "hs": 2,
+     "as_": 1,
+     "a": "Nigeria",
+     "venue": "Accra",
+     "note": ""
+    },
+    {
+     "date": "3-2-08",
+     "h": "Ivory Coast",
+     "hs": 5,
+     "as_": 0,
+     "a": "Guinea",
+     "venue": "Sekondi-Takoradi",
+     "note": ""
+    },
+    {
+     "date": "4-2-08",
+     "h": "Egypt",
+     "hs": 2,
+     "as_": 1,
+     "a": "Angola",
+     "venue": "Kumasi",
+     "note": ""
+    },
+    {
+     "date": "4-2-08",
+     "h": "Tunisia",
+     "hs": 2,
+     "as_": 3,
+     "a": "Cameroon",
+     "venue": "",
+     "note": "aet in Tamale"
+    }
+   ]
+  },
+  "Semifinals": {
+   "name": "Semifinals",
+   "matches": [
+    {
+     "date": "7-2-08",
+     "h": "Ghana",
+     "hs": 0,
+     "as_": 1,
+     "a": "Cameroon",
+     "venue": "Accra",
+     "note": ""
+    },
+    {
+     "date": "7-2-08",
+     "h": "Ivory Coast",
+     "hs": 1,
+     "as_": 4,
+     "a": "Egypt",
+     "venue": "Kumasi",
+     "note": ""
+    }
+   ]
+  },
+  "Third Place Match": {
+   "name": "Third Place Match",
+   "matches": [
+    {
+     "date": "9-2-08",
+     "h": "Ghana",
+     "hs": 4,
+     "as_": 2,
+     "a": "Ivory Coast",
+     "venue": "Kumasi",
+     "note": ""
+    }
+   ]
+  }
+ }
+}
