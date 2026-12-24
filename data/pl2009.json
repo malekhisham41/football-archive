@@ -18,7 +18,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 0,
     "date": "Aug 16",
@@ -29,8 +29,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "Stoke",
+    "h": "Bolton Wanderers",
+    "a": "Stoke City",
     "hs": 3,
     "as": 1,
     "date": "Nasri 4",
@@ -42,7 +42,7 @@
    },
    {
     "h": "Everton",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 2,
     "as": 3,
     "date": "Steinsson 34, Davies 41, Elmander 46; Fuller 91",
@@ -53,7 +53,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Fulham",
     "hs": 2,
     "as": 1,
@@ -66,7 +66,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 1,
     "date": "Geovanni 22, Folan 81; Ki-Hyeon 8",
@@ -89,7 +89,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Wigan Athletic",
     "hs": 2,
     "as": 1,
@@ -102,7 +102,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 4,
     "as": 2,
     "date": "Aug 17",
@@ -125,8 +125,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Newcastle",
+    "h": "Manchester United",
+    "a": "Newcastle United",
     "hs": 1,
     "as": 1,
     "date": "J Cole 12, Anelka 26, Lampard 46pen, Deco 89",
@@ -157,8 +157,8 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
-    "a": "Hull",
+    "h": "Blackburn Rovers",
+    "a": "Hull City",
     "hs": 1,
     "as": 1,
     "date": "Aug 23",
@@ -193,8 +193,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "Bolton",
+    "h": "Newcastle United",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 0,
     "date": "Pogatetz 86og, Gerrard 90; Mido 70",
@@ -205,7 +205,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Aston Villa",
     "hs": 3,
     "as": 2,
@@ -217,7 +217,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Sunderland",
     "hs": 1,
     "as": 2,
@@ -229,7 +229,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Everton",
     "hs": 1,
     "as": 2,
@@ -241,8 +241,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "West Ham",
+    "h": "Manchester City",
+    "a": "West Ham United",
     "hs": 3,
     "as": 0,
     "date": "Aug 24",
@@ -266,7 +266,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "Aug 25",
@@ -295,7 +295,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 3,
     "as": 0,
     "date": "Aug 30",
@@ -306,8 +306,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "WBA",
+    "h": "Bolton Wanderers",
+    "a": "West Bromwich Albion",
     "hs": 0,
     "as": 0,
     "date": "Van Persie 18pen, 41, Denilson 59",
@@ -330,7 +330,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Wigan Athletic",
     "hs": 0,
     "as": 5,
@@ -343,7 +343,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 2,
     "as": 1,
     "date": "Ricketts 5og, Valencia 13, Zaki 63, 81, Heskey 68",
@@ -354,8 +354,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Blackburn",
+    "h": "West Ham United",
+    "a": "Blackburn Rovers",
     "hs": 4,
     "as": 1,
     "date": "Alves 37, Tuncay 85; Hoyre 71og",
@@ -379,7 +379,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 1,
     "date": "Aug 31",
@@ -391,7 +391,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 0,
     "as": 3,
     "date": "Belletti 28; Bent 45",
@@ -402,7 +402,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Fulham",
     "hs": 3,
     "as": 0,
@@ -434,7 +434,7 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Arsenal",
     "hs": 0,
     "as": 4,
@@ -447,7 +447,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 2,
     "as": 1,
     "date": "Van Persie 8, Adebayor 45, 81pen, 90",
@@ -459,7 +459,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 2,
     "as": 1,
     "date": "Gera 15, Zamora 41; Davies 82",
@@ -470,7 +470,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Chelsea",
     "hs": 1,
     "as": 3,
@@ -482,8 +482,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "Hull",
+    "h": "Newcastle United",
+    "a": "Hull City",
     "hs": 1,
     "as": 2,
     "date": "Robinho 13; Carvalho 16, Lampard 53, Anelka 69",
@@ -506,8 +506,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "West Ham",
+    "h": "West Bromwich Albion",
+    "a": "West Ham United",
     "hs": 3,
     "as": 2,
     "date": "Defoe 59, 86; Mido 24",
@@ -530,7 +530,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Everton",
     "hs": 2,
     "as": 3,
@@ -542,7 +542,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Aston Villa",
     "hs": 1,
     "as": 2,
@@ -570,7 +570,7 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Fulham",
     "hs": 1,
     "as": 0,
@@ -582,7 +582,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Arsenal",
     "hs": 1,
     "as": 3,
@@ -595,7 +595,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 0,
     "as": 0,
     "date": "Davies 14; Eboue 26, Bendtner 27, Denilson 87",
@@ -618,8 +618,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Newcastle",
+    "h": "West Ham United",
+    "a": "Newcastle United",
     "hs": 3,
     "as": 1,
     "date": "Chopra 81, 90",
@@ -631,7 +631,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 1,
     "as": 1,
     "date": "Sep 21",
@@ -642,7 +642,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Everton",
     "hs": 2,
     "as": 2,
@@ -654,7 +654,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Portsmouth",
     "hs": 6,
     "as": 0,
@@ -666,7 +666,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Wigan Athletic",
     "hs": 0,
     "as": 0,
@@ -678,7 +678,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Aston Villa",
     "hs": 1,
     "as": 2,
@@ -710,7 +710,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 2,
     "date": "Sep 27",
@@ -746,7 +746,7 @@
    },
    {
     "h": "Fulham",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 2,
     "date": "Torres 59, 62",
@@ -757,8 +757,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Bolton",
+    "h": "Manchester United",
+    "a": "Bolton Wanderers",
     "hs": 2,
     "as": 0,
     "date": "Murphy 59pen; Cole 43, Etherington 45",
@@ -770,7 +770,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 0,
     "as": 1,
     "date": "Ronaldo 60pen, Rooney 77",
@@ -781,8 +781,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "Blackburn",
+    "h": "Newcastle United",
+    "a": "Blackburn Rovers",
     "hs": 1,
     "as": 2,
     "date": "Olsson 53",
@@ -793,7 +793,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Chelsea",
     "hs": 0,
     "as": 2,
@@ -806,7 +806,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 0,
     "date": "Sep 28",
@@ -818,7 +818,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 1,
     "date": "Defoe 34pen, Crouch 68",
@@ -848,8 +848,8 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
-    "a": "Manchester U",
+    "h": "Blackburn Rovers",
+    "a": "Manchester United",
     "hs": 0,
     "as": 2,
     "date": "Oct 4",
@@ -872,7 +872,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Fulham",
     "hs": 1,
     "as": 0,
@@ -909,7 +909,7 @@
    },
    {
     "h": "Everton",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 2,
     "as": 2,
     "date": "J Cole 21, Anelka 44",
@@ -920,7 +920,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Liverpool",
     "hs": 2,
     "as": 3,
@@ -933,7 +933,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 2,
     "as": 1,
     "date": "Ireland 19, Garrido 41; Torres 55, 73, Kuyt 92",
@@ -944,8 +944,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Hull",
+    "h": "Tottenham Hotspur",
+    "a": "Hull City",
     "hs": 0,
     "as": 1,
     "date": "Crouch 25, Defoe 51; Fuller 48",
@@ -956,8 +956,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Bolton",
+    "h": "West Ham United",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 3,
     "date": "Geovanni 9",
@@ -1009,8 +1009,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "Blackburn",
+    "h": "Bolton Wanderers",
+    "a": "Blackburn Rovers",
     "hs": 0,
     "as": 0,
     "date": "Nasri 48, Van Persie 70, Walcott 90; Osman 9",
@@ -1045,8 +1045,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "WBA",
+    "h": "Manchester United",
+    "a": "West Bromwich Albion",
     "hs": 4,
     "as": 0,
     "date": "Kuyt 37, 85, Riera 80; Zaki 29, 45",
@@ -1069,8 +1069,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "West Ham",
+    "h": "Hull City",
+    "a": "West Ham United",
     "hs": 1,
     "as": 0,
     "date": "Oct 19",
@@ -1081,8 +1081,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Tottenham",
+    "h": "Stoke City",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 1,
     "date": "Turner 51",
@@ -1093,8 +1093,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "Manchester C",
+    "h": "Newcastle United",
+    "a": "Manchester City",
     "hs": 2,
     "as": 2,
     "date": "Oct 20",
@@ -1124,7 +1124,7 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 1,
@@ -1137,7 +1137,7 @@
    },
    {
     "h": "Everton",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 1,
     "as": 1,
     "date": "McCarthy 90; Alves 74",
@@ -1149,7 +1149,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 2,
     "as": 1,
     "date": "Fellaini 63; Fletcher 22",
@@ -1160,8 +1160,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Hull",
+    "h": "West Bromwich Albion",
+    "a": "Hull City",
     "hs": 0,
     "as": 3,
     "date": "Cisse 20, Richardson 75; Ameobi 30",
@@ -1184,8 +1184,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Stoke",
+    "h": "Manchester City",
+    "a": "Stoke City",
     "hs": 3,
     "as": 0,
     "date": "Alonso 10",
@@ -1208,8 +1208,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Bolton",
+    "h": "Tottenham Hotspur",
+    "a": "Bolton Wanderers",
     "hs": 2,
     "as": 0,
     "date": "Crouch 61; Dempsey 87",
@@ -1220,7 +1220,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Arsenal",
     "hs": 0,
     "as": 2,
@@ -1262,8 +1262,8 @@
   ],
   "matches": [
    {
-    "h": "Newcastle",
-    "a": "WBA",
+    "h": "Newcastle United",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 1,
     "date": "Oct 28",
@@ -1275,7 +1275,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 4,
     "as": 4,
     "date": "Oct 29",
@@ -1287,7 +1287,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 3,
     "as": 2,
     "date": "Oct 29",
@@ -1298,7 +1298,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Everton",
     "hs": 0,
     "as": 1,
@@ -1322,7 +1322,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Chelsea",
     "hs": 0,
     "as": 3,
@@ -1346,8 +1346,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "West Ham",
+    "h": "Manchester United",
+    "a": "West Ham United",
     "hs": 2,
     "as": 0,
     "date": "Gerrard 76pen",
@@ -1359,7 +1359,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 0,
     "date": "Ronaldo 14, 30",
@@ -1370,7 +1370,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Sunderland",
     "hs": 1,
     "as": 0,
@@ -1425,8 +1425,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Hull",
+    "h": "Manchester United",
+    "a": "Hull City",
     "hs": 4,
     "as": 3,
     "date": "Saha 87",
@@ -1438,7 +1438,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 1,
     "date": "Saha 87",
@@ -1461,7 +1461,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Arsenal",
     "hs": 2,
     "as": 1,
@@ -1473,7 +1473,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Liverpool",
     "hs": 2,
     "as": 1,
@@ -1485,8 +1485,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Blackburn",
+    "h": "West Bromwich Albion",
+    "a": "Blackburn Rovers",
     "hs": 2,
     "as": 2,
     "date": "Carragher 70og, Pavlyuchenko 91; Kuyt 3",
@@ -1497,8 +1497,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "Manchester C",
+    "h": "Bolton Wanderers",
+    "a": "Manchester City",
     "hs": 2,
     "as": 0,
     "date": "Nov 2",
@@ -1509,7 +1509,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Aston Villa",
     "hs": 2,
     "as": 0,
@@ -1540,7 +1540,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 2,
     "as": 1,
     "date": "Nov 8",
@@ -1551,8 +1551,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Bolton",
+    "h": "Hull City",
+    "a": "Bolton Wanderers",
     "hs": 0,
     "as": 1,
     "date": "Nasri 22, 48; R Da Silva 90",
@@ -1564,7 +1564,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 3,
     "as": 0,
     "date": "Taylor 50",
@@ -1587,7 +1587,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Everton",
     "hs": 1,
     "as": 3,
@@ -1600,7 +1600,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 0,
     "as": 0,
     "date": "Collison 63; Lescott 83, Saha 85, 87",
@@ -1623,7 +1623,7 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Chelsea",
     "hs": 0,
     "as": 2,
@@ -1636,7 +1636,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 2,
     "as": 1,
     "date": "Anelka 40, 68",
@@ -1647,8 +1647,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Tottenham",
+    "h": "Manchester City",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 2,
     "date": "Johnson 23, Murphy 66pen; Ameobi 57",
@@ -1689,7 +1689,7 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Sunderland",
     "hs": 1,
     "as": 2,
@@ -1701,7 +1701,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Liverpool",
     "hs": 0,
     "as": 2,
@@ -1714,7 +1714,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 1,
     "date": "Kuyt 28, Gerrard 73",
@@ -1725,8 +1725,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Stoke",
+    "h": "Manchester United",
+    "a": "Stoke City",
     "hs": 5,
     "as": 0,
     "date": "Davies 33, Johnson 70; Campbell 81",
@@ -1737,7 +1737,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Wigan Athletic",
     "hs": 2,
     "as": 2,
@@ -1749,7 +1749,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Chelsea",
     "hs": 0,
     "as": 3,
@@ -1761,7 +1761,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Portsmouth",
     "hs": 0,
     "as": 0,
@@ -1785,8 +1785,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Manchester C",
+    "h": "Hull City",
+    "a": "Manchester City",
     "hs": 2,
     "as": 2,
     "date": "Yakubu 65; O'Neil 8",
@@ -1815,7 +1815,7 @@
   "matches": [
    {
     "h": "Aston Villa",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 0,
     "date": "Nov 22",
@@ -1827,7 +1827,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 0,
     "as": 0,
     "date": "Nov 22",
@@ -1850,7 +1850,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Arsenal",
     "hs": 3,
     "as": 0,
@@ -1863,7 +1863,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 3,
     "date": "Ireland 45, Robinho 56, Sturridge 92",
@@ -1875,7 +1875,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 2,
     "as": 2,
     "date": "Pogatetz 77; Steinsson 8, Taylor 10, Elmander 78",
@@ -1886,8 +1886,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "WBA",
+    "h": "Stoke City",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 0,
     "date": "Crouch 20, Johnson 63; Turner 54, Pamarot 89og",
@@ -1899,7 +1899,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 0,
     "as": 1,
     "date": "Nov 23",
@@ -1910,8 +1910,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Blackburn",
+    "h": "Tottenham Hotspur",
+    "a": "Blackburn Rovers",
     "hs": 1,
     "as": 0,
     "date": "Behrami 20",
@@ -1957,7 +1957,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 0,
     "as": 0,
     "date": "Nov 29",
@@ -1968,8 +1968,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Hull",
+    "h": "Stoke City",
+    "a": "Hull City",
     "hs": 1,
     "as": 1,
     "date": "Nov 29",
@@ -1981,7 +1981,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 4,
     "date": "Nov 29",
@@ -1993,7 +1993,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 1,
     "date": "Nov 29",
@@ -2016,8 +2016,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Manchester U",
+    "h": "Manchester City",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "Nov 30",
@@ -2029,7 +2029,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 3,
     "as": 2,
     "date": "Nov 30",
@@ -2040,7 +2040,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Everton",
     "hs": 0,
     "as": 1,
@@ -2053,7 +2053,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 0,
     "as": 0,
     "date": "Dec 1",
@@ -2086,7 +2086,7 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Liverpool",
     "hs": 1,
     "as": 3,
@@ -2098,7 +2098,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Chelsea",
     "hs": 0,
     "as": 2,
@@ -2111,7 +2111,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 1,
     "as": 1,
     "date": "Dec 6",
@@ -2122,7 +2122,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Middlesbrough",
     "hs": 2,
     "as": 1,
@@ -2134,7 +2134,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Sunderland",
     "hs": 1,
     "as": 0,
@@ -2146,8 +2146,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "Stoke",
+    "h": "Newcastle United",
+    "a": "Stoke City",
     "hs": 2,
     "as": 2,
     "date": "Dec 6",
@@ -2170,7 +2170,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Portsmouth",
     "hs": 1,
     "as": 1,
@@ -2182,8 +2182,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Tottenham",
+    "h": "West Ham United",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 2,
     "date": "Dec 8",
@@ -2204,7 +2204,7 @@
   "matches": [
    {
     "h": "Aston Villa",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 4,
     "as": 2,
     "date": "Dec 13",
@@ -2216,7 +2216,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 2,
     "as": 2,
     "date": "Dec 13",
@@ -2227,7 +2227,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Everton",
     "hs": 0,
     "as": 1,
@@ -2251,7 +2251,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Fulham",
     "hs": 0,
     "as": 0,
@@ -2264,7 +2264,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 4,
     "as": 0,
     "date": "Dec 13",
@@ -2275,8 +2275,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Manchester U",
+    "h": "Tottenham Hotspur",
+    "a": "Manchester United",
     "hs": 0,
     "as": 0,
     "date": "Dec 13",
@@ -2288,7 +2288,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 3,
     "as": 0,
     "date": "Dec 13",
@@ -2300,7 +2300,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 1,
     "date": "Dec 14",
@@ -2312,7 +2312,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 0,
     "as": 3,
     "date": "Dec 14",
@@ -2340,8 +2340,8 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
-    "a": "Stoke",
+    "h": "Blackburn Rovers",
+    "a": "Stoke City",
     "hs": 3,
     "as": 0,
     "date": "Dec 20",
@@ -2352,7 +2352,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Portsmouth",
     "hs": 2,
     "as": 1,
@@ -2376,7 +2376,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Sunderland",
     "hs": 1,
     "as": 4,
@@ -2388,7 +2388,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Aston Villa",
     "hs": 0,
     "as": 1,
@@ -2412,8 +2412,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle U",
-    "a": "Tottenham",
+    "h": "Newcastle United",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 1,
     "date": "Van Persie 24; Keane 42",
@@ -2424,8 +2424,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Manchester C",
+    "h": "West Bromwich Albion",
+    "a": "Manchester City",
     "hs": 2,
     "as": 1,
     "date": "N'Zogbia 12, Duff 90; Modric 29",
@@ -2448,7 +2448,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Wigan Athletic",
     "hs": 1,
     "as": 0,
@@ -2488,7 +2488,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 0,
     "date": "Barry 65pen, Knight 92; Denilson 40, Diaby 49",
@@ -2500,7 +2500,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 3,
     "as": 0,
     "date": "Drogba 3, Lampard 45",
@@ -2511,8 +2511,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Hull",
+    "h": "Manchester City",
+    "a": "Hull City",
     "hs": 5,
     "as": 1,
     "date": "Riera 26, Keane 53, 58",
@@ -2536,7 +2536,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 4,
     "date": "Cahill 51",
@@ -2547,8 +2547,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Manchester U",
+    "h": "Stoke City",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "Belhadj 8; Collison 20, Cole 67, Bellamy 70, 83",
@@ -2560,7 +2560,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 0,
     "as": 0,
     "date": "Tevez 83",
@@ -2571,7 +2571,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Fulham",
     "hs": 0,
     "as": 0,
@@ -2584,7 +2584,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 2,
     "as": 1,
     "date": "Tevez 83",
@@ -2626,8 +2626,8 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
-    "a": "Manchester C",
+    "h": "Blackburn Rovers",
+    "a": "Manchester City",
     "hs": 2,
     "as": 2,
     "date": "Gallas 81",
@@ -2638,7 +2638,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Wigan Athletic",
     "hs": 0,
     "as": 1,
@@ -2674,7 +2674,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Liverpool",
     "hs": 1,
     "as": 5,
@@ -2686,8 +2686,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Tottenham",
+    "h": "West Bromwich Albion",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 0,
     "date": "Dempsey 10, 89; Lampard 50, 72",
@@ -2698,8 +2698,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Stoke",
+    "h": "West Ham United",
+    "a": "Stoke City",
     "hs": 2,
     "as": 1,
     "date": "Bednar 83, Beattie 94",
@@ -2710,7 +2710,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 0,
@@ -2722,7 +2722,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Aston Villa",
     "hs": 0,
     "as": 1,
@@ -2755,7 +2755,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 0,
     "date": "Jan 10",
@@ -2767,7 +2767,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 1,
     "date": "Bendtner 84",
@@ -2779,7 +2779,7 @@
    },
    {
     "h": "Everton",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 2,
     "as": 0,
     "date": "Davies 19, Agbonlahor 41; Morrison 49",
@@ -2802,8 +2802,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "West Ham",
+    "h": "Newcastle United",
+    "a": "West Ham United",
     "hs": 2,
     "as": 2,
     "date": "Alves 45; Jones 82",
@@ -2814,7 +2814,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Liverpool",
     "hs": 0,
     "as": 0,
@@ -2826,7 +2826,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Chelsea",
     "hs": 3,
     "as": 0,
@@ -2839,7 +2839,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 0,
     "date": "Vidic 45, Rooney 63, Berbatov 87",
@@ -2851,7 +2851,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 0,
     "date": "Feb 14",
@@ -2863,7 +2863,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 1,
     "as": 2,
     "date": "Mar 11",
@@ -2894,8 +2894,8 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
-    "a": "Newcastle",
+    "h": "Blackburn Rovers",
+    "a": "Newcastle United",
     "hs": 3,
     "as": 0,
     "date": "Jan 17",
@@ -2906,8 +2906,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "Manchester U",
+    "h": "Bolton Wanderers",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "McCarthy 61, Roberts 66, 86",
@@ -2919,7 +2919,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 2,
     "as": 1,
     "date": "Berbatov 90",
@@ -2930,7 +2930,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Arsenal",
     "hs": 1,
     "as": 3,
@@ -2942,7 +2942,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Wigan Athletic",
     "hs": 1,
     "as": 0,
@@ -2966,7 +2966,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Middlesbrough",
     "hs": 3,
     "as": 0,
@@ -2978,7 +2978,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Portsmouth",
     "hs": 1,
     "as": 1,
@@ -2990,7 +2990,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Fulham",
     "hs": 3,
     "as": 1,
@@ -3057,8 +3057,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Stoke",
+    "h": "Tottenham Hotspur",
+    "a": "Stoke City",
     "hs": 3,
     "as": 1,
     "date": "Jones 55",
@@ -3069,8 +3069,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Manchester U",
+    "h": "West Bromwich Albion",
+    "a": "Manchester United",
     "hs": 0,
     "as": 5,
     "date": "Lennon 8, Defoe 21, Dawson 25; Beattie 57",
@@ -3081,8 +3081,8 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
-    "a": "Bolton",
+    "h": "Blackburn Rovers",
+    "a": "Bolton Wanderers",
     "hs": 2,
     "as": 2,
     "date": "Jan 28",
@@ -3117,8 +3117,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Newcastle",
+    "h": "Manchester City",
+    "a": "Newcastle United",
     "hs": 2,
     "as": 1,
     "date": "Cahill 61; Van Persie 92",
@@ -3129,8 +3129,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Hull",
+    "h": "West Ham United",
+    "a": "Hull City",
     "hs": 2,
     "as": 0,
     "date": "Wright-Phillips 17, Bellamy 77; Carroll 81",
@@ -3170,7 +3170,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 0,
     "as": 0,
     "date": "Jan 31",
@@ -3193,8 +3193,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "Tottenham",
+    "h": "Bolton Wanderers",
+    "a": "Tottenham Hotspur",
     "hs": 3,
     "as": 2,
     "date": "Jan 31",
@@ -3217,8 +3217,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "WBA",
+    "h": "Hull City",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 2,
     "date": "Johnson 14, Nevland 71, 80; Nugent 84",
@@ -3229,7 +3229,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Everton",
     "hs": 1,
     "as": 0,
@@ -3242,7 +3242,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 0,
     "as": 0,
     "date": "Ronaldo 44pen",
@@ -3253,8 +3253,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Manchester C",
+    "h": "Stoke City",
+    "a": "Manchester City",
     "hs": 1,
     "as": 0,
     "date": "Ronaldo 44pen",
@@ -3277,7 +3277,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Sunderland",
     "hs": 1,
     "as": 1,
@@ -3305,7 +3305,7 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Aston Villa",
     "hs": 0,
     "as": 2,
@@ -3318,7 +3318,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 0,
     "as": 0,
     "date": "Milner 27, Agbonlahor 91",
@@ -3330,7 +3330,7 @@
    },
    {
     "h": "Everton",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 3,
     "as": 0,
     "date": "Milner 27, Agbonlahor 91",
@@ -3341,7 +3341,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 0,
@@ -3366,7 +3366,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 2,
     "as": 0,
     "date": "Nugent 62, Hreidarsson 78; Aurelio 69, Kuyt 85, Torres 92",
@@ -3377,8 +3377,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Newcastle",
+    "h": "West Bromwich Albion",
+    "a": "Newcastle United",
     "hs": 2,
     "as": 3,
     "date": "Jones 78, Healy 94",
@@ -3401,7 +3401,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Arsenal",
     "hs": 0,
     "as": 0,
@@ -3413,8 +3413,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Manchester U",
+    "h": "West Ham United",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "Feb 8",
@@ -3466,8 +3466,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "West Ham",
+    "h": "Bolton Wanderers",
+    "a": "West Ham United",
     "hs": 2,
     "as": 1,
     "date": "Anelka 19",
@@ -3478,8 +3478,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Blackburn",
+    "h": "Manchester United",
+    "a": "Blackburn Rovers",
     "hs": 2,
     "as": 1,
     "date": "Taylor 10, Davies 11; Parker 66",
@@ -3502,7 +3502,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Portsmouth",
     "hs": 2,
     "as": 2,
@@ -3515,7 +3515,7 @@
    },
    {
     "h": "Fulham",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 0,
     "date": "Feb 22",
@@ -3527,7 +3527,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 1,
     "as": 1,
     "date": "Zamora 61, Johnson 72",
@@ -3538,7 +3538,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Everton",
     "hs": 0,
     "as": 0,
@@ -3550,8 +3550,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Tottenham",
+    "h": "Hull City",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 2,
     "date": "Feb 23",
@@ -3606,7 +3606,7 @@
    },
    {
     "h": "Everton",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 0,
     "date": "Terry 25, Lampard 91; Kapo 82",
@@ -3630,7 +3630,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 2,
     "as": 2,
     "date": "Mar 1",
@@ -3641,8 +3641,8 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
-    "a": "Newcastle",
+    "h": "Bolton Wanderers",
+    "a": "Newcastle United",
     "hs": 1,
     "as": 0,
     "date": "Petrov 45, Carew 79; Shawcross 88, Whelan 91",
@@ -3653,8 +3653,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Blackburn",
+    "h": "Hull City",
+    "a": "Blackburn Rovers",
     "hs": 1,
     "as": 2,
     "date": "Gardner 47",
@@ -3665,8 +3665,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "Manchester C",
+    "h": "West Ham United",
+    "a": "Manchester City",
     "hs": 1,
     "as": 0,
     "date": "Ashbee 79; Warnock 34, Andrews 37",
@@ -3678,7 +3678,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 1,
     "date": "Mar 7",
@@ -3689,7 +3689,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Portsmouth",
     "hs": 2,
     "as": 0,
@@ -3743,7 +3743,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Arsenal",
     "hs": 1,
     "as": 3,
@@ -3755,7 +3755,7 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Everton",
     "hs": 0,
     "as": 0,
@@ -3768,7 +3768,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 0,
     "as": 1,
     "date": "Mar 4",
@@ -3779,7 +3779,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Aston Villa",
     "hs": 2,
     "as": 0,
@@ -3791,8 +3791,8 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
-    "a": "Manchester U",
+    "h": "Newcastle United",
+    "a": "Manchester United",
     "hs": 1,
     "as": 2,
     "date": "Elano 24pen, Wright-Phillips 89",
@@ -3803,8 +3803,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Bolton",
+    "h": "Stoke City",
+    "a": "Bolton Wanderers",
     "hs": 2,
     "as": 0,
     "date": "Lovenkrands 9; Rooney 20, Berbatov 56",
@@ -3815,7 +3815,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Middlesbrough",
     "hs": 4,
     "as": 0,
@@ -3828,7 +3828,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 0,
     "as": 1,
     "date": "Keane 9, Pavlychenko 14, Lennon 40, 79",
@@ -3859,7 +3859,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 4,
     "as": 0,
     "date": "Mar 14",
@@ -3870,7 +3870,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Fulham",
     "hs": 1,
     "as": 3,
@@ -3883,7 +3883,7 @@
    },
    {
     "h": "Everton",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 3,
     "as": 1,
     "date": "Davies 45; Johnson 42, Davies 56, Kamara 88",
@@ -3894,8 +3894,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Newcastle",
+    "h": "Hull City",
+    "a": "Newcastle United",
     "hs": 1,
     "as": 1,
     "date": "Jo 18, Lescott 24, Fellaini 91; Shawcross 52",
@@ -3906,7 +3906,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Liverpool",
     "hs": 1,
     "as": 4,
@@ -3943,7 +3943,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 2,
     "date": "Mar 15",
@@ -3955,7 +3955,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 1,
     "as": 0,
     "date": "Carew 85; Jenas 5, Bent 50",
@@ -3966,8 +3966,8 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
-    "a": "WBA",
+    "h": "West Ham United",
+    "a": "West Bromwich Albion",
     "hs": 0,
     "as": 0,
     "date": "Mar 16",
@@ -3997,8 +3997,8 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
-    "a": "West Ham",
+    "h": "Blackburn Rovers",
+    "a": "West Ham United",
     "hs": 1,
     "as": 1,
     "date": "Mar 21",
@@ -4010,7 +4010,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 2,
     "as": 0,
     "date": "Andrews 51; Noble 35",
@@ -4021,7 +4021,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Arsenal",
     "hs": 1,
     "as": 3,
@@ -4045,7 +4045,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 0,
@@ -4057,7 +4057,7 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Chelsea",
     "hs": 1,
     "as": 0,
@@ -4069,8 +4069,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Bolton",
+    "h": "West Bromwich Albion",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 1,
     "date": "Modric 50",
@@ -4093,7 +4093,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Sunderland",
     "hs": 1,
     "as": 0,
@@ -4106,7 +4106,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 0,
     "date": "Richards 56",
@@ -4136,7 +4136,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 0,
     "date": "Apr 4",
@@ -4147,8 +4147,8 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
-    "a": "Tottenham",
+    "h": "Blackburn Rovers",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 1,
     "date": "Adebayor 8, 49",
@@ -4159,7 +4159,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Middlesbrough",
     "hs": 4,
     "as": 1,
@@ -4183,7 +4183,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Portsmouth",
     "hs": 0,
     "as": 0,
@@ -4195,7 +4195,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Chelsea",
     "hs": 0,
     "as": 2,
@@ -4207,8 +4207,8 @@
     "ko": ""
    },
    {
-    "h": "WBA",
-    "a": "Stoke",
+    "h": "West Bromwich Albion",
+    "a": "Stoke City",
     "hs": 0,
     "as": 2,
     "date": "Lampard 56, Malouda 65",
@@ -4219,7 +4219,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Sunderland",
     "hs": 2,
     "as": 0,
@@ -4243,7 +4243,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Aston Villa",
     "hs": 3,
     "as": 2,
@@ -4273,7 +4273,7 @@
   "matches": [
    {
     "h": "Chelsea",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 4,
     "as": 3,
     "date": "Apr 11",
@@ -4285,7 +4285,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 4,
     "as": 0,
     "date": "Apr 11",
@@ -4297,7 +4297,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 3,
     "as": 1,
     "date": "Torres 5, 33, Agger 83, Ngog 90",
@@ -4309,7 +4309,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "WBA",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 2,
     "date": "Sanli 3, Bates 29, King 90; Manucho 9",
@@ -4320,8 +4320,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Newcastle",
+    "h": "Stoke City",
+    "a": "Newcastle United",
     "hs": 1,
     "as": 1,
     "date": "Kaboul 33, Kranjcar 65; Greening 48, Brunt 62",
@@ -4333,7 +4333,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 1,
     "as": 2,
     "date": "Ab Faye 33; Carroll 81",
@@ -4344,8 +4344,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "West Ham",
+    "h": "Tottenham Hotspur",
+    "a": "West Ham United",
     "hs": 1,
     "as": 0,
     "date": "Jones 55; Scholes 19, Macheda 76",
@@ -4380,7 +4380,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Fulham",
     "hs": 1,
     "as": 3,
@@ -4413,7 +4413,7 @@
   "matches": [
    {
     "h": "Aston Villa",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 1,
     "date": "Apr 18",
@@ -4437,7 +4437,7 @@
    },
    {
     "h": "Portsmouth",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 0,
     "date": "Heskey 11; Tristan 85",
@@ -4448,8 +4448,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "Blackburn",
+    "h": "Stoke City",
+    "a": "Blackburn Rovers",
     "hs": 1,
     "as": 0,
     "date": "Kanu 78",
@@ -4461,7 +4461,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 0,
     "date": "Lawrence 75",
@@ -4472,8 +4472,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "WBA",
+    "h": "Manchester City",
+    "a": "West Bromwich Albion",
     "hs": 4,
     "as": 2,
     "date": "Apr 19",
@@ -4484,8 +4484,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Newcastle",
+    "h": "Tottenham Hotspur",
+    "a": "Newcastle United",
     "hs": 1,
     "as": 0,
     "date": "Robinho 8, Onuoha 21, Elano 56pen, Sturridge 94; Brunt 37, 54",
@@ -4521,7 +4521,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 1,
     "as": 2,
     "date": "May 13",
@@ -4551,7 +4551,7 @@
   ],
   "matches": [
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Aston Villa",
     "hs": 1,
     "as": 1,
@@ -4564,7 +4564,7 @@
    },
    {
     "h": "Everton",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 1,
     "as": 2,
     "date": "Cohen 60; Young 43",
@@ -4576,7 +4576,7 @@
    },
    {
     "h": "Fulham",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 1,
     "as": 0,
     "date": "Gosling 94; Robinho 35, Ireland 54",
@@ -4587,7 +4587,7 @@
     "ko": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Liverpool",
     "hs": 1,
     "as": 3,
@@ -4599,8 +4599,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Tottenham",
+    "h": "Manchester United",
+    "a": "Tottenham Hotspur",
     "hs": 5,
     "as": 2,
     "date": "Geovanni 72; Alonso 45, Kuyt 63, 89",
@@ -4611,7 +4611,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Sunderland",
     "hs": 3,
     "as": 0,
@@ -4623,7 +4623,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Chelsea",
     "hs": 0,
     "as": 1,
@@ -4647,7 +4647,7 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Wigan Athletic",
     "hs": 2,
     "as": 0,
@@ -4659,7 +4659,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Portsmouth",
     "hs": 0,
     "as": 0,
@@ -4702,8 +4702,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Blackburn",
+    "h": "Manchester City",
+    "a": "Blackburn Rovers",
     "hs": 3,
     "as": 1,
     "date": "Anelka 1, Malouda 10, Drogba 53; Nevland 4",
@@ -4715,7 +4715,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 2,
     "date": "Caicedo 27, Robinho 34, Elano 45pen; Andrews 66",
@@ -4738,8 +4738,8 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
-    "a": "West Ham",
+    "h": "Stoke City",
+    "a": "West Ham United",
     "hs": 0,
     "as": 1,
     "date": "Bendtner 13, 41pen, Vela 56",
@@ -4750,8 +4750,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "WBA",
+    "h": "Tottenham Hotspur",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 0,
     "date": "Tristan 33",
@@ -4763,7 +4763,7 @@
    },
    {
     "h": "Wigan Athletic",
-    "a": "Bolton",
+    "a": "Bolton Wanderers",
     "hs": 0,
     "as": 0,
     "date": "Jenas 43",
@@ -4775,7 +4775,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 3,
     "as": 0,
     "date": "May 3",
@@ -4799,7 +4799,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 0,
     "date": "May 4",
@@ -4828,7 +4828,7 @@
   ],
   "matches": [
    {
-    "h": "Blackburn",
+    "h": "Blackburn Rovers",
     "a": "Portsmouth",
     "hs": 2,
     "as": 0,
@@ -4840,7 +4840,7 @@
     "ko": ""
    },
    {
-    "h": "Bolton",
+    "h": "Bolton Wanderers",
     "a": "Sunderland",
     "hs": 0,
     "as": 0,
@@ -4853,7 +4853,7 @@
    },
    {
     "h": "Everton",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 0,
     "date": "Pedersen 31, McCarthy 58pen",
@@ -4876,8 +4876,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Stoke",
+    "h": "Hull City",
+    "a": "Stoke City",
     "hs": 1,
     "as": 2,
     "date": "Murphy 6pen, Kamara 46, 60; Young 14",
@@ -4888,7 +4888,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Wigan Athletic",
     "hs": 3,
     "as": 1,
@@ -4900,7 +4900,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Liverpool",
     "hs": 0,
     "as": 3,
@@ -4924,8 +4924,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Manchester C",
+    "h": "Manchester United",
+    "a": "Manchester City",
     "hs": 2,
     "as": 0,
     "date": "Bendtner 70; Alex 28, Anelka 39, Toure 49og, Malouda 86",
@@ -4936,7 +4936,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Middlesbrough",
     "hs": 3,
     "as": 1,
@@ -4964,8 +4964,8 @@
   ],
   "matches": [
    {
-    "h": "Bolton",
-    "a": "Hull",
+    "h": "Bolton Wanderers",
+    "a": "Hull City",
     "hs": 1,
     "as": 1,
     "date": "May 16",
@@ -4977,7 +4977,7 @@
    },
    {
     "h": "Everton",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 3,
     "as": 1,
     "date": "Steinsson 26; Fagan 47",
@@ -4988,7 +4988,7 @@
     "ko": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Arsenal",
     "hs": 0,
     "as": 0,
@@ -5012,7 +5012,7 @@
     "ko": ""
    },
    {
-    "h": "Newcastle",
+    "h": "Newcastle United",
     "a": "Fulham",
     "hs": 0,
     "as": 1,
@@ -5024,7 +5024,7 @@
     "ko": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Wigan Athletic",
     "hs": 2,
     "as": 0,
@@ -5036,8 +5036,8 @@
     "ko": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Manchester C",
+    "h": "Tottenham Hotspur",
+    "a": "Manchester City",
     "hs": 2,
     "as": 1,
     "date": "Fuller 69, Beattie 76",
@@ -5049,7 +5049,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Blackburn",
+    "a": "Blackburn Rovers",
     "hs": 2,
     "as": 0,
     "date": "May 17",
@@ -5060,7 +5060,7 @@
     "ko": ""
    },
    {
-    "h": "WBA",
+    "h": "West Bromwich Albion",
     "a": "Liverpool",
     "hs": 0,
     "as": 2,
@@ -5101,7 +5101,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 4,
     "as": 1,
     "date": "Utaka 60, Bardsley 68og, Traore 88; Jones 59",
@@ -5113,7 +5113,7 @@
    },
    {
     "h": "Aston Villa",
-    "a": "Newcastle",
+    "a": "Newcastle United",
     "hs": 1,
     "as": 0,
     "date": "Beattie 10og, van Persie 16pen, 41, Diaby 18; Fuller 31pen",
@@ -5124,8 +5124,8 @@
     "ko": ""
    },
    {
-    "h": "Blackburn",
-    "a": "WBA",
+    "h": "Blackburn Rovers",
+    "a": "West Bromwich Albion",
     "hs": 0,
     "as": 0,
     "date": "Duff 38og",
@@ -5148,8 +5148,8 @@
     "ko": ""
    },
    {
-    "h": "Hull",
-    "a": "Manchester U",
+    "h": "Hull City",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "Osman 45, 88",
@@ -5161,7 +5161,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 3,
     "as": 1,
     "date": "Gibson 24",
@@ -5172,8 +5172,8 @@
     "ko": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Bolton",
+    "h": "Manchester City",
+    "a": "Bolton Wanderers",
     "hs": 1,
     "as": 0,
     "date": "Torres 31, Hutton 64og, Benayoun 81; Keane 77",
@@ -5196,7 +5196,7 @@
     "ko": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Middlesbrough",
     "hs": 2,
     "as": 1,
