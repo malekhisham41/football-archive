@@ -1,0 +1,3629 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "dates": [
+    "Aug 25",
+    "Aug 26"
+   ],
+   "matches": [
+    {
+     "d": "Aug 25",
+     "h": "Real Madrid CF",
+     "a": "Atlético de Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Raúl 14, Sneijder 79; Agüero 1"
+    },
+    {
+     "d": "Aug 25",
+     "h": "Sevilla FC",
+     "a": "Getafe CF",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Jesús Navas 45, Luis Fabiano 66, Kanouté 69, Kerzhakov 81; Pablo 1"
+    },
+    {
+     "d": "Aug 25",
+     "h": "Real Murcia",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Mejía 16, Fernando Baiano 68; Oliveira 29"
+    },
+    {
+     "d": "Aug 26",
+     "h": "Racing de Santander",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "RCD Mallorca",
+     "a": "Levante UD",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Ibagaza 24pen, 71, Güiza 56"
+    },
+    {
+     "d": "Aug 26",
+     "h": "RC Deportivo",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Negredo 18, Soriano 33, Crusat 50"
+    },
+    {
+     "d": "Aug 26",
+     "h": "RC Recreativo de Huelva",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Sinama-Pongolle 25; Nano 39"
+    },
+    {
+     "d": "Aug 26",
+     "h": "Athletic de Bilbao",
+     "a": "CA Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Aug 26",
+     "h": "Valencia CF",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Tomasson 15, Rossi 62pen, Cazorla 72"
+    },
+    {
+     "d": "Aug 26",
+     "h": "RCD Espanyol",
+     "a": "Real Valladolid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Llorente 54"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Sep 1",
+    "Sep 2",
+    "Dec 5"
+   ],
+   "matches": [
+    {
+     "d": "Sep 1",
+     "h": "Levante UD",
+     "a": "Real Murcia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 1",
+     "h": "Real Zaragoza",
+     "a": "Racing de Santander",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Oliveira 74; Óscar Serrano 54"
+    },
+    {
+     "d": "Sep 2",
+     "h": "UD Almería",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Negredo 63; Morientes 46, Moretti 80"
+    },
+    {
+     "d": "Sep 2",
+     "h": "Atlético de Madrid",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Pernía 77; Güiza 18"
+    },
+    {
+     "d": "Sep 2",
+     "h": "Real Valladolid",
+     "a": "RC Deportivo",
+     "hg": 2,
+     "ag": 2,
+     "sc": "García Calvo 45, Sisi 71; Taborda 53, Riki 77"
+    },
+    {
+     "d": "Sep 2",
+     "h": "FC Barcelona",
+     "a": "Athletic de Bilbao",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Ronaldinho 8, 34pen; Yayá Touré 72; Susaeta 71"
+    },
+    {
+     "d": "Sep 2",
+     "h": "Getafe CF",
+     "a": "RC Recreativo de Huelva",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Manu del Moral 94; Sinama-Pongolle 85"
+    },
+    {
+     "d": "Sep 2",
+     "h": "Real Betis Balompié",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Fernando 83, Sobis 84; Luis García 32, 41"
+    },
+    {
+     "d": "Sep 2",
+     "h": "Villarreal CF",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 5,
+     "sc": "Raúl 38, Sneijder 47, 72, Van Nistelrooy 49, Guti 79"
+    },
+    {
+     "d": "Dec 5",
+     "h": "CA Osasuna",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Sep 15",
+    "Sep 16"
+   ],
+   "matches": [
+    {
+     "d": "Sep 15",
+     "h": "Real Madrid CF",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Saviola 37, Sneijder 61, Higuaín 87; Uche 73"
+    },
+    {
+     "d": "Sep 15",
+     "h": "Valencia CF",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Morientes 23, Silva 89; Kome 10"
+    },
+    {
+     "d": "Sep 15",
+     "h": "Athletic de Bilbao",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Susaeta 9; Diego Milito 15"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Racing de Santander",
+     "a": "Levante UD",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Munitis 27"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Real Murcia",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Gallardo 81; Agüero 15"
+    },
+    {
+     "d": "Sep 16",
+     "h": "RCD Mallorca",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Nihat 82"
+    },
+    {
+     "d": "Sep 16",
+     "h": "RC Deportivo",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Guardado 8"
+    },
+    {
+     "d": "Sep 16",
+     "h": "RCD Espanyol",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jonathan 88"
+    },
+    {
+     "d": "Sep 16",
+     "h": "Sevilla FC",
+     "a": "RC Recreativo de Huelva",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Kerzhakov 12, 75, Kanouté 30, 54; Aitor 55"
+    },
+    {
+     "d": "Sep 16",
+     "h": "CA Osasuna",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Sep 22",
+    "Sep 23"
+   ],
+   "matches": [
+    {
+     "d": "Sep 22",
+     "h": "RC Recreativo de Huelva",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Javi Guerrero 54, 60; Riera 5"
+    },
+    {
+     "d": "Sep 22",
+     "h": "FC Barcelona",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Messi 73, 80pen; Kanouté 92"
+    },
+    {
+     "d": "Sep 23",
+     "h": "UD Almería",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Mané 34; Güiza 78"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Betis Balompié",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Sobis 87; Miguel 68, Joaquín 83"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Getafe CF",
+     "a": "RC Deportivo",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Sep 23",
+     "h": "Levante UD",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Riganó 78; Aduriz 8, 73"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Villarreal CF",
+     "a": "Real Murcia",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Rossi 85, 88"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Zaragoza",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Matuzalem 17, Diego Milito 70pen; Juanfran 24"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Atlético de Madrid",
+     "a": "Racing de Santander",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Raúl García 12, Agüero 69, Forlán 77, Simão 87"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Valladolid",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Pedro López 70; Saviola 87"
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Sep 25",
+    "Sep 26",
+    "Sep 27"
+   ],
+   "matches": [
+    {
+     "d": "Sep 25",
+     "h": "Sevilla FC",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 3,
+     "sc": "Jarque 60og, Koné 69; Cervara 29, Luís García 54, Tamudo 89"
+    },
+    {
+     "d": "Sep 26",
+     "h": "Valencia CF",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Silva 16, Villa 31; Braulio 77"
+    },
+    {
+     "d": "Sep 26",
+     "h": "Racing de Santander",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Nihat 40, Rossi 77"
+    },
+    {
+     "d": "Sep 26",
+     "h": "CA Osasuna",
+     "a": "Levante UD",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Pandiani 31, 51, Juanfran 57, Javi García 76; Ettien 34"
+    },
+    {
+     "d": "Sep 26",
+     "h": "Real Murcia",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Felipe Melo 42"
+    },
+    {
+     "d": "Sep 26",
+     "h": "RCD Mallorca",
+     "a": "Real Valladolid",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Nunes 49, 87, Arango 52, Víctor 83; Ogbeche 6, Víctor 25"
+    },
+    {
+     "d": "Sep 26",
+     "h": "RC Deportivo",
+     "a": "RC Recreativo de Huelva",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Carlos Martins 13, Javi Guerrero 46"
+    },
+    {
+     "d": "Sep 26",
+     "h": "FC Barcelona",
+     "a": "Real Zaragoza",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Messi 5, 11, Iniesta 22, Márquez 45; Zapater 9"
+    },
+    {
+     "d": "Sep 26",
+     "h": "Athletic de Bilbao",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Agüero 12, Forlán 78"
+    },
+    {
+     "d": "Sep 27",
+     "h": "Real Madrid CF",
+     "a": "Real Betis Balompié",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Raúl 67, Julio Baptista 85"
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "dates": [
+    "Sep 29",
+    "Sep 30"
+   ],
+   "matches": [
+    {
+     "d": "Sep 29",
+     "h": "Real Zaragoza",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 0,
+     "sc": "DAlessandro  53, Sergio García 86"
+    },
+    {
+     "d": "Sep 29",
+     "h": "Levante UD",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Viqueira 72pen; Henry 17, 24, 49, Messi 50"
+    },
+    {
+     "d": "Sep 30",
+     "h": "RCD Espanyol",
+     "a": "RC Deportivo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Tamudo 45"
+    },
+    {
+     "d": "Sep 30",
+     "h": "Real Betis Balompié",
+     "a": "RCD Mallorca",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Xisco 59, Sobis 77, Edu 90"
+    },
+    {
+     "d": "Sep 30",
+     "h": "Real Valladolid",
+     "a": "Real Murcia",
+     "hg": 1,
+     "ag": 4,
+     "sc": "Llorente 49; De Lucas 28, Fernando Baiano 76,"
+    },
+    {
+     "d": "Sep 30",
+     "h": "UD Almería",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Garay 7"
+    },
+    {
+     "d": "Sep 30",
+     "h": "Villarreal CF",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Fuentes 63"
+    },
+    {
+     "d": "Sep 30",
+     "h": "Atlético de Madrid",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Raúl García 38, Agüero 81"
+    },
+    {
+     "d": "Sep 30",
+     "h": "Getafe CF",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Sergio Ramos 65"
+    },
+    {
+     "d": "Sep 30",
+     "h": "RC Recreativo de Huelva",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Villa 5"
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Oct 6",
+    "Oct 7"
+   ],
+   "matches": [
+    {
+     "d": "Oct 6",
+     "h": "Valencia CF",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Baraja 4; Riera 20, Luis García 80"
+    },
+    {
+     "d": "Oct 7",
+     "h": "Real Madrid CF",
+     "a": "RC Recreativo de Huelva",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Van Nistelrooy 73, Higuaín 92"
+    },
+    {
+     "d": "Oct 7",
+     "h": "CA Osasuna",
+     "a": "Villarreal CF",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Javi Venta 22og, Dady 35, Javi García 79; Rossi 21, Godín 37"
+    },
+    {
+     "d": "Oct 7",
+     "h": "FC Barcelona",
+     "a": "Atlético de Madrid",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Deco 15, Messi 20, Xavi 90"
+    },
+    {
+     "d": "Oct 7",
+     "h": "Real Murcia",
+     "a": "Real Betis Balompié",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "RCD Mallorca",
+     "a": "Getafe CF",
+     "hg": 4,
+     "ag": 2,
+     "sc": "Ibagaza 54pen, Arango 71, 78, Ramis 92; Sousa 2, 48"
+    },
+    {
+     "d": "Oct 7",
+     "h": "Real Zaragoza",
+     "a": "Levante UD",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Sergio García 63, Oliveira 72, 82"
+    },
+    {
+     "d": "Oct 7",
+     "h": "Athletic de Bilbao",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Oct 7",
+     "h": "Sevilla FC",
+     "a": "RC Deportivo",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Riki 73"
+    },
+    {
+     "d": "Oct 7",
+     "h": "Racing de Santander",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Smolarek 54, Tchite 89"
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Oct 20",
+    "Oct 21"
+   ],
+   "matches": [
+    {
+     "d": "Oct 20",
+     "h": "RCD Espanyol",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Riera 2, Tamudo 52; Sergio Ramos 90"
+    },
+    {
+     "d": "Oct 20",
+     "h": "Villarreal CF",
+     "a": "FC Barcelona",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Cazorla 2, Marcos Senna 13pen, 35pen; Bojan 24"
+    },
+    {
+     "d": "Oct 20",
+     "h": "RC Deportivo",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 4,
+     "sc": "Xisco 29, Bodipo 87; Joaquín 9pen, Baraja 15, Morientes 38, 73"
+    },
+    {
+     "d": "Oct 20",
+     "h": "Levante UD",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Luis Fabiano 6, 14pen"
+    },
+    {
+     "d": "Oct 21",
+     "h": "Atlético de Madrid",
+     "a": "Real Zaragoza",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Luis García 11, Forlán 34, Maxi Rodríguez 64pen, 91"
+    },
+    {
+     "d": "Oct 21",
+     "h": "Getafe CF",
+     "a": "Real Murcia",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Kepa 55, Casquero 60"
+    },
+    {
+     "d": "Oct 21",
+     "h": "RC Recreativo de Huelva",
+     "a": "RCD Mallorca",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Güiza 2 Tuni 79"
+    },
+    {
+     "d": "Oct 21",
+     "h": "Real Betis Balompié",
+     "a": "Racing de Santander",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Xisco 62; Jorge López 87"
+    },
+    {
+     "d": "Oct 21",
+     "h": "UD Almería",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Felipe Melo 52pen, Negredo 70"
+    },
+    {
+     "d": "Oct 21",
+     "h": "Real Valladolid",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Víctor 70; Aduriz 9, 31"
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Oct 27",
+    "Oct 28"
+   ],
+   "matches": [
+    {
+     "d": "Oct 27",
+     "h": "RCD Mallorca",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Oct 27",
+     "h": "Athletic de Bilbao",
+     "a": "Real Betis Balompié",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 28",
+     "h": "Levante UD",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Forlán 27"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Real Murcia",
+     "a": "RC Recreativo de Huelva",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Regueiro 46"
+    },
+    {
+     "d": "Oct 28",
+     "h": "CA Osasuna",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Dady 73, 78; Álvaro Rubio 36, Sesma 52"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Real Madrid CF",
+     "a": "RC Deportivo",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Van Nistelrooy 7pen, Raúl 79, Robinho 90; Xisco 2"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Racing de Santander",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Serano 40, Jorge López 75"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Real Zaragoza",
+     "a": "Villarreal CF",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Oliveira 37, Óscar 50, Diego Milito 66pen, Sergio García 79; Pires 82"
+    },
+    {
+     "d": "Oct 28",
+     "h": "FC Barcelona",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Henry 38, Messi 80pen"
+    },
+    {
+     "d": "Oct 28",
+     "h": "Sevilla FC",
+     "a": "Valencia CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Kanouté 10, Poulsen 74, Luis Fabiano 86"
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Oct 31",
+    "Nov 1"
+   ],
+   "matches": [
+    {
+     "d": "Oct 31",
+     "h": "UD Almería",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Diego Milito 77pen"
+    },
+    {
+     "d": "Oct 31",
+     "h": "Real Betis Balompié",
+     "a": "CA Osasuna",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Cruchaga 41, Dady 52, Vela 55"
+    },
+    {
+     "d": "Oct 31",
+     "h": "RC Deportivo",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Guardado 42pen; Güiza 12"
+    },
+    {
+     "d": "Oct 31",
+     "h": "Getafe CF",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Casquero 9, Uche 29"
+    },
+    {
+     "d": "Oct 31",
+     "h": "RC Recreativo de Huelva",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Oct 31",
+     "h": "Villarreal CF",
+     "a": "Levante UD",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Guille Franco 3, Rossi 15pen, Cygan 37"
+    },
+    {
+     "d": "Oct 31",
+     "h": "Valencia CF",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 5,
+     "sc": "Angulo 59; Raúl 1, Van Nistelrooy 25, 36, Sergio Ramos 30, Robinho 65"
+    },
+    {
+     "d": "Oct 31",
+     "h": "Atlético de Madrid",
+     "a": "Sevilla FC",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Maniche 2, Agüero 17, Maxi Rodríguez 70, Jurado 91;"
+    },
+    {
+     "d": "Nov 1",
+     "h": "RCD Espanyol",
+     "a": "Real Murcia",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 1",
+     "h": "Real Valladolid",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Llorente 15; Ronaldinho 42"
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Nov 3",
+    "Nov 4"
+   ],
+   "matches": [
+    {
+     "d": "Nov 3",
+     "h": "RCD Mallorca",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Morientes 45, 62"
+    },
+    {
+     "d": "Nov 3",
+     "h": "Sevilla FC",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Keita 19, Luis Fabiano 21"
+    },
+    {
+     "d": "Nov 4",
+     "h": "CA Osasuna",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Pablo 80pen, Granero 82"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Levante UD",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Riganò 1, 16, 34"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Real Murcia",
+     "a": "RC Deportivo",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Xisco 56, Guardado 72"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Atlético de Madrid",
+     "a": "Villarreal CF",
+     "hg": 3,
+     "ag": 4,
+     "sc": "Pablo 9, Simão 25, Agüero 62; Rossi 31, Fuentes 42, Nihat 69, 90"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Real Zaragoza",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 3,
+     "sc": "García Calvo 14og, Diego Milito 90; Víctor 28, 30, Álvaro Rubio 33"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Racing de Santander",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Tchite 55; Tamudo 90pen"
+    },
+    {
+     "d": "Nov 4",
+     "h": "FC Barcelona",
+     "a": "Real Betis Balompié",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Henry 33, Ronaldinho 53, 92"
+    },
+    {
+     "d": "Nov 4",
+     "h": "Athletic de Bilbao",
+     "a": "RC Recreativo de Huelva",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Etxeberria 52, 62"
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Nov 10",
+    "Nov 11"
+   ],
+   "matches": [
+    {
+     "d": "Nov 10",
+     "h": "Getafe CF",
+     "a": "FC Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Manu del Moral 27, Albín 90"
+    },
+    {
+     "d": "Nov 10",
+     "h": "Valencia CF",
+     "a": "Real Murcia",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Helguera 11, Villa 26, 51"
+    },
+    {
+     "d": "Nov 11",
+     "h": "UD Almería",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Nov 11",
+     "h": "RCD Espanyol",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Tamudo 39, Aitor Ocio 90og; Gabilondo 2"
+    },
+    {
+     "d": "Nov 11",
+     "h": "Real Betis Balompié",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Pavone 81, 91; DAlessandro 34"
+    },
+    {
+     "d": "Nov 11",
+     "h": "RC Deportivo",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Tchité 69"
+    },
+    {
+     "d": "Nov 11",
+     "h": "RC Recreativo de Huelva",
+     "a": "CA Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Carlos Martins 70"
+    },
+    {
+     "d": "Nov 11",
+     "h": "Real Valladolid",
+     "a": "Levante UD",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Sesma 64"
+    },
+    {
+     "d": "Nov 11",
+     "h": "Real Madrid CF",
+     "a": "RCD Mallorca",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Robinho 11, 17, Raúl 62, Van Nistelrooy 73; Varela 14, 37, Güiza 58"
+    },
+    {
+     "d": "Nov 11",
+     "h": "Villarreal CF",
+     "a": "Sevilla FC",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Guille Franco 31, 67, Mati Fernández 86pen; Kanouté 34, Luis Fabiano 50"
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "Nov 24",
+    "Nov 25"
+   ],
+   "matches": [
+    {
+     "d": "Nov 24",
+     "h": "Real Murcia",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "De Lucas 48; Robinho 9"
+    },
+    {
+     "d": "Nov 24",
+     "h": "Sevilla FC",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Kanouté 49; Ibagaza 16, Varela 38"
+    },
+    {
+     "d": "Nov 24",
+     "h": "FC Barcelona",
+     "a": "RC Recreativo de Huelva",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Gaby Milito 64, Bojan 66, Messi 81pen"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Villarreal CF",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Nihat 13; Negredo 52"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Real Zaragoza",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "DAlessandro 81; Sousa 64"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Levante UD",
+     "a": "Real Betis Balompié",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Tommasi 38, Riga 40, 50, Javi Fuego 80; Arzu 9, Edu 25pen, Pavone 51"
+    },
+    {
+     "d": "Nov 25",
+     "h": "CA Osasuna",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Portillo 75; Ángel 30, Valdo 33"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Racing de Santander",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jorge López 69"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Atlético de Madrid",
+     "a": "Real Valladolid",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Maniche 3, Maxi Rodríguez 49, 55, Pedro López 92og; Víctor 40, Sisi 47,"
+    },
+    {
+     "d": "Nov 25",
+     "h": "Athletic de Bilbao",
+     "a": "RC Deportivo",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Barragán 23og, David López 53; Riki 63, Taborda 89"
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "Dec 1",
+    "Dec 2"
+   ],
+   "matches": [
+    {
+     "d": "Dec 1",
+     "h": "Real Madrid CF",
+     "a": "Racing de Santander",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Raúl 4, 69, Sergio Sánchez 10og; Munitis 73"
+    },
+    {
+     "d": "Dec 1",
+     "h": "UD Almería",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Acasiete 87"
+    },
+    {
+     "d": "Dec 1",
+     "h": "RCD Espanyol",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Coro 68; Iniesta 6"
+    },
+    {
+     "d": "Dec 2",
+     "h": "RCD Mallorca",
+     "a": "Real Murcia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Webó 68; Íñigo 24"
+    },
+    {
+     "d": "Dec 2",
+     "h": "RC Deportivo",
+     "a": "CA Osasuna",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Rubén Castro 84; Plasil 47, Dady 88"
+    },
+    {
+     "d": "Dec 2",
+     "h": "RC Recreativo de Huelva",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Carlos Martins 25, 41; Diego Milito 22"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Getafe CF",
+     "a": "Levante UD",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Braulio 61, 90; Riga 15"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Real Valladolid",
+     "a": "Villarreal CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Llorente 19, Víctor 57"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Real Betis Balompié",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Forlán 34, Raúl García 93"
+    },
+    {
+     "d": "Dec 2",
+     "h": "Valencia CF",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Yeste 33, Llorente 60, 92"
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "Dec 8",
+    "Dec 9"
+   ],
+   "matches": [
+    {
+     "d": "Dec 8",
+     "h": "CA Osasuna",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 8",
+     "h": "Athletic de Bilbao",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Van Nistelrooy 54"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Villarreal CF",
+     "a": "Real Betis Balompié",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Capi 9"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Real Zaragoza",
+     "a": "RCD Espanyol",
+     "hg": 3,
+     "ag": 3,
+     "sc": "Diego Milito 5, Oliveira 85, 89; Tamudo 8, Valdo 11, Zabaleta 15"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Racing de Santander",
+     "a": "RCD Mallorca",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Jorge López 19, Duscher 29, Munitis 83; Webó 11"
+    },
+    {
+     "d": "Dec 9",
+     "h": "UD Almería",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Negredo 76"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Sevilla FC",
+     "a": "Real Murcia",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Luis Fabiano 4, 92, Maresca 59pen; Fernando Baiano 66"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Levante UD",
+     "a": "RC Recreativo de Huelva",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Camuñas 38, Jesús Vázquez 54"
+    },
+    {
+     "d": "Dec 9",
+     "h": "Atlético de Madrid",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Forlán 19"
+    },
+    {
+     "d": "Dec 9",
+     "h": "FC Barcelona",
+     "a": "RC Deportivo",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Ronaldinho 40pen, Xavi 71; Cristian 2"
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "Dec 15",
+    "Dec 16"
+   ],
+   "matches": [
+    {
+     "d": "Dec 15",
+     "h": "RCD Espanyol",
+     "a": "Levante UD",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Jarque 9"
+    },
+    {
+     "d": "Dec 15",
+     "h": "Valencia CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Etoo 12, 26, Gudjohsen 61"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Betis Balompié",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Edu 28pen, Pavone 50, 82; Negredo 10pen"
+    },
+    {
+     "d": "Dec 16",
+     "h": "RC Deportivo",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Coloccini 52; Diego Milito 17"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Getafe CF",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 3,
+     "sc": "Kepa 85; Nihat 16, 78, Cazorla 83"
+    },
+    {
+     "d": "Dec 16",
+     "h": "RCD Mallorca",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Murcia",
+     "a": "Racing de Santander",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Goitom 57, Fernando Baiano 83pen; Smolarek 63"
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Valladolid",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "RC Recreativo de Huelva",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 16",
+     "h": "Real Madrid CF",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Van Nistelrooy 16, Sneijder 76"
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "dates": [
+    "Dec 22",
+    "Dec 23"
+   ],
+   "matches": [
+    {
+     "d": "Dec 22",
+     "h": "Real Zaragoza",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Diego Milito 18pen, Mora 29og; Zigic 76, Silva 82"
+    },
+    {
+     "d": "Dec 22",
+     "h": "UD Almería",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Licht 37, De la Red 85"
+    },
+    {
+     "d": "Dec 22",
+     "h": "Sevilla FC",
+     "a": "Racing de Santander",
+     "hg": 4,
+     "ag": 1,
+     "sc": "Kanouté 26, Chevantón 66, Jesús Navas 84, Adriano 90; Garay 49"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Villarreal CF",
+     "a": "RC Recreativo de Huelva",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Nihat 38; Camuñas 37"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Atlético de Madrid",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 2,
+     "sc": "Simão 37; Tamudo 53, Luis García 84"
+    },
+    {
+     "d": "Dec 23",
+     "h": "CA Osasuna",
+     "a": "RCD Mallorca",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Héctor Font 9; Plasil 47, Hugo Viana 94; Güiza 49"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Levante UD",
+     "a": "RC Deportivo",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Sergio 85pen"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Real Valladolid",
+     "a": "Real Betis Balompié",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Dec 23",
+     "h": "FC Barcelona",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "Baptista 36"
+    },
+    {
+     "d": "Dec 23",
+     "h": "Athletic de Bilbao",
+     "a": "Real Murcia",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Koikili 45; Fernando Baiano 54pen"
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "dates": [
+    "Jan 5",
+    "Jan 6"
+   ],
+   "matches": [
+    {
+     "d": "Jan 5",
+     "h": "RCD Mallorca",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Márquez 63, Etoo 92"
+    },
+    {
+     "d": "Jan 5",
+     "h": "RCD Espanyol",
+     "a": "Villarreal CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Tamudo 8, 36, Valdo 13"
+    },
+    {
+     "d": "Jan 6",
+     "h": "Valencia CF",
+     "a": "Levante UD",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 6",
+     "h": "RC Deportivo",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Forlán 39, Agüero 52, Jurado 65"
+    },
+    {
+     "d": "Jan 6",
+     "h": "RC Recreativo de Huelva",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Sinama-Pongolle 13; Mané 19"
+    },
+    {
+     "d": "Jan 6",
+     "h": "Racing de Santander",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Llorente 43og"
+    },
+    {
+     "d": "Jan 6",
+     "h": "Real Murcia",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Goitom 73, Abel 93pen"
+    },
+    {
+     "d": "Jan 6",
+     "h": "Getafe CF",
+     "a": "Real Valladolid",
+     "hg": 0,
+     "ag": 3,
+     "sc": "Vivar Dorado 54, 76, Rubio 67"
+    },
+    {
+     "d": "Jan 6",
+     "h": "Real Madrid CF",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Van Nistelrooy 66, Robinho 77"
+    },
+    {
+     "d": "Jan 6",
+     "h": "Sevilla FC",
+     "a": "Real Betis Balompié",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Luis Fabiano 26, 42, Daniel Alves 62"
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "dates": [
+    "Jan 12",
+    "Jan 13"
+   ],
+   "matches": [
+    {
+     "d": "Jan 12",
+     "h": "FC Barcelona",
+     "a": "Real Murcia",
+     "hg": 4,
+     "ag": 0,
+     "sc": "Gudjohnsen 27, Bojan 51, Etoo 76, 86"
+    },
+    {
+     "d": "Jan 12",
+     "h": "Athletic de Bilbao",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Yeste 28, Susaeta 68"
+    },
+    {
+     "d": "Jan 13",
+     "h": "Villarreal CF",
+     "a": "RC Deportivo",
+     "hg": 4,
+     "ag": 3,
+     "sc": "Rossi 30pen, Nihat 65, 68, Tomasson 80pen;"
+    },
+    {
+     "d": "Jan 13",
+     "h": "CA Osasuna",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Colsa 81, Pablo Álvarez 83"
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Betis Balompié",
+     "a": "Getafe CF",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Pavone 4, Edu 34, Belenguer 59og; De la Red 62pen,"
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Valladolid",
+     "a": "RC Recreativo de Huelva",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Llorente 7, 22, 87; Camuñas 44"
+    },
+    {
+     "d": "Jan 13",
+     "h": "UD Almería",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 13",
+     "h": "Real Zaragoza",
+     "a": "RCD Mallorca",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Diego Milito 23, 37; Varela 17, Güiza 61"
+    },
+    {
+     "d": "Jan 13",
+     "h": "Levante UD",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Van Nistelrooy 76pen, 87"
+    },
+    {
+     "d": "Jan 13",
+     "h": "Atlético de Madrid",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Agüero 28"
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "dates": [
+    "Jan 19",
+    "Jan 20"
+   ],
+   "matches": [
+    {
+     "d": "Jan 19",
+     "h": "Getafe CF",
+     "a": "Sevilla FC",
+     "hg": 3,
+     "ag": 2,
+     "sc": "Casquero 32, Albín 58, Contra 92; Luis Fabiano 16, Dragutinovic 89"
+    },
+    {
+     "d": "Jan 19",
+     "h": "Villarreal CF",
+     "a": "Valencia CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "Pires 6, Capdevila 62, Nihat 70"
+    },
+    {
+     "d": "Jan 20",
+     "h": "UD Almería",
+     "a": "RC Deportivo",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Pulido 88"
+    },
+    {
+     "d": "Jan 20",
+     "h": "Levante UD",
+     "a": "RCD Mallorca",
+     "hg": 2,
+     "ag": 2,
+     "sc": "Geijo 19, Álvaro 88; Güiza 31, 78"
+    },
+    {
+     "d": "Jan 20",
+     "h": "Real Valladolid",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": "Llorente 1, 34; Torrejón 58"
+    },
+    {
+     "d": "Jan 20",
+     "h": "Real Zaragoza",
+     "a": "Real Murcia",
+     "hg": 3,
+     "ag": 1,
+     "sc": "Oliveira 33, Diego Milito 62, 81; Iván Alonso 93"
+    },
+    {
+     "d": "Jan 20",
+     "h": "Real Betis Balompié",
+     "a": "RC Recreativo de Huelva",
+     "hg": 1,
+     "ag": 1,
+     "sc": "Edu 56; Javi Guerrero 58"
+    },
+    {
+     "d": "Jan 20",
+     "h": "CA Osasuna",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": "Dady 67, Vela 69"
+    },
+    {
+     "d": "Jan 20",
+     "h": "Atlético de Madrid",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "Raúl 1, Van Nistelrooy 41"
+    },
+    {
+     "d": "Jan 20",
+     "h": "FC Barcelona",
+     "a": "Racing de Santander",
+     "hg": 1,
+     "ag": 0,
+     "sc": "Henry 31"
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "dates": [
+    "Jan 26",
+    "Jan 27"
+   ],
+   "matches": [
+    {
+     "d": "Jan 26",
+     "h": "Sevilla FC",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "RCD Espanyol",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Racing de Santander",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "RC Deportivo",
+     "a": "Real Valladolid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Valencia CF",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "RC Recreativo de Huelva",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Real Murcia",
+     "a": "Levante UD",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Athletic de Bilbao",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "RCD Mallorca",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Jan 27",
+     "h": "Real Madrid CF",
+     "a": "Villarreal CF",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "dates": [
+    "Feb 2",
+    "Feb 3"
+   ],
+   "matches": [
+    {
+     "d": "Feb 2",
+     "h": "UD Almería",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 2",
+     "h": "Real Betis Balompié",
+     "a": "RC Deportivo",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Real Zaragoza",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Levante UD",
+     "a": "Racing de Santander",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Atlético de Madrid",
+     "a": "Real Murcia",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Villarreal CF",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Real Valladolid",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "RC Recreativo de Huelva",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "FC Barcelona",
+     "a": "CA Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 3",
+     "h": "Getafe CF",
+     "a": "RCD Espanyol",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "dates": [
+    "Feb 9",
+    "Feb 10"
+   ],
+   "matches": [
+    {
+     "d": "Feb 9",
+     "h": "Real Murcia",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 9",
+     "h": "RC Deportivo",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 9",
+     "h": "Sevilla FC",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Racing de Santander",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "RCD Espanyol",
+     "a": "RC Recreativo de Huelva",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "RCD Mallorca",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "CA Osasuna",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Athletic de Bilbao",
+     "a": "Levante UD",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Real Madrid CF",
+     "a": "Real Valladolid",
+     "hg": 7,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 10",
+     "h": "Valencia CF",
+     "a": "Real Betis Balompié",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "dates": [
+    "Feb 16",
+    "Feb 17"
+   ],
+   "matches": [
+    {
+     "d": "Feb 16",
+     "h": "Real Betis Balompié",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "RCD Espanyol",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Feb 16",
+     "h": "Real Zaragoza",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Villarreal CF",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "UD Almería",
+     "a": "Real Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Real Valladolid",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "RC Recreativo de Huelva",
+     "a": "RC Deportivo",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Levante UD",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Getafe CF",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 17",
+     "h": "Atlético de Madrid",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "dates": [
+    "Feb 23",
+    "Feb 24"
+   ],
+   "matches": [
+    {
+     "d": "Feb 23",
+     "h": "Valencia CF",
+     "a": "RC Recreativo de Huelva",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 23",
+     "h": "Sevilla FC",
+     "a": "Real Zaragoza",
+     "hg": 5,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "CA Osasuna",
+     "a": "Atlético de Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Athletic de Bilbao",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Racing de Santander",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Real Murcia",
+     "a": "Real Valladolid",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "RCD Mallorca",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "RC Deportivo",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "FC Barcelona",
+     "a": "Levante UD",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Feb 24",
+     "h": "Real Madrid CF",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "dates": [
+    "Mar 1",
+    "Mar 2"
+   ],
+   "matches": [
+    {
+     "d": "Mar 1",
+     "h": "Atlético de Madrid",
+     "a": "FC Barcelona",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 1",
+     "h": "RC Recreativo de Huelva",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 1",
+     "h": "RC Deportivo",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 1",
+     "h": "RCD Espanyol",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Levante UD",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Real Valladolid",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Getafe CF",
+     "a": "RCD Mallorca",
+     "hg": 3,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Real Betis Balompié",
+     "a": "Real Murcia",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "Villarreal CF",
+     "a": "CA Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 2",
+     "h": "UD Almería",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 27,
+   "dates": [
+    "Mar 8",
+    "Mar 9"
+   ],
+   "matches": [
+    {
+     "d": "Mar 8",
+     "h": "Real Madrid CF",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 8",
+     "h": "Real Zaragoza",
+     "a": "Atlético de Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Racing de Santander",
+     "a": "Real Betis Balompié",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Athletic de Bilbao",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Sevilla FC",
+     "a": "Levante UD",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "RCD Mallorca",
+     "a": "RC Recreativo de Huelva",
+     "hg": 7,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Real Murcia",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "CA Osasuna",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "Valencia CF",
+     "a": "RC Deportivo",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 9",
+     "h": "FC Barcelona",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 28,
+   "dates": [
+    "Mar 15",
+    "Mar 16"
+   ],
+   "matches": [
+    {
+     "d": "Mar 15",
+     "h": "RC Deportivo",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 15",
+     "h": "RC Recreativo de Huelva",
+     "a": "Real Murcia",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 15",
+     "h": "Real Betis Balompié",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 15",
+     "h": "Valencia CF",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Villarreal CF",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Getafe CF",
+     "a": "Racing de Santander",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "RCD Espanyol",
+     "a": "RCD Mallorca",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Real Valladolid",
+     "a": "CA Osasuna",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "UD Almería",
+     "a": "FC Barcelona",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 16",
+     "h": "Atlético de Madrid",
+     "a": "Levante UD",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 29,
+   "dates": [
+    "Mar 22",
+    "Mar 23"
+   ],
+   "matches": [
+    {
+     "d": "Mar 22",
+     "h": "RCD Mallorca",
+     "a": "RC Deportivo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 22",
+     "h": "Sevilla FC",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Real Zaragoza",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Racing de Santander",
+     "a": "RC Recreativo de Huelva",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "CA Osasuna",
+     "a": "Real Betis Balompié",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Real Murcia",
+     "a": "RCD Espanyol",
+     "hg": 4,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Levante UD",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "FC Barcelona",
+     "a": "Real Valladolid",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Real Madrid CF",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 23",
+     "h": "Athletic de Bilbao",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 30,
+   "dates": [
+    "Mar 29",
+    "Mar 30"
+   ],
+   "matches": [
+    {
+     "d": "Mar 29",
+     "h": "Real Betis Balompié",
+     "a": "FC Barcelona",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 29",
+     "h": "Villarreal CF",
+     "a": "Atlético de Madrid",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Real Valladolid",
+     "a": "Real Zaragoza",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "RCD Espanyol",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Valencia CF",
+     "a": "RCD Mallorca",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "UD Almería",
+     "a": "Levante UD",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Getafe CF",
+     "a": "CA Osasuna",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "RC Recreativo de Huelva",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "RC Deportivo",
+     "a": "Real Murcia",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Mar 30",
+     "h": "Real Madrid CF",
+     "a": "Sevilla FC",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 31,
+   "dates": [
+    "Apr 5",
+    "Apr 6"
+   ],
+   "matches": [
+    {
+     "d": "Apr 5",
+     "h": "CA Osasuna",
+     "a": "RC Recreativo de Huelva",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 5",
+     "h": "RCD Mallorca",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Real Zaragoza",
+     "a": "Real Betis Balompié",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Levante UD",
+     "a": "Real Valladolid",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Racing de Santander",
+     "a": "RC Deportivo",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Real Murcia",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Athletic de Bilbao",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Atlético de Madrid",
+     "a": "UD Almería",
+     "hg": 6,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "Sevilla FC",
+     "a": "Villarreal CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 6",
+     "h": "FC Barcelona",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 32,
+   "dates": [
+    "Apr 12",
+    "Apr 13"
+   ],
+   "matches": [
+    {
+     "d": "Apr 12",
+     "h": "Valencia CF",
+     "a": "Racing de Santander",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 12",
+     "h": "RC Recreativo de Huelva",
+     "a": "FC Barcelona",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "Getafe CF",
+     "a": "Real Zaragoza",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "Real Valladolid",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "RCD Mallorca",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "Real Betis Balompié",
+     "a": "Levante UD",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "RCD Espanyol",
+     "a": "CA Osasuna",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "RC Deportivo",
+     "a": "Athletic de Bilbao",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "Real Madrid CF",
+     "a": "Real Murcia",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 13",
+     "h": "UD Almería",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 33,
+   "dates": [
+    "Apr 19",
+    "Apr 20"
+   ],
+   "matches": [
+    {
+     "d": "Apr 19",
+     "h": "FC Barcelona",
+     "a": "RCD Espanyol",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Atlético de Madrid",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Real Zaragoza",
+     "a": "RC Recreativo de Huelva",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 19",
+     "h": "Sevilla FC",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Villarreal CF",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "CA Osasuna",
+     "a": "RC Deportivo",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Real Murcia",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 4,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Levante UD",
+     "a": "Getafe CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Racing de Santander",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "Apr 20",
+     "h": "Athletic de Bilbao",
+     "a": "Valencia CF",
+     "hg": 5,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 34,
+   "dates": [
+    "Apr 26",
+    "Apr 27"
+   ],
+   "matches": [
+    {
+     "d": "Apr 26",
+     "h": "RC Deportivo",
+     "a": "FC Barcelona",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 26",
+     "h": "Real Murcia",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Getafe CF",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "RCD Mallorca",
+     "a": "Racing de Santander",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Real Valladolid",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "RCD Espanyol",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Valencia CF",
+     "a": "CA Osasuna",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "RC Recreativo de Huelva",
+     "a": "Levante UD",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Real Betis Balompié",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "Apr 27",
+     "h": "Real Madrid CF",
+     "a": "Athletic de Bilbao",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 35,
+   "dates": [
+    "May 3",
+    "May 4"
+   ],
+   "matches": [
+    {
+     "d": "May 3",
+     "h": "Atlético de Madrid",
+     "a": "RC Recreativo de Huelva",
+     "hg": 3,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 3",
+     "h": "Real Zaragoza",
+     "a": "RC Deportivo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Racing de Santander",
+     "a": "Real Murcia",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Villarreal CF",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "UD Almería",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Sevilla FC",
+     "a": "Real Valladolid",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Levante UD",
+     "a": "RCD Espanyol",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "Athletic de Bilbao",
+     "a": "RCD Mallorca",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "FC Barcelona",
+     "a": "Valencia CF",
+     "hg": 6,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 4",
+     "h": "CA Osasuna",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 36,
+   "dates": [
+    "May 7",
+    "May 8"
+   ],
+   "matches": [
+    {
+     "d": "May 7",
+     "h": "Real Betis Balompié",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "RC Deportivo",
+     "a": "Levante UD",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "Getafe CF",
+     "a": "UD Almería",
+     "hg": 4,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "RC Recreativo de Huelva",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "RCD Mallorca",
+     "a": "CA Osasuna",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "Real Murcia",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "Racing de Santander",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "Valencia CF",
+     "a": "Real Zaragoza",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 7",
+     "h": "Real Madrid CF",
+     "a": "FC Barcelona",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "RCD Espanyol",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 37,
+   "dates": [
+    "May 8"
+   ],
+   "matches": [
+    {
+     "d": "May 8",
+     "h": "UD Almería",
+     "a": "RC Recreativo de Huelva",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Athletic de Bilbao",
+     "a": "Racing de Santander",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Atlético de Madrid",
+     "a": "RC Deportivo",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "FC Barcelona",
+     "a": "RCD Mallorca",
+     "hg": 2,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Real Betis Balompié",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Levante UD",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "CA Osasuna",
+     "a": "Real Murcia",
+     "hg": 2,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Real Valladolid",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Villarreal CF",
+     "a": "RCD Espanyol",
+     "hg": 2,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 8",
+     "h": "Real Zaragoza",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": ""
+    }
+   ]
+  },
+  {
+   "round": 38,
+   "dates": [
+    "May 17",
+    "May 18"
+   ],
+   "matches": [
+    {
+     "d": "May 17",
+     "h": "Real Murcia",
+     "a": "FC Barcelona",
+     "hg": 3,
+     "ag": 5,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "Sevilla FC",
+     "a": "Athletic de Bilbao",
+     "hg": 4,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "RC Deportivo",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "Racing de Santander",
+     "a": "CA Osasuna",
+     "hg": 1,
+     "ag": 0,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "Getafe CF",
+     "a": "Real Betis Balompié",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "RC Recreativo de Huelva",
+     "a": "Real Valladolid",
+     "hg": 1,
+     "ag": 1,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "RCD Espanyol",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 3,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "RCD Mallorca",
+     "a": "Real Zaragoza",
+     "hg": 3,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "Real Madrid CF",
+     "a": "Levante UD",
+     "hg": 5,
+     "ag": 2,
+     "sc": ""
+    },
+    {
+     "d": "May 18",
+     "h": "Valencia CF",
+     "a": "Atlético de Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": ""
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Real Madrid CF",
+   "p": 38,
+   "w": 27,
+   "d": 4,
+   "l": 7,
+   "gf": 84,
+   "ga": 36,
+   "pts": 85,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Villarreal CF",
+   "p": 38,
+   "w": 24,
+   "d": 5,
+   "l": 9,
+   "gf": 63,
+   "ga": 40,
+   "pts": 77,
+   "note": "Champions League"
+  },
+  {
+   "pos": 3,
+   "team": "FC Barcelona",
+   "p": 38,
+   "w": 19,
+   "d": 10,
+   "l": 9,
+   "gf": 76,
+   "ga": 43,
+   "pts": 67,
+   "note": "CL Qualifying"
+  },
+  {
+   "pos": 4,
+   "team": "Atlético de Madrid",
+   "p": 38,
+   "w": 19,
+   "d": 7,
+   "l": 12,
+   "gf": 66,
+   "ga": 47,
+   "pts": 64,
+   "note": "CL Qualifying"
+  },
+  {
+   "pos": 5,
+   "team": "Sevilla FC",
+   "p": 38,
+   "w": 20,
+   "d": 4,
+   "l": 14,
+   "gf": 75,
+   "ga": 49,
+   "pts": 64,
+   "note": "UEFA Cup"
+  },
+  {
+   "pos": 6,
+   "team": "Racing de Santander",
+   "p": 38,
+   "w": 17,
+   "d": 9,
+   "l": 12,
+   "gf": 42,
+   "ga": 41,
+   "pts": 60,
+   "note": "UEFA Cup"
+  },
+  {
+   "pos": 7,
+   "team": "RCD Mallorca",
+   "p": 38,
+   "w": 15,
+   "d": 14,
+   "l": 9,
+   "gf": 69,
+   "ga": 54,
+   "pts": 59,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "UD Almería",
+   "p": 38,
+   "w": 14,
+   "d": 10,
+   "l": 14,
+   "gf": 42,
+   "ga": 45,
+   "pts": 52,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "RC Deportivo",
+   "p": 38,
+   "w": 15,
+   "d": 7,
+   "l": 16,
+   "gf": 46,
+   "ga": 47,
+   "pts": 52,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Valencia CF",
+   "p": 38,
+   "w": 15,
+   "d": 6,
+   "l": 17,
+   "gf": 48,
+   "ga": 62,
+   "pts": 51,
+   "note": "UEFA Cup (Cup)"
+  },
+  {
+   "pos": 11,
+   "team": "Athletic de Bilbao",
+   "p": 38,
+   "w": 13,
+   "d": 11,
+   "l": 14,
+   "gf": 40,
+   "ga": 43,
+   "pts": 50,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "RCD Espanyol",
+   "p": 38,
+   "w": 13,
+   "d": 9,
+   "l": 16,
+   "gf": 43,
+   "ga": 53,
+   "pts": 48,
+   "note": ""
+  },
+  {
+   "pos": 13,
+   "team": "Real Betis Balompié",
+   "p": 38,
+   "w": 12,
+   "d": 11,
+   "l": 15,
+   "gf": 45,
+   "ga": 51,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 14,
+   "team": "Getafe CF",
+   "p": 38,
+   "w": 12,
+   "d": 11,
+   "l": 15,
+   "gf": 44,
+   "ga": 48,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 15,
+   "team": "Real Valladolid",
+   "p": 38,
+   "w": 11,
+   "d": 12,
+   "l": 15,
+   "gf": 42,
+   "ga": 57,
+   "pts": 45,
+   "note": ""
+  },
+  {
+   "pos": 16,
+   "team": "RC Recreativo de Huelva",
+   "p": 38,
+   "w": 11,
+   "d": 11,
+   "l": 16,
+   "gf": 40,
+   "ga": 60,
+   "pts": 44,
+   "note": ""
+  },
+  {
+   "pos": 17,
+   "team": "CA Osasuna",
+   "p": 38,
+   "w": 12,
+   "d": 7,
+   "l": 19,
+   "gf": 37,
+   "ga": 44,
+   "pts": 43,
+   "note": ""
+  },
+  {
+   "pos": 18,
+   "team": "Real Zaragoza",
+   "p": 38,
+   "w": 10,
+   "d": 12,
+   "l": 16,
+   "gf": 50,
+   "ga": 61,
+   "pts": 42,
+   "note": "Relegated"
+  },
+  {
+   "pos": 19,
+   "team": "Real Murcia",
+   "p": 38,
+   "w": 7,
+   "d": 9,
+   "l": 22,
+   "gf": 36,
+   "ga": 65,
+   "pts": 30,
+   "note": "Relegated"
+  },
+  {
+   "pos": 20,
+   "team": "Levante UD",
+   "p": 38,
+   "w": 7,
+   "d": 5,
+   "l": 26,
+   "gf": 33,
+   "ga": 75,
+   "pts": 26,
+   "note": "Relegated"
+  }
+ ]
+}
