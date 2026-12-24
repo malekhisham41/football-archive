@@ -2698,7 +2698,8 @@ def build_uefa_2002():
             x1, y1 = lsc(m["l1"]); x2, y2 = lsc(m["l2"])
             agg = re.sub(r"[a-z*]", "", m["agg"] or f"{x1+x2}-{y1+y2}")
             note = ""
-            if (m["agg"] or "").endswith("x"): note = " &#183; second leg a day earlier than scheduled"
+            if not m["agg"]: note = " &#183; the source gives no aggregate column for this tie, so it is the two legs added"
+            elif m["agg"].endswith("x"): note = " &#183; second leg a day earlier than scheduled"
             gh1, ga1 = es_scorers(m["sc1"], x1, y1)
             gh2, ga2 = es_scorers(m["sc2"], y2, x2)
             out += (f'<div class="ko-pair"><div class="ko-head"><div class="ko-n">{i:02d}</div>'

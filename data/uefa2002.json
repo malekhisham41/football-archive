@@ -5,12 +5,12 @@
   "ties": [
    {
     "h": "Cosmos",
-    "hc": "",
-    "a": "SMa",
-    "ac": "",
-    "l1": "SK Rapid Wien",
-    "l2": "Aut",
-    "agg": "0-1",
+    "hc": "SMa",
+    "a": "SK Rapid Wien",
+    "ac": "Aut",
+    "l1": "0-1",
+    "l2": "0-2",
+    "agg": "0-3",
     "sc1": "Wallner 10",
     "sc2": "Lagonikakis 28, 88"
    },
@@ -75,8 +75,8 @@
     "a": "ÍA (Akranes)",
     "ac": "Isl",
     "l1": "4-0",
-    "l2": "6-1 10-1",
-    "agg": "",
+    "l2": "6-1",
+    "agg": "10-1",
     "sc1": "Langa 62, 85, Lembi 77, Mendoza 88 pen",
     "sc2": "Lembi 26, Englebert 65, Van der Heyden 74, Verheyen 77, Mendoza 84,"
    },
@@ -405,8 +405,8 @@
     "a": "Lokomotiv Tbilisi",
     "ac": "Geo",
     "l1": "0-0",
-    "l2": "1-1 *1-1",
-    "agg": "",
+    "l2": "1-1",
+    "agg": "*1-1",
     "sc1": "Zahra 14; Anchabadze 87",
     "sc2": ""
    },
@@ -534,7 +534,7 @@
     "ac": "Sco",
     "l1": "2-0",
     "l2": "2-3",
-    "agg": "4-3 aet",
+    "agg": "4-3",
     "sc1": "Tsartas 55 pen, Nikolaidis 68",
     "sc2": "Tsartas 92, 104; Luna 52, 83, Zitelli 115"
    },
@@ -742,8 +742,8 @@
     "a": "IF Elfsborg (Borås)",
     "ac": "Swe",
     "l1": "4-1",
-    "l2": "6-1 10-2",
-    "agg": "",
+    "l2": "6-1",
+    "agg": "10-2",
     "sc1": "Karwan 23, Vukovic 59, Kucharski 72, 80; Klärström 42",
     "sc2": "Yahaya 35, Sokolowski 54, 90, Wroblewski 66, Kucharski 77, Kielbowicz 90"
    },
@@ -1450,7 +1450,7 @@
     "ac": "Ita",
     "l1": "0-1",
     "l2": "1-0",
-    "agg": "1-1x 2-3p",
+    "agg": "1-1x",
     "sc1": "José Mari 29",
     "sc2": "Luijpers 69"
    },
