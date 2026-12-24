@@ -2044,8 +2044,113 @@
  "groups": [
   {
    "name": "Group A",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Ajax",
+     "hs": 0,
+     "a": "FC Timisoara",
+     "as_": 0
+    },
+    {
+     "date": "Sep 17",
+     "h": "Dinamo Zagreb",
+     "hs": 0,
+     "a": "RSC Anderlecht",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "RSC Anderlecht",
+     "hs": 1,
+     "a": "Ajax",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "FC Timisoara",
+     "hs": 0,
+     "a": "Dinamo Zagreb",
+     "as_": 3
+    },
+    {
+     "date": "Oct 22",
+     "h": "Ajax",
+     "hs": 2,
+     "a": "Dinamo Zagreb",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "FC Timisoara",
+     "hs": 0,
+     "a": "RSC Anderlecht",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "RSC Anderlecht",
+     "hs": 3,
+     "a": "FC Timisoara",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Dinamo Zagreb",
+     "hs": 0,
+     "a": "Ajax",
+     "as_": 2
+    },
+    {
+     "date": "Dec  2",
+     "h": "RSC Anderlecht",
+     "hs": 0,
+     "a": "Dinamo Zagreb",
+     "as_": 1
+    },
+    {
+     "date": "Dec  2",
+     "h": "FC Timisoara",
+     "hs": 1,
+     "a": "Ajax",
+     "as_": 2
+    },
+    {
+     "date": "Dec 17",
+     "h": "Ajax",
+     "hs": 1,
+     "a": "RSC Anderlecht",
+     "as_": 3
+    },
+    {
+     "date": "Dec 17",
+     "h": "Dinamo Zagreb",
+     "hs": 1,
+     "a": "FC Timisoara",
+     "as_": 2
+    }
+   ],
    "table": [
+    {
+     "team": "RSC Anderlecht",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 4,
+     "pts": 11
+    },
+    {
+     "team": "Ajax",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 6,
+     "pts": 11
+    },
     {
      "team": "Dinamo Zagreb",
      "p": 6,
@@ -2071,7 +2176,92 @@
   },
   {
    "name": "Group B",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Genoa",
+     "hs": 2,
+     "a": "SK Slavia Praha",
+     "as_": 0
+    },
+    {
+     "date": "Sep 17",
+     "h": "Lille OSC",
+     "hs": 1,
+     "a": "Valencia CF",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "SK Slavia Praha",
+     "hs": 1,
+     "a": "Lille OSC",
+     "as_": 5
+    },
+    {
+     "date": "Oct  1",
+     "h": "Valencia CF",
+     "hs": 3,
+     "a": "Genoa",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "Lille OSC",
+     "hs": 3,
+     "a": "Genoa",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Valencia CF",
+     "hs": 1,
+     "a": "SK Slavia Praha",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Genoa",
+     "hs": 3,
+     "a": "Lille OSC",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "SK Slavia Praha",
+     "hs": 2,
+     "a": "Valencia CF",
+     "as_": 2
+    },
+    {
+     "date": "Dec  2",
+     "h": "SK Slavia Praha",
+     "hs": 0,
+     "a": "Genoa",
+     "as_": 0
+    },
+    {
+     "date": "Dec  2",
+     "h": "Valencia CF",
+     "hs": 3,
+     "a": "Lille OSC",
+     "as_": 1
+    },
+    {
+     "date": "Dec 17",
+     "h": "Genoa",
+     "hs": 1,
+     "a": "Valencia CF",
+     "as_": 2
+    },
+    {
+     "date": "Dec 17",
+     "h": "Lille OSC",
+     "hs": 3,
+     "a": "SK Slavia Praha",
+     "as_": 1
+    }
+   ],
    "table": [
     {
      "team": "Valencia CF",
@@ -2118,7 +2308,92 @@
   },
   {
    "name": "Group C",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Hapoel Tel-Aviv",
+     "hs": 2,
+     "a": "Celtic (Glasgow)",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "SK Rapid Wien",
+     "hs": 3,
+     "a": "Hamburger SV",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Celtic (Glasgow)",
+     "hs": 1,
+     "a": "SK Rapid Wien",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Hamburger SV",
+     "hs": 4,
+     "a": "Hapoel Tel-Aviv",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "Celtic (Glasgow)",
+     "hs": 0,
+     "a": "Hamburger SV",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Hapoel Tel-Aviv",
+     "hs": 5,
+     "a": "SK Rapid Wien",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Hamburger SV",
+     "hs": 0,
+     "a": "Celtic (Glasgow)",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "SK Rapid Wien",
+     "hs": 0,
+     "a": "Hapoel Tel-Aviv",
+     "as_": 3
+    },
+    {
+     "date": "Dec  2",
+     "h": "Celtic (Glasgow)",
+     "hs": 2,
+     "a": "Hapoel Tel-Aviv",
+     "as_": 0
+    },
+    {
+     "date": "Dec  2",
+     "h": "Hamburger SV",
+     "hs": 2,
+     "a": "SK Rapid Wien",
+     "as_": 0
+    },
+    {
+     "date": "Dec 17",
+     "h": "Hapoel Tel-Aviv",
+     "hs": 1,
+     "a": "Hamburger SV",
+     "as_": 0
+    },
+    {
+     "date": "Dec 17",
+     "h": "SK Rapid Wien",
+     "hs": 3,
+     "a": "Celtic (Glasgow)",
+     "as_": 3
+    }
+   ],
    "table": [
     {
      "team": "Hapoel Tel-Aviv",
@@ -2165,7 +2440,92 @@
   },
   {
    "name": "Group D",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Hertha BSC (Berlin)",
+     "hs": 1,
+     "a": "FK Ventspils",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "Heerenveen",
+     "hs": 2,
+     "a": "Sporting CP (Lisboa)",
+     "as_": 3
+    },
+    {
+     "date": "Oct  1",
+     "h": "FK Ventspils",
+     "hs": 0,
+     "a": "Heerenveen",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Sporting CP (Lisboa)",
+     "hs": 1,
+     "a": "Hertha BSC (Berlin)",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "FK Ventspils",
+     "hs": 1,
+     "a": "Sporting CP (Lisboa)",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "Hertha BSC (Berlin)",
+     "hs": 0,
+     "a": "Heerenveen",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Heerenveen",
+     "hs": 2,
+     "a": "Hertha BSC (Berlin)",
+     "as_": 3
+    },
+    {
+     "date": "Nov  5",
+     "h": "Sporting CP (Lisboa)",
+     "hs": 1,
+     "a": "FK Ventspils",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "FK Ventspils",
+     "hs": 0,
+     "a": "Hertha BSC (Berlin)",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "Sporting CP (Lisboa)",
+     "hs": 1,
+     "a": "Heerenveen",
+     "as_": 1
+    },
+    {
+     "date": "Dec 16",
+     "h": "Hertha BSC (Berlin)",
+     "hs": 1,
+     "a": "Sporting CP (Lisboa)",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "Heerenveen",
+     "hs": 5,
+     "a": "FK Ventspils",
+     "as_": 0
+    }
+   ],
    "table": [
     {
      "team": "Sporting CP (Lisboa)",
@@ -2212,7 +2572,92 @@
   },
   {
    "name": "Group E",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "CSKA (Sofia)",
+     "hs": 1,
+     "a": "Fulham",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "FC Basel",
+     "hs": 2,
+     "a": "AS Roma",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "AS Roma",
+     "hs": 2,
+     "a": "CSKA (Sofia)",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Fulham",
+     "hs": 1,
+     "a": "FC Basel",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "CSKA (Sofia)",
+     "hs": 0,
+     "a": "FC Basel",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "Fulham",
+     "hs": 1,
+     "a": "AS Roma",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "AS Roma",
+     "hs": 2,
+     "a": "Fulham",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "FC Basel",
+     "hs": 3,
+     "a": "CSKA (Sofia)",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "AS Roma",
+     "hs": 2,
+     "a": "FC Basel",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "Fulham",
+     "hs": 1,
+     "a": "CSKA (Sofia)",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "CSKA (Sofia)",
+     "hs": 0,
+     "a": "AS Roma",
+     "as_": 3
+    },
+    {
+     "date": "Dec 16",
+     "h": "FC Basel",
+     "hs": 2,
+     "a": "Fulham",
+     "as_": 3
+    }
+   ],
    "table": [
     {
      "team": "AS Roma",
@@ -2259,7 +2704,92 @@
   },
   {
    "name": "Group F",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Panathinaikos",
+     "hs": 1,
+     "a": "Galatasaray SK",
+     "as_": 3
+    },
+    {
+     "date": "Sep 17",
+     "h": "SK Sturm Graz",
+     "hs": 0,
+     "a": "Dinamo Bucuresti",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Dinamo Bucuresti",
+     "hs": 0,
+     "a": "Panathinaikos",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Galatasaray SK",
+     "hs": 1,
+     "a": "SK Sturm Graz",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Galatasaray SK",
+     "hs": 4,
+     "a": "Dinamo Bucuresti",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Panathinaikos",
+     "hs": 1,
+     "a": "SK Sturm Graz",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Dinamo Bucuresti",
+     "hs": 0,
+     "a": "Galatasaray SK",
+     "as_": 3
+    },
+    {
+     "date": "Nov  5",
+     "h": "SK Sturm Graz",
+     "hs": 0,
+     "a": "Panathinaikos",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "Dinamo Bucuresti",
+     "hs": 2,
+     "a": "SK Sturm Graz",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "Galatasaray SK",
+     "hs": 1,
+     "a": "Panathinaikos",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "Panathinaikos",
+     "hs": 3,
+     "a": "Dinamo Bucuresti",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "SK Sturm Graz",
+     "hs": 1,
+     "a": "Galatasaray SK",
+     "as_": 0
+    }
+   ],
    "table": [
     {
      "team": "Galatasaray SK",
@@ -2306,7 +2836,92 @@
   },
   {
    "name": "Group G",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Lazio",
+     "hs": 1,
+     "a": "Red Bull Salzburg",
+     "as_": 2
+    },
+    {
+     "date": "Sep 17",
+     "h": "Villarreal CF",
+     "hs": 1,
+     "a": "Levski Sofia",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Levski Sofia",
+     "hs": 0,
+     "a": "Lazio",
+     "as_": 4
+    },
+    {
+     "date": "Oct  1",
+     "h": "Red Bull Salzburg",
+     "hs": 2,
+     "a": "Villarreal CF",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Lazio",
+     "hs": 2,
+     "a": "Villarreal CF",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Red Bull Salzburg",
+     "hs": 1,
+     "a": "Levski Sofia",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Levski Sofia",
+     "hs": 0,
+     "a": "Red Bull Salzburg",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Villarreal CF",
+     "hs": 4,
+     "a": "Lazio",
+     "as_": 1
+    },
+    {
+     "date": "Dec  2",
+     "h": "Levski Sofia",
+     "hs": 0,
+     "a": "Villarreal CF",
+     "as_": 2
+    },
+    {
+     "date": "Dec  2",
+     "h": "Red Bull Salzburg",
+     "hs": 2,
+     "a": "Lazio",
+     "as_": 1
+    },
+    {
+     "date": "Dec 17",
+     "h": "Lazio",
+     "hs": 0,
+     "a": "Levski Sofia",
+     "as_": 1
+    },
+    {
+     "date": "Dec 17",
+     "h": "Villarreal CF",
+     "hs": 0,
+     "a": "Red Bull Salzburg",
+     "as_": 1
+    }
+   ],
    "table": [
     {
      "team": "Red Bull Salzburg",
@@ -2353,7 +2968,92 @@
   },
   {
    "name": "Group H",
-   "matches": [],
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Fenerbahçe SK (Istanbul)",
+     "hs": 1,
+     "a": "FC Twente (Enschede)",
+     "as_": 2
+    },
+    {
+     "date": "Sep 17",
+     "h": "Steaua Bucuresti",
+     "hs": 0,
+     "a": "Sheriff Tiraspol",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "FC Twente (Enschede)",
+     "hs": 0,
+     "a": "Steaua Bucuresti",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Sheriff Tiraspol",
+     "hs": 0,
+     "a": "Fenerbahçe SK (Istanbul)",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Sheriff Tiraspol",
+     "hs": 2,
+     "a": "FC Twente (Enschede)",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Steaua Bucuresti",
+     "hs": 0,
+     "a": "Fenerbahçe SK (Istanbul)",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "FC Twente (Enschede)",
+     "hs": 2,
+     "a": "Sheriff Tiraspol",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Fenerbahçe SK (Istanbul)",
+     "hs": 3,
+     "a": "Steaua Bucuresti",
+     "as_": 1
+    },
+    {
+     "date": "Dec  2",
+     "h": "FC Twente (Enschede)",
+     "hs": 0,
+     "a": "Fenerbahçe SK (Istanbul)",
+     "as_": 1
+    },
+    {
+     "date": "Dec  2",
+     "h": "Sheriff Tiraspol",
+     "hs": 1,
+     "a": "Steaua Bucuresti",
+     "as_": 1
+    },
+    {
+     "date": "Dec 17",
+     "h": "Fenerbahçe SK (Istanbul)",
+     "hs": 1,
+     "a": "Sheriff Tiraspol",
+     "as_": 0
+    },
+    {
+     "date": "Dec 17",
+     "h": "Steaua Bucuresti",
+     "hs": 1,
+     "a": "FC Twente (Enschede)",
+     "as_": 1
+    }
+   ],
    "table": [
     {
      "team": "Fenerbahçe SK (Istanbul)",
@@ -2394,7 +3094,99 @@
      "gf": 3,
      "ga": 6,
      "pts": 4
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group I",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "SL Benfica (Lisboa)",
+     "hs": 2,
+     "a": "BATE Barysau",
+     "as_": 0
     },
+    {
+     "date": "Sep 17",
+     "h": "Everton",
+     "hs": 4,
+     "a": "AEK (Athinai)",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "AEK (Athinai)",
+     "hs": 1,
+     "a": "SL Benfica (Lisboa)",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "BATE Barysau",
+     "hs": 1,
+     "a": "Everton",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "BATE Barysau",
+     "hs": 2,
+     "a": "AEK (Athinai)",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "SL Benfica (Lisboa)",
+     "hs": 5,
+     "a": "Everton",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "AEK (Athinai)",
+     "hs": 2,
+     "a": "BATE Barysau",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "Everton",
+     "hs": 0,
+     "a": "SL Benfica (Lisboa)",
+     "as_": 2
+    },
+    {
+     "date": "Dec  2",
+     "h": "AEK (Athinai)",
+     "hs": 0,
+     "a": "Everton",
+     "as_": 1
+    },
+    {
+     "date": "Dec  2",
+     "h": "BATE Barysau",
+     "hs": 1,
+     "a": "SL Benfica (Lisboa)",
+     "as_": 2
+    },
+    {
+     "date": "Dec 17",
+     "h": "SL Benfica (Lisboa)",
+     "hs": 2,
+     "a": "AEK (Athinai)",
+     "as_": 1
+    },
+    {
+     "date": "Dec 17",
+     "h": "Everton",
+     "hs": 0,
+     "a": "BATE Barysau",
+     "as_": 1
+    }
+   ],
+   "table": [
     {
      "team": "SL Benfica (Lisboa)",
      "p": 6,
@@ -2434,7 +3226,99 @@
      "gf": 5,
      "ga": 11,
      "pts": 4
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group J",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Club Brugge KV",
+     "hs": 1,
+     "a": "Shakhtar Donetsk",
+     "as_": 4
     },
+    {
+     "date": "Sep 17",
+     "h": "Partizan (Beograd)",
+     "hs": 2,
+     "a": "Toulouse FC",
+     "as_": 3
+    },
+    {
+     "date": "Oct  1",
+     "h": "Shakhtar Donetsk",
+     "hs": 4,
+     "a": "Partizan (Beograd)",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Toulouse FC",
+     "hs": 2,
+     "a": "Club Brugge KV",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "Club Brugge KV",
+     "hs": 2,
+     "a": "Partizan (Beograd)",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Shakhtar Donetsk",
+     "hs": 4,
+     "a": "Toulouse FC",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Partizan (Beograd)",
+     "hs": 2,
+     "a": "Club Brugge KV",
+     "as_": 4
+    },
+    {
+     "date": "Nov  5",
+     "h": "Toulouse FC",
+     "hs": 0,
+     "a": "Shakhtar Donetsk",
+     "as_": 2
+    },
+    {
+     "date": "Dec  3",
+     "h": "Shakhtar Donetsk",
+     "hs": 0,
+     "a": "Club Brugge KV",
+     "as_": 0
+    },
+    {
+     "date": "Dec  3",
+     "h": "Toulouse FC",
+     "hs": 1,
+     "a": "Partizan (Beograd)",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "Club Brugge KV",
+     "hs": 1,
+     "a": "Toulouse FC",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "Partizan (Beograd)",
+     "hs": 1,
+     "a": "Shakhtar Donetsk",
+     "as_": 0
+    }
+   ],
+   "table": [
     {
      "team": "Shakhtar Donetsk",
      "p": 6,
@@ -2474,7 +3358,99 @@
      "gf": 6,
      "ga": 14,
      "pts": 3
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group K",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "CFR 1907 Cluj",
+     "hs": 2,
+     "a": "FC København",
+     "as_": 0
     },
+    {
+     "date": "Sep 17",
+     "h": "AC Sparta Praha",
+     "hs": 2,
+     "a": "PSV (Eindhoven)",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "FC København",
+     "hs": 1,
+     "a": "AC Sparta Praha",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "PSV (Eindhoven)",
+     "hs": 1,
+     "a": "CFR 1907 Cluj",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "PSV (Eindhoven)",
+     "hs": 1,
+     "a": "FC København",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "AC Sparta Praha",
+     "hs": 2,
+     "a": "CFR 1907 Cluj",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "CFR 1907 Cluj",
+     "hs": 2,
+     "a": "AC Sparta Praha",
+     "as_": 3
+    },
+    {
+     "date": "Nov  5",
+     "h": "FC København",
+     "hs": 1,
+     "a": "PSV (Eindhoven)",
+     "as_": 1
+    },
+    {
+     "date": "Dec  3",
+     "h": "FC København",
+     "hs": 2,
+     "a": "CFR 1907 Cluj",
+     "as_": 0
+    },
+    {
+     "date": "Dec  3",
+     "h": "PSV (Eindhoven)",
+     "hs": 1,
+     "a": "AC Sparta Praha",
+     "as_": 0
+    },
+    {
+     "date": "Dec 16",
+     "h": "CFR 1907 Cluj",
+     "hs": 0,
+     "a": "PSV (Eindhoven)",
+     "as_": 2
+    },
+    {
+     "date": "Dec 16",
+     "h": "AC Sparta Praha",
+     "hs": 0,
+     "a": "FC København",
+     "as_": 3
+    }
+   ],
+   "table": [
     {
      "team": "PSV (Eindhoven)",
      "p": 6,
@@ -2514,7 +3490,99 @@
      "gf": 4,
      "ga": 10,
      "pts": 3
+    }
+   ],
+   "in_table": true
+  },
+  {
+   "name": "Group L",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Athletic Bilbao",
+     "hs": 3,
+     "a": "FK Austria Wien",
+     "as_": 0
     },
+    {
+     "date": "Sep 17",
+     "h": "CD Nacional (Funchal)",
+     "hs": 2,
+     "a": "Werder Bremen",
+     "as_": 3
+    },
+    {
+     "date": "Oct  1",
+     "h": "FK Austria Wien",
+     "hs": 1,
+     "a": "CD Nacional (Funchal)",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Werder Bremen",
+     "hs": 3,
+     "a": "Athletic Bilbao",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Athletic Bilbao",
+     "hs": 2,
+     "a": "CD Nacional (Funchal)",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "FK Austria Wien",
+     "hs": 2,
+     "a": "Werder Bremen",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "CD Nacional (Funchal)",
+     "hs": 1,
+     "a": "Athletic Bilbao",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Werder Bremen",
+     "hs": 2,
+     "a": "FK Austria Wien",
+     "as_": 0
+    },
+    {
+     "date": "Dec  3",
+     "h": "FK Austria Wien",
+     "hs": 0,
+     "a": "Athletic Bilbao",
+     "as_": 3
+    },
+    {
+     "date": "Dec  3",
+     "h": "Werder Bremen",
+     "hs": 4,
+     "a": "CD Nacional (Funchal)",
+     "as_": 1
+    },
+    {
+     "date": "Dec 16",
+     "h": "Athletic Bilbao",
+     "hs": 0,
+     "a": "Werder Bremen",
+     "as_": 3
+    },
+    {
+     "date": "Dec 16",
+     "h": "CD Nacional (Funchal)",
+     "hs": 5,
+     "a": "FK Austria Wien",
+     "as_": 1
+    }
+   ],
+   "table": [
     {
      "team": "Werder Bremen",
      "p": 6,

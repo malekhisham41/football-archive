@@ -5,7 +5,7 @@ start = next(k for k, l in enumerate(lines) if l.strip() == 'Europa League 2009/
 stop = next(k for k, l in enumerate(lines) if k > start and l.strip().startswith('Final (May 12'))
 seg = lines[start:stop]
 
-RND = re.compile(r'^(First Qualifying Phase|Second Qualifying Phase|Third Qualifying Phase|Play-off Round|First Round|Intermediate Round|1/8 Finals|Quarter-Finals|Semi-Finals|Final)\s*(?:\((.*)\))?\s*$')
+RND = re.compile(r'^(First Qualifying Phase|Second Qualifying Phase|Third Qualifying Phase|First Round|Intermediate Round|1/8 Finals|Quarter-Finals|Semi-Finals|Final)\s*(?:\((.*)\))?\s*$')
 CODE = re.compile(r'^[A-Za-z]{3}$')
 SCORE = re.compile(r'\*?\d+-\d+[a-z*]*')
 
@@ -40,14 +40,14 @@ while i < len(seg):
         rounds.append(cur)
         i += 1
         continue
-    gm = re.match(r'^Group ([A-H])$', t)
+    gm = re.match(r'^Group ([A-L])$', t)
     if gm:
         groups.append({'name': 'Group ' + gm.group(1), 'matches': [], 'table': []})
         cur = None
         i += 1
         continue
     if groups and cur is None:
-        mm = re.match(r'^(\S.*?)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*$', t)
+        mm = re.match(r'^(\S.*?)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)(?:\s+\[.*\])?\s*$', t)
         if mm:
             groups[-1]['in_table'] = True
             groups[-1]['table'].append({'team': mm.group(1).strip(), 'p': int(mm.group(2)), 'w': int(mm.group(3)),
@@ -55,10 +55,10 @@ while i < len(seg):
                                         'ga': int(mm.group(7)), 'pts': int(mm.group(8))})
             i += 1
             continue
-        mg = re.match(r'^([A-Z][a-z]{2}\s+\d{1,2}):\s*(\S.*?)\s{2,}(\d+)\s{2,}(\S.*?)\s{2,}(\d+)[a-z*]?\s*$', t)
+        mg = re.match(r'^([A-Z][a-z]{2}\s+\d{1,2}):\s*(\S.*?)\s+\((\d)\)\s+(\d+)\s+(\S.*?)\s+\((\d)\)\s+(\d+)[a-z*]?\s*$', t)
         if mg:
             groups[-1]['matches'].append({'date': (mg.group(1) or '').strip(), 'h': mg.group(2).strip(),
-                                          'hs': int(mg.group(3)), 'a': mg.group(4).strip(), 'as_': int(mg.group(5))})
+                                          'hs': int(mg.group(4)), 'a': mg.group(5).strip(), 'as_': int(mg.group(7))})
             i += 1
             continue
     if cur is not None and len(re.findall(r'\d+-\d+', t)) >= 2:
