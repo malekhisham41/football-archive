@@ -42,42 +42,48 @@
     "hs": 4,
     "as_": 0,
     "a": "Madagascar",
-    "sc": "Henri Antchouet 38, Daniel Cousin 70pen, Chiva Star Nzigou 76, 82"
+    "sc": "Henri Antchouet 38, Daniel Cousin 70pen, Chiva Star Nzigou 76, 82",
+    "note": ""
    },
    {
     "h": "IVORY COAST",
     "hs": 5,
     "as_": 0,
     "a": "Gabon",
-    "sc": "Kolo Touré 11, Arouna Koné 22, 55, 70, Aruna Dindane 32"
+    "sc": "Kolo Touré 11, Arouna Koné 22, 55, 70, Aruna Dindane 32",
+    "note": ""
    },
    {
     "h": "Madagascar",
     "hs": 0,
     "as_": 3,
     "a": "IVORY COAST",
-    "sc": "Gohouri Steve 28, Aruna Dindane 35, Diane Amara 81"
+    "sc": "Gohouri Steve 28, Aruna Dindane 35, Diane Amara 81",
+    "note": ""
    },
    {
     "h": "IVORY COAST",
     "hs": 5,
     "as_": 0,
     "a": "Madagascar",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Madagascar",
     "hs": 0,
     "as_": 2,
     "a": "Gabon",
-    "sc": "Akiremy Owondo Stéphane 25, Meye Roguy 87"
+    "sc": "Akiremy Owondo Stéphane 25, Meye Roguy 87",
+    "note": ""
    },
    {
     "h": "Gabon",
     "hs": 0,
     "as_": 0,
     "a": "IVORY COAST",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": [
@@ -141,84 +147,96 @@
     "hs": 4,
     "as_": 1,
     "a": "Burundi",
-    "sc": "Mohammed Zidan 5, Hosni Abd Rabbou 28, Mohammed Abutreika 39,"
+    "sc": "Mohammed Zidan 5, Hosni Abd Rabbou 28, Mohammed Abutreika 39,",
+    "note": ""
    },
    {
     "h": "Mauritania",
     "hs": 4,
     "as_": 0,
     "a": "Botswana",
-    "sc": "Saidou M'Bodj 2, Karamoko Moussa 10, 23, Yohan Langlet 31"
+    "sc": "Saidou M'Bodj 2, Karamoko Moussa 10, 23, Yohan Langlet 31",
+    "note": ""
    },
    {
     "h": "Botswana",
     "hs": 0,
     "as_": 0,
     "a": "EGYPT",
-    "sc": "Oct 8"
+    "sc": "Oct 8",
+    "note": ""
    },
    {
     "h": "Burundi",
     "hs": 3,
     "as_": 1,
     "a": "Mauritania",
-    "sc": "Yamin Selemani 3, 30, Henry Mbazumutima 44; Buha Ibrahim 7"
+    "sc": "Yamin Selemani 3, 30, Henry Mbazumutima 44; Buha Ibrahim 7",
+    "note": ""
    },
    {
     "h": "EGYPT",
     "hs": 3,
     "as_": 0,
     "a": "Mauritania",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Botswana",
     "hs": 1,
     "as_": 0,
     "a": "Burundi",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Mauritania",
     "hs": 1,
     "as_": 1,
     "a": "EGYPT",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Burundi",
     "hs": 1,
     "as_": 0,
-    "a": "Botswana                 [in Kigali]",
-    "sc": ""
+    "a": "Botswana",
+    "sc": "",
+    "note": "in Kigali"
    },
    {
     "h": "Botswana",
     "hs": 2,
     "as_": 1,
     "a": "Mauritania",
-    "sc": "Sep 9"
+    "sc": "Sep 9",
+    "note": ""
    },
    {
     "h": "Burundi",
     "hs": 0,
     "as_": 0,
-    "a": "Egypt                    [in Kigali]",
-    "sc": ""
+    "a": "EGYPT",
+    "sc": "",
+    "note": "in Kigali"
    },
    {
     "h": "EGYPT",
     "hs": 1,
     "as_": 0,
     "a": "Botswana",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Mauritania",
     "hs": 2,
     "as_": 1,
     "a": "Burundi",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -277,84 +295,96 @@
     "hs": 3,
     "as_": 0,
     "a": "Lesotho",
-    "sc": "Godfrey Massa 28, 40, David Obua 58pen"
+    "sc": "Godfrey Massa 28, 40, David Obua 58pen",
+    "note": ""
    },
    {
     "h": "NIGERIA",
     "hs": 2,
     "as_": 0,
     "a": "Niger",
-    "sc": "Yakubu Aiyegbeni 27, Christian Obodo 60"
+    "sc": "Yakubu Aiyegbeni 27, Christian Obodo 60",
+    "note": ""
    },
    {
     "h": "Lesotho",
     "hs": 0,
     "as_": 1,
     "a": "NIGERIA",
-    "sc": "Yakubu Aiyegbeni 48"
+    "sc": "Yakubu Aiyegbeni 48",
+    "note": ""
    },
    {
     "h": "Niger",
     "hs": 0,
     "as_": 0,
     "a": "Uganda",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "NIGERIA",
     "hs": 1,
     "as_": 0,
     "a": "Uganda",
-    "sc": "Mar 24"
+    "sc": "Mar 24",
+    "note": ""
    },
    {
     "h": "Lesotho",
     "hs": 3,
     "as_": 1,
     "a": "Niger",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Uganda",
     "hs": 2,
     "as_": 1,
     "a": "NIGERIA",
-    "sc": "Jun 3"
+    "sc": "Jun 3",
+    "note": ""
    },
    {
     "h": "Niger",
     "hs": 2,
     "as_": 0,
     "a": "Lesotho",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Niger",
     "hs": 1,
     "as_": 3,
     "a": "NIGERIA",
-    "sc": "Jun 19"
+    "sc": "Jun 19",
+    "note": ""
    },
    {
     "h": "Lesotho",
     "hs": 0,
     "as_": 0,
     "a": "Uganda",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "NIGERIA",
     "hs": 2,
     "as_": 0,
     "a": "Lesotho",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Uganda",
     "hs": 3,
     "as_": 1,
     "a": "Niger",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -413,84 +443,96 @@
     "hs": 3,
     "as_": 0,
     "a": "Seychelles",
-    "sc": "Badr Aldeen Galag 20, Haitham Kamal Tambal 77pen, 90"
+    "sc": "Badr Aldeen Galag 20, Haitham Kamal Tambal 77pen, 90",
+    "note": ""
    },
    {
     "h": "Mauritius",
     "hs": 0,
     "as_": 0,
     "a": "TUNISIA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Seychelles",
     "hs": 2,
     "as_": 1,
     "a": "Mauritius",
-    "sc": "Wilnes Brutus 22, 81; Kervin Godon 50"
+    "sc": "Wilnes Brutus 22, 81; Kervin Godon 50",
+    "note": ""
    },
    {
     "h": "TUNISIA",
     "hs": 1,
     "as_": 0,
     "a": "SUDAN",
-    "sc": "Richard Lado 79og"
+    "sc": "Richard Lado 79og",
+    "note": ""
    },
    {
     "h": "Seychelles",
     "hs": 0,
     "as_": 3,
     "a": "TUNISIA",
-    "sc": "Issam Jemaa 13, 76, 80 Mar 25"
+    "sc": "Issam Jemaa 13, 76, 80 Mar 25",
+    "note": ""
    },
    {
     "h": "Mauritius",
     "hs": 1,
     "as_": 2,
     "a": "SUDAN",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "SUDAN",
     "hs": 3,
     "as_": 0,
     "a": "Mauritius",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "TUNISIA",
     "hs": 4,
     "as_": 0,
     "a": "Seychelles",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Seychelles",
     "hs": 0,
     "as_": 2,
     "a": "SUDAN",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "TUNISIA",
     "hs": 2,
     "as_": 0,
     "a": "Mauritius",
-    "sc": "Issam Jemaa 44, Nafti 50"
+    "sc": "Issam Jemaa 44, Nafti 50",
+    "note": ""
    },
    {
     "h": "Mauritius",
     "hs": 1,
     "as_": 1,
     "a": "Seychelles",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "SUDAN",
     "hs": 3,
     "as_": 2,
     "a": "TUNISIA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -549,84 +591,96 @@
     "hs": 0,
     "as_": 3,
     "a": "CAMEROON",
-    "sc": "Guy Feutchine 55, Geremi Njitap 62, Landry Nguemo 84"
+    "sc": "Guy Feutchine 55, Geremi Njitap 62, Landry Nguemo 84",
+    "note": ""
    },
    {
-    "h": "Equatorial Guinea",
+    "h": "Eq. Guinea",
     "hs": 2,
     "as_": 1,
     "a": "Liberia",
-    "sc": "Juan Ramon Epitie 24, Rodolfo Bodipo 88; Zah Kringar 35"
+    "sc": "Juan Ramon Epitie 24, Rodolfo Bodipo 88; Zah Kringar 35",
+    "note": ""
    },
    {
     "h": "CAMEROON",
     "hs": 3,
     "as_": 0,
-    "a": "Equatorial Guinea",
-    "sc": "Mohamadou Idrissou 72, 89, Achille Webo 80 Oct 8"
+    "a": "Eq. Guinea",
+    "sc": "Mohamadou Idrissou 72, 89, Achille Webo 80 Oct 8",
+    "note": ""
    },
    {
     "h": "Liberia",
     "hs": 3,
     "as_": 2,
     "a": "Rwanda",
-    "sc": "Francis Doe 24, Oliver Makor 68, Dioh Williams 76;"
+    "sc": "Francis Doe 24, Oliver Makor 68, Dioh Williams 76;",
+    "note": ""
    },
    {
     "h": "CAMEROON",
     "hs": 3,
     "as_": 1,
     "a": "Liberia",
-    "sc": "Mar 25"
+    "sc": "Mar 25",
+    "note": ""
    },
    {
-    "h": "Equatorial Guinea",
+    "h": "Eq. Guinea",
     "hs": 3,
     "as_": 1,
     "a": "Rwanda",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Rwanda",
     "hs": 2,
     "as_": 0,
-    "a": "Equatorial Guinea",
-    "sc": "Jun 3"
+    "a": "Eq. Guinea",
+    "sc": "Jun 3",
+    "note": ""
    },
    {
     "h": "Liberia",
     "hs": 1,
     "as_": 2,
     "a": "CAMEROON",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "CAMEROON",
     "hs": 2,
     "as_": 1,
     "a": "Rwanda",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Liberia",
     "hs": 0,
     "as_": 0,
-    "a": "Equatorial Guinea",
-    "sc": ""
+    "a": "Eq. Guinea",
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Rwanda",
     "hs": 4,
     "as_": 0,
     "a": "Liberia",
-    "sc": "Sep 9"
+    "sc": "Sep 9",
+    "note": ""
    },
    {
-    "h": "Equatorial Guinea",
+    "h": "Eq. Guinea",
     "hs": 1,
     "as_": 0,
     "a": "CAMEROON",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -685,84 +739,96 @@
     "hs": 1,
     "as_": 2,
     "a": "Eritrea",
-    "sc": "Robert Mambo 64; Arnold Origi 59og, Yednekachew Shimanugus 67 Sep 3"
+    "sc": "Robert Mambo 64; Arnold Origi 59og, Yednekachew Shimanugus 67 Sep 3",
+    "note": ""
    },
    {
     "h": "Swaziland",
     "hs": 0,
     "as_": 2,
     "a": "ANGOLA",
-    "sc": "Joao 'Jamba' Pereira 21, Manuel 'Loco' Cange 80"
+    "sc": "Joao 'Jamba' Pereira 21, Manuel 'Loco' Cange 80",
+    "note": ""
    },
    {
     "h": "Eritrea",
     "hs": 0,
     "as_": 0,
     "a": "Swaziland",
-    "sc": "Oct 8"
+    "sc": "Oct 8",
+    "note": ""
    },
    {
     "h": "ANGOLA",
     "hs": 3,
     "as_": 1,
     "a": "Kenya",
-    "sc": "Flavio Amado 27, 68, Mateus 60; Boniface Abani 81"
+    "sc": "Flavio Amado 27, 68, Mateus 60; Boniface Abani 81",
+    "note": ""
    },
    {
     "h": "Kenya",
     "hs": 2,
     "as_": 0,
     "a": "Swaziland",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "ANGOLA",
     "hs": 6,
     "as_": 1,
     "a": "Eritrea",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Eritrea",
     "hs": 1,
     "as_": 1,
     "a": "ANGOLA",
-    "sc": "Jun 3"
+    "sc": "Jun 3",
+    "note": ""
    },
    {
     "h": "Swaziland",
     "hs": 0,
     "as_": 0,
     "a": "Kenya",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Eritrea",
     "hs": 1,
     "as_": 0,
     "a": "Kenya",
-    "sc": "Jun 17"
+    "sc": "Jun 17",
+    "note": ""
    },
    {
     "h": "ANGOLA",
     "hs": 3,
     "as_": 0,
     "a": "Swaziland",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Kenya",
     "hs": 2,
     "as_": 1,
     "a": "ANGOLA",
-    "sc": "Sep 9"
+    "sc": "Sep 9",
+    "note": ""
    },
    {
     "h": "Swaziland",
     "hs": 0,
     "as_": 0,
     "a": "Eritrea",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -821,84 +887,96 @@
     "hs": 2,
     "as_": 1,
     "a": "Burkina Faso",
-    "sc": "Harouna Bamogo 27og, Nizar Halfan 65; Abdulaye Cissé 37"
+    "sc": "Harouna Bamogo 27og, Nizar Halfan 65; Abdulaye Cissé 37",
+    "note": ""
    },
    {
     "h": "SENEGAL",
     "hs": 2,
     "as_": 0,
     "a": "Mozambique",
-    "sc": "Moussa Ndiaye 33 (also given as Fernando Matolo 33og), Nguirane Ndao 61"
+    "sc": "Moussa Ndiaye 33 (also given as Fernando Matolo 33og), Nguirane Ndao 61",
+    "note": ""
    },
    {
     "h": "Burkina Faso",
     "hs": 1,
     "as_": 0,
     "a": "SENEGAL",
-    "sc": "Narcisse Yameogo 63pen Oct 8"
+    "sc": "Narcisse Yameogo 63pen Oct 8",
+    "note": ""
    },
    {
     "h": "Mozambique",
     "hs": 0,
     "as_": 0,
     "a": "Tanzania",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "SENEGAL",
     "hs": 4,
     "as_": 0,
     "a": "Tanzania",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Burkina Faso",
     "hs": 1,
     "as_": 1,
     "a": "Mozambique",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Tanzania",
     "hs": 1,
     "as_": 1,
     "a": "SENEGAL",
-    "sc": "Jun 3"
+    "sc": "Jun 3",
+    "note": ""
    },
    {
     "h": "Mozambique",
     "hs": 3,
     "as_": 0,
     "a": "Burkina Faso",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Burkina Faso",
     "hs": 0,
     "as_": 1,
     "a": "Tanzania",
-    "sc": "Jun 17"
+    "sc": "Jun 17",
+    "note": ""
    },
    {
     "h": "Mozambique",
     "hs": 0,
     "as_": 0,
     "a": "SENEGAL",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "SENEGAL",
     "hs": 5,
     "as_": 1,
     "a": "Burkina Faso",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Tanzania",
     "hs": 0,
     "as_": 1,
     "a": "Mozambique",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -957,84 +1035,96 @@
     "hs": 0,
     "as_": 0,
     "a": "Algeria",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Gambia",
     "hs": 2,
     "as_": 0,
     "a": "Cape Verde",
-    "sc": "Jatto Ceesay 8pen, Assan Jatta 88"
+    "sc": "Jatto Ceesay 8pen, Assan Jatta 88",
+    "note": ""
    },
    {
     "h": "Algeria",
     "hs": 1,
     "as_": 0,
     "a": "Gambia",
-    "sc": "Karim Ziani 75pen"
+    "sc": "Karim Ziani 75pen",
+    "note": ""
    },
    {
     "h": "Cape Verde",
     "hs": 1,
     "as_": 0,
     "a": "GUINEA",
-    "sc": "'Lito' 52"
+    "sc": "'Lito' 52",
+    "note": ""
    },
    {
     "h": "Gambia",
     "hs": 0,
     "as_": 2,
     "a": "GUINEA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Algeria",
     "hs": 2,
     "as_": 0,
     "a": "Cape Verde",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Cape Verde",
     "hs": 2,
     "as_": 2,
     "a": "Algeria",
-    "sc": "Jun 3"
+    "sc": "Jun 3",
+    "note": ""
    },
    {
     "h": "GUINEA",
     "hs": 2,
     "as_": 2,
     "a": "Gambia",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Algeria",
     "hs": 0,
     "as_": 2,
     "a": "GUINEA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Cape Verde",
     "hs": 0,
     "as_": 0,
     "a": "Gambia",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Gambia",
     "hs": 2,
     "as_": 1,
     "a": "Algeria",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "GUINEA",
     "hs": 4,
     "as_": 0,
     "a": "Cape Verde",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -1093,84 +1183,96 @@
     "hs": 0,
     "as_": 0,
     "a": "MALI",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Togo",
     "hs": 2,
     "as_": 1,
     "a": "BENIN",
-    "sc": "Thomas Dossevi 15, Komlan Amewou 75; Abou Maiga 85"
+    "sc": "Thomas Dossevi 15, Komlan Amewou 75; Abou Maiga 85",
+    "note": ""
    },
    {
     "h": "MALI",
     "hs": 1,
     "as_": 0,
     "a": "Togo",
-    "sc": "Dramane Traore 90+1"
+    "sc": "Dramane Traore 90+1",
+    "note": ""
    },
    {
     "h": "BENIN",
     "hs": 2,
     "as_": 0,
     "a": "Sierra Leone",
-    "sc": "Rachad Chitou 22, Mouri Ogoubiyi 77"
+    "sc": "Rachad Chitou 22, Mouri Ogoubiyi 77",
+    "note": ""
    },
    {
     "h": "Togo",
     "hs": 3,
     "as_": 1,
     "a": "Sierra Leone",
-    "sc": "Mar 25"
+    "sc": "Mar 25",
+    "note": ""
    },
    {
     "h": "MALI",
     "hs": 1,
     "as_": 1,
     "a": "BENIN",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Sierra Leone",
     "hs": 0,
     "as_": 1,
     "a": "Togo",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "BENIN",
     "hs": 0,
     "as_": 0,
     "a": "MALI",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "MALI",
     "hs": 6,
     "as_": 0,
     "a": "Sierra Leone",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "BENIN",
     "hs": 4,
     "as_": 1,
     "a": "Togo",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Togo",
     "hs": 0,
     "as_": 2,
     "a": "MALI",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Sierra Leone",
     "hs": 0,
     "as_": 2,
     "a": "BENIN",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -1229,84 +1331,96 @@
     "hs": 1,
     "as_": 0,
     "a": "Libya",
-    "sc": "Dawit Meberahtu 15"
+    "sc": "Dawit Meberahtu 15",
+    "note": ""
    },
    {
-    "h": "Congo-Kinshasa",
+    "h": "Congo-Kinsh.",
     "hs": 3,
     "as_": 2,
     "a": "NAMIBIA",
-    "sc": "Blaise Lelo Mbele 32, Dieudonné Kalulika 62, Fuanda Kinkela 82;"
+    "sc": "Blaise Lelo Mbele 32, Dieudonné Kalulika 62, Fuanda Kinkela 82;",
+    "note": ""
    },
    {
     "h": "NAMIBIA",
     "hs": 1,
     "as_": 0,
     "a": "Ethiopia",
-    "sc": "Quinton Jacobs 18pen Oct 8"
+    "sc": "Quinton Jacobs 18pen Oct 8",
+    "note": ""
    },
    {
-    "h": "Lybia",
+    "h": "Libya",
     "hs": 1,
     "as_": 1,
-    "a": "Congo-Kinshasa",
-    "sc": "Khaled Hussein 57; Serge Bageta Dikilu 37"
+    "a": "Congo-Kinsh.",
+    "sc": "Khaled Hussein 57; Serge Bageta Dikilu 37",
+    "note": ""
    },
    {
     "h": "Libya",
     "hs": 2,
     "as_": 1,
     "a": "NAMIBIA",
-    "sc": "Apr 29"
+    "sc": "Apr 29",
+    "note": ""
    },
    {
-    "h": "Congo-Kinshasa",
+    "h": "Congo-Kinsh.",
     "hs": 2,
     "as_": 0,
     "a": "Ethiopia",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Ethiopia",
     "hs": 1,
     "as_": 0,
-    "a": "Congo-Kinshasa",
-    "sc": "Jun 2"
+    "a": "Congo-Kinsh.",
+    "sc": "Jun 2",
+    "note": ""
    },
    {
     "h": "NAMIBIA",
     "hs": 1,
     "as_": 0,
     "a": "Libya",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "NAMIBIA",
     "hs": 1,
     "as_": 1,
-    "a": "Congo-Kinshasa",
-    "sc": "Jun 17"
+    "a": "Congo-Kinsh.",
+    "sc": "Jun 17",
+    "note": ""
    },
    {
     "h": "Libya",
     "hs": 3,
     "as_": 1,
     "a": "Ethiopia",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
-    "h": "Congo-Kinshasa",
+    "h": "Congo-Kinsh.",
     "hs": 1,
     "as_": 1,
     "a": "Libya",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Ethiopia",
     "hs": 2,
     "as_": 3,
     "a": "NAMIBIA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -1364,85 +1478,97 @@
     "h": "SOUTH AFRICA",
     "hs": 0,
     "as_": 0,
-    "a": "Congo-Brazzaville",
-    "sc": "Sep 3"
+    "a": "Congo-Brazz.",
+    "sc": "Sep 3",
+    "note": ""
    },
    {
     "h": "Chad",
     "hs": 0,
     "as_": 2,
     "a": "ZAMBIA",
-    "sc": "James Chamanga 47, Dube Phiri 69"
+    "sc": "James Chamanga 47, Dube Phiri 69",
+    "note": ""
    },
    {
-    "h": "Congo-Brazzaville",
+    "h": "Congo-Brazz.",
     "hs": 3,
     "as_": 1,
     "a": "Chad",
-    "sc": "Abdoulaye Brice 25, Christ Malonga 32, Ondama 46; Mostonga 89"
+    "sc": "Abdoulaye Brice 25, Christ Malonga 32, Ondama 46; Mostonga 89",
+    "note": ""
    },
    {
     "h": "ZAMBIA",
     "hs": 0,
     "as_": 1,
     "a": "SOUTH AFRICA",
-    "sc": "Aaron Mokoena 28"
+    "sc": "Aaron Mokoena 28",
+    "note": ""
    },
    {
     "h": "Chad",
     "hs": 0,
     "as_": 3,
     "a": "SOUTH AFRICA",
-    "sc": "Surprise Moriri 32, Delron Buckley 45+1, Sibusiso Zuma 78 Mar 25"
+    "sc": "Surprise Moriri 32, Delron Buckley 45+1, Sibusiso Zuma 78 Mar 25",
+    "note": ""
    },
    {
-    "h": "Congo-Brazzaville",
+    "h": "Congo-Brazz.",
     "hs": 0,
     "as_": 0,
     "a": "ZAMBIA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "SOUTH AFRICA",
     "hs": 4,
     "as_": 0,
     "a": "Chad",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "ZAMBIA",
     "hs": 3,
     "as_": 0,
-    "a": "Congo-Brazzaville",
-    "sc": ""
+    "a": "Congo-Brazz.",
+    "sc": "",
+    "note": ""
    },
    {
     "h": "ZAMBIA",
     "hs": 1,
     "as_": 1,
     "a": "Chad",
-    "sc": "Collins Mbesuma 50; Hillaire Kedgui 18 Jun 17"
+    "sc": "Collins Mbesuma 50; Hillaire Kedgui 18 Jun 17",
+    "note": ""
    },
    {
-    "h": "Congo-Brazzaville",
+    "h": "Congo-Brazz.",
     "hs": 1,
     "as_": 1,
     "a": "SOUTH AFRICA",
-    "sc": "Jean-Vivien Bantimba 65; Sibusiso Zuma 46"
+    "sc": "Jean-Vivien Bantimba 65; Sibusiso Zuma 46",
+    "note": ""
    },
    {
     "h": "Chad",
     "hs": 1,
     "as_": 1,
-    "a": "Congo-Brazzaville",
-    "sc": ""
+    "a": "Congo-Brazz.",
+    "sc": "",
+    "note": ""
    },
    {
     "h": "SOUTH AFRICA",
     "hs": 1,
     "as_": 3,
     "a": "ZAMBIA",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []
@@ -1490,42 +1616,48 @@
     "hs": 2,
     "as_": 0,
     "a": "Malawi",
-    "sc": "Marouane Chamakh 53, Mbarek Boussoufa 76"
+    "sc": "Marouane Chamakh 53, Mbarek Boussoufa 76",
+    "note": ""
    },
    {
     "h": "Malawi",
     "hs": 1,
     "as_": 0,
     "a": "Zimbabwe",
-    "sc": "Moses Chavula 78"
+    "sc": "Moses Chavula 78",
+    "note": ""
    },
    {
     "h": "Zimbabwe",
     "hs": 1,
     "as_": 1,
     "a": "MOROCCO",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "MOROCCO",
     "hs": 2,
     "as_": 0,
     "a": "Zimbabwe",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Malawi",
     "hs": 0,
     "as_": 1,
     "a": "MOROCCO",
-    "sc": ""
+    "sc": "",
+    "note": ""
    },
    {
     "h": "Zimbabwe",
     "hs": 3,
     "as_": 1,
     "a": "Malawi",
-    "sc": ""
+    "sc": "",
+    "note": ""
    }
   ],
   "withdrawn": []

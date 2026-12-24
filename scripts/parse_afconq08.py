@@ -42,14 +42,21 @@ for ln in seg:
         continue
     mm = MATCH.match(ln.rstrip())
     if mm and not ln.startswith(' '):
-        last = {'h': mm.group(1).strip(), 'hs': int(mm.group(2)), 'as_': int(mm.group(3)), 'a': mm.group(4).strip(), 'sc': ''}
+        hh = re.split(r'\s{2,}\[', mm.group(1))[0].strip()
+        aa = re.split(r'\s{2,}\[', mm.group(4))[0].strip()
+        note = ''
+        if '[' in mm.group(4):
+            note = mm.group(4).split('[', 1)[1].strip(' ]')
+        last = {'h': hh, 'hs': int(mm.group(2)), 'as_': int(mm.group(3)), 'a': aa, 'sc': '', 'note': note}
         cur['matches'].append(last)
         continue
     if last is not None and t.startswith('['):
         last['sc'] = (last['sc'] + ' ' + t.strip('[]').strip()).strip()
 
 
-ALIAS = {'eqguinea': 'Eq. Guinea', 'ivorycoast': 'IVORY COAST'}
+ALIAS = {'eqguinea': 'Eq. Guinea', 'equatorialguinea': 'Eq. Guinea', 'lybia': 'Libya',
+         'congokinshasa': 'Congo-Kinsh.', 'congokinsh': 'Congo-Kinsh.',
+         'congobrazzaville': 'Congo-Brazz.', 'congobrazz': 'Congo-Brazz.'}
 
 
 def norm(n):
