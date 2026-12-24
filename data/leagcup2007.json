@@ -1,0 +1,974 @@
+[
+ {
+  "name": "First Round",
+  "matches": [
+   {
+    "h": "Accrington Stanley",
+    "a": "Nottingham Forest",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Mullin 61",
+    "date": "Aug 21",
+    "leg": ""
+   },
+   {
+    "h": "Birmingham City",
+    "a": "Shrewsbury Town",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Larsson 83",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Blackpool",
+    "a": "Barnsley",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 2-4 pen",
+    "sc": "Vernon 70, 120; Williams 53pen, Devaney 117",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Bournemouth",
+    "a": "Southend United",
+    "hs": 1,
+    "as_": 3,
+    "note": "",
+    "sc": "Fletcher 47; Gower 33, Eastwood 56pen, 87",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Bristol Rovers",
+    "a": "Luton Town",
+    "hs": 1,
+    "as_": 1,
+    "note": "aet, 3-5 pen",
+    "sc": "Walker 61; Boyd 3",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Burnley",
+    "a": "Hartlepool United",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "Porter 78pen",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Bury",
+    "a": "Sunderland",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "Fitzgerald 82, Bishop 88",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Cardiff",
+    "a": "Barnet",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "Kandoi 32, 54",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Carlisle United",
+    "a": "Bradford City",
+    "hs": 1,
+    "as_": 1,
+    "note": "aet, 4-3 pen",
+    "sc": "Holmes 31; E Johnson 81",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Cheltenham Town",
+    "a": "Bristol City",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Guinan 24, Wilson 33; Cotterill 39",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Crystal Palace",
+    "a": "Notts County",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Hughes 17; Dudfield 23, Martin 84",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Doncaster Rovers",
+    "a": "Rochdale",
+    "hs": 3,
+    "as_": 2,
+    "note": "",
+    "sc": "McCammon 55, 67, Coppinger 56; Rundle 45, Doolan 79",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Grimsby Town",
+    "a": "Crewe Alexandra",
+    "hs": 0,
+    "as_": 3,
+    "note": "",
+    "sc": "Maynard 38, O'Connor 73, Lowe 89pen",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Hereford United",
+    "a": "Coventry City",
+    "hs": 3,
+    "as_": 1,
+    "note": "",
+    "sc": "Fleetwood 1, 57, 64; Adebola 59",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Huddersfield Town",
+    "a": "Mansfield Town",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "Boulding 45, Barker 48",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Hull City",
+    "a": "Tranmere Rovers",
+    "hs": 2,
+    "as_": 1,
+    "note": "aet",
+    "sc": "Burgess 56, Duffy 110; Sherriff 31",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Leeds United",
+    "a": "Chester City",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Bakke 57",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Leicester City",
+    "a": "Macclesfield Town",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "O'Grady 24, McCarthy 89",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Millwall",
+    "a": "Gillingham",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Braniff 39, Hubertz 85; Crofts 11",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Milton Keynes Dons",
+    "a": "Colchester United",
+    "hs": 1,
+    "as_": 0,
+    "note": "aet",
+    "sc": "McLeod 94",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Peterborough United",
+    "a": "Ipswich Town",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 4-2 pen",
+    "sc": "Benjamin 45pen, Branston 95; De Vos 90, Clarke 105",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Plymouth Argyle",
+    "a": "Walsall",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "Dann 85",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Queen's Park Rangers",
+    "a": "Northampton Town",
+    "hs": 3,
+    "as_": 2,
+    "note": "",
+    "sc": "Cook 18, Gallen 50, R Jones 87; Watt 55, Kirk 78",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Rotherham United",
+    "a": "Oldham Athletic",
+    "hs": 3,
+    "as_": 1,
+    "note": "",
+    "sc": "Sharps 48, Hoskins 54, Partridge 88; Rocastle 41",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Scunthorpe United",
+    "a": "Lincoln City",
+    "hs": 4,
+    "as_": 3,
+    "note": "aet",
+    "sc": "Torpay 7, Mulligan 58, Paul 111, Baraclough 112; Stallard 69,",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Stockport County",
+    "a": "Derby County",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "M Johnson 44",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Stoke City",
+    "a": "Darlington",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Pericard 29; Logan 45, Joachim 54",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Swansea City",
+    "a": "Wycombe Wanderers",
+    "hs": 2,
+    "as_": 3,
+    "note": "aet",
+    "sc": "Williamson 72og, Pratley 81; Easter 50, Oakes 64, Williamson 113",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Swindon Town",
+    "a": "Brentford",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 3-4 pen",
+    "sc": "Nicholas 38, Evans 72; O'Connor 10, Kuffour 25",
+    "date": "Aug 22",
+    "leg": ""
+   },
+   {
+    "h": "Brighton",
+    "a": "Boston United",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Reid 73",
+    "date": "Aug 23",
+    "leg": ""
+   },
+   {
+    "h": "Chesterfield",
+    "a": "Wolverhampton Wand [aet, 6-5 pen]",
+    "hs": 0,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "Aug 23",
+    "leg": ""
+   },
+   {
+    "h": "Port Vale",
+    "a": "Preston NE",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Sodje 52, Constantine 82; Whaley 72",
+    "date": "Aug 23",
+    "leg": ""
+   },
+   {
+    "h": "Sheffield Wednesday",
+    "a": "Wrexham",
+    "hs": 1,
+    "as_": 4,
+    "note": "",
+    "sc": "Whelan 79; Roberts 33, Llewellyn 39, Done 63, Jones 84",
+    "date": "Aug 23",
+    "leg": ""
+   },
+   {
+    "h": "Southampton",
+    "a": "Yeovil",
+    "hs": 5,
+    "as_": 2,
+    "note": "",
+    "sc": "Cohen 25og, Skacel 32, Wright-Phillips 37, Dyer 69, Jones 78;",
+    "date": "Aug 23",
+    "leg": ""
+   },
+   {
+    "h": "Torquay United",
+    "a": "Norwich City",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "McKenzie 48, Etuhu 64",
+    "date": "Aug 23",
+    "leg": ""
+   },
+   {
+    "h": "Leyton Orient",
+    "a": "West Bromwich",
+    "hs": 0,
+    "as_": 3,
+    "note": "",
+    "sc": "Nicholson 41, Carter 71, Greening 76",
+    "date": "Aug 24",
+    "leg": ""
+   }
+  ],
+  "venue": ""
+ },
+ {
+  "name": "Second Round",
+  "matches": [
+   {
+    "h": "Barnsley",
+    "a": "Milton Keynes Dons",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "McIndoe 60; Wilbraham 28 ,90",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Birmingham",
+    "a": "Wrexham",
+    "hs": 4,
+    "as_": 1,
+    "note": "aet",
+    "sc": "Jerome 41, McSheffrey 102, 113, Bendtner 117; Llewellyn 25",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Brentford",
+    "a": "Luton",
+    "hs": 0,
+    "as_": 3,
+    "note": "",
+    "sc": "Morgan 10, Feeney 53, Vine 90",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Charlton",
+    "a": "Carlisle",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "D Bent 57",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Crewe",
+    "a": "Wigan Ath",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "Jack 42, Maynard 90",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Hereford",
+    "a": "Leicester City",
+    "hs": 1,
+    "as_": 3,
+    "note": "",
+    "sc": "Purdie 56pen; Hammond 27, Stearman 66, Hume 76pen",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Hull",
+    "a": "Hartlepool",
+    "hs": 0,
+    "as_": 0,
+    "note": "aet, 3-2 pen",
+    "sc": "",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Leeds United",
+    "a": "Barnet",
+    "hs": 3,
+    "as_": 1,
+    "note": "",
+    "sc": "Blake 7, Moore 55, 74; Vieira 78",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Mansfield",
+    "a": "Portsmouth",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Reet 81; Fernandes 5, Taylor 33",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Millwall",
+    "a": "Southampton",
+    "hs": 0,
+    "as_": 4,
+    "note": "",
+    "sc": "Belmadi 20, Wright-Phillips 43, 90, McGoldrick 90",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Peterborough",
+    "a": "Everton",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Benjamin 56; Stirling 24og, Cahill 87",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Port Vale",
+    "a": "QPR",
+    "hs": 3,
+    "as_": 2,
+    "note": "",
+    "sc": "Smith 19, Whitaker 28, Walker 61; Nygaard 9, Stewart 78",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Reading",
+    "a": "Darlington",
+    "hs": 3,
+    "as_": 3,
+    "note": "aet, 4-2 pen",
+    "sc": "Lita 31, 35, Mate 86; Johnson 19pen, Joachim 34, 52",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Rotherham",
+    "a": "Norwich City",
+    "hs": 2,
+    "as_": 4,
+    "note": "",
+    "sc": "Keane 24, Williamson 49pen; Thorne 6, Ryan Jarvis 53, 90, Fleming 54",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Sheffield United",
+    "a": "Bury",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Nade 18",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Southend",
+    "a": "Brighton",
+    "hs": 3,
+    "as_": 2,
+    "note": "",
+    "sc": "Paynter 87, Hunt 88, Eastwood 90; Cox 71, El-Abd 90",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Walsall",
+    "a": "Bolton Wand",
+    "hs": 1,
+    "as_": 3,
+    "note": "",
+    "sc": "Butler 74; Nolan 68, Campo 88, Anelka 90",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Accrington Stanley [aet, 6-5 pen]",
+    "hs": 0,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "West Bromwich",
+    "a": "Cheltenham",
+    "hs": 3,
+    "as_": 1,
+    "note": "",
+    "sc": "Wallwork 48, Ellington 60pen, Nicholson 68pen; Odejayi 45",
+    "date": "Sep 19",
+    "leg": ""
+   },
+   {
+    "h": "Chesterfield",
+    "a": "Manchester City",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Folan 51, Niven 67; Samaras 40",
+    "date": "Sep 20",
+    "leg": ""
+   },
+   {
+    "h": "Doncaster Rovers",
+    "a": "Derby County",
+    "hs": 3,
+    "as_": 3,
+    "note": "aet, 8-7 pen",
+    "sc": "Forte 6, 57, Stock 29; Howard 74, Moore 78, Lupoli 90",
+    "date": "Sep 20",
+    "leg": ""
+   },
+   {
+    "h": "Fulham",
+    "a": "Wycombe Wanderers",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Helguson 47; Easter 8, Mooney 41pen",
+    "date": "Sep 20",
+    "leg": ""
+   },
+   {
+    "h": "Middlesbrough",
+    "a": "Notts County",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "N'Toya 26",
+    "date": "Sep 20",
+    "leg": ""
+   },
+   {
+    "h": "Scunthorpe United",
+    "a": "Aston Villa",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Sharp 73; Angel 42, 64",
+    "date": "Sep 20",
+    "leg": ""
+   }
+  ],
+  "venue": ""
+ },
+ {
+  "name": "Third Round",
+  "matches": [
+   {
+    "h": "Chesterfield",
+    "a": "West Ham",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Larkin 54, Folan 87; Harewood 4",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Luton Town",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "Cahill 23, Keane 34og, McFadden 53, Anichebe 83",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Leeds United",
+    "a": "Southend United",
+    "hs": 1,
+    "as_": 3,
+    "note": "",
+    "sc": "Moore 44; Hammell 34pen, Hooper 36, 64",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Leicester City",
+    "a": "Aston Villa",
+    "hs": 2,
+    "as_": 3,
+    "note": "aet",
+    "sc": "Stearman 42, Kisnorbo 85; Angel 5, Barry 45pen, Agbonlahor 119",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Notts County",
+    "a": "Southampton",
+    "hs": 2,
+    "as_": 0,
+    "note": "",
+    "sc": "Edwards 13, Lee 44",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Port Vale",
+    "a": "Norwich City",
+    "hs": 0,
+    "as_": 0,
+    "note": "aet, 3-2 pen",
+    "sc": "",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Sheffield United",
+    "a": "Birmingham City",
+    "hs": 2,
+    "as_": 4,
+    "note": "",
+    "sc": "Abinbiyi 21, Montgomery 85; Campbell 41, Bendtner 70, Jerome 79,",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Hull City",
+    "hs": 2,
+    "as_": 1,
+    "note": "",
+    "sc": "Young 2, Priskin 54; Barmby 71",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "West Bromwich",
+    "a": "Arsenal",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "Aliadiere 34pen, 49",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Wycombe Wanderers",
+    "a": "Doncaster Rovers",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 3-2 pen",
+    "sc": "Oakes 71, Easter 116; Forte 65, Lee 97",
+    "date": "Oct 24",
+    "leg": ""
+   },
+   {
+    "h": "Blackburn Rovers",
+    "a": "Chelsea",
+    "hs": 0,
+    "as_": 2,
+    "note": "",
+    "sc": "Joe Cole 53, Kalou 81",
+    "date": "Oct 25",
+    "leg": ""
+   },
+   {
+    "h": "Charlton Athletic",
+    "a": "Bolton Wanderers",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "Marcus Bent 17",
+    "date": "Oct 25",
+    "leg": ""
+   },
+   {
+    "h": "Crewe Alexandra",
+    "a": "Manchester United",
+    "hs": 1,
+    "as_": 2,
+    "note": "aet",
+    "sc": "Varney 73; Solskjaer 26, Lee 119",
+    "date": "Oct 25",
+    "leg": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Reading",
+    "hs": 4,
+    "as_": 3,
+    "note": "",
+    "sc": "Fowler 44, Riise 45, Paletta 50, Crouch 77; Bikey 75, Lita 81, Long 85",
+    "date": "Oct 25",
+    "leg": ""
+   },
+   {
+    "h": "Milton Keynes Dons",
+    "a": "Tottenham Hotspur",
+    "hs": 0,
+    "as_": 5,
+    "note": "",
+    "sc": "Mido 36, 60, Defoe 44, 51, Keane 90",
+    "date": "Oct 25",
+    "leg": ""
+   },
+   {
+    "h": "Newcastle United",
+    "a": "Portsmouth",
+    "hs": 3,
+    "as_": 0,
+    "note": "",
+    "sc": "Rossi 48, Solano 53, 90",
+    "date": "Oct 25",
+    "leg": ""
+   }
+  ],
+  "venue": ""
+ },
+ {
+  "name": "Fourth Round",
+  "matches": [
+   {
+    "h": "Chesterfield",
+    "a": "Charlton Athletic",
+    "hs": 3,
+    "as_": 3,
+    "note": "aet, 3-4 pen",
+    "sc": "",
+    "date": "Nov 7",
+    "leg": ""
+   },
+   {
+    "h": "Notts County",
+    "a": "Wycombe Wanderers",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "Nov 7",
+    "leg": ""
+   },
+   {
+    "h": "Southend United",
+    "a": "Manchester United",
+    "hs": 1,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "Nov 7",
+    "leg": ""
+   },
+   {
+    "h": "Watford",
+    "a": "Newcastle United",
+    "hs": 2,
+    "as_": 2,
+    "note": "aet, 4-5 pen",
+    "sc": "",
+    "date": "Nov 7",
+    "leg": ""
+   },
+   {
+    "h": "Birmingham City",
+    "a": "Liverpool",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "Nov 8",
+    "leg": ""
+   },
+   {
+    "h": "Chelsea",
+    "a": "Aston Villa",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "",
+    "date": "Nov 8",
+    "leg": ""
+   },
+   {
+    "h": "Everton",
+    "a": "Arsenal",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "",
+    "date": "Nov 8",
+    "leg": ""
+   },
+   {
+    "h": "Tottenham Hotspur",
+    "a": "Port Vale",
+    "hs": 3,
+    "as_": 1,
+    "note": "aet",
+    "sc": "",
+    "date": "Nov 8",
+    "leg": ""
+   }
+  ],
+  "venue": ""
+ },
+ {
+  "name": "Quarterfinals",
+  "matches": [
+   {
+    "h": "Charlton Athletic",
+    "a": "Wycombe Wanderers",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "Easter 35",
+    "date": "Dec 19",
+    "leg": ""
+   },
+   {
+    "h": "Newcastle United",
+    "a": "Chelsea",
+    "hs": 0,
+    "as_": 1,
+    "note": "",
+    "sc": "Drogba 79",
+    "date": "Dec 20",
+    "leg": ""
+   },
+   {
+    "h": "Tottenham Hotspur",
+    "a": "Southend United",
+    "hs": 1,
+    "as_": 0,
+    "note": "aet",
+    "sc": "Defoe 115",
+    "date": "Dec 20",
+    "leg": ""
+   },
+   {
+    "h": "Liverpool",
+    "a": "Arsenal",
+    "hs": 3,
+    "as_": 6,
+    "note": "",
+    "sc": "Fowler 33, Gerrard 66, Hyypia 80; Alladiere 27,",
+    "date": "Jan 9",
+    "leg": ""
+   }
+  ],
+  "venue": ""
+ },
+ {
+  "name": "Semifinals",
+  "matches": [
+   {
+    "h": "Wycombe Wanderers",
+    "a": "Chelsea",
+    "hs": 1,
+    "as_": 1,
+    "note": "",
+    "sc": "Easter 77; Bridge 36",
+    "date": "Jan 10",
+    "leg": "First Legs"
+   },
+   {
+    "h": "Tottenham Hotspur",
+    "a": "Arsenal",
+    "hs": 2,
+    "as_": 2,
+    "note": "",
+    "sc": "Berbatov 12, Baptista 21og; Baptista 64, 77",
+    "date": "Jan 24",
+    "leg": "First Legs"
+   },
+   {
+    "h": "Chelsea",
+    "a": "Wycombe Wanderers",
+    "hs": 4,
+    "as_": 0,
+    "note": "",
+    "sc": "Shevchenko 22, 43, Lampard 69, 90",
+    "date": "Jan 23",
+    "leg": "Second Legs"
+   },
+   {
+    "h": "Arsenal",
+    "a": "Tottenham Hotspur",
+    "hs": 3,
+    "as_": 1,
+    "note": "aet",
+    "sc": "Adebayor 77, Aliadiere 105, Chimbonda 113og; Mido 85",
+    "date": "Jan 31",
+    "leg": "Second Legs"
+   }
+  ],
+  "venue": ""
+ },
+ {
+  "name": "Final",
+  "matches": [
+   {
+    "h": "Arsenal",
+    "a": "Chelsea",
+    "hs": 1,
+    "as_": 2,
+    "note": "",
+    "sc": "Walcott 12; Drogba 20, 84",
+    "date": "Feb 25",
+    "leg": ""
+   }
+  ],
+  "venue": ""
+ }
+]
