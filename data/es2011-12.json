@@ -1,0 +1,4493 @@
+{
+ "table": [
+  {
+   "pos": 1,
+   "team": "Real Madrid CF",
+   "p": 38,
+   "w": 32,
+   "d": 4,
+   "l": 2,
+   "gf": 121,
+   "ga": 32,
+   "pts": 100,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "FC Barcelona",
+   "p": 38,
+   "w": 28,
+   "d": 7,
+   "l": 3,
+   "gf": 114,
+   "ga": 29,
+   "pts": 91,
+   "note": ""
+  },
+  {
+   "pos": 3,
+   "team": "Valencia CF",
+   "p": 38,
+   "w": 17,
+   "d": 10,
+   "l": 11,
+   "gf": 59,
+   "ga": 44,
+   "pts": 61,
+   "note": ""
+  },
+  {
+   "pos": 4,
+   "team": "Málaga CF",
+   "p": 38,
+   "w": 17,
+   "d": 7,
+   "l": 14,
+   "gf": 54,
+   "ga": 53,
+   "pts": 58,
+   "note": ""
+  },
+  {
+   "pos": 5,
+   "team": "Atlético de Madrid",
+   "p": 38,
+   "w": 15,
+   "d": 11,
+   "l": 12,
+   "gf": 53,
+   "ga": 46,
+   "pts": 56,
+   "note": ""
+  },
+  {
+   "pos": 6,
+   "team": "Levante UD (Valencia)",
+   "p": 38,
+   "w": 16,
+   "d": 7,
+   "l": 15,
+   "gf": 54,
+   "ga": 50,
+   "pts": 55,
+   "note": ""
+  },
+  {
+   "pos": 7,
+   "team": "CA Osasuna (Pamplona)",
+   "p": 38,
+   "w": 13,
+   "d": 15,
+   "l": 10,
+   "gf": 44,
+   "ga": 61,
+   "pts": 54,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "RCD Mallorca (Palma de M.)",
+   "p": 38,
+   "w": 14,
+   "d": 10,
+   "l": 14,
+   "gf": 42,
+   "ga": 46,
+   "pts": 52,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "Sevilla FC",
+   "p": 38,
+   "w": 13,
+   "d": 11,
+   "l": 14,
+   "gf": 48,
+   "ga": 47,
+   "pts": 50,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Athletic de Bilbao",
+   "p": 38,
+   "w": 12,
+   "d": 13,
+   "l": 13,
+   "gf": 49,
+   "ga": 52,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Getafe CF",
+   "p": 38,
+   "w": 12,
+   "d": 11,
+   "l": 15,
+   "gf": 40,
+   "ga": 51,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Real Sociedad (San Sebastián)",
+   "p": 38,
+   "w": 12,
+   "d": 11,
+   "l": 15,
+   "gf": 46,
+   "ga": 52,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 13,
+   "team": "Real Betis Balompié (Sevilla)",
+   "p": 38,
+   "w": 13,
+   "d": 8,
+   "l": 17,
+   "gf": 47,
+   "ga": 56,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 14,
+   "team": "RCD Espanyol (Barcelona)",
+   "p": 38,
+   "w": 12,
+   "d": 10,
+   "l": 16,
+   "gf": 46,
+   "ga": 56,
+   "pts": 46,
+   "note": ""
+  },
+  {
+   "pos": 15,
+   "team": "Rayo Vallecano",
+   "p": 38,
+   "w": 13,
+   "d": 4,
+   "l": 21,
+   "gf": 53,
+   "ga": 73,
+   "pts": 43,
+   "note": ""
+  },
+  {
+   "pos": 16,
+   "team": "Real Zaragoza",
+   "p": 38,
+   "w": 12,
+   "d": 7,
+   "l": 19,
+   "gf": 36,
+   "ga": 61,
+   "pts": 43,
+   "note": ""
+  },
+  {
+   "pos": 17,
+   "team": "Granada CF",
+   "p": 38,
+   "w": 12,
+   "d": 6,
+   "l": 20,
+   "gf": 35,
+   "ga": 56,
+   "pts": 42,
+   "note": ""
+  },
+  {
+   "pos": 18,
+   "team": "Villarreal CF",
+   "p": 38,
+   "w": 9,
+   "d": 14,
+   "l": 15,
+   "gf": 39,
+   "ga": 53,
+   "pts": 41,
+   "note": "Relegated"
+  },
+  {
+   "pos": 19,
+   "team": "Sporting de Gijón",
+   "p": 38,
+   "w": 10,
+   "d": 7,
+   "l": 21,
+   "gf": 42,
+   "ga": 69,
+   "pts": 37,
+   "note": "Relegated"
+  },
+  {
+   "pos": 20,
+   "team": "Racing de Santander",
+   "p": 38,
+   "w": 4,
+   "d": 15,
+   "l": 19,
+   "gf": 28,
+   "ga": 63,
+   "pts": 27,
+   "note": "Relegated"
+  }
+ ],
+ "rounds": [],
+ "grid": {
+  "teams": [
+   "Real Madrid CF",
+   "FC Barcelona",
+   "Valencia CF",
+   "Málaga CF",
+   "Atlético de Madrid",
+   "Levante UD (Valencia)",
+   "CA Osasuna (Pamplona)",
+   "RCD Mallorca (Palma de M.)",
+   "Sevilla FC",
+   "Athletic de Bilbao",
+   "Getafe CF",
+   "Real Sociedad (San Sebastián)",
+   "Real Betis Balompié (Sevilla)",
+   "RCD Espanyol (Barcelona)",
+   "Rayo Vallecano",
+   "Real Zaragoza",
+   "Granada CF",
+   "Villarreal CF",
+   "Sporting de Gijón",
+   "Racing de Santander"
+  ],
+  "rows": [
+   [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     6
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  ]
+ },
+ "results": [
+  [
+   "Granada CF",
+   "Real Betis Balompié (Sevilla)",
+   0,
+   1,
+   "27/08/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Real Sociedad (San Sebastián)",
+   1,
+   2,
+   "27/08/11"
+  ],
+  [
+   "Valencia CF",
+   "Racing de Santander",
+   4,
+   3,
+   "27/08/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Rayo Vallecano",
+   1,
+   1,
+   "28/08/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "CA Osasuna (Pamplona)",
+   0,
+   0,
+   "28/08/11"
+  ],
+  [
+   "Getafe CF",
+   "Levante UD (Valencia)",
+   1,
+   1,
+   "28/08/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "RCD Espanyol (Barcelona)",
+   1,
+   0,
+   "28/08/11"
+  ],
+  [
+   "Sevilla FC",
+   "Málaga CF",
+   2,
+   1,
+   "28/08/11"
+  ],
+  [
+   "Real Zaragoza",
+   "Real Madrid CF",
+   0,
+   6,
+   "28/08/11"
+  ],
+  [
+   "FC Barcelona",
+   "Villarreal CF",
+   5,
+   0,
+   "29/08/11"
+  ],
+  [
+   "Real Madrid CF",
+   "Getafe CF",
+   4,
+   2,
+   "10/09/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "FC Barcelona",
+   2,
+   2,
+   "10/09/11"
+  ],
+  [
+   "Valencia CF",
+   "Atlético de Madrid",
+   1,
+   0,
+   "10/09/11"
+  ],
+  [
+   "Villarreal CF",
+   "Sevilla FC",
+   2,
+   2,
+   "10/09/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "RCD Mallorca (Palma de M.)",
+   1,
+   0,
+   "11/09/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Athletic de Bilbao",
+   2,
+   1,
+   "11/09/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Sporting de Gijón",
+   2,
+   1,
+   "11/09/11"
+  ],
+  [
+   "Racing de Santander",
+   "Levante UD (Valencia)",
+   0,
+   0,
+   "11/09/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "Real Zaragoza",
+   0,
+   0,
+   "11/09/11"
+  ],
+  [
+   "Málaga CF",
+   "Granada CF",
+   4,
+   0,
+   "12/09/11"
+  ],
+  [
+   "FC Barcelona",
+   "CA Osasuna (Pamplona)",
+   8,
+   0,
+   "17/09/11"
+  ],
+  [
+   "Granada CF",
+   "Villarreal CF",
+   1,
+   0,
+   "17/09/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Málaga CF",
+   0,
+   1,
+   "17/09/11"
+  ],
+  [
+   "Sevilla FC",
+   "Real Sociedad (San Sebastián)",
+   1,
+   0,
+   "17/09/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Valencia CF",
+   0,
+   1,
+   "17/09/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Real Betis Balompié (Sevilla)",
+   2,
+   3,
+   "18/09/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Racing de Santander",
+   4,
+   0,
+   "18/09/11"
+  ],
+  [
+   "Getafe CF",
+   "Rayo Vallecano",
+   0,
+   1,
+   "18/09/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Real Madrid CF",
+   1,
+   0,
+   "18/09/11"
+  ],
+  [
+   "Real Zaragoza",
+   "RCD Espanyol (Barcelona)",
+   2,
+   1,
+   "18/09/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Sevilla FC",
+   0,
+   0,
+   "20/09/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Granada CF",
+   1,
+   0,
+   "20/09/11"
+  ],
+  [
+   "Villarreal CF",
+   "RCD Mallorca (Palma de M.)",
+   2,
+   0,
+   "20/09/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Sporting de Gijón",
+   4,
+   0,
+   "21/09/11"
+  ],
+  [
+   "Málaga CF",
+   "Athletic de Bilbao",
+   1,
+   0,
+   "21/09/11"
+  ],
+  [
+   "Racing de Santander",
+   "Real Madrid CF",
+   0,
+   0,
+   "21/09/11"
+  ],
+  [
+   "Valencia CF",
+   "FC Barcelona",
+   2,
+   2,
+   "21/09/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "Levante UD (Valencia)",
+   1,
+   2,
+   "21/09/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Real Zaragoza",
+   4,
+   3,
+   "22/09/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Getafe CF",
+   1,
+   0,
+   "22/09/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Villarreal CF",
+   1,
+   1,
+   "24/09/11"
+  ],
+  [
+   "FC Barcelona",
+   "Atlético de Madrid",
+   5,
+   0,
+   "24/09/11"
+  ],
+  [
+   "Real Madrid CF",
+   "Rayo Vallecano",
+   6,
+   2,
+   "24/09/11"
+  ],
+  [
+   "Sevilla FC",
+   "Valencia CF",
+   1,
+   0,
+   "24/09/11"
+  ],
+  [
+   "Granada CF",
+   "CA Osasuna (Pamplona)",
+   1,
+   1,
+   "25/09/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "RCD Espanyol (Barcelona)",
+   3,
+   1,
+   "25/09/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Real Sociedad (San Sebastián)",
+   2,
+   1,
+   "25/09/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Racing de Santander",
+   0,
+   0,
+   "25/09/11"
+  ],
+  [
+   "Real Zaragoza",
+   "Málaga CF",
+   0,
+   0,
+   "25/09/11"
+  ],
+  [
+   "Getafe CF",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   0,
+   "26/09/11"
+  ],
+  [
+   "Málaga CF",
+   "Getafe CF",
+   3,
+   2,
+   "01/10/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "RCD Mallorca (Palma de M.)",
+   2,
+   2,
+   "01/10/11"
+  ],
+  [
+   "Racing de Santander",
+   "Rayo Vallecano",
+   1,
+   1,
+   "01/10/11"
+  ],
+  [
+   "Valencia CF",
+   "Granada CF",
+   1,
+   0,
+   "01/10/11"
+  ],
+  [
+   "Villarreal CF",
+   "Real Zaragoza",
+   2,
+   2,
+   "01/10/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Sevilla FC",
+   0,
+   0,
+   "02/10/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Levante UD (Valencia)",
+   0,
+   1,
+   "02/10/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Real Madrid CF",
+   0,
+   4,
+   "02/10/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Athletic de Bilbao",
+   1,
+   2,
+   "02/10/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "FC Barcelona",
+   0,
+   1,
+   "02/10/11"
+  ],
+  [
+   "FC Barcelona",
+   "Racing de Santander",
+   3,
+   0,
+   "15/10/11"
+  ],
+  [
+   "Getafe CF",
+   "Villarreal CF",
+   0,
+   0,
+   "15/10/11"
+  ],
+  [
+   "Granada CF",
+   "Atlético de Madrid",
+   0,
+   0,
+   "15/10/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Valencia CF",
+   1,
+   1,
+   "15/10/11"
+  ],
+  [
+   "Real Madrid CF",
+   "Real Betis Balompié (Sevilla)",
+   4,
+   1,
+   "15/10/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Málaga CF",
+   3,
+   0,
+   "16/10/11"
+  ],
+  [
+   "Sevilla FC",
+   "Sporting de Gijón",
+   2,
+   1,
+   "16/10/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "RCD Espanyol (Barcelona)",
+   0,
+   1,
+   "16/10/11"
+  ],
+  [
+   "Real Zaragoza",
+   "Real Sociedad (San Sebastián)",
+   2,
+   0,
+   "16/10/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "CA Osasuna (Pamplona)",
+   3,
+   1,
+   "17/10/11"
+  ],
+  [
+   "FC Barcelona",
+   "Sevilla FC",
+   0,
+   0,
+   "22/10/11"
+  ],
+  [
+   "Málaga CF",
+   "Real Madrid CF",
+   0,
+   4,
+   "22/10/11"
+  ],
+  [
+   "Racing de Santander",
+   "RCD Espanyol (Barcelona)",
+   0,
+   1,
+   "22/10/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Granada CF",
+   2,
+   0,
+   "22/10/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "RCD Mallorca (Palma de M.)",
+   1,
+   1,
+   "23/10/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Rayo Vallecano",
+   0,
+   2,
+   "23/10/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Real Zaragoza",
+   3,
+   0,
+   "23/10/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Getafe CF",
+   0,
+   0,
+   "23/10/11"
+  ],
+  [
+   "Valencia CF",
+   "Athletic de Bilbao",
+   1,
+   1,
+   "23/10/11"
+  ],
+  [
+   "Villarreal CF",
+   "Levante UD (Valencia)",
+   0,
+   3,
+   "23/10/11"
+  ],
+  [
+   "Granada CF",
+   "FC Barcelona",
+   0,
+   1,
+   "25/10/11"
+  ],
+  [
+   "Sevilla FC",
+   "Racing de Santander",
+   2,
+   2,
+   "25/10/11"
+  ],
+  [
+   "Getafe CF",
+   "CA Osasuna (Pamplona)",
+   2,
+   2,
+   "26/10/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Real Sociedad (San Sebastián)",
+   3,
+   2,
+   "26/10/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Sporting de Gijón",
+   1,
+   2,
+   "26/10/11"
+  ],
+  [
+   "Real Madrid CF",
+   "Villarreal CF",
+   3,
+   0,
+   "26/10/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "Málaga CF",
+   2,
+   0,
+   "26/10/11"
+  ],
+  [
+   "Real Zaragoza",
+   "Valencia CF",
+   0,
+   1,
+   "26/10/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Atlético de Madrid",
+   3,
+   0,
+   "27/10/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   0,
+   "27/10/11"
+  ],
+  [
+   "FC Barcelona",
+   "RCD Mallorca (Palma de M.)",
+   5,
+   0,
+   "29/10/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Real Madrid CF",
+   0,
+   1,
+   "29/10/11"
+  ],
+  [
+   "Valencia CF",
+   "Getafe CF",
+   3,
+   1,
+   "29/10/11"
+  ],
+  [
+   "Villarreal CF",
+   "Rayo Vallecano",
+   2,
+   0,
+   "29/10/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Real Zaragoza",
+   3,
+   1,
+   "30/10/11"
+  ],
+  [
+   "Málaga CF",
+   "RCD Espanyol (Barcelona)",
+   2,
+   1,
+   "30/10/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Levante UD (Valencia)",
+   2,
+   0,
+   "30/10/11"
+  ],
+  [
+   "Racing de Santander",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   0,
+   "30/10/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Athletic de Bilbao",
+   1,
+   1,
+   "30/10/11"
+  ],
+  [
+   "Sevilla FC",
+   "Granada CF",
+   1,
+   2,
+   "31/10/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Málaga CF",
+   0,
+   0,
+   "05/11/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Valencia CF",
+   0,
+   2,
+   "05/11/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Sevilla FC",
+   0,
+   0,
+   "05/11/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "FC Barcelona",
+   2,
+   2,
+   "06/11/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Villarreal CF",
+   0,
+   0,
+   "06/11/11"
+  ],
+  [
+   "Getafe CF",
+   "Atlético de Madrid",
+   3,
+   2,
+   "06/11/11"
+  ],
+  [
+   "Granada CF",
+   "Racing de Santander",
+   0,
+   0,
+   "06/11/11"
+  ],
+  [
+   "Real Madrid CF",
+   "CA Osasuna (Pamplona)",
+   7,
+   1,
+   "06/11/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "Real Sociedad (San Sebastián)",
+   4,
+   0,
+   "06/11/11"
+  ],
+  [
+   "Real Zaragoza",
+   "Sporting de Gijón",
+   2,
+   2,
+   "06/11/11"
+  ],
+  [
+   "FC Barcelona",
+   "Real Zaragoza",
+   4,
+   0,
+   "19/11/11"
+  ],
+  [
+   "Valencia CF",
+   "Real Madrid CF",
+   2,
+   3,
+   "19/11/11"
+  ],
+  [
+   "Villarreal CF",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   0,
+   "19/11/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Levante UD (Valencia)",
+   3,
+   2,
+   "20/11/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Rayo Vallecano",
+   0,
+   0,
+   "20/11/11"
+  ],
+  [
+   "Sevilla FC",
+   "Athletic de Bilbao",
+   1,
+   2,
+   "20/11/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "RCD Espanyol (Barcelona)",
+   0,
+   0,
+   "20/11/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Getafe CF",
+   2,
+   1,
+   "20/11/11"
+  ],
+  [
+   "Racing de Santander",
+   "Málaga CF",
+   1,
+   3,
+   "21/11/11"
+  ],
+  [
+   "Getafe CF",
+   "FC Barcelona",
+   1,
+   0,
+   "26/11/11"
+  ],
+  [
+   "Real Madrid CF",
+   "Atlético de Madrid",
+   4,
+   1,
+   "26/11/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "Valencia CF",
+   1,
+   2,
+   "26/11/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Granada CF",
+   0,
+   1,
+   "27/11/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Real Sociedad (San Sebastián)",
+   2,
+   3,
+   "27/11/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "CA Osasuna (Pamplona)",
+   1,
+   2,
+   "27/11/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Sporting de Gijón",
+   4,
+   0,
+   "27/11/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Racing de Santander",
+   2,
+   1,
+   "27/11/11"
+  ],
+  [
+   "Real Zaragoza",
+   "Sevilla FC",
+   0,
+   1,
+   "27/11/11"
+  ],
+  [
+   "Málaga CF",
+   "Villarreal CF",
+   2,
+   1,
+   "28/11/11"
+  ],
+  [
+   "FC Barcelona",
+   "Rayo Vallecano",
+   4,
+   0,
+   "29/11/11"
+  ],
+  [
+   "FC Barcelona",
+   "Levante UD (Valencia)",
+   5,
+   0,
+   "03/12/11"
+  ],
+  [
+   "Racing de Santander",
+   "Villarreal CF",
+   1,
+   0,
+   "03/12/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "Real Madrid CF",
+   0,
+   3,
+   "03/12/11"
+  ],
+  [
+   "Valencia CF",
+   "RCD Espanyol (Barcelona)",
+   2,
+   1,
+   "03/12/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Rayo Vallecano",
+   3,
+   1,
+   "04/12/11"
+  ],
+  [
+   "Granada CF",
+   "Real Zaragoza",
+   1,
+   0,
+   "04/12/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Athletic de Bilbao",
+   1,
+   1,
+   "04/12/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Real Betis Balompié (Sevilla)",
+   2,
+   1,
+   "04/12/11"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Málaga CF",
+   3,
+   2,
+   "04/12/11"
+  ],
+  [
+   "Sevilla FC",
+   "Getafe CF",
+   3,
+   0,
+   "05/12/11"
+  ],
+  [
+   "Granada CF",
+   "RCD Mallorca (Palma de M.)",
+   2,
+   2,
+   "07/12/11"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Valencia CF",
+   2,
+   1,
+   "10/12/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Sevilla FC",
+   1,
+   0,
+   "10/12/11"
+  ],
+  [
+   "Real Madrid CF",
+   "FC Barcelona",
+   1,
+   3,
+   "10/12/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Racing de Santander",
+   1,
+   1,
+   "11/12/11"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Atlético de Madrid",
+   4,
+   2,
+   "11/12/11"
+  ],
+  [
+   "Getafe CF",
+   "Granada CF",
+   1,
+   0,
+   "11/12/11"
+  ],
+  [
+   "Málaga CF",
+   "CA Osasuna (Pamplona)",
+   1,
+   1,
+   "11/12/11"
+  ],
+  [
+   "Rayo Vallecano",
+   "Sporting de Gijón",
+   1,
+   3,
+   "11/12/11"
+  ],
+  [
+   "Villarreal CF",
+   "Real Sociedad (San Sebastián)",
+   1,
+   1,
+   "11/12/11"
+  ],
+  [
+   "Real Zaragoza",
+   "RCD Mallorca (Palma de M.)",
+   0,
+   1,
+   "11/12/11"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Real Zaragoza",
+   2,
+   1,
+   "17/12/11"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Getafe CF",
+   1,
+   2,
+   "17/12/11"
+  ],
+  [
+   "Sevilla FC",
+   "Real Madrid CF",
+   2,
+   6,
+   "17/12/11"
+  ],
+  [
+   "Sporting de Gijón",
+   "RCD Espanyol (Barcelona)",
+   1,
+   2,
+   "17/12/11"
+  ],
+  [
+   "Atlético de Madrid",
+   "Real Betis Balompié (Sevilla)",
+   0,
+   2,
+   "18/12/11"
+  ],
+  [
+   "Granada CF",
+   "Levante UD (Valencia)",
+   2,
+   1,
+   "18/12/11"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Villarreal CF",
+   2,
+   1,
+   "18/12/11"
+  ],
+  [
+   "Racing de Santander",
+   "Real Sociedad (San Sebastián)",
+   0,
+   0,
+   "18/12/11"
+  ],
+  [
+   "Valencia CF",
+   "Málaga CF",
+   2,
+   0,
+   "18/12/11"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "RCD Mallorca (Palma de M.)",
+   0,
+   0,
+   "07/01/12"
+  ],
+  [
+   "Málaga CF",
+   "Atlético de Madrid",
+   0,
+   0,
+   "07/01/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Granada CF",
+   5,
+   1,
+   "07/01/12"
+  ],
+  [
+   "Racing de Santander",
+   "Real Zaragoza",
+   1,
+   0,
+   "07/01/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "CA Osasuna (Pamplona)",
+   0,
+   0,
+   "07/01/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Sporting de Gijón",
+   2,
+   0,
+   "08/01/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "FC Barcelona",
+   1,
+   1,
+   "08/01/12"
+  ],
+  [
+   "Getafe CF",
+   "Athletic de Bilbao",
+   0,
+   0,
+   "08/01/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Sevilla FC",
+   2,
+   1,
+   "08/01/12"
+  ],
+  [
+   "Villarreal CF",
+   "Valencia CF",
+   2,
+   2,
+   "08/01/12"
+  ],
+  [
+   "Granada CF",
+   "Rayo Vallecano",
+   1,
+   2,
+   "14/01/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Real Madrid CF",
+   1,
+   2,
+   "14/01/12"
+  ],
+  [
+   "Sevilla FC",
+   "RCD Espanyol (Barcelona)",
+   0,
+   0,
+   "14/01/12"
+  ],
+  [
+   "Valencia CF",
+   "Real Sociedad (San Sebastián)",
+   0,
+   1,
+   "14/01/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Getafe CF",
+   1,
+   1,
+   "14/01/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Levante UD (Valencia)",
+   3,
+   0,
+   "15/01/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Villarreal CF",
+   3,
+   0,
+   "15/01/12"
+  ],
+  [
+   "FC Barcelona",
+   "Real Betis Balompié (Sevilla)",
+   4,
+   2,
+   "15/01/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Racing de Santander",
+   0,
+   2,
+   "15/01/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Málaga CF",
+   2,
+   1,
+   "15/01/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Sevilla FC",
+   1,
+   1,
+   "21/01/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Granada CF",
+   3,
+   0,
+   "21/01/12"
+  ],
+  [
+   "Racing de Santander",
+   "Getafe CF",
+   1,
+   2,
+   "21/01/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Atlético de Madrid",
+   0,
+   4,
+   "21/01/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Real Zaragoza",
+   0,
+   0,
+   "22/01/12"
+  ],
+  [
+   "Málaga CF",
+   "FC Barcelona",
+   1,
+   4,
+   "22/01/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Valencia CF",
+   1,
+   1,
+   "22/01/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Athletic de Bilbao",
+   4,
+   1,
+   "22/01/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "RCD Mallorca (Palma de M.)",
+   0,
+   1,
+   "22/01/12"
+  ],
+  [
+   "Villarreal CF",
+   "Sporting de Gijón",
+   3,
+   0,
+   "23/01/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "RCD Mallorca (Palma de M.)",
+   1,
+   0,
+   "28/01/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Real Zaragoza",
+   3,
+   1,
+   "28/01/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Athletic de Bilbao",
+   2,
+   3,
+   "28/01/12"
+  ],
+  [
+   "Villarreal CF",
+   "FC Barcelona",
+   0,
+   0,
+   "28/01/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Granada CF",
+   1,
+   2,
+   "29/01/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Getafe CF",
+   1,
+   2,
+   "29/01/12"
+  ],
+  [
+   "Málaga CF",
+   "Sevilla FC",
+   2,
+   1,
+   "29/01/12"
+  ],
+  [
+   "Racing de Santander",
+   "Valencia CF",
+   2,
+   2,
+   "29/01/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Sporting de Gijón",
+   5,
+   1,
+   "29/01/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Atlético de Madrid",
+   0,
+   1,
+   "30/01/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "RCD Espanyol (Barcelona)",
+   3,
+   3,
+   "04/02/12"
+  ],
+  [
+   "FC Barcelona",
+   "Real Sociedad (San Sebastián)",
+   2,
+   1,
+   "04/02/12"
+  ],
+  [
+   "Getafe CF",
+   "Real Madrid CF",
+   0,
+   1,
+   "04/02/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Racing de Santander",
+   1,
+   1,
+   "04/02/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   0,
+   "04/02/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Valencia CF",
+   0,
+   0,
+   "05/02/12"
+  ],
+  [
+   "Sevilla FC",
+   "Villarreal CF",
+   1,
+   2,
+   "05/02/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "CA Osasuna (Pamplona)",
+   1,
+   1,
+   "05/02/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Rayo Vallecano",
+   1,
+   2,
+   "05/02/12"
+  ],
+  [
+   "Granada CF",
+   "Málaga CF",
+   2,
+   1,
+   "06/02/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Athletic de Bilbao",
+   2,
+   1,
+   "11/02/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "FC Barcelona",
+   3,
+   2,
+   "11/02/12"
+  ],
+  [
+   "Racing de Santander",
+   "Atlético de Madrid",
+   0,
+   0,
+   "11/02/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Real Zaragoza",
+   0,
+   2,
+   "12/02/12"
+  ],
+  [
+   "Málaga CF",
+   "RCD Mallorca (Palma de M.)",
+   3,
+   1,
+   "12/02/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Levante UD (Valencia)",
+   4,
+   2,
+   "12/02/12"
+  ],
+  [
+   "Valencia CF",
+   "Sporting de Gijón",
+   4,
+   0,
+   "12/02/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Getafe CF",
+   2,
+   0,
+   "12/02/12"
+  ],
+  [
+   "Villarreal CF",
+   "Granada CF",
+   3,
+   1,
+   "12/02/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Sevilla FC",
+   2,
+   0,
+   "13/02/12"
+  ],
+  [
+   "Getafe CF",
+   "RCD Espanyol (Barcelona)",
+   1,
+   1,
+   "18/02/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Racing de Santander",
+   4,
+   0,
+   "18/02/12"
+  ],
+  [
+   "Sevilla FC",
+   "CA Osasuna (Pamplona)",
+   2,
+   0,
+   "18/02/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Málaga CF",
+   3,
+   0,
+   "19/02/12"
+  ],
+  [
+   "FC Barcelona",
+   "Valencia CF",
+   5,
+   1,
+   "19/02/12"
+  ],
+  [
+   "Granada CF",
+   "Real Sociedad (San Sebastián)",
+   4,
+   1,
+   "19/02/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Rayo Vallecano",
+   3,
+   5,
+   "19/02/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Villarreal CF",
+   4,
+   0,
+   "19/02/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Atlético de Madrid",
+   1,
+   1,
+   "19/02/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Real Betis Balompié (Sevilla)",
+   0,
+   2,
+   "20/02/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Getafe CF",
+   1,
+   1,
+   "25/02/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Levante UD (Valencia)",
+   1,
+   2,
+   "25/02/12"
+  ],
+  [
+   "Málaga CF",
+   "Real Zaragoza",
+   5,
+   1,
+   "25/02/12"
+  ],
+  [
+   "Racing de Santander",
+   "Sporting de Gijón",
+   1,
+   1,
+   "25/02/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "FC Barcelona",
+   1,
+   2,
+   "26/02/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Granada CF",
+   2,
+   1,
+   "26/02/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "RCD Mallorca (Palma de M.)",
+   1,
+   0,
+   "26/02/12"
+  ],
+  [
+   "Valencia CF",
+   "Sevilla FC",
+   1,
+   2,
+   "26/02/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Real Madrid CF",
+   0,
+   1,
+   "26/02/12"
+  ],
+  [
+   "Villarreal CF",
+   "Athletic de Bilbao",
+   2,
+   2,
+   "26/02/12"
+  ],
+  [
+   "FC Barcelona",
+   "Sporting de Gijón",
+   3,
+   1,
+   "03/03/12"
+  ],
+  [
+   "Getafe CF",
+   "Málaga CF",
+   1,
+   3,
+   "03/03/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "CA Osasuna (Pamplona)",
+   1,
+   1,
+   "03/03/12"
+  ],
+  [
+   "Sevilla FC",
+   "Atlético de Madrid",
+   1,
+   1,
+   "03/03/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Racing de Santander",
+   4,
+   2,
+   "03/03/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Real Sociedad (San Sebastián)",
+   2,
+   0,
+   "04/03/12"
+  ],
+  [
+   "Granada CF",
+   "Valencia CF",
+   0,
+   1,
+   "04/03/12"
+  ],
+  [
+   "Real Madrid CF",
+   "RCD Espanyol (Barcelona)",
+   5,
+   0,
+   "04/03/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Villarreal CF",
+   2,
+   1,
+   "04/03/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Real Betis Balompié (Sevilla)",
+   3,
+   1,
+   "05/03/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Real Madrid CF",
+   2,
+   3,
+   "10/03/12"
+  ],
+  [
+   "Málaga CF",
+   "Levante UD (Valencia)",
+   1,
+   0,
+   "10/03/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Real Zaragoza",
+   3,
+   0,
+   "10/03/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Sevilla FC",
+   1,
+   0,
+   "10/03/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Granada CF",
+   2,
+   0,
+   "11/03/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Rayo Vallecano",
+   5,
+   1,
+   "11/03/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Athletic de Bilbao",
+   2,
+   1,
+   "11/03/12"
+  ],
+  [
+   "Racing de Santander",
+   "FC Barcelona",
+   0,
+   2,
+   "11/03/12"
+  ],
+  [
+   "Valencia CF",
+   "RCD Mallorca (Palma de M.)",
+   2,
+   2,
+   "11/03/12"
+  ],
+  [
+   "Villarreal CF",
+   "Getafe CF",
+   1,
+   2,
+   "12/03/12"
+  ],
+  [
+   "Getafe CF",
+   "Real Sociedad (San Sebastián)",
+   1,
+   0,
+   "17/03/12"
+  ],
+  [
+   "Granada CF",
+   "Sporting de Gijón",
+   2,
+   1,
+   "17/03/12"
+  ],
+  [
+   "Sevilla FC",
+   "FC Barcelona",
+   0,
+   2,
+   "17/03/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Real Betis Balompié (Sevilla)",
+   3,
+   0,
+   "17/03/12"
+  ],
+  [
+   "Real Zaragoza",
+   "CA Osasuna (Pamplona)",
+   1,
+   1,
+   "17/03/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Valencia CF",
+   0,
+   3,
+   "18/03/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Villarreal CF",
+   1,
+   0,
+   "18/03/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Atlético de Madrid",
+   2,
+   1,
+   "18/03/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Málaga CF",
+   1,
+   1,
+   "18/03/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Racing de Santander",
+   3,
+   1,
+   "19/03/12"
+  ],
+  [
+   "FC Barcelona",
+   "Granada CF",
+   5,
+   3,
+   "20/03/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Getafe CF",
+   0,
+   0,
+   "20/03/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Athletic de Bilbao",
+   2,
+   1,
+   "21/03/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Levante UD (Valencia)",
+   1,
+   3,
+   "21/03/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "RCD Mallorca (Palma de M.)",
+   2,
+   3,
+   "21/03/12"
+  ],
+  [
+   "Valencia CF",
+   "Real Zaragoza",
+   1,
+   2,
+   "21/03/12"
+  ],
+  [
+   "Villarreal CF",
+   "Real Madrid CF",
+   1,
+   1,
+   "21/03/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "RCD Espanyol (Barcelona)",
+   1,
+   1,
+   "22/03/12"
+  ],
+  [
+   "Málaga CF",
+   "Rayo Vallecano",
+   4,
+   2,
+   "22/03/12"
+  ],
+  [
+   "Racing de Santander",
+   "Sevilla FC",
+   0,
+   3,
+   "22/03/12"
+  ],
+  [
+   "Getafe CF",
+   "Valencia CF",
+   3,
+   1,
+   "24/03/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "FC Barcelona",
+   0,
+   2,
+   "24/03/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Real Sociedad (San Sebastián)",
+   5,
+   1,
+   "24/03/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Sporting de Gijón",
+   1,
+   1,
+   "25/03/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Racing de Santander",
+   1,
+   1,
+   "25/03/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Málaga CF",
+   1,
+   2,
+   "25/03/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "CA Osasuna (Pamplona)",
+   0,
+   2,
+   "25/03/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Villarreal CF",
+   0,
+   2,
+   "25/03/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Atlético de Madrid",
+   1,
+   0,
+   "25/03/12"
+  ],
+  [
+   "Granada CF",
+   "Sevilla FC",
+   0,
+   3,
+   "26/03/12"
+  ],
+  [
+   "FC Barcelona",
+   "Athletic de Bilbao",
+   2,
+   0,
+   "31/03/12"
+  ],
+  [
+   "Málaga CF",
+   "Real Betis Balompié (Sevilla)",
+   0,
+   2,
+   "31/03/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Real Madrid CF",
+   1,
+   5,
+   "31/03/12"
+  ],
+  [
+   "Racing de Santander",
+   "Granada CF",
+   0,
+   1,
+   "31/03/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Real Zaragoza",
+   1,
+   2,
+   "31/03/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Getafe CF",
+   3,
+   0,
+   "01/04/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Rayo Vallecano",
+   4,
+   0,
+   "01/04/12"
+  ],
+  [
+   "Valencia CF",
+   "Levante UD (Valencia)",
+   1,
+   1,
+   "01/04/12"
+  ],
+  [
+   "Villarreal CF",
+   "RCD Espanyol (Barcelona)",
+   0,
+   0,
+   "01/04/12"
+  ],
+  [
+   "Sevilla FC",
+   "RCD Mallorca (Palma de M.)",
+   3,
+   1,
+   "02/04/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Villarreal CF",
+   3,
+   1,
+   "07/04/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Real Sociedad (San Sebastián)",
+   2,
+   2,
+   "07/04/12"
+  ],
+  [
+   "Getafe CF",
+   "Sporting de Gijón",
+   2,
+   0,
+   "07/04/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "CA Osasuna (Pamplona)",
+   6,
+   0,
+   "07/04/12"
+  ],
+  [
+   "Real Zaragoza",
+   "FC Barcelona",
+   1,
+   4,
+   "07/04/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Sevilla FC",
+   1,
+   0,
+   "08/04/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Atlético de Madrid",
+   2,
+   0,
+   "08/04/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Granada CF",
+   0,
+   0,
+   "08/04/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Valencia CF",
+   0,
+   0,
+   "08/04/12"
+  ],
+  [
+   "Málaga CF",
+   "Racing de Santander",
+   3,
+   0,
+   "09/04/12"
+  ],
+  [
+   "FC Barcelona",
+   "Getafe CF",
+   4,
+   0,
+   "10/04/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "RCD Espanyol (Barcelona)",
+   2,
+   0,
+   "10/04/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   1,
+   "10/04/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Real Madrid CF",
+   1,
+   4,
+   "11/04/12"
+  ],
+  [
+   "Granada CF",
+   "Athletic de Bilbao",
+   2,
+   2,
+   "11/04/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Levante UD (Valencia)",
+   3,
+   2,
+   "11/04/12"
+  ],
+  [
+   "Valencia CF",
+   "Rayo Vallecano",
+   4,
+   1,
+   "11/04/12"
+  ],
+  [
+   "Racing de Santander",
+   "RCD Mallorca (Palma de M.)",
+   0,
+   3,
+   "12/04/12"
+  ],
+  [
+   "Sevilla FC",
+   "Real Zaragoza",
+   3,
+   0,
+   "12/04/12"
+  ],
+  [
+   "Villarreal CF",
+   "Málaga CF",
+   2,
+   1,
+   "12/04/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "FC Barcelona",
+   1,
+   2,
+   "14/04/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Sporting de Gijón",
+   3,
+   1,
+   "14/04/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "RCD Mallorca (Palma de M.)",
+   1,
+   0,
+   "15/04/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "CA Osasuna (Pamplona)",
+   1,
+   0,
+   "15/04/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Valencia CF",
+   4,
+   0,
+   "15/04/12"
+  ],
+  [
+   "Málaga CF",
+   "Real Sociedad (San Sebastián)",
+   1,
+   1,
+   "15/04/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Atlético de Madrid",
+   0,
+   1,
+   "15/04/12"
+  ],
+  [
+   "Villarreal CF",
+   "Racing de Santander",
+   1,
+   1,
+   "15/04/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Granada CF",
+   1,
+   0,
+   "15/04/12"
+  ],
+  [
+   "Getafe CF",
+   "Sevilla FC",
+   5,
+   1,
+   "16/04/12"
+  ],
+  [
+   "FC Barcelona",
+   "Real Madrid CF",
+   1,
+   2,
+   "21/04/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Real Zaragoza",
+   1,
+   0,
+   "21/04/12"
+  ],
+  [
+   "Sevilla FC",
+   "Levante UD (Valencia)",
+   1,
+   1,
+   "21/04/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Rayo Vallecano",
+   2,
+   1,
+   "21/04/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "RCD Espanyol (Barcelona)",
+   3,
+   1,
+   "22/04/12"
+  ],
+  [
+   "Granada CF",
+   "Getafe CF",
+   1,
+   0,
+   "22/04/12"
+  ],
+  [
+   "Racing de Santander",
+   "Athletic de Bilbao",
+   0,
+   1,
+   "22/04/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Villarreal CF",
+   1,
+   1,
+   "22/04/12"
+  ],
+  [
+   "Valencia CF",
+   "Real Betis Balompié (Sevilla)",
+   4,
+   0,
+   "22/04/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Málaga CF",
+   1,
+   1,
+   "23/04/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Sporting de Gijón",
+   0,
+   3,
+   "28/04/12"
+  ],
+  [
+   "Getafe CF",
+   "RCD Mallorca (Palma de M.)",
+   1,
+   3,
+   "28/04/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Granada CF",
+   3,
+   1,
+   "28/04/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Racing de Santander",
+   3,
+   0,
+   "28/04/12"
+  ],
+  [
+   "Villarreal CF",
+   "CA Osasuna (Pamplona)",
+   1,
+   1,
+   "28/04/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "Atlético de Madrid",
+   2,
+   2,
+   "29/04/12"
+  ],
+  [
+   "Málaga CF",
+   "Valencia CF",
+   1,
+   0,
+   "29/04/12"
+  ],
+  [
+   "Real Madrid CF",
+   "Sevilla FC",
+   3,
+   0,
+   "29/04/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "FC Barcelona",
+   0,
+   7,
+   "29/04/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Athletic de Bilbao",
+   2,
+   0,
+   "29/04/12"
+  ],
+  [
+   "Getafe CF",
+   "Racing de Santander",
+   1,
+   1,
+   "01/05/12"
+  ],
+  [
+   "Granada CF",
+   "RCD Espanyol (Barcelona)",
+   2,
+   1,
+   "01/05/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Villarreal CF",
+   2,
+   3,
+   "01/05/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Real Madrid CF",
+   0,
+   3,
+   "02/05/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Real Sociedad (San Sebastián)",
+   1,
+   1,
+   "02/05/12"
+  ],
+  [
+   "FC Barcelona",
+   "Málaga CF",
+   4,
+   1,
+   "02/05/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Rayo Vallecano",
+   1,
+   0,
+   "02/05/12"
+  ],
+  [
+   "Sevilla FC",
+   "Real Betis Balompié (Sevilla)",
+   1,
+   2,
+   "02/05/12"
+  ],
+  [
+   "Valencia CF",
+   "CA Osasuna (Pamplona)",
+   4,
+   0,
+   "02/05/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Levante UD (Valencia)",
+   1,
+   0,
+   "02/05/12"
+  ],
+  [
+   "Athletic de Bilbao",
+   "Getafe CF",
+   0,
+   0,
+   "05/05/12"
+  ],
+  [
+   "Atlético de Madrid",
+   "Málaga CF",
+   2,
+   1,
+   "05/05/12"
+  ],
+  [
+   "FC Barcelona",
+   "RCD Espanyol (Barcelona)",
+   4,
+   0,
+   "05/05/12"
+  ],
+  [
+   "Granada CF",
+   "Real Madrid CF",
+   1,
+   2,
+   "05/05/12"
+  ],
+  [
+   "RCD Mallorca (Palma de M.)",
+   "Levante UD (Valencia)",
+   1,
+   0,
+   "05/05/12"
+  ],
+  [
+   "CA Osasuna (Pamplona)",
+   "Real Sociedad (San Sebastián)",
+   1,
+   0,
+   "05/05/12"
+  ],
+  [
+   "Sevilla FC",
+   "Rayo Vallecano",
+   5,
+   2,
+   "05/05/12"
+  ],
+  [
+   "Sporting de Gijón",
+   "Real Betis Balompié (Sevilla)",
+   2,
+   1,
+   "05/05/12"
+  ],
+  [
+   "Valencia CF",
+   "Villarreal CF",
+   1,
+   0,
+   "05/05/12"
+  ],
+  [
+   "Real Zaragoza",
+   "Racing de Santander",
+   2,
+   1,
+   "05/05/12"
+  ],
+  [
+   "Real Betis Balompié (Sevilla)",
+   "FC Barcelona",
+   2,
+   2,
+   "12/05/12"
+  ],
+  [
+   "Real Sociedad (San Sebastián)",
+   "Valencia CF",
+   1,
+   0,
+   "12/05/12"
+  ],
+  [
+   "RCD Espanyol (Barcelona)",
+   "Sevilla FC",
+   1,
+   1,
+   "13/05/12"
+  ],
+  [
+   "Getafe CF",
+   "Real Zaragoza",
+   0,
+   2,
+   "13/05/12"
+  ],
+  [
+   "Levante UD (Valencia)",
+   "Athletic de Bilbao",
+   3,
+   0,
+   "13/05/12"
+  ],
+  [
+   "Málaga CF",
+   "Sporting de Gijón",
+   1,
+   0,
+   "13/05/12"
+  ],
+  [
+   "Real Madrid CF",
+   "RCD Mallorca (Palma de M.)",
+   4,
+   1,
+   "13/05/12"
+  ],
+  [
+   "Racing de Santander",
+   "CA Osasuna (Pamplona)",
+   2,
+   4,
+   "13/05/12"
+  ],
+  [
+   "Rayo Vallecano",
+   "Granada CF",
+   1,
+   0,
+   "13/05/12"
+  ],
+  [
+   "Villarreal CF",
+   "Atlético de Madrid",
+   0,
+   1,
+   "13/05/12"
+  ]
+ ]
+}

@@ -25,19 +25,19 @@
      "a": "Real Sociedad",
      "hg": 1,
      "ag": 1,
-     "sc": "L\u00f3pez Rekarte 22og; Kovacevic 67"
+     "sc": "López Rekarte 22og; Kovacevic 67"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Osasuna",
      "hg": 0,
      "ag": 2,
-     "sc": "Valdo 41, Pu\u00f1al 90pen"
+     "sc": "Valdo 41, Puñal 90pen"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Villarreal",
      "hg": 0,
      "ag": 0,
@@ -53,8 +53,8 @@
     },
     {
      "d": "Aug 31",
-     "h": "Racing",
-     "a": "Mallorca",
+     "h": "Racing de Santander",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 2,
      "ag": 1,
      "sc": "Benayoun 11, Javi Guerrero 69; Eto'o 91pen"
@@ -62,15 +62,15 @@
     {
      "d": "",
      "h": "Celta Vigo",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 1,
-     "sc": "Milosevic 31; Luis Garc\u00eda 74pen"
+     "sc": "Milosevic 31; Luis García 74pen"
     },
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 1,
      "sc": "Pandiani 67"
@@ -78,7 +78,7 @@
     {
      "d": "",
      "h": "Sevilla",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 1,
      "ag": 0,
      "sc": ""
@@ -116,15 +116,15 @@
     {
      "d": "Sep 3",
      "h": "Barcelona",
-     "a": "Sevilla         [start at 5 past midnight]",
+     "a": "Sevilla",
      "hg": 1,
      "ag": 1,
      "sc": "Ronaldinho 58; Reyes 9pen"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
-     "a": "Albacete",
+     "h": "Atlético de Madrid",
+     "a": "Albacete Balompié",
      "hg": 1,
      "ag": 0,
      "sc": "Jorge 50"
@@ -135,27 +135,27 @@
      "a": "Espanyol",
      "hg": 2,
      "ag": 2,
-     "sc": "Joaqu\u00edn 30, Palermo 38; Ra\u00fal Molina 68, Lopo 93"
+     "sc": "Joaquín 30, Palermo 38; Raúl Molina 68, Lopo 93"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Athletic Bilbao",
      "hg": 2,
      "ag": 0,
-     "sc": "Valer\u00f3n 12, Pandiani 57"
+     "sc": "Valerón 12, Pandiani 57"
     },
     {
      "d": "",
      "h": "Real Valladolid",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 1,
      "ag": 0,
-     "sc": "Jes\u00fas 42pen"
+     "sc": "Jesús 42pen"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Real Zaragoza",
      "hg": 2,
      "ag": 0,
@@ -163,8 +163,8 @@
     },
     {
      "d": "",
-     "h": "Murcia",
-     "a": "Racing",
+     "h": "Real Murcia CF",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 1,
      "sc": ""
@@ -181,7 +181,7 @@
      "a": "Real Valladolid",
      "hg": 7,
      "ag": 2,
-     "sc": "Julio C\u00e9sar 20og, Ra\u00fal 31, 34, 75, Zidane 53, Figo 59pen, Ronaldo 69;"
+     "sc": "Julio César 20og, Raúl 31, 34, 75, Zidane 53, Figo 59pen, Ronaldo 69;"
     },
     {
      "d": "Sep 13",
@@ -189,11 +189,11 @@
      "a": "Real Betis",
      "hg": 0,
      "ag": 2,
-     "sc": "Marcos Assun\u00e7\u00e3o 37, Fernando 86pen"
+     "sc": "Marcos Assunção 37, Fernando 86pen"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Real Sociedad",
      "hg": 0,
      "ag": 1,
@@ -202,7 +202,7 @@
     {
      "d": "",
      "h": "Sevilla",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 1,
      "ag": 2,
      "sc": ""
@@ -210,10 +210,10 @@
     {
      "d": "Sep 14",
      "h": "Osasuna",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 1,
      "ag": 0,
-     "sc": "Pablo Garc\u00eda 36"
+     "sc": "Pablo García 36"
     },
     {
      "d": "",
@@ -221,12 +221,12 @@
      "a": "Villarreal",
      "hg": 1,
      "ag": 2,
-     "sc": "Maxi 13; V\u00edctor 24, Riquelme 90pen"
+     "sc": "Maxi 13; Víctor 24, Riquelme 90pen"
     },
     {
      "d": "",
      "h": "Valencia",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 1,
      "ag": 0,
      "sc": "Marchena 44"
@@ -234,22 +234,22 @@
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 3,
      "ag": 0,
-     "sc": "S\u00e1vio 2, Villa 7pen, Galletti 31"
+     "sc": "Sávio 2, Villa 7pen, Galletti 31"
     },
     {
      "d": "",
      "h": "Athletic Bilbao",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 4,
      "ag": 0,
      "sc": "Urzaiz 37, 43, Etxeberria 75, 88pen"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Barcelona",
      "hg": 1,
      "ag": 2,
@@ -271,7 +271,7 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Valencia",
      "hg": 0,
      "ag": 3,
@@ -279,15 +279,15 @@
     },
     {
      "d": "Sep 21",
-     "h": "Deportivo La Coru\u00f1a",
-     "a": "Albacete",
+     "h": "Deportivo La Coruña",
+     "a": "Albacete Balompié",
      "hg": 3,
      "ag": 0,
      "sc": "Naybet 49, Luque 51, Pandiani 91"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Sevilla",
      "hg": 1,
      "ag": 1,
@@ -307,7 +307,7 @@
      "a": "Espanyol",
      "hg": 3,
      "ag": 1,
-     "sc": "Zapata 3, Jes\u00fas 9, Ciric 81pen; Bobson 34"
+     "sc": "Zapata 3, Jesús 9, Ciric 81pen; Bobson 34"
     },
     {
      "d": "",
@@ -320,22 +320,22 @@
     {
      "d": "",
      "h": "Real Betis",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 0,
      "ag": 0,
      "sc": ""
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Athletic Bilbao",
      "hg": 2,
      "ag": 2,
-     "sc": "Michel 13, Luis Garc\u00eda 66pen; Etxeberria 39, Tiko 61"
+     "sc": "Michel 13, Luis García 66pen; Etxeberria 39, Tiko 61"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Real Madrid",
      "hg": 1,
      "ag": 3,
@@ -358,10 +358,10 @@
     {
      "d": "",
      "h": "Osasuna",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 3,
      "ag": 2,
-     "sc": "(Pu\u00f1al 21pen, Iv\u00e1n Rosado 23, H\u00e9ctor 25og; Luque 28, Pandiani 94"
+     "sc": "(Puñal 21pen, Iván Rosado 23, Héctor 25og; Luque 28, Pandiani 94"
     },
     {
      "d": "",
@@ -381,8 +381,8 @@
     },
     {
      "d": "Sep 28",
-     "h": "Albacete",
-     "a": "Mallorca",
+     "h": "Albacete Balompié",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 2,
      "ag": 0,
      "sc": "Parri 16, Mikel 79"
@@ -390,14 +390,14 @@
     {
      "d": "",
      "h": "Espanyol",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 1,
      "ag": 2,
      "sc": "Tamudo 57; Romero 36, Salva 85"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Villarreal",
      "hg": 0,
      "ag": 2,
@@ -409,19 +409,19 @@
      "a": "Real Betis",
      "hg": 0,
      "ag": 1,
-     "sc": "Marcos Assun\u00e7\u00e3o 81"
+     "sc": "Marcos Assunção 81"
     },
     {
      "d": "",
      "h": "Sevilla",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 0,
-     "sc": "Anto\u00f1ito 93"
+     "sc": "Antoñito 93"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Barcelona",
      "hg": 0,
      "ag": 0,
@@ -435,8 +435,8 @@
    "matches": [
     {
      "d": "Oct 4",
-     "h": "Deportivo La Coru\u00f1a",
-     "a": "Atl\u00e9tico",
+     "h": "Deportivo La Coruña",
+     "a": "Atlético de Madrid",
      "hg": 5,
      "ag": 1,
      "sc": "Fran 6, Romero 35, Sergio 51, Pandiani 56, Scaloni 91; Lequi 11"
@@ -447,7 +447,7 @@
      "a": "Real Zaragoza",
      "hg": 1,
      "ag": 1,
-     "sc": "V\u00edctor 4; Villa 22"
+     "sc": "Víctor 4; Villa 22"
     },
     {
      "d": "",
@@ -468,14 +468,14 @@
     {
      "d": "",
      "h": "Real Valladolid",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 0,
      "ag": 4,
      "sc": "Bodipo 14, 83, Regueiro 57, Nafti 84"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Osasuna",
      "hg": 1,
      "ag": 1,
@@ -483,15 +483,15 @@
     },
     {
      "d": "",
-     "h": "Murcia",
-     "a": "Albacete",
+     "h": "Real Murcia CF",
+     "a": "Albacete Balompié",
      "hg": 1,
      "ag": 0,
      "sc": "Michel 5"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Celta Vigo",
      "hg": 2,
      "ag": 1,
@@ -503,7 +503,7 @@
      "a": "Espanyol",
      "hg": 2,
      "ag": 1,
-     "sc": "Ronaldo 52, 82; Alex Fern\u00e1ndez 93"
+     "sc": "Ronaldo 52, 82; Alex Fernández 93"
     },
     {
      "d": "",
@@ -530,14 +530,14 @@
     {
      "d": "",
      "h": "Barcelona",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 2,
      "sc": "Luque 40, Sergio 70"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Real Sociedad",
      "hg": 3,
      "ag": 1,
@@ -557,15 +557,15 @@
      "a": "Real Valladolid",
      "hg": 1,
      "ag": 0,
-     "sc": "S\u00e1vio 15"
+     "sc": "Sávio 15"
     },
     {
      "d": "",
-     "h": "Racing",
-     "a": "M\u00e1laga",
+     "h": "Racing de Santander",
+     "a": "Málaga",
      "hg": 4,
      "ag": 2,
-     "sc": "Mor\u00e1n 55, Benayoun 58, Jonatan 68, Bodipo 81; Salva 19, Leko 89"
+     "sc": "Morán 55, Benayoun 58, Jonatan 68, Bodipo 81; Salva 19, Leko 89"
     },
     {
      "d": "",
@@ -577,8 +577,8 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
-     "a": "Mallorca",
+     "h": "Atlético de Madrid",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 2,
      "ag": 1,
      "sc": "Fernando Torres 27, Jorge 92; Eto'o 38"
@@ -586,10 +586,10 @@
     {
      "d": "",
      "h": "Osasuna",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 2,
      "ag": 1,
-     "sc": "Bakayoko 11, 84; Luis Garc\u00eda 18"
+     "sc": "Bakayoko 11, 84; Luis García 18"
     },
     {
      "d": "",
@@ -607,7 +607,7 @@
    "matches": [
     {
      "d": "Oct 25",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Real Zaragoza",
      "hg": 2,
      "ag": 1,
@@ -616,14 +616,14 @@
     {
      "d": "",
      "h": "Real Madrid",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 3,
      "ag": 1,
-     "sc": "Zidane 27, Ra\u00fal 79, 91; Benayoun 16"
+     "sc": "Zidane 27, Raúl 79, 91; Benayoun 16"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Valencia",
      "hg": 2,
      "ag": 1,
@@ -656,7 +656,7 @@
     {
      "d": "",
      "h": "Real Betis",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 3,
      "ag": 2,
      "sc": "Tote 43, Fernando 45pen, Capi 50; Mikel 12, Parri 66"
@@ -671,7 +671,7 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Barcelona",
      "hg": 1,
      "ag": 3,
@@ -679,8 +679,8 @@
     },
     {
      "d": "",
-     "h": "Murcia",
-     "a": "Atl\u00e9tico",
+     "h": "Real Murcia CF",
+     "a": "Atlético de Madrid",
      "hg": 1,
      "ag": 3,
      "sc": ""
@@ -702,7 +702,7 @@
     {
      "d": "Oct 29",
      "h": "Barcelona",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 3,
      "ag": 0,
      "sc": "Saviola 39, Xavi 57, Ronaldinho 66"
@@ -713,11 +713,11 @@
      "a": "Real Betis",
      "hg": 2,
      "ag": 0,
-     "sc": "Moha 51, Mu\u00f1oz 82"
+     "sc": "Moha 51, Muñoz 82"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Espanyol",
      "hg": 0,
      "ag": 1,
@@ -741,7 +741,7 @@
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Villarreal",
      "hg": 2,
      "ag": 0,
@@ -749,8 +749,8 @@
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
-     "a": "Mallorca",
+     "h": "Deportivo La Coruña",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 0,
      "ag": 2,
      "sc": "Eto'o 75pen, Bruggink 88"
@@ -758,14 +758,14 @@
     {
      "d": "",
      "h": "Athletic Bilbao",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 2,
      "ag": 1,
      "sc": ""
     },
     {
      "d": "Oct 30",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Real Sociedad",
      "hg": 4,
      "ag": 0,
@@ -779,8 +779,8 @@
    "matches": [
     {
      "d": "Nov 1",
-     "h": "Murcia",
-     "a": "Deportivo La Coru\u00f1a",
+     "h": "Real Murcia CF",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 0,
      "sc": ""
@@ -788,7 +788,7 @@
     {
      "d": "Nov 1",
      "h": "Celta Vigo",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 0,
      "ag": 1,
      "sc": "Benayoun 2"
@@ -804,14 +804,14 @@
     {
      "d": "Nov 2",
      "h": "Real Betis",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 1,
      "ag": 2,
-     "sc": "Marcos Assun\u00e7\u00e3o 20; Fernando Torres 40, 50pen"
+     "sc": "Marcos Assunção 20; Fernando Torres 40, 50pen"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Sevilla",
      "hg": 2,
      "ag": 0,
@@ -836,7 +836,7 @@
     {
      "d": "",
      "h": "Real Valladolid",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 2,
      "ag": 0,
      "sc": "Makukula 34, Losada 92pen"
@@ -851,7 +851,7 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Valencia",
      "hg": 0,
      "ag": 5,
@@ -869,7 +869,7 @@
      "a": "Celta Vigo",
      "hg": 1,
      "ag": 1,
-     "sc": "Ponzio 7; Jos\u00e9 Ignacio 4"
+     "sc": "Ponzio 7; José Ignacio 4"
     },
     {
      "d": "",
@@ -881,7 +881,7 @@
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Real Sociedad",
      "hg": 2,
      "ag": 1,
@@ -890,15 +890,15 @@
     {
      "d": "Nov 9",
      "h": "Valencia",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 2,
      "sc": "Baraja 24; Bodipo 22, 48"
     },
     {
      "d": "",
-     "h": "Albacete",
-     "a": "M\u00e1laga",
+     "h": "Albacete Balompié",
+     "a": "Málaga",
      "hg": 0,
      "ag": 1,
      "sc": "Salva 62"
@@ -913,7 +913,7 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Villarreal",
      "hg": 1,
      "ag": 0,
@@ -921,8 +921,8 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
-     "a": "Murcia",
+     "h": "RCD Mallorca (Palma de M.)",
+     "a": "Real Murcia CF",
      "hg": 4,
      "ag": 1,
      "sc": "Colsa 8, Correa 39, 45, Eto'o 69; Karanka 30"
@@ -933,7 +933,7 @@
      "a": "Real Betis",
      "hg": 2,
      "ag": 1,
-     "sc": "Kluivert 43, M\u00e1rquez 83; Fernando 53"
+     "sc": "Kluivert 43, Márquez 83; Fernando 53"
     },
     {
      "d": "",
@@ -952,7 +952,7 @@
     {
      "d": "Nov 22",
      "h": "Real Sociedad",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 0,
      "ag": 1,
      "sc": "Eto'o 17"
@@ -960,7 +960,7 @@
     {
      "d": "",
      "h": "Real Betis",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 0,
      "sc": ""
@@ -976,14 +976,14 @@
     {
      "d": "Nov 23",
      "h": "Real Valladolid",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 3,
      "ag": 1,
      "sc": "Makukula 21, Zapata 37, Sousa 65; Musampa 14"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Osasuna",
      "hg": 0,
      "ag": 0,
@@ -1007,7 +1007,7 @@
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Real Zaragoza",
      "hg": 1,
      "ag": 2,
@@ -1016,14 +1016,14 @@
     {
      "d": "",
      "h": "Real Madrid",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 2,
      "ag": 1,
      "sc": "Beckham 38, Zidane 81; Parri 39"
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Valencia",
      "hg": 2,
      "ag": 2,
@@ -1037,11 +1037,11 @@
    "matches": [
     {
      "d": "Nov 29",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Real Sociedad",
      "hg": 2,
      "ag": 2,
-     "sc": "Luis Garc\u00eda 47, Karanka 68; Gabilondo 29, De Paula 48"
+     "sc": "Luis García 47, Karanka 68; Gabilondo 29, De Paula 48"
     },
     {
      "d": "",
@@ -1057,19 +1057,19 @@
      "a": "Real Zaragoza",
      "hg": 3,
      "ag": 2,
-     "sc": "Jorge L\u00f3pez 19, Vicente 26, Aimar 44; Villa 48, Cani 78"
+     "sc": "Jorge López 19, Vicente 26, Aimar 44; Villa 48, Cani 78"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
-     "a": "M\u00e1laga",
+     "h": "Atlético de Madrid",
+     "a": "Málaga",
      "hg": 2,
      "ag": 0,
      "sc": ""
     },
     {
      "d": "Nov 30",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Espanyol",
      "hg": 2,
      "ag": 1,
@@ -1077,19 +1077,19 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Real Betis",
      "hg": 2,
      "ag": 1,
-     "sc": "Campano 25, 83; Ni\u00f1o 37og"
+     "sc": "Campano 25, 83; Niño 37og"
     },
     {
      "d": "",
      "h": "Athletic Bilbao",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 2,
-     "sc": "Jonan Garc\u00eda 7; Bodipo 42, Regueiro 66"
+     "sc": "Jonan García 7; Bodipo 42, Regueiro 66"
     },
     {
      "d": "",
@@ -1109,7 +1109,7 @@
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Villarreal",
      "hg": 0,
      "ag": 1,
@@ -1132,14 +1132,14 @@
     {
      "d": "Dec 3",
      "h": "Real Valladolid",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 1,
      "ag": 1,
      "sc": "Oscar 65; Jonathan 50og"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Barcelona",
      "hg": 5,
      "ag": 1,
@@ -1148,10 +1148,10 @@
     {
      "d": "",
      "h": "Real Madrid",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 2,
      "ag": 0,
-     "sc": "Ronaldo 1, Ra\u00fal 20"
+     "sc": "Ronaldo 1, Raúl 20"
     },
     {
      "d": "",
@@ -1164,30 +1164,30 @@
     {
      "d": "",
      "h": "Celta Vigo",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 2,
      "ag": 2,
-     "sc": "Jos\u00e9 Ignacio 19, Contreras 60; Pacheco 45, Aranda 52"
+     "sc": "José Ignacio 19, Contreras 60; Pacheco 45, Aranda 52"
     },
     {
      "d": "",
      "h": "Real Betis",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 1,
-     "sc": "Ismael 48; Luis Garc\u00eda 93pen"
+     "sc": "Ismael 48; Luis García 93pen"
     },
     {
      "d": "",
      "h": "Villarreal",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 0,
      "ag": 2,
      "sc": ""
     },
     {
      "d": "Dec 4",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Sevilla",
      "hg": 0,
      "ag": 4,
@@ -1213,12 +1213,12 @@
      "a": "Real Betis",
      "hg": 0,
      "ag": 4,
-     "sc": "Capi 4, Joaqu\u00edn 15, 58, Juanito 49"
+     "sc": "Capi 4, Joaquín 15, 58, Juanito 49"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
-     "a": "M\u00e1laga",
+     "h": "Deportivo La Coruña",
+     "a": "Málaga",
      "hg": 1,
      "ag": 0,
      "sc": "Capdevila 59"
@@ -1229,7 +1229,7 @@
      "a": "Celta Vigo",
      "hg": 3,
      "ag": 2,
-     "sc": "Aloisi 28, 49, Bakayoko 74; Jos\u00e9 Ignacio 37, Catanha 92"
+     "sc": "Aloisi 28, 49, Bakayoko 74; José Ignacio 37, Catanha 92"
     },
     {
      "d": "",
@@ -1241,7 +1241,7 @@
     },
     {
      "d": "Dec 7",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Villarreal",
      "hg": 1,
      "ag": 1,
@@ -1249,7 +1249,7 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Real Valladolid",
      "hg": 1,
      "ag": 0,
@@ -1257,8 +1257,8 @@
     },
     {
      "d": "",
-     "h": "Albacete",
-     "a": "Racing",
+     "h": "Albacete Balompié",
+     "a": "Racing de Santander",
      "hg": 4,
      "ag": 0,
      "sc": "Aranda 40pen, Pacheco 59, Delporte 72, Juanma 87og"
@@ -1269,11 +1269,11 @@
      "a": "Real Zaragoza",
      "hg": 3,
      "ag": 2,
-     "sc": "Podest\u00e1 33, 47, Anto\u00f1ito 71; David 22og, Villa 29pen"
+     "sc": "Podestá 33, 47, Antoñito 71; David 22og, Villa 29pen"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Espanyol",
      "hg": 2,
      "ag": 0,
@@ -1312,7 +1312,7 @@
     {
      "d": "",
      "h": "Celta Vigo",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 2,
      "ag": 2,
      "sc": ""
@@ -1320,22 +1320,22 @@
     {
      "d": "Dec 14",
      "h": "Real Valladolid",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 0,
      "ag": 0,
      "sc": ""
     },
     {
      "d": "Dec 14",
-     "h": "M\u00e1laga",
-     "a": "Mallorca",
+     "h": "Málaga",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 3,
      "ag": 1,
      "sc": "Fernando Sanz 11, Duda 71, Salva 91pen; Eto'o 30"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Osasuna",
      "hg": 0,
      "ag": 0,
@@ -1344,7 +1344,7 @@
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 0,
      "ag": 1,
      "sc": "Mikel 77"
@@ -1360,10 +1360,10 @@
     {
      "d": "",
      "h": "Real Madrid",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 2,
      "ag": 1,
-     "sc": "Ronaldo 45, Ra\u00fal 85; Pandiani 64"
+     "sc": "Ronaldo 45, Raúl 85; Pandiani 64"
     },
     {
      "d": "",
@@ -1389,8 +1389,8 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
-     "a": "Racing",
+     "h": "Atlético de Madrid",
+     "a": "Racing de Santander",
      "hg": 2,
      "ag": 2,
      "sc": "Paunovic 63, Musampa 70; Matabuena 53, Jonatan 80pen"
@@ -1405,7 +1405,7 @@
     },
     {
      "d": "Dec 21",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Espanyol",
      "hg": 2,
      "ag": 1,
@@ -1413,7 +1413,7 @@
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Athletic Bilbao",
      "hg": 1,
      "ag": 1,
@@ -1437,19 +1437,19 @@
     },
     {
      "d": "",
-     "h": "Murcia",
-     "a": "M\u00e1laga",
+     "h": "Real Murcia CF",
+     "a": "Málaga",
      "hg": 1,
      "ag": 2,
-     "sc": "Karanka 22; Ins\u00faa 16, Canabal 91"
+     "sc": "Karanka 22; Insúa 16, Canabal 91"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Real Madrid",
      "hg": 1,
      "ag": 3,
-     "sc": "Correa 11; Ra\u00fal 45, Ronaldo 55, Figo 68pen"
+     "sc": "Correa 11; Raúl 45, Ronaldo 55, Figo 68pen"
     },
     {
      "d": "",
@@ -1468,15 +1468,15 @@
     {
      "d": "Jan 3",
      "h": "Real Madrid",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 0,
-     "sc": "Ra\u00fal 8"
+     "sc": "Raúl 8"
     },
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 0,
      "ag": 0,
      "sc": ""
@@ -1484,7 +1484,7 @@
     {
      "d": "",
      "h": "Celta Vigo",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 5,
      "sc": ""
@@ -1500,10 +1500,10 @@
     {
      "d": "",
      "h": "Sevilla",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 2,
      "ag": 0,
-     "sc": "Baptista 40, Anto\u00f1ito 94"
+     "sc": "Baptista 40, Antoñito 94"
     },
     {
      "d": "",
@@ -1516,14 +1516,14 @@
     {
      "d": "",
      "h": "Espanyol",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 2,
      "ag": 0,
      "sc": "Tamudo 1, 75"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Real Sociedad",
      "hg": 1,
      "ag": 2,
@@ -1531,7 +1531,7 @@
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Barcelona",
      "hg": 3,
      "ag": 0,
@@ -1553,19 +1553,19 @@
    "matches": [
     {
      "d": "Jan 10",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Valencia",
      "hg": 0,
      "ag": 1,
-     "sc": "Jorge L\u00f3pez 18pen"
+     "sc": "Jorge López 18pen"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Celta Vigo",
      "hg": 2,
      "ag": 4,
-     "sc": "Bruggink 12, 45pen; Jos\u00e9 Ignacio 16, Jesuli 71, Luccin 85pen,"
+     "sc": "Bruggink 12, 45pen; José Ignacio 16, Jesuli 71, Luccin 85pen,"
     },
     {
      "d": "",
@@ -1578,14 +1578,14 @@
     {
      "d": "Jan 11",
      "h": "Real Betis",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 3,
      "ag": 0,
-     "sc": "Alfonso 8, Joaqu\u00edn 48, Romero 60og"
+     "sc": "Alfonso 8, Joaquín 48, Romero 60og"
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Espanyol",
      "hg": 0,
      "ag": 1,
@@ -1593,8 +1593,8 @@
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
-     "a": "Racing",
+     "h": "Deportivo La Coruña",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 1,
      "sc": "Luque 43; Javi Guerrero 80"
@@ -1613,7 +1613,7 @@
      "a": "Real Valladolid",
      "hg": 3,
      "ag": 1,
-     "sc": "Jose Mari 38, V\u00edctor 72, Roger 84; Makukula 65"
+     "sc": "Jose Mari 38, Víctor 72, Roger 84; Makukula 65"
     },
     {
      "d": "",
@@ -1625,7 +1625,7 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Athletic Bilbao",
      "hg": 3,
      "ag": 0,
@@ -1639,7 +1639,7 @@
    "matches": [
     {
      "d": "Jan 17",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Celta Vigo",
      "hg": 2,
      "ag": 2,
@@ -1664,7 +1664,7 @@
     {
      "d": "Jan 18",
      "h": "Osasuna",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 1,
      "ag": 1,
      "sc": "Aloisi 33; Viaud 5"
@@ -1679,31 +1679,31 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
-     "a": "Racing",
+     "h": "RCD Mallorca (Palma de M.)",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 1,
      "sc": "Colsa 48; Regueiro 74"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Real Zaragoza",
      "hg": 4,
      "ag": 1,
-     "sc": "Trist\u00e1n 22, 74, Valer\u00f3n 50, Sergio 84; Valer\u00f3n 4og"
+     "sc": "Tristán 22, 74, Valerón 50, Sergio 84; Valerón 4og"
     },
     {
      "d": "",
      "h": "Villarreal",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 2,
      "ag": 0,
      "sc": "Arruabarrena 67, Anderson 83"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Sevilla",
      "hg": 2,
      "ag": 1,
@@ -1733,8 +1733,8 @@
     },
     {
      "d": "",
-     "h": "Albacete",
-     "a": "Atl\u00e9tico",
+     "h": "Albacete Balompié",
+     "a": "Atlético de Madrid",
      "hg": 1,
      "ag": 1,
      "sc": ""
@@ -1753,23 +1753,23 @@
      "a": "Real Sociedad",
      "hg": 2,
      "ag": 5,
-     "sc": "Gustavo L\u00f3pez 1, Luccin 51pen; Kovacevic 23, Milosevic 43og,"
+     "sc": "Gustavo López 1, Luccin 51pen; Kovacevic 23, Milosevic 43og,"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Real Valladolid",
      "hg": 2,
      "ag": 3,
-     "sc": "Salva 24, 79; Oscar Gonz\u00e1lez 41, 68, Julio 78"
+     "sc": "Salva 24, 79; Oscar González 41, 68, Julio 78"
     },
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 1,
      "ag": 3,
-     "sc": "Ponzio 66; Delibasic 41, Bruggink 44, Nen\u00e9 92"
+     "sc": "Ponzio 66; Delibasic 41, Bruggink 44, Nené 92"
     },
     {
      "d": "",
@@ -1781,8 +1781,8 @@
     },
     {
      "d": "",
-     "h": "Racing",
-     "a": "Murcia",
+     "h": "Racing de Santander",
+     "a": "Real Murcia CF",
      "hg": 3,
      "ag": 2,
      "sc": "Javi Guerrero 33, 73, 93; Esnaider 43, Karanka 91"
@@ -1798,7 +1798,7 @@
     {
      "d": "",
      "h": "Athletic Bilbao",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 1,
      "ag": 0,
      "sc": ""
@@ -1811,7 +1811,7 @@
    "matches": [
     {
      "d": "Jan 31",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Osasuna",
      "hg": 1,
      "ag": 1,
@@ -1819,7 +1819,7 @@
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Valencia",
      "hg": 1,
      "ag": 6,
@@ -1836,7 +1836,7 @@
     {
      "d": "Feb 1",
      "h": "Real Sociedad",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 0,
      "sc": "Karpin 63"
@@ -1847,7 +1847,7 @@
      "a": "Real Madrid",
      "hg": 2,
      "ag": 3,
-     "sc": "\u00d3scar Gonz\u00e1lez 33, 42; Ronaldo 47, 90, Figo 62pen"
+     "sc": "Óscar González 33, 42; Ronaldo 47, 90, Figo 62pen"
     },
     {
      "d": "",
@@ -1859,7 +1859,7 @@
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Real Zaragoza",
      "hg": 1,
      "ag": 0,
@@ -1867,7 +1867,7 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Athletic Bilbao",
      "hg": 1,
      "ag": 3,
@@ -1876,14 +1876,14 @@
     {
      "d": "",
      "h": "Barcelona",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 5,
      "ag": 0,
      "sc": "Xavi 15, Saviola 49, Ricardo Quaresma 53, Davids 54, Luis Enrique 91"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Sevilla",
      "hg": 1,
      "ag": 0,
@@ -1898,7 +1898,7 @@
     {
      "d": "Feb 7",
      "h": "Valencia",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 3,
      "ag": 0,
      "sc": "Mista 30, 71, Vicente 66"
@@ -1906,7 +1906,7 @@
     {
      "d": "",
      "h": "Real Madrid",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 2,
      "ag": 1,
      "sc": ""
@@ -1914,26 +1914,26 @@
     {
      "d": "Feb 8",
      "h": "Sevilla",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 3,
      "ag": 0,
-     "sc": "Baptista 50, Gallardo 55, Mart\u00ed 84"
+     "sc": "Baptista 50, Gallardo 55, Martí 84"
     },
     {
      "d": "",
-     "h": "Albacete",
-     "a": "Deportivo La Coru\u00f1a",
+     "h": "Albacete Balompié",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 2,
      "sc": "Scaloni 60, Luque 61"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Real Betis",
      "hg": 1,
      "ag": 2,
-     "sc": "Benjam\u00edn 6og; Benjam\u00edn 32, Joaqu\u00edn 94"
+     "sc": "Benjamín 6og; Benjamín 32, Joaquín 94"
     },
     {
      "d": "",
@@ -1954,10 +1954,10 @@
     {
      "d": "",
      "h": "Athletic Bilbao",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 2,
      "ag": 1,
-     "sc": "Urzaiz 11, Yeste 44pen; Luis Garc\u00eda 14"
+     "sc": "Urzaiz 11, Yeste 44pen; Luis García 14"
     },
     {
      "d": "",
@@ -1965,7 +1965,7 @@
      "a": "Barcelona",
      "hg": 1,
      "ag": 2,
-     "sc": "Pu\u00f1al 66pen; Saviola 42, Ronaldinho 76"
+     "sc": "Puñal 66pen; Saviola 42, Ronaldinho 76"
     },
     {
      "d": "",
@@ -1983,11 +1983,11 @@
    "matches": [
     {
      "d": "Feb 14",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Sevilla",
      "hg": 1,
      "ag": 3,
-     "sc": "Luis Garc\u00eda 94pen; Baptista 4pen, 72pen, 95"
+     "sc": "Luis García 94pen; Baptista 4pen, 72pen, 95"
     },
     {
      "d": "",
@@ -2015,43 +2015,43 @@
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Osasuna",
      "hg": 2,
      "ag": 0,
-     "sc": "V\u00edctor 22, 36"
+     "sc": "Víctor 22, 36"
     },
     {
      "d": "",
      "h": "Villarreal",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 6,
      "ag": 3,
      "sc": "Belleti 6, 35, Riquelme 32pen, Jose Mari 68, Anderson 72,"
     },
     {
      "d": "",
-     "h": "Mallorca",
-     "a": "Albacete",
+     "h": "RCD Mallorca (Palma de M.)",
+     "a": "Albacete Balompié",
      "hg": 0,
      "ag": 0,
      "sc": ""
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Espanyol",
      "hg": 5,
      "ag": 2,
-     "sc": "Miguel \u00c1ngel 35, Manu 42, Juanito 45, Salva 60, Ins\u00faa 84;"
+     "sc": "Miguel Ángel 35, Manu 42, Juanito 45, Salva 60, Insúa 84;"
     },
     {
      "d": "",
      "h": "Barcelona",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 3,
      "ag": 1,
-     "sc": "Saviola 11, Ronaldinho 24, Luis Garc\u00eda 43; Nikolaidis 22"
+     "sc": "Saviola 11, Ronaldinho 24, Luis García 43; Nikolaidis 22"
     },
     {
      "d": "",
@@ -2077,8 +2077,8 @@
     },
     {
      "d": "Feb 21",
-     "h": "Atl\u00e9tico",
-     "a": "Deportivo La Coru\u00f1a",
+     "h": "Atlético de Madrid",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 0,
      "sc": ""
@@ -2086,7 +2086,7 @@
     {
      "d": "Feb 21",
      "h": "Celta Vigo",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 0,
      "ag": 2,
      "sc": "Salva 15pen, Diego Alonso 93"
@@ -2109,15 +2109,15 @@
     },
     {
      "d": "Feb 22",
-     "h": "Albacete",
-     "a": "Murcia",
+     "h": "Albacete Balompié",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 0,
      "sc": "Cuadrado 9og"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Real Valladolid",
      "hg": 1,
      "ag": 0,
@@ -2126,7 +2126,7 @@
     {
      "d": "",
      "h": "Osasuna",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 1,
      "ag": 1,
      "sc": "Aloisi 17; Delibasic 6"
@@ -2159,7 +2159,7 @@
      "a": "Real Zaragoza",
      "hg": 1,
      "ag": 2,
-     "sc": "\u00d3scar Gonz\u00e1lez 33; Generelo 8, Galleti 81"
+     "sc": "Óscar González 33; Generelo 8, Galleti 81"
     },
     {
      "d": "",
@@ -2172,14 +2172,14 @@
     {
      "d": "Feb 29",
      "h": "Real Sociedad",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 0,
      "ag": 1,
      "sc": "Redondo 48"
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Osasuna",
      "hg": 0,
      "ag": 1,
@@ -2187,16 +2187,16 @@
     },
     {
      "d": "",
-     "h": "Mallorca",
-     "a": "Atl\u00e9tico",
+     "h": "RCD Mallorca (Palma de M.)",
+     "a": "Atlético de Madrid",
      "hg": 0,
      "ag": 1,
      "sc": "Fernando Torres 12"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
-     "a": "Racing",
+     "h": "Málaga",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 0,
      "sc": "Salva 37"
@@ -2227,7 +2227,7 @@
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Barcelona",
      "hg": 2,
      "ag": 3,
@@ -2241,7 +2241,7 @@
    "matches": [
     {
      "d": "Mar 6",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Real Madrid",
      "hg": 1,
      "ag": 1,
@@ -2266,7 +2266,7 @@
     {
      "d": "",
      "h": "Valencia",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 3,
      "ag": 0,
      "sc": ""
@@ -2277,12 +2277,12 @@
      "a": "Real Valladolid",
      "hg": 1,
      "ag": 4,
-     "sc": "Guerrero 80; Losada 2, 75, \u00d3scar Gonz\u00e1lez 15, Jes\u00fas 38"
+     "sc": "Guerrero 80; Losada 2, 75, Óscar González 15, Jesús 38"
     },
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 1,
      "ag": 0,
      "sc": "Villa 72"
@@ -2290,14 +2290,14 @@
     {
      "d": "",
      "h": "Barcelona",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 3,
      "ag": 2,
-     "sc": "Luis Garc\u00eda 2, 57, Luis Enrique 17; Eto'o 89, Delibasic 92"
+     "sc": "Luis García 2, 57, Luis Enrique 17; Eto'o 89, Delibasic 92"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Real Betis",
      "hg": 1,
      "ag": 0,
@@ -2313,8 +2313,8 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
-     "a": "Murcia",
+     "h": "Atlético de Madrid",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 1,
      "sc": ""
@@ -2336,7 +2336,7 @@
     {
      "d": "",
      "h": "Real Sociedad",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 2,
      "ag": 1,
      "sc": ""
@@ -2347,15 +2347,15 @@
      "a": "Osasuna",
      "hg": 1,
      "ag": 1,
-     "sc": "Benjam\u00edn 42; Aloisi 45"
+     "sc": "Benjamín 42; Aloisi 45"
     },
     {
      "d": "",
      "h": "Espanyol",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 0,
      "ag": 1,
-     "sc": "Mor\u00e1n 57"
+     "sc": "Morán 57"
     },
     {
      "d": "",
@@ -2363,27 +2363,27 @@
      "a": "Sevilla",
      "hg": 2,
      "ag": 0,
-     "sc": "Jonathan 52, Jes\u00fas 63pen"
+     "sc": "Jonathan 52, Jesús 63pen"
     },
     {
      "d": "",
-     "h": "Mallorca",
-     "a": "Deportivo La Coru\u00f1a",
+     "h": "RCD Mallorca (Palma de M.)",
+     "a": "Deportivo La Coruña",
      "hg": 4,
      "ag": 2,
-     "sc": "Correa 6, Ramis 35, Eto'o 59pen, Jes\u00fas Perera 84; Munitis 22,"
+     "sc": "Correa 6, Ramis 35, Eto'o 59pen, Jesús Perera 84; Munitis 22,"
     },
     {
      "d": "",
      "h": "Villarreal",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 2,
      "ag": 1,
      "sc": "Coloccini 50, Anderson 57; Pacheco 5"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Athletic Bilbao",
      "hg": 2,
      "ag": 1,
@@ -2391,7 +2391,7 @@
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Barcelona",
      "hg": 0,
      "ag": 2,
@@ -2417,19 +2417,19 @@
      "a": "Real Madrid",
      "hg": 4,
      "ag": 2,
-     "sc": "Yeste 40, Urzaiz 44, Del Horno 75, 76; Ra\u00fal 46, 61"
+     "sc": "Yeste 40, Urzaiz 44, Del Horno 75, 76; Raúl 46, 61"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
-     "a": "Murcia",
+     "h": "Deportivo La Coruña",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 0,
      "sc": "Capdevila 39"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Real Betis",
      "hg": 2,
      "ag": 1,
@@ -2437,7 +2437,7 @@
     },
     {
      "d": "Mar 21",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Real Valladolid",
      "hg": 2,
      "ag": 0,
@@ -2446,7 +2446,7 @@
     {
      "d": "",
      "h": "Sevilla",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 0,
      "ag": 1,
      "sc": "Salva 78pen"
@@ -2461,11 +2461,11 @@
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Celta Vigo",
      "hg": 4,
      "ag": 4,
-     "sc": "\u00c1lvarez 18pen, 82pen, Javi Guerrero 38, 85; Milosevic 28, 72pen,"
+     "sc": "Álvarez 18pen, 82pen, Javi Guerrero 38, 85; Milosevic 28, 72pen,"
     },
     {
      "d": "",
@@ -2478,10 +2478,10 @@
     {
      "d": "",
      "h": "Valencia",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 5,
      "ag": 1,
-     "sc": "Mista 44, 67, 68, Baraja 57, Angulo 60; Eto\u0092o 83pen"
+     "sc": "Mista 44, 67, 68, Baraja 57, Angulo 60; Etoo 83pen"
     },
     {
      "d": "",
@@ -2500,10 +2500,10 @@
     {
      "d": "Mar 27",
      "h": "Real Sociedad",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 1,
      "ag": 2,
-     "sc": "Nihat 43; Pandiani 10, L\u00f3pez Rekarte 92og"
+     "sc": "Nihat 43; Pandiani 10, López Rekarte 92og"
     },
     {
      "d": "",
@@ -2519,11 +2519,11 @@
      "a": "Real Zaragoza",
      "hg": 0,
      "ag": 2,
-     "sc": "\u00c1lvaro 76, Yordi 91"
+     "sc": "Álvaro 76, Yordi 91"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Valencia",
      "hg": 0,
      "ag": 3,
@@ -2540,23 +2540,23 @@
     {
      "d": "",
      "h": "Villarreal",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 0,
      "ag": 0,
      "sc": ""
     },
     {
      "d": "",
-     "h": "Murcia",
-     "a": "Mallorca",
+     "h": "Real Murcia CF",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 2,
      "ag": 0,
-     "sc": "Acciari 18, Eto\u0092o 50og"
+     "sc": "Acciari 18, Etoo 50og"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
-     "a": "Albacete",
+     "h": "Málaga",
+     "a": "Albacete Balompié",
      "hg": 1,
      "ag": 1,
      "sc": "Diego Alonso 81; Fabiano 28"
@@ -2589,11 +2589,11 @@
      "a": "Espanyol",
      "hg": 1,
      "ag": 0,
-     "sc": "Anto\u00f1ito 51"
+     "sc": "Antoñito 51"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Real Madrid",
      "hg": 1,
      "ag": 2,
@@ -2610,10 +2610,10 @@
     {
      "d": "Apr 4",
      "h": "Osasuna",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 1,
      "ag": 1,
-     "sc": "Morales 22; Ins\u00faa 89"
+     "sc": "Morales 22; Insúa 89"
     },
     {
      "d": "",
@@ -2626,30 +2626,30 @@
     {
      "d": "",
      "h": "Real Zaragoza",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 2,
      "ag": 2,
-     "sc": "Dani 38, Villa 49; Casar 53, Mor\u00e1n 82"
+     "sc": "Dani 38, Villa 49; Casar 53, Morán 82"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Real Sociedad",
      "hg": 1,
      "ag": 1,
-     "sc": "Jes\u00fas Perera 58; Gabilondo 33"
+     "sc": "Jesús Perera 58; Gabilondo 33"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Real Betis",
      "hg": 2,
      "ag": 2,
-     "sc": "Luque 13, V\u00edctor 17; Marcos Assun\u00e7\u00e3o 32, Dani 72"
+     "sc": "Luque 13, Víctor 17; Marcos Assunção 32, Dani 72"
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Real Valladolid",
      "hg": 2,
      "ag": 1,
@@ -2658,7 +2658,7 @@
     {
      "d": "",
      "h": "Valencia",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 2,
      "ag": 0,
      "sc": ""
@@ -2675,12 +2675,12 @@
      "a": "Barcelona",
      "hg": 1,
      "ag": 3,
-     "sc": "\u00d3scar Gonz\u00e1lez 66; Saviola 2, Ronaldinho 30, Iniesta 84"
+     "sc": "Óscar González 66; Saviola 2, Ronaldinho 30, Iniesta 84"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
-     "a": "Atl\u00e9tico",
+     "h": "Málaga",
+     "a": "Atlético de Madrid",
      "hg": 3,
      "ag": 1,
      "sc": "Leko 31, Diego Alonso 44, 50; Nano 45"
@@ -2696,22 +2696,22 @@
     {
      "d": "Apr 11",
      "h": "Real Betis",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 0,
      "ag": 2,
-     "sc": "Eto\u0092o 14, Jes\u00fas Perera 50"
+     "sc": "Etoo 14, Jesús Perera 50"
     },
     {
      "d": "",
      "h": "Espanyol",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 1,
      "ag": 1,
      "sc": "Maxi 70; Redondo 20"
     },
     {
      "d": "",
-     "h": "Racing",
+     "h": "Racing de Santander",
      "a": "Athletic Bilbao",
      "hg": 1,
      "ag": 2,
@@ -2720,7 +2720,7 @@
     {
      "d": "",
      "h": "Real Sociedad",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 2,
      "ag": 0,
      "sc": "Nihat 63, 87"
@@ -2728,10 +2728,10 @@
     {
      "d": "",
      "h": "Villarreal",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 2,
-     "sc": "Pandiani 37, Trist\u00e1n 93"
+     "sc": "Pandiani 37, Tristán 93"
     },
     {
      "d": "",
@@ -2757,11 +2757,11 @@
    "matches": [
     {
      "d": "Apr 17",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Real Valladolid",
      "hg": 1,
      "ag": 1,
-     "sc": "Djalminha 56pen; \u00d3scar Gonz\u00e1lez 44"
+     "sc": "Djalminha 56pen; Óscar González 44"
     },
     {
      "d": "",
@@ -2773,7 +2773,7 @@
     },
     {
      "d": "",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Real Madrid",
      "hg": 1,
      "ag": 2,
@@ -2785,39 +2785,39 @@
      "a": "Espanyol",
      "hg": 1,
      "ag": 3,
-     "sc": "Pablo Garc\u00eda 46; Tamudo 43, Alex 63, Maxi 72"
+     "sc": "Pablo García 46; Tamudo 43, Alex 63, Maxi 72"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Celta Vigo",
      "hg": 0,
      "ag": 2,
-     "sc": "Juanfran 21, Gustavo L\u00f3pez 46"
+     "sc": "Juanfran 21, Gustavo López 46"
     },
     {
      "d": "",
      "h": "Sevilla",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 5,
      "ag": 2,
      "sc": "Baptista 4, 7, 48, 60pen, Magallanes 91; Javi Guerrero 71pen,"
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Real Betis",
      "hg": 0,
      "ag": 1,
-     "sc": "Marcos Assun\u00e7\u00e3o 4"
+     "sc": "Marcos Assunção 4"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Villarreal",
      "hg": 1,
      "ag": 2,
-     "sc": "Eto\u0092o 45pen; Quique \u00c1lvarez 38, Mart\u00ed 77"
+     "sc": "Etoo 45pen; Quique Álvarez 38, Martí 77"
     },
     {
      "d": "",
@@ -2830,7 +2830,7 @@
     {
      "d": "",
      "h": "Barcelona",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 3,
      "ag": 0,
      "sc": ""
@@ -2844,15 +2844,15 @@
     {
      "d": "Apr 24",
      "h": "Espanyol",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 3,
      "ag": 1,
      "sc": "Fredson 63, Raducanu 82, 87; Fernando Torres 92"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
-     "a": "Deportivo La Coru\u00f1a",
+     "h": "Málaga",
+     "a": "Deportivo La Coruña",
      "hg": 1,
      "ag": 1,
      "sc": ""
@@ -2863,7 +2863,7 @@
      "a": "Osasuna",
      "hg": 1,
      "ag": 0,
-     "sc": "Mu\u00f1oz 48og"
+     "sc": "Muñoz 48og"
     },
     {
      "d": "",
@@ -2871,12 +2871,12 @@
      "a": "Real Sociedad",
      "hg": 2,
      "ag": 1,
-     "sc": "Benjam\u00edn 14, Dani 20; Nihat 45"
+     "sc": "Benjamín 14, Dani 20; Nihat 45"
     },
     {
      "d": "",
-     "h": "Racing",
-     "a": "Albacete",
+     "h": "Racing de Santander",
+     "a": "Albacete Balompié",
      "hg": 0,
      "ag": 2,
      "sc": "Pacheco 41, Redondo 54"
@@ -2884,7 +2884,7 @@
     {
      "d": "",
      "h": "Real Valladolid",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 1,
      "ag": 3,
      "sc": "Chema 59; Delibasic 16, Correa 70, 85"
@@ -2900,10 +2900,10 @@
     {
      "d": "",
      "h": "Villarreal",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 0,
-     "sc": "Quique \u00c1lvarez 68"
+     "sc": "Quique Álvarez 68"
     },
     {
      "d": "",
@@ -2929,15 +2929,15 @@
    "matches": [
     {
      "d": "May 1",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Celta Vigo",
      "hg": 3,
      "ag": 2,
-     "sc": "Nano 1, Fernando Torres 5, Garc\u00eda Calvo 38; Milosevic 31, Ed\u00fa 68"
+     "sc": "Nano 1, Fernando Torres 5, García Calvo 38; Milosevic 31, Edú 68"
     },
     {
      "d": "",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Real Madrid",
      "hg": 2,
      "ag": 0,
@@ -2949,27 +2949,27 @@
      "a": "Villarreal",
      "hg": 2,
      "ag": 2,
-     "sc": "Schurrer 40, Gabilondo 60; Jos\u00e9 Mari 11, 46"
+     "sc": "Schurrer 40, Gabilondo 60; José Mari 11, 46"
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Real Valladolid",
      "hg": 2,
      "ag": 1,
-     "sc": "Acciari 33, Luis Garc\u00eda 89; Jonathan 31"
+     "sc": "Acciari 33, Luis García 89; Jonathan 31"
     },
     {
      "d": "",
-     "h": "Mallorca",
-     "a": "M\u00e1laga",
+     "h": "RCD Mallorca (Palma de M.)",
+     "a": "Málaga",
      "hg": 2,
      "ag": 1,
-     "sc": "Eto\u0092o 24, 67; Salva 60"
+     "sc": "Etoo 24, 67; Salva 60"
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Real Zaragoza",
      "hg": 3,
      "ag": 1,
@@ -2986,10 +2986,10 @@
     {
      "d": "",
      "h": "Osasuna",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 2,
-     "sc": "Pu\u00f1al 56pen; \u00c1lvarez 64, Afek 91"
+     "sc": "Puñal 56pen; Álvarez 64, Afek 91"
     },
     {
      "d": "",
@@ -3019,12 +3019,12 @@
      "a": "Barcelona",
      "hg": 1,
      "ag": 0,
-     "sc": "Ed\u00fa 42"
+     "sc": "Edú 42"
     },
     {
      "d": "",
      "h": "Real Madrid",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 2,
      "ag": 3,
      "sc": ""
@@ -3032,7 +3032,7 @@
     {
      "d": "May 9",
      "h": "Athletic Bilbao",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 1,
      "ag": 1,
      "sc": "Iraola 88pen; Pacheco 55pen"
@@ -3040,10 +3040,10 @@
     {
      "d": "",
      "h": "Espanyol",
-     "a": "Deportivo La Coru\u00f1a",
+     "a": "Deportivo La Coruña",
      "hg": 2,
      "ag": 0,
-     "sc": "Pochettino 7, De la Pe\u00f1a 74"
+     "sc": "Pochettino 7, De la Peña 74"
     },
     {
      "d": "",
@@ -3059,7 +3059,7 @@
      "a": "Osasuna",
      "hg": 1,
      "ag": 0,
-     "sc": "\u00c1lvaro 92"
+     "sc": "Álvaro 92"
     },
     {
      "d": "",
@@ -3067,15 +3067,15 @@
      "a": "Real Betis",
      "hg": 1,
      "ag": 0,
-     "sc": "Jos\u00e9 Mari 66"
+     "sc": "José Mari 66"
     },
     {
      "d": "",
-     "h": "M\u00e1laga",
-     "a": "Murcia",
+     "h": "Málaga",
+     "a": "Real Murcia CF",
      "hg": 1,
      "ag": 0,
-     "sc": "Miguel \u00c1ngel 65"
+     "sc": "Miguel Ángel 65"
     },
     {
      "d": "",
@@ -3087,8 +3087,8 @@
     },
     {
      "d": "",
-     "h": "Racing",
-     "a": "Atl\u00e9tico",
+     "h": "Racing de Santander",
+     "a": "Atlético de Madrid",
      "hg": 2,
      "ag": 2,
      "sc": ""
@@ -3110,7 +3110,7 @@
     },
     {
      "d": "May 15",
-     "h": "Deportivo La Coru\u00f1a",
+     "h": "Deportivo La Coruña",
      "a": "Celta Vigo",
      "hg": 3,
      "ag": 0,
@@ -3126,7 +3126,7 @@
     },
     {
      "d": "May 16",
-     "h": "Atl\u00e9tico",
+     "h": "Atlético de Madrid",
      "a": "Real Zaragoza",
      "hg": 1,
      "ag": 2,
@@ -3135,18 +3135,18 @@
     {
      "d": "",
      "h": "Real Sociedad",
-     "a": "M\u00e1laga",
+     "a": "Málaga",
      "hg": 1,
      "ag": 1,
      "sc": "Kovacevic 71; Duda 64"
     },
     {
      "d": "",
-     "h": "Mallorca",
+     "h": "RCD Mallorca (Palma de M.)",
      "a": "Espanyol",
      "hg": 4,
      "ag": 2,
-     "sc": "Jes\u00fas Perera 64, 86, Bruggink 73, Colsa 92; Tamudo 7pen, 27"
+     "sc": "Jesús Perera 64, 86, Bruggink 73, Colsa 92; Tamudo 7pen, 27"
     },
     {
      "d": "",
@@ -3158,7 +3158,7 @@
     },
     {
      "d": "",
-     "h": "Albacete",
+     "h": "Albacete Balompié",
      "a": "Sevilla",
      "hg": 1,
      "ag": 4,
@@ -3167,18 +3167,18 @@
     {
      "d": "",
      "h": "Barcelona",
-     "a": "Racing",
+     "a": "Racing de Santander",
      "hg": 1,
      "ag": 0,
      "sc": "Ronaldinho 15pen"
     },
     {
      "d": "",
-     "h": "Murcia",
+     "h": "Real Murcia CF",
      "a": "Real Madrid",
      "hg": 2,
      "ag": 1,
-     "sc": "Luis Garc\u00eda 2, 33pen; Guti 91"
+     "sc": "Luis García 2, 33pen; Guti 91"
     }
    ]
   },
@@ -3188,7 +3188,7 @@
    "matches": [
     {
      "d": "",
-     "h": "M\u00e1laga",
+     "h": "Málaga",
      "a": "Real Betis",
      "hg": 2,
      "ag": 3,
@@ -3196,8 +3196,8 @@
     },
     {
      "d": "",
-     "h": "Racing",
-     "a": "Deportivo La Coru\u00f1a",
+     "h": "Racing de Santander",
+     "a": "Deportivo La Coruña",
      "hg": 0,
      "ag": 1,
      "sc": "Pandiani 22"
@@ -3205,7 +3205,7 @@
     {
      "d": "",
      "h": "Valencia",
-     "a": "Albacete",
+     "a": "Albacete Balompié",
      "hg": 0,
      "ag": 1,
      "sc": "Aranda 60"
@@ -3229,7 +3229,7 @@
     {
      "d": "",
      "h": "Espanyol",
-     "a": "Murcia",
+     "a": "Real Murcia CF",
      "hg": 2,
      "ag": 0,
      "sc": "Tamudo 71, Lopo 79"
@@ -3237,10 +3237,10 @@
     {
      "d": "",
      "h": "Celta Vigo",
-     "a": "Mallorca",
+     "a": "RCD Mallorca (Palma de M.)",
      "hg": 1,
      "ag": 2,
-     "sc": "Jandro 92; Nen\u00e9 89, Jes\u00fas Perera 91"
+     "sc": "Jandro 92; Nené 89, Jesús Perera 91"
     },
     {
      "d": "",
@@ -3253,7 +3253,7 @@
     {
      "d": "",
      "h": "Athletic Bilbao",
-     "a": "Atl\u00e9tico",
+     "a": "Atlético de Madrid",
      "hg": 3,
      "ag": 4,
      "sc": "Iraola 19, Arriaga 53, 89; Ibagaza 25, De los Santos 32,"
@@ -3264,7 +3264,7 @@
      "a": "Osasuna",
      "hg": 1,
      "ag": 0,
-     "sc": "*] Racing have 1 point deducted for having one non-EU player Marcos 39; Baraja 63; abandoned in 83' after referee was hit by Barrag\u00e1n 87; Dar\u00edo Silva 13, 60, Javi Navarro 34, David Beckham 23, Roberto Carlos 47; Dani 28, Villa 44pen,"
+     "sc": "*] Racing have 1 point deducted for having one non-EU player Marcos 39; Baraja 63; abandoned in 83' after referee was hit by Barragán 87; Darío Silva 13, 60, Javi Navarro 34, David Beckham 23, Roberto Carlos 47; Dani 28, Villa 44pen,"
     }
    ]
   }
@@ -3294,7 +3294,7 @@
   },
   {
    "pos": 3,
-   "team": "Deportivo La Coru\u00f1a",
+   "team": "Deportivo La Coruña",
    "p": 38,
    "w": 21,
    "d": 8,
@@ -3338,7 +3338,7 @@
   },
   {
    "pos": 7,
-   "team": "Atl\u00e9tico de Madrid",
+   "team": "Atlético de Madrid",
    "p": 38,
    "w": 15,
    "d": 10,
@@ -3371,7 +3371,7 @@
   },
   {
    "pos": 10,
-   "team": "M\u00e1laga",
+   "team": "Málaga",
    "p": 38,
    "w": 15,
    "d": 6,
@@ -3415,7 +3415,7 @@
   },
   {
    "pos": 14,
-   "team": "Albacete Balompi\u00e9",
+   "team": "Albacete Balompié",
    "p": 38,
    "w": 13,
    "d": 8,

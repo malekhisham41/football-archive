@@ -215,7 +215,7 @@ def d2_pl_grid(cfg):
         rout += (f'<details class="rnd"{" open" if r["round"] == 1 else ""}><summary><span class="rn">Round {r["round"]}</span>'
                  f'<span class="rd">{ds}</span><span class="rc">{len(r["matches"])} matches</span></summary>'
                  f'<div class="gw-body">{ms}</div></details>')
-    body = d2_head(cfg['season_page'], "Domestic &#183; England", "Premier<br>League", cfg['sub'], cfg['facts'])
+    body = d2_head(cfg['season_page'], cfg.get('kicker', "Domestic &#183; England"), cfg.get('title', 'Premier<br>League'), cfg['sub'], cfg['facts'])
     body += (f'<div class="sec-head"><div class="no">01</div><h2>The final table</h2><div class="fill"></div>'
              f'<div class="meta">Recomputed from the 380 results in the source, and equal to the source&#8217;s own table</div></div>'
              f'<table class="pl-tbl"><thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th>'
@@ -235,6 +235,32 @@ def d2_pl_grid(cfg):
              nav_season=cfg['season_page'], nav_label="Season " + cfg['season_label'],
              foot_season="Season " + cfg['season_label'], foot_src=cfg['foot_src']))
     print(cfg['out'], "built:", len(teams), "clubs")
+
+
+def d2_table_only(cfg):
+    """A league page for a season the source gives as a table only."""
+    import json
+    d = json.load(open(os.path.join(OUT, "data", cfg['file'])))
+    table = d['table'] if isinstance(d, dict) else d
+    rows = ""
+    for t in table:
+        gd = t['gf'] - t['ga']
+        rows += (f'<tr><td class="pos">{t["pos"]}</td><td class="l"><span class="cnm">{crest(t["team"])}{esc(t["team"])}</span></td>'
+                 f'<td>{t["p"]}</td><td>{t["w"]}</td><td>{t["d"]}</td><td>{t["l"]}</td>'
+                 f'<td>{t["gf"]}</td><td>{t["ga"]}</td><td>{gd:+d}</td><td class="pts">{t["pts"]}</td></tr>')
+    body = d2_head(cfg['season_page'], cfg['kicker'], cfg['title'], cfg['sub'], cfg['facts'])
+    body += (f'<div class="sec-head"><div class="no">01</div><h2>{cfg["table_head"]}</h2><div class="fill"></div>'
+             f'<div class="meta">{cfg["table_meta"]}</div></div>'
+             f'<table class="pl-tbl"><thead><tr><th class="l">#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th>'
+             f'<th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr></thead><tbody>{rows}</tbody></table>')
+    body += d2_note("What is not here", cfg['note'])
+    body += d2_note("Sources", cfg['src'])
+    body += d2_finish(cfg['season_page'], cfg['season_label'], cfg['src'])
+    open(os.path.join(OUT, "c", cfg['out']), "w").write(
+        page(cfg['page_title'], body, root="../", active="season",
+             nav_season=cfg['season_page'], nav_label="Season " + cfg['season_label'],
+             foot_season="Season " + cfg['season_label'], foot_src=cfg['foot_src']))
+    print(cfg['out'], "built:", len(table), "clubs")
 
 
 def d2_season_page(cfg):

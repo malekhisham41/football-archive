@@ -37,14 +37,14 @@ def save(obj, name):
 
 
 # ---------------------------------------------------------------- tables
-ROW = re.compile(r'^\s*(\d{1,2})\.\s*(.+?)\s+(\d{1,2})\s+(\d{1,2})\s+(\d{1,2})\s+(\d{1,2})\s+(\d+)-(\d+)\s+(\d+)\s*(.*)$')
+ROW = re.compile(r'^\s*(\d{1,2})\.\s*(.+?)\s+(\d{1,2})\s+(\d{1,2})\s+(\d{1,2})\s+(\d{1,2})\s+(\d+)\s*-\s*(\d+)\s+(\d+)\s*(.*)$')
 
 
 def parse_table(lines, start):
     """Read a 'Final Table:' block beginning at or after index `start`."""
     out = []
     i = start
-    while i < len(lines) and not lines[i].strip().startswith('Final Table'):
+    while i < len(lines) and not (lines[i].strip().startswith('Final Table') or lines[i].strip().startswith('Table at abandonment')):
         i += 1
     i += 1
     while i < len(lines):
