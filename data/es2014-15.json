@@ -1,0 +1,4443 @@
+{
+ "table": [
+  {
+   "pos": 1,
+   "team": "FC Barcelona",
+   "p": 38,
+   "w": 30,
+   "d": 4,
+   "l": 4,
+   "gf": 110,
+   "ga": 21,
+   "pts": 94,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Real Madrid CF",
+   "p": 38,
+   "w": 30,
+   "d": 2,
+   "l": 6,
+   "gf": 118,
+   "ga": 38,
+   "pts": 92,
+   "note": ""
+  },
+  {
+   "pos": 3,
+   "team": "Atlético de Madrid",
+   "p": 38,
+   "w": 23,
+   "d": 9,
+   "l": 6,
+   "gf": 67,
+   "ga": 29,
+   "pts": 78,
+   "note": ""
+  },
+  {
+   "pos": 4,
+   "team": "Valencia CF",
+   "p": 38,
+   "w": 22,
+   "d": 11,
+   "l": 5,
+   "gf": 70,
+   "ga": 32,
+   "pts": 77,
+   "note": ""
+  },
+  {
+   "pos": 5,
+   "team": "Sevilla FC",
+   "p": 38,
+   "w": 23,
+   "d": 7,
+   "l": 8,
+   "gf": 71,
+   "ga": 45,
+   "pts": 76,
+   "note": ""
+  },
+  {
+   "pos": 6,
+   "team": "Villarreal CF",
+   "p": 38,
+   "w": 16,
+   "d": 12,
+   "l": 10,
+   "gf": 48,
+   "ga": 37,
+   "pts": 60,
+   "note": ""
+  },
+  {
+   "pos": 7,
+   "team": "Athletic de Bilbao",
+   "p": 38,
+   "w": 15,
+   "d": 10,
+   "l": 13,
+   "gf": 42,
+   "ga": 41,
+   "pts": 55,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "RC Celta (Vigo)",
+   "p": 38,
+   "w": 13,
+   "d": 12,
+   "l": 13,
+   "gf": 47,
+   "ga": 44,
+   "pts": 51,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "Málaga CF",
+   "p": 38,
+   "w": 14,
+   "d": 8,
+   "l": 16,
+   "gf": 42,
+   "ga": 48,
+   "pts": 50,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "RCD Espanyol (Barcelona)",
+   "p": 38,
+   "w": 13,
+   "d": 10,
+   "l": 15,
+   "gf": 47,
+   "ga": 51,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Rayo Vallecano",
+   "p": 38,
+   "w": 15,
+   "d": 4,
+   "l": 19,
+   "gf": 46,
+   "ga": 68,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Real Sociedad (San Sebastián)",
+   "p": 38,
+   "w": 11,
+   "d": 13,
+   "l": 14,
+   "gf": 44,
+   "ga": 51,
+   "pts": 46,
+   "note": ""
+  },
+  {
+   "pos": 13,
+   "team": "Elche CF",
+   "p": 38,
+   "w": 11,
+   "d": 8,
+   "l": 19,
+   "gf": 35,
+   "ga": 62,
+   "pts": 41,
+   "note": "Demoted"
+  },
+  {
+   "pos": 14,
+   "team": "Levante UD (Valencia)",
+   "p": 38,
+   "w": 9,
+   "d": 10,
+   "l": 19,
+   "gf": 34,
+   "ga": 67,
+   "pts": 37,
+   "note": ""
+  },
+  {
+   "pos": 15,
+   "team": "Getafe CF",
+   "p": 38,
+   "w": 10,
+   "d": 7,
+   "l": 21,
+   "gf": 33,
+   "ga": 64,
+   "pts": 37,
+   "note": ""
+  },
+  {
+   "pos": 16,
+   "team": "RC Deportivo (La Coruña)",
+   "p": 38,
+   "w": 7,
+   "d": 14,
+   "l": 17,
+   "gf": 35,
+   "ga": 60,
+   "pts": 35,
+   "note": ""
+  },
+  {
+   "pos": 17,
+   "team": "Granada CF",
+   "p": 38,
+   "w": 7,
+   "d": 14,
+   "l": 17,
+   "gf": 29,
+   "ga": 64,
+   "pts": 35,
+   "note": ""
+  },
+  {
+   "pos": 18,
+   "team": "SD Eibar",
+   "p": 38,
+   "w": 9,
+   "d": 8,
+   "l": 21,
+   "gf": 34,
+   "ga": 55,
+   "pts": 35,
+   "note": ""
+  },
+  {
+   "pos": 19,
+   "team": "UD Almería",
+   "p": 38,
+   "w": 8,
+   "d": 8,
+   "l": 22,
+   "gf": 35,
+   "ga": 64,
+   "pts": 32,
+   "note": "Relegated"
+  },
+  {
+   "pos": 20,
+   "team": "Córdoba CF",
+   "p": 38,
+   "w": 3,
+   "d": 11,
+   "l": 24,
+   "gf": 22,
+   "ga": 68,
+   "pts": 20,
+   "note": "Relegated"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "dates": [
+    "Aug 23",
+    "Aug 24",
+    "Aug 25"
+   ],
+   "matches": [
+    {
+     "d": "Aug 23",
+     "h": "Granada CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Aug 23",
+     "h": "Málaga CF",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Aug 23",
+     "h": "Sevilla FC",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Aug 23",
+     "h": "UD Almería",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Aug 24",
+     "h": "RC Celta (Vigo)",
+     "a": "Getafe CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Aug 24",
+     "h": "SD Eibar",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Aug 24",
+     "h": "FC Barcelona",
+     "a": "Elche CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Aug 24",
+     "h": "Levante UD (Valencia)",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Aug 25",
+     "h": "Rayo Vallecano",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Aug 25",
+     "h": "Real Madrid CF",
+     "a": "Córdoba CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Córdoba"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Aug 29",
+    "Aug 30",
+    "Aug 31"
+   ],
+   "matches": [
+    {
+     "d": "Aug 29",
+     "h": "Getafe CF",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Aug 29",
+     "h": "Valencia CF",
+     "a": "Málaga CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Aug 30",
+     "h": "Athletic de Bilbao",
+     "a": "Levante UD (Valencia)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Aug 30",
+     "h": "Atlético de Madrid",
+     "a": "SD Eibar",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Aug 30",
+     "h": "Córdoba CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Aug 30",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Aug 31",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Aug 31",
+     "h": "Elche CF",
+     "a": "Granada CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Aug 31",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Real Madrid CF",
+     "hg": 4,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Aug 31",
+     "h": "Villarreal CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Barcelona"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Sep 12",
+    "Sep 13",
+    "Sep 14",
+    "Sep 15"
+   ],
+   "matches": [
+    {
+     "d": "Sep 12",
+     "h": "UD Almería",
+     "a": "Córdoba CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Sep 13",
+     "h": "RC Celta (Vigo)",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Sep 13",
+     "h": "FC Barcelona",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Sep 13",
+     "h": "Málaga CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Sep 13",
+     "h": "Real Madrid CF",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Sep 14",
+     "h": "Granada CF",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Sep 14",
+     "h": "Rayo Vallecano",
+     "a": "Elche CF",
+     "hg": 2,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Sep 14",
+     "h": "Sevilla FC",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Sep 14",
+     "h": "Valencia CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Sep 15",
+     "h": "SD Eibar",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Deportivo"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Sep 19",
+    "Sep 20",
+    "Sep 21",
+    "Sep 22"
+   ],
+   "matches": [
+    {
+     "d": "Sep 19",
+     "h": "Elche CF",
+     "a": "SD Eibar",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Sep 20",
+     "h": "Athletic de Bilbao",
+     "a": "Granada CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Sep 20",
+     "h": "Atlético de Madrid",
+     "a": "RC Celta (Vigo)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Sep 20",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 8,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Sep 20",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Málaga CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Sep 21",
+     "h": "Córdoba CF",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Sep 21",
+     "h": "Levante UD (Valencia)",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 5,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Sep 21",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Sep 21",
+     "h": "Villarreal CF",
+     "a": "Rayo Vallecano",
+     "hg": 4,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Sep 22",
+     "h": "Getafe CF",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Valencia"
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Sep 23",
+    "Sep 24",
+    "Sep 25"
+   ],
+   "matches": [
+    {
+     "d": "Sep 23",
+     "h": "RC Celta (Vigo)",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Sep 23",
+     "h": "Real Madrid CF",
+     "a": "Elche CF",
+     "hg": 5,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Sep 24",
+     "h": "SD Eibar",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Granada CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Málaga CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Rayo Vallecano",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Sep 24",
+     "h": "Sevilla FC",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Sep 24",
+     "h": "UD Almería",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Sep 25",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Sep 25",
+     "h": "Valencia CF",
+     "a": "Córdoba CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Córdoba"
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "dates": [
+    "Sep 26",
+    "Sep 27",
+    "Sep 28"
+   ],
+   "matches": [
+    {
+     "d": "Sep 26",
+     "h": "Elche CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Sep 27",
+     "h": "Athletic de Bilbao",
+     "a": "SD Eibar",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Sep 27",
+     "h": "Atlético de Madrid",
+     "a": "Sevilla FC",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Sep 27",
+     "h": "FC Barcelona",
+     "a": "Granada CF",
+     "hg": 6,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Sep 27",
+     "h": "Levante UD (Valencia)",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Sep 27",
+     "h": "Villarreal CF",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Córdoba CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Sep 28",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Getafe CF",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Sep 28",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Valencia"
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Oct 3",
+    "Oct 4",
+    "Oct 5"
+   ],
+   "matches": [
+    {
+     "d": "Oct 3",
+     "h": "Getafe CF",
+     "a": "Córdoba CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Oct 4",
+     "h": "SD Eibar",
+     "a": "Levante UD (Valencia)",
+     "hg": 3,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Oct 4",
+     "h": "Málaga CF",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Oct 4",
+     "h": "Rayo Vallecano",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Oct 4",
+     "h": "UD Almería",
+     "a": "Elche CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Oct 4",
+     "h": "Valencia CF",
+     "a": "Atlético de Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Oct 5",
+     "h": "RC Celta (Vigo)",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Oct 5",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Oct 5",
+     "h": "Real Madrid CF",
+     "a": "Athletic de Bilbao",
+     "hg": 5,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Oct 5",
+     "h": "Sevilla FC",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 4,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Deportivo"
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Oct 17",
+    "Oct 18",
+    "Oct 19",
+    "Oct 20"
+   ],
+   "matches": [
+    {
+     "d": "Oct 17",
+     "h": "Granada CF",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Oct 18",
+     "h": "Athletic de Bilbao",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Oct 18",
+     "h": "Córdoba CF",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Oct 18",
+     "h": "FC Barcelona",
+     "a": "SD Eibar",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Oct 18",
+     "h": "Levante UD (Valencia)",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 5,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Oct 19",
+     "h": "Atlético de Madrid",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Oct 19",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Valencia CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Oct 19",
+     "h": "Elche CF",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Oct 19",
+     "h": "Villarreal CF",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Oct 20",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Getafe"
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Oct 24",
+    "Oct 25",
+    "Oct 26"
+   ],
+   "matches": [
+    {
+     "d": "Oct 24",
+     "h": "RC Celta (Vigo)",
+     "a": "Levante UD (Valencia)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Oct 25",
+     "h": "UD Almería",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Oct 25",
+     "h": "Real Madrid CF",
+     "a": "FC Barcelona",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Oct 25",
+     "h": "Valencia CF",
+     "a": "Elche CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Oct 25",
+     "h": "Córdoba CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Oct 25",
+     "h": "SD Eibar",
+     "a": "Granada CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Oct 26",
+     "h": "Málaga CF",
+     "a": "Rayo Vallecano",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Oct 26",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Oct 26",
+     "h": "Sevilla FC",
+     "a": "Villarreal CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Oct 26",
+     "h": "Getafe CF",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Atlético"
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Oct 31",
+    "Nov 1",
+    "Nov 2",
+    "Nov 3"
+   ],
+   "matches": [
+    {
+     "d": "Oct 31",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Granada CF",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Atlético de Madrid",
+     "a": "Córdoba CF",
+     "hg": 4,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Nov 1",
+     "h": "FC Barcelona",
+     "a": "RC Celta (Vigo)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Nov 1",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Málaga CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Nov 2",
+     "h": "Athletic de Bilbao",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Nov 2",
+     "h": "Villarreal CF",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Nov 2",
+     "h": "Levante UD (Valencia)",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Nov 2",
+     "h": "Elche CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Nov 3",
+     "h": "Rayo Vallecano",
+     "a": "SD Eibar",
+     "hg": 2,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Eibar"
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Nov 7",
+    "Nov 8",
+    "Nov 9"
+   ],
+   "matches": [
+    {
+     "d": "Nov 7",
+     "h": "Córdoba CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Nov 8",
+     "h": "UD Almería",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Nov 8",
+     "h": "Getafe CF",
+     "a": "Elche CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Nov 8",
+     "h": "Real Madrid CF",
+     "a": "Rayo Vallecano",
+     "hg": 5,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Nov 8",
+     "h": "RC Celta (Vigo)",
+     "a": "Granada CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Nov 8",
+     "h": "Málaga CF",
+     "a": "SD Eibar",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Nov 9",
+     "h": "Sevilla FC",
+     "a": "Levante UD (Valencia)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Nov 9",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Nov 9",
+     "h": "Valencia CF",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Nov 9",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Atlético de Madrid",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Atlético"
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Nov 21",
+    "Nov 22",
+    "Nov 23",
+    "Nov 24"
+   ],
+   "matches": [
+    {
+     "d": "Nov 21",
+     "h": "Athletic de Bilbao",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Nov 22",
+     "h": "Atlético de Madrid",
+     "a": "Málaga CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Nov 22",
+     "h": "SD Eibar",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Nov 22",
+     "h": "FC Barcelona",
+     "a": "Sevilla FC",
+     "hg": 5,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Nov 22",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Nov 23",
+     "h": "Rayo Vallecano",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Nov 23",
+     "h": "Levante UD (Valencia)",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Nov 23",
+     "h": "Elche CF",
+     "a": "Córdoba CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Nov 23",
+     "h": "Villarreal CF",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Nov 24",
+     "h": "Granada CF",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Almería"
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "Nov 28",
+    "Nov 29",
+    "Nov 30",
+    "Dec 1"
+   ],
+   "matches": [
+    {
+     "d": "Nov 28",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Elche CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Nov 29",
+     "h": "Getafe CF",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Nov 29",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Levante UD (Valencia)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Nov 29",
+     "h": "Málaga CF",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Nov 29",
+     "h": "RC Celta (Vigo)",
+     "a": "SD Eibar",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Nov 30",
+     "h": "Atlético de Madrid",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Nov 30",
+     "h": "Sevilla FC",
+     "a": "Granada CF",
+     "hg": 5,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Nov 30",
+     "h": "Córdoba CF",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Nov 30",
+     "h": "Valencia CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Dec 1",
+     "h": "UD Almería",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Rayo"
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "Dec 6",
+    "Dec 7",
+    "Dec 8"
+   ],
+   "matches": [
+    {
+     "d": "Dec 6",
+     "h": "Elche CF",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Dec 6",
+     "h": "Athletic de Bilbao",
+     "a": "Córdoba CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Dec 6",
+     "h": "Real Madrid CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Dec 6",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Málaga CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Dec 7",
+     "h": "Rayo Vallecano",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Dec 7",
+     "h": "FC Barcelona",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 5,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Dec 7",
+     "h": "Villarreal CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Dec 7",
+     "h": "Granada CF",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Dec 8",
+     "h": "SD Eibar",
+     "a": "UD Almería",
+     "hg": 5,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Dec 8",
+     "h": "Levante UD (Valencia)",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Getafe"
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "Dec 12",
+    "Dec 13",
+    "Dec 14",
+    "Dec 15"
+   ],
+   "matches": [
+    {
+     "d": "Dec 12",
+     "h": "UD Almería",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Dec 13",
+     "h": "Getafe CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Dec 13",
+     "h": "Valencia CF",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Dec 13",
+     "h": "Córdoba CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Dec 13",
+     "h": "Málaga CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Dec 14",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Dec 14",
+     "h": "Sevilla FC",
+     "a": "SD Eibar",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Dec 14",
+     "h": "Atlético de Madrid",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Dec 14",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Dec 15",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Elche"
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "Dec 19",
+    "Dec 20",
+    "Dec 21",
+    "Feb 4"
+   ],
+   "matches": [
+    {
+     "d": "Dec 19",
+     "h": "RC Celta (Vigo)",
+     "a": "UD Almería",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Dec 20",
+     "h": "FC Barcelona",
+     "a": "Córdoba CF",
+     "hg": 5,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Levante UD (Valencia)",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Dec 20",
+     "h": "SD Eibar",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Dec 20",
+     "h": "Rayo Vallecano",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Dec 21",
+     "h": "Villarreal CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Dec 21",
+     "h": "Granada CF",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Dec 21",
+     "h": "Elche CF",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Dec 21",
+     "h": "Athletic de Bilbao",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Feb 4",
+     "h": "Real Madrid CF",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Sevilla"
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "dates": [
+    "Jan 3",
+    "Jan 4",
+    "Jan 5"
+   ],
+   "matches": [
+    {
+     "d": "Jan 3",
+     "h": "Atlético de Madrid",
+     "a": "Levante UD (Valencia)",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Sevilla FC",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Elche CF",
+     "a": "Villarreal CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Jan 3",
+     "h": "Málaga CF",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Jan 3",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Jan 4",
+     "h": "Getafe CF",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Jan 4",
+     "h": "Valencia CF",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Jan 4",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "SD Eibar",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Jan 4",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Jan 5",
+     "h": "Córdoba CF",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Granada"
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "dates": [
+    "Jan 10",
+    "Jan 11",
+    "Jan 12",
+    "Jan 9"
+   ],
+   "matches": [
+    {
+     "d": "Jan 9",
+     "h": "Levante UD (Valencia)",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Jan 10",
+     "h": "Real Madrid CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Jan 10",
+     "h": "Málaga CF",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Jan 10",
+     "h": "RC Celta (Vigo)",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Jan 10",
+     "h": "SD Eibar",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Jan 11",
+     "h": "UD Almería",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Jan 11",
+     "h": "Athletic de Bilbao",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Jan 11",
+     "h": "Granada CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Jan 11",
+     "h": "FC Barcelona",
+     "a": "Atlético de Madrid",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Jan 12",
+     "h": "Rayo Vallecano",
+     "a": "Córdoba CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Córdoba"
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "dates": [
+    "Jan 16",
+    "Jan 17",
+    "Jan 18"
+   ],
+   "matches": [
+    {
+     "d": "Jan 16",
+     "h": "Córdoba CF",
+     "a": "SD Eibar",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Jan 17",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Rayo Vallecano",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Jan 17",
+     "h": "Valencia CF",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Jan 17",
+     "h": "Villarreal CF",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Jan 17",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Getafe CF",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Atlético de Madrid",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Jan 18",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Elche CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Jan 18",
+     "h": "Sevilla FC",
+     "a": "Málaga CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Málaga"
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "dates": [
+    "Jan 24",
+    "Jan 25",
+    "Jan 26"
+   ],
+   "matches": [
+    {
+     "d": "Jan 24",
+     "h": "Córdoba CF",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Jan 24",
+     "h": "Elche CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 6,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Jan 24",
+     "h": "Atlético de Madrid",
+     "a": "Rayo Vallecano",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Jan 24",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "SD Eibar",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Jan 24",
+     "h": "Villarreal CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Jan 25",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Jan 25",
+     "h": "Athletic de Bilbao",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Jan 25",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Jan 25",
+     "h": "Valencia CF",
+     "a": "Sevilla FC",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Jan 26",
+     "h": "Getafe CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Celta"
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "dates": [
+    "Jan 30",
+    "Jan 31",
+    "Feb 1",
+    "Feb 2"
+   ],
+   "matches": [
+    {
+     "d": "Jan 30",
+     "h": "Rayo Vallecano",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Jan 31",
+     "h": "Real Madrid CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 4,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Jan 31",
+     "h": "SD Eibar",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Jan 31",
+     "h": "Granada CF",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Jan 31",
+     "h": "RC Celta (Vigo)",
+     "a": "Córdoba CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Feb 1",
+     "h": "Levante UD (Valencia)",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Feb 1",
+     "h": "UD Almería",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Feb 1",
+     "h": "Sevilla FC",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 3,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Feb 1",
+     "h": "FC Barcelona",
+     "a": "Villarreal CF",
+     "hg": 3,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Feb 2",
+     "h": "Málaga CF",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Valencia"
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "dates": [
+    "Feb 6",
+    "Feb 7",
+    "Feb 8",
+    "Feb 9"
+   ],
+   "matches": [
+    {
+     "d": "Feb 6",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "SD Eibar",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Feb 7",
+     "h": "Atlético de Madrid",
+     "a": "Real Madrid CF",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Feb 7",
+     "h": "Villarreal CF",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Feb 7",
+     "h": "Levante UD (Valencia)",
+     "a": "Málaga CF",
+     "hg": 4,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Feb 7",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Feb 8",
+     "h": "Córdoba CF",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Feb 8",
+     "h": "Getafe CF",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Feb 8",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Feb 8",
+     "h": "Athletic de Bilbao",
+     "a": "FC Barcelona",
+     "hg": 2,
+     "ag": 5,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Feb 9",
+     "h": "Elche CF",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Rayo"
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "dates": [
+    "Feb 13",
+    "Feb 14",
+    "Feb 15",
+    "Feb 16"
+   ],
+   "matches": [
+    {
+     "d": "Feb 13",
+     "h": "UD Almería",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Sevilla FC",
+     "a": "Córdoba CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Real Madrid CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Granada CF",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Feb 14",
+     "h": "Málaga CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Feb 15",
+     "h": "Valencia CF",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Feb 15",
+     "h": "FC Barcelona",
+     "a": "Levante UD (Valencia)",
+     "hg": 5,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Feb 15",
+     "h": "Rayo Vallecano",
+     "a": "Villarreal CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Feb 15",
+     "h": "RC Celta (Vigo)",
+     "a": "Atlético de Madrid",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Feb 16",
+     "h": "SD Eibar",
+     "a": "Elche CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Elche"
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "dates": [
+    "Feb 20",
+    "Feb 21",
+    "Feb 22",
+    "Feb 23"
+   ],
+   "matches": [
+    {
+     "d": "Feb 20",
+     "h": "Getafe CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Feb 21",
+     "h": "FC Barcelona",
+     "a": "Málaga CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Feb 21",
+     "h": "Córdoba CF",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Feb 21",
+     "h": "Atlético de Madrid",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Feb 21",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "RC Celta (Vigo)",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Feb 22",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Sevilla FC",
+     "hg": 4,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Feb 22",
+     "h": "Athletic de Bilbao",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Feb 22",
+     "h": "Villarreal CF",
+     "a": "SD Eibar",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Feb 22",
+     "h": "Elche CF",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Feb 23",
+     "h": "Levante UD (Valencia)",
+     "a": "Granada CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Granada"
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "dates": [
+    "Feb 27",
+    "Feb 28",
+    "Mar 1",
+    "Mar 2"
+   ],
+   "matches": [
+    {
+     "d": "Feb 27",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Córdoba CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Feb 28",
+     "h": "Granada CF",
+     "a": "FC Barcelona",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Feb 28",
+     "h": "Rayo Vallecano",
+     "a": "Levante UD (Valencia)",
+     "hg": 4,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Feb 28",
+     "h": "UD Almería",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Feb 28",
+     "h": "Málaga CF",
+     "a": "Getafe CF",
+     "hg": 3,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Mar 1",
+     "h": "Valencia CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Mar 1",
+     "h": "SD Eibar",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Mar 1",
+     "h": "Sevilla FC",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Mar 1",
+     "h": "Real Madrid CF",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Mar 2",
+     "h": "RC Celta (Vigo)",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Elche"
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "dates": [
+    "Mar 6",
+    "Mar 7",
+    "Mar 8",
+    "Mar 9"
+   ],
+   "matches": [
+    {
+     "d": "Mar 6",
+     "h": "Levante UD (Valencia)",
+     "a": "SD Eibar",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Mar 7",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Sevilla FC",
+     "hg": 3,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Mar 7",
+     "h": "Athletic de Bilbao",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Mar 7",
+     "h": "Elche CF",
+     "a": "UD Almería",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Mar 7",
+     "h": "Granada CF",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Mar 8",
+     "h": "FC Barcelona",
+     "a": "Rayo Vallecano",
+     "hg": 6,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Mar 8",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Mar 8",
+     "h": "Villarreal CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 4,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Mar 8",
+     "h": "Atlético de Madrid",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Mar 9",
+     "h": "Córdoba CF",
+     "a": "Getafe CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Getafe"
+    }
+   ]
+  },
+  {
+   "round": 27,
+   "dates": [
+    "Mar 13",
+    "Mar 14",
+    "Mar 15",
+    "Mar 16"
+   ],
+   "matches": [
+    {
+     "d": "Mar 13",
+     "h": "Valencia CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Mar 14",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Mar 14",
+     "h": "SD Eibar",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Mar 14",
+     "h": "Rayo Vallecano",
+     "a": "Granada CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Mar 14",
+     "h": "RC Celta (Vigo)",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Mar 15",
+     "h": "UD Almería",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Mar 15",
+     "h": "Málaga CF",
+     "a": "Córdoba CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Mar 15",
+     "h": "Sevilla FC",
+     "a": "Elche CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Mar 15",
+     "h": "Real Madrid CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Mar 16",
+     "h": "Getafe CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Sociedad"
+    }
+   ]
+  },
+  {
+   "round": 28,
+   "dates": [
+    "Mar 20",
+    "Mar 21",
+    "Mar 22"
+   ],
+   "matches": [
+    {
+     "d": "Mar 20",
+     "h": "Elche CF",
+     "a": "Valencia CF",
+     "hg": 0,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Mar 21",
+     "h": "Atlético de Madrid",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Mar 21",
+     "h": "Rayo Vallecano",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Mar 21",
+     "h": "Levante UD (Valencia)",
+     "a": "RC Celta (Vigo)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Mar 21",
+     "h": "Athletic de Bilbao",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Mar 21",
+     "h": "Granada CF",
+     "a": "SD Eibar",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Mar 22",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Mar 22",
+     "h": "Villarreal CF",
+     "a": "Sevilla FC",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Mar 22",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Córdoba CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Mar 22",
+     "h": "FC Barcelona",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Madrid"
+    }
+   ]
+  },
+  {
+   "round": 29,
+   "dates": [
+    "Apr 3",
+    "Apr 4",
+    "Apr 5",
+    "Apr 6"
+   ],
+   "matches": [
+    {
+     "d": "Apr 3",
+     "h": "SD Eibar",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Apr 4",
+     "h": "Sevilla FC",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Apr 4",
+     "h": "Córdoba CF",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Apr 4",
+     "h": "UD Almería",
+     "a": "Levante UD (Valencia)",
+     "hg": 1,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Apr 4",
+     "h": "Málaga CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Apr 5",
+     "h": "Real Madrid CF",
+     "a": "Granada CF",
+     "hg": 9,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Apr 5",
+     "h": "Valencia CF",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Apr 5",
+     "h": "Getafe CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Apr 5",
+     "h": "RC Celta (Vigo)",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Apr 6",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Elche"
+    }
+   ]
+  },
+  {
+   "round": 30,
+   "dates": [
+    "Apr 7",
+    "Apr 8",
+    "Apr 9"
+   ],
+   "matches": [
+    {
+     "d": "Apr 7",
+     "h": "Atlético de Madrid",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Apr 7",
+     "h": "SD Eibar",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Apr 7",
+     "h": "Levante UD (Valencia)",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Apr 8",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Córdoba CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Apr 8",
+     "h": "FC Barcelona",
+     "a": "UD Almería",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Granada CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Apr 8",
+     "h": "Rayo Vallecano",
+     "a": "Real Madrid CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Athletic de Bilbao",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Elche CF",
+     "a": "Getafe CF",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Apr 9",
+     "h": "Villarreal CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 0,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Espanyol"
+    }
+   ]
+  },
+  {
+   "round": 31,
+   "dates": [
+    "Apr 11",
+    "Apr 12",
+    "Apr 13"
+   ],
+   "matches": [
+    {
+     "d": "Apr 11",
+     "h": "Real Madrid CF",
+     "a": "SD Eibar",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Apr 11",
+     "h": "Málaga CF",
+     "a": "Atlético de Madrid",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Apr 11",
+     "h": "Sevilla FC",
+     "a": "FC Barcelona",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Apr 11",
+     "h": "RC Celta (Vigo)",
+     "a": "Rayo Vallecano",
+     "hg": 6,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Apr 11",
+     "h": "UD Almería",
+     "a": "Granada CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "Apr 12",
+     "h": "Getafe CF",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Apr 12",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Athletic de Bilbao",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Apr 12",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Apr 12",
+     "h": "Córdoba CF",
+     "a": "Elche CF",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Apr 13",
+     "h": "Valencia CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Levante"
+    }
+   ]
+  },
+  {
+   "round": 32,
+   "dates": [
+    "Apr 17",
+    "Apr 18",
+    "Apr 19",
+    "Apr 20"
+   ],
+   "matches": [
+    {
+     "d": "Apr 17",
+     "h": "Levante UD (Valencia)",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "Apr 18",
+     "h": "FC Barcelona",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Apr 18",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Atlético de Madrid",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Apr 18",
+     "h": "Real Madrid CF",
+     "a": "Málaga CF",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Apr 18",
+     "h": "Athletic de Bilbao",
+     "a": "Getafe CF",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Apr 19",
+     "h": "Rayo Vallecano",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Apr 19",
+     "h": "Granada CF",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Apr 19",
+     "h": "Villarreal CF",
+     "a": "Córdoba CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Apr 19",
+     "h": "SD Eibar",
+     "a": "RC Celta (Vigo)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "Apr 20",
+     "h": "Elche CF",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Sociedad"
+    }
+   ]
+  },
+  {
+   "round": 33,
+   "dates": [
+    "Apr 24",
+    "Apr 25",
+    "Apr 26",
+    "Apr 27"
+   ],
+   "matches": [
+    {
+     "d": "Apr 24",
+     "h": "Córdoba CF",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "Apr 25",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "Apr 25",
+     "h": "Atlético de Madrid",
+     "a": "Elche CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "Apr 25",
+     "h": "Getafe CF",
+     "a": "Levante UD (Valencia)",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "Apr 25",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Villarreal CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "Apr 26",
+     "h": "Málaga CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Apr 26",
+     "h": "UD Almería",
+     "a": "SD Eibar",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "Apr 26",
+     "h": "Sevilla FC",
+     "a": "Rayo Vallecano",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "Apr 26",
+     "h": "RC Celta (Vigo)",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "Apr 27",
+     "h": "Valencia CF",
+     "a": "Granada CF",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Granada"
+    }
+   ]
+  },
+  {
+   "round": 34,
+   "dates": [
+    "Apr 28",
+    "Apr 29",
+    "Apr 30"
+   ],
+   "matches": [
+    {
+     "d": "Apr 28",
+     "h": "FC Barcelona",
+     "a": "Getafe CF",
+     "hg": 6,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Getafe"
+    },
+    {
+     "d": "Apr 28",
+     "h": "Athletic de Bilbao",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "Apr 28",
+     "h": "Levante UD (Valencia)",
+     "a": "Córdoba CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "Apr 29",
+     "h": "RC Celta (Vigo)",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "Apr 29",
+     "h": "SD Eibar",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Real Madrid CF",
+     "a": "UD Almería",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Elche CF",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "Apr 29",
+     "h": "Villarreal CF",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "Apr 30",
+     "h": "Rayo Vallecano",
+     "a": "Valencia CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "Apr 30",
+     "h": "Granada CF",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Espanyol"
+    }
+   ]
+  },
+  {
+   "round": 35,
+   "dates": [
+    "May 1",
+    "May 2",
+    "May 3",
+    "May 4"
+   ],
+   "matches": [
+    {
+     "d": "May 1",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Levante UD (Valencia)",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "May 2",
+     "h": "Córdoba CF",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 8,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "May 2",
+     "h": "Atlético de Madrid",
+     "a": "Athletic de Bilbao",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "May 2",
+     "h": "Sevilla FC",
+     "a": "Real Madrid CF",
+     "hg": 2,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "May 2",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Villarreal CF",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "May 3",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "May 3",
+     "h": "Getafe CF",
+     "a": "Granada CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "May 3",
+     "h": "Valencia CF",
+     "a": "SD Eibar",
+     "hg": 3,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "May 3",
+     "h": "Málaga CF",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "May 4",
+     "h": "UD Almería",
+     "a": "RC Celta (Vigo)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Celta"
+    }
+   ]
+  },
+  {
+   "round": 36,
+   "dates": [
+    "May 10",
+    "May 11",
+    "May 8",
+    "May 9"
+   ],
+   "matches": [
+    {
+     "d": "May 8",
+     "h": "SD Eibar",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 0,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "May 9",
+     "h": "Granada CF",
+     "a": "Córdoba CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "May 9",
+     "h": "FC Barcelona",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "May 9",
+     "h": "Real Madrid CF",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "May 9",
+     "h": "Athletic de Bilbao",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "May 10",
+     "h": "Levante UD (Valencia)",
+     "a": "Atlético de Madrid",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "May 10",
+     "h": "Villarreal CF",
+     "a": "Elche CF",
+     "hg": 1,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "May 10",
+     "h": "UD Almería",
+     "a": "Málaga CF",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Málaga"
+    },
+    {
+     "d": "May 10",
+     "h": "RC Celta (Vigo)",
+     "a": "Sevilla FC",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "May 11",
+     "h": "Rayo Vallecano",
+     "a": "Getafe CF",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Getafe"
+    }
+   ]
+  },
+  {
+   "round": 37,
+   "dates": [
+    "May 11"
+   ],
+   "matches": [
+    {
+     "d": "May 11",
+     "h": "Atlético de Madrid",
+     "a": "FC Barcelona",
+     "hg": 0,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Atlético",
+     "raw_a": "Barcelona"
+    },
+    {
+     "d": "May 11",
+     "h": "Córdoba CF",
+     "a": "Rayo Vallecano",
+     "hg": 1,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Córdoba",
+     "raw_a": "Rayo"
+    },
+    {
+     "d": "May 11",
+     "h": "RC Deportivo (La Coruña)",
+     "a": "Levante UD (Valencia)",
+     "hg": 2,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Deportivo",
+     "raw_a": "Levante"
+    },
+    {
+     "d": "May 11",
+     "h": "Elche CF",
+     "a": "Athletic de Bilbao",
+     "hg": 2,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Elche",
+     "raw_a": "Athletic"
+    },
+    {
+     "d": "May 11",
+     "h": "Getafe CF",
+     "a": "SD Eibar",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Getafe",
+     "raw_a": "Eibar"
+    },
+    {
+     "d": "May 11",
+     "h": "RCD Espanyol (Barcelona)",
+     "a": "Real Madrid CF",
+     "hg": 1,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Espanyol",
+     "raw_a": "Madrid"
+    },
+    {
+     "d": "May 11",
+     "h": "Real Sociedad (San Sebastián)",
+     "a": "Granada CF",
+     "hg": 0,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Sociedad",
+     "raw_a": "Granada"
+    },
+    {
+     "d": "May 11",
+     "h": "Sevilla FC",
+     "a": "UD Almería",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Sevilla",
+     "raw_a": "Almería"
+    },
+    {
+     "d": "May 11",
+     "h": "Valencia CF",
+     "a": "RC Celta (Vigo)",
+     "hg": 1,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Valencia",
+     "raw_a": "Celta"
+    },
+    {
+     "d": "May 11",
+     "h": "Villarreal CF",
+     "a": "Málaga CF",
+     "hg": 2,
+     "ag": 1,
+     "sc": "",
+     "raw_h": "Villarreal",
+     "raw_a": "Málaga"
+    }
+   ]
+  },
+  {
+   "round": 38,
+   "dates": [
+    "May 11"
+   ],
+   "matches": [
+    {
+     "d": "May 11",
+     "h": "Levante UD (Valencia)",
+     "a": "Elche CF",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Levante",
+     "raw_a": "Elche"
+    },
+    {
+     "d": "May 11",
+     "h": "Athletic de Bilbao",
+     "a": "Villarreal CF",
+     "hg": 4,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Athletic",
+     "raw_a": "Villarreal"
+    },
+    {
+     "d": "May 11",
+     "h": "RC Celta (Vigo)",
+     "a": "RCD Espanyol (Barcelona)",
+     "hg": 3,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Celta",
+     "raw_a": "Espanyol"
+    },
+    {
+     "d": "May 11",
+     "h": "SD Eibar",
+     "a": "Córdoba CF",
+     "hg": 3,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Eibar",
+     "raw_a": "Córdoba"
+    },
+    {
+     "d": "May 11",
+     "h": "FC Barcelona",
+     "a": "RC Deportivo (La Coruña)",
+     "hg": 2,
+     "ag": 2,
+     "sc": "",
+     "raw_h": "Barcelona",
+     "raw_a": "Deportivo"
+    },
+    {
+     "d": "May 11",
+     "h": "Granada CF",
+     "a": "Atlético de Madrid",
+     "hg": 0,
+     "ag": 0,
+     "sc": "",
+     "raw_h": "Granada",
+     "raw_a": "Atlético"
+    },
+    {
+     "d": "May 11",
+     "h": "Málaga CF",
+     "a": "Sevilla FC",
+     "hg": 2,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Málaga",
+     "raw_a": "Sevilla"
+    },
+    {
+     "d": "May 11",
+     "h": "Rayo Vallecano",
+     "a": "Real Sociedad (San Sebastián)",
+     "hg": 2,
+     "ag": 4,
+     "sc": "",
+     "raw_h": "Rayo",
+     "raw_a": "Sociedad"
+    },
+    {
+     "d": "May 11",
+     "h": "UD Almería",
+     "a": "Valencia CF",
+     "hg": 2,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Almería",
+     "raw_a": "Valencia"
+    },
+    {
+     "d": "May 11",
+     "h": "Real Madrid CF",
+     "a": "Getafe CF",
+     "hg": 7,
+     "ag": 3,
+     "sc": "",
+     "raw_h": "Madrid",
+     "raw_a": "Getafe"
+    }
+   ]
+  }
+ ]
+}

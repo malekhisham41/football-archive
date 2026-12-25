@@ -1,0 +1,4819 @@
+{
+ "table": [
+  {
+   "pos": 1,
+   "team": "Zamalek (Cairo)",
+   "p": 38,
+   "w": 26,
+   "d": 9,
+   "l": 3,
+   "gf": 69,
+   "ga": 21,
+   "pts": 87,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Al-Ahly (Cairo)",
+   "p": 38,
+   "w": 23,
+   "d": 10,
+   "l": 5,
+   "gf": 65,
+   "ga": 26,
+   "pts": 79,
+   "note": ""
+  },
+  {
+   "pos": 3,
+   "team": "ENPPI (Cairo)",
+   "p": 38,
+   "w": 18,
+   "d": 16,
+   "l": 4,
+   "gf": 65,
+   "ga": 29,
+   "pts": 70,
+   "note": ""
+  },
+  {
+   "pos": 4,
+   "team": "Misr Al-Maqasah",
+   "p": 38,
+   "w": 18,
+   "d": 10,
+   "l": 10,
+   "gf": 57,
+   "ga": 51,
+   "pts": 64,
+   "note": ""
+  },
+  {
+   "pos": 5,
+   "team": "Wadi Degla",
+   "p": 38,
+   "w": 14,
+   "d": 15,
+   "l": 9,
+   "gf": 46,
+   "ga": 36,
+   "pts": 57,
+   "note": ""
+  },
+  {
+   "pos": 6,
+   "team": "Mokawloon al-Arab (Cairo)",
+   "p": 38,
+   "w": 15,
+   "d": 10,
+   "l": 13,
+   "gf": 47,
+   "ga": 41,
+   "pts": 55,
+   "note": ""
+  },
+  {
+   "pos": 7,
+   "team": "Ismaily (Ismailiya)",
+   "p": 38,
+   "w": 14,
+   "d": 19,
+   "l": 5,
+   "gf": 44,
+   "ga": 32,
+   "pts": 55,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "Haras al-Hodoud (Alexandria)",
+   "p": 38,
+   "w": 12,
+   "d": 16,
+   "l": 10,
+   "gf": 30,
+   "ga": 31,
+   "pts": 52,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "Al-Jaish (Cairo)",
+   "p": 38,
+   "w": 15,
+   "d": 7,
+   "l": 16,
+   "gf": 49,
+   "ga": 56,
+   "pts": 52,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Semouha",
+   "p": 38,
+   "w": 14,
+   "d": 9,
+   "l": 15,
+   "gf": 43,
+   "ga": 37,
+   "pts": 51,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Al-Masry (Port Said)",
+   "p": 38,
+   "w": 13,
+   "d": 11,
+   "l": 14,
+   "gf": 37,
+   "ga": 41,
+   "pts": 50,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Petrojet",
+   "p": 38,
+   "w": 13,
+   "d": 10,
+   "l": 15,
+   "gf": 49,
+   "ga": 53,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 13,
+   "team": "Al-Dakhleya",
+   "p": 38,
+   "w": 12,
+   "d": 13,
+   "l": 13,
+   "gf": 43,
+   "ga": 41,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 14,
+   "team": "Ittihad (Alexandria)",
+   "p": 38,
+   "w": 11,
+   "d": 15,
+   "l": 12,
+   "gf": 39,
+   "ga": 38,
+   "pts": 48,
+   "note": ""
+  },
+  {
+   "pos": 15,
+   "team": "Ittihad Al-Shorta",
+   "p": 38,
+   "w": 10,
+   "d": 17,
+   "l": 11,
+   "gf": 36,
+   "ga": 42,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 16,
+   "team": "Al-Gouna",
+   "p": 38,
+   "w": 10,
+   "d": 16,
+   "l": 12,
+   "gf": 33,
+   "ga": 35,
+   "pts": 46,
+   "note": "Relegated"
+  },
+  {
+   "pos": 17,
+   "team": "Razja'h",
+   "p": 38,
+   "w": 11,
+   "d": 10,
+   "l": 17,
+   "gf": 47,
+   "ga": 57,
+   "pts": 43,
+   "note": "Relegated"
+  },
+  {
+   "pos": 18,
+   "team": "Al-Nasr (Cairo)",
+   "p": 38,
+   "w": 8,
+   "d": 8,
+   "l": 22,
+   "gf": 34,
+   "ga": 70,
+   "pts": 29,
+   "note": "Relegated"
+  },
+  {
+   "pos": 19,
+   "team": "Al-Assiouty (Meidoum)",
+   "p": 38,
+   "w": 2,
+   "d": 10,
+   "l": 26,
+   "gf": 40,
+   "ga": 88,
+   "pts": 16,
+   "note": "Relegated"
+  },
+  {
+   "pos": 20,
+   "team": "Ala'ab Damanhour",
+   "p": 38,
+   "w": 3,
+   "d": 5,
+   "l": 30,
+   "gf": 34,
+   "ga": 82,
+   "pts": 14,
+   "note": "Relegated"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "dates": [
+    "Sep 15",
+    "Sep 16",
+    "Oct 18",
+    "Dec 25"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 5,
+     "as_": 0,
+     "date": "Sep 15",
+     "d": "Sep 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Sep 15",
+     "d": "Sep 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Sep 15",
+     "d": "Sep 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Sep 15",
+     "d": "Sep 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Sep 15",
+     "d": "Sep 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Sep 16",
+     "d": "Sep 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 1,
+     "date": "Sep 16",
+     "d": "Sep 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Ala'ab Damanhour",
+     "hs": 5,
+     "as_": 1,
+     "date": "Sep 16",
+     "d": "Sep 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 3,
+     "as_": 0,
+     "date": "Oct 18",
+     "d": "Oct 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Dec 25",
+     "d": "Dec 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Sep 18",
+    "Sep 20",
+    "Sep 21",
+    "Dec 20"
+   ],
+   "matches": [
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Sep 18",
+     "d": "Sep 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Petrojet",
+     "hs": 4,
+     "as_": 2,
+     "date": "Sep 20",
+     "d": "Sep 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Al-Dakhleya",
+     "hs": 0,
+     "as_": 4,
+     "date": "Sep 20",
+     "d": "Sep 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Sep 20",
+     "d": "Sep 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Sep 20",
+     "d": "Sep 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 0,
+     "date": "Sep 20",
+     "d": "Sep 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "Sep 21",
+     "d": "Sep 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Misr Al-Maqasah",
+     "hs": 2,
+     "as_": 2,
+     "date": "Sep 21",
+     "d": "Sep 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 6,
+     "as_": 1,
+     "date": "Sep 21",
+     "d": "Sep 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Sep 24",
+    "Sep 25",
+    "Dec 24"
+   ],
+   "matches": [
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ala'ab Damanhour",
+     "hs": 2,
+     "as_": 0,
+     "date": "Sep 24",
+     "d": "Sep 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Sep 24",
+     "d": "Sep 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Sep 24",
+     "d": "Sep 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Sep 25",
+     "d": "Sep 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Sep 25",
+     "d": "Sep 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Sep 25",
+     "d": "Sep 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Sep 25",
+     "d": "Sep 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Razja'h",
+     "hs": 0,
+     "as_": 2,
+     "date": "Sep 25",
+     "d": "Sep 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Sep 25",
+     "d": "Sep 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Dec 24",
+     "d": "Dec 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Sep 30",
+    "Oct 1",
+    "Oct 2"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Semouha",
+     "hs": 3,
+     "as_": 2,
+     "date": "Sep 30",
+     "d": "Sep 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Sep 30",
+     "d": "Sep 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Sep 30",
+     "d": "Sep 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Sep 30",
+     "d": "Sep 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Misr Al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Oct 1",
+     "d": "Oct 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 1",
+     "d": "Oct 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Dakhleya",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 1",
+     "d": "Oct 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Oct 2",
+     "d": "Oct 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 2",
+     "d": "Oct 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 0,
+     "date": "Oct 2",
+     "d": "Oct 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Oct 18",
+    "Oct 19",
+    "Oct 20",
+    "Oct 22"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Ala'ab Damanhour",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 18",
+     "d": "Oct 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Oct 19",
+     "d": "Oct 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Razja'h",
+     "hs": 4,
+     "as_": 1,
+     "date": "Oct 19",
+     "d": "Oct 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Oct 19",
+     "d": "Oct 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Oct 19",
+     "d": "Oct 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 20",
+     "d": "Oct 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Al-Dakhleya",
+     "hs": 0,
+     "as_": 1,
+     "date": "Oct 20",
+     "d": "Oct 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 20",
+     "d": "Oct 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 22",
+     "d": "Oct 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 22",
+     "d": "Oct 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "dates": [
+    "Oct 23",
+    "Oct 25",
+    "Oct 26",
+    "Oct 27"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 4,
+     "as_": 2,
+     "date": "Oct 23",
+     "d": "Oct 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Misr Al-Maqasah",
+     "hs": 0,
+     "as_": 2,
+     "date": "Oct 23",
+     "d": "Oct 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 2,
+     "date": "Oct 25",
+     "d": "Oct 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 25",
+     "d": "Oct 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Semouha",
+     "hs": 2,
+     "as_": 0,
+     "date": "Oct 25",
+     "d": "Oct 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 2,
+     "date": "Oct 26",
+     "d": "Oct 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Oct 26",
+     "d": "Oct 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 26",
+     "d": "Oct 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 27",
+     "d": "Oct 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 2,
+     "date": "Oct 27",
+     "d": "Oct 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Oct 29",
+    "Oct 30",
+    "Nov 1",
+    "Nov 2"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 29",
+     "d": "Oct 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 6,
+     "date": "Oct 29",
+     "d": "Oct 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 29",
+     "d": "Oct 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Oct 30",
+     "d": "Oct 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Dakhleya",
+     "hs": 0,
+     "as_": 0,
+     "date": "Oct 30",
+     "d": "Oct 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ala'ab Damanhour",
+     "hs": 4,
+     "as_": 2,
+     "date": "Nov 1",
+     "d": "Nov 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 4,
+     "as_": 1,
+     "date": "Nov 1",
+     "d": "Nov 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 2,
+     "date": "Nov 1",
+     "d": "Nov 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 2",
+     "d": "Nov 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Razja'h",
+     "hs": 3,
+     "as_": 1,
+     "date": "Nov 2",
+     "d": "Nov 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Nov 3",
+    "Nov 4",
+    "Nov 5",
+    "Nov 6"
+   ],
+   "matches": [
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 3,
+     "date": "Nov 3",
+     "d": "Nov 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Misr Al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 4",
+     "d": "Nov 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 3,
+     "date": "Nov 4",
+     "d": "Nov 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Nov 5",
+     "d": "Nov 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Nov 5",
+     "d": "Nov 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Nov 5",
+     "d": "Nov 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Nov 6",
+     "d": "Nov 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 2,
+     "as_": 2,
+     "date": "Nov 6",
+     "d": "Nov 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 6",
+     "d": "Nov 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 1,
+     "date": "Nov 6",
+     "d": "Nov 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Nov 20",
+    "Nov 22",
+    "Nov 23"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Dakhleya",
+     "hs": 1,
+     "as_": 2,
+     "date": "Nov 20",
+     "d": "Nov 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Ala'ab Damanhour",
+     "hs": 2,
+     "as_": 1,
+     "date": "Nov 20",
+     "d": "Nov 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 2,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 3,
+     "as_": 1,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Nov 23",
+     "d": "Nov 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Nov 23",
+     "d": "Nov 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Nov 23",
+     "d": "Nov 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Nov 26",
+    "Nov 27",
+    "Nov 29",
+    "Nov 30",
+    "Jan 24"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 2,
+     "as_": 1,
+     "date": "Nov 26",
+     "d": "Nov 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 6,
+     "date": "Nov 27",
+     "d": "Nov 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 1,
+     "date": "Nov 27",
+     "d": "Nov 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Nov 27",
+     "d": "Nov 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Misr Al-Maqasah",
+     "hs": 2,
+     "as_": 2,
+     "date": "Nov 27",
+     "d": "Nov 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 1,
+     "date": "Nov 29",
+     "d": "Nov 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 29",
+     "d": "Nov 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 29",
+     "d": "Nov 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Razja'h",
+     "hs": 3,
+     "as_": 0,
+     "date": "Nov 30",
+     "d": "Nov 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Jan 24",
+     "d": "Jan 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Dec 2",
+    "Dec 3",
+    "Dec 4",
+    "Jun 1"
+   ],
+   "matches": [
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Ala'ab Damanhour",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 2",
+     "d": "Dec 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 2",
+     "d": "Dec 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 2",
+     "d": "Dec 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 3",
+     "d": "Dec 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 3",
+     "d": "Dec 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Masry (Port Said)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Dec 3",
+     "d": "Dec 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 3",
+     "d": "Dec 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 4",
+     "d": "Dec 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 4",
+     "d": "Dec 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Dakhleya",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jun 1",
+     "d": "Jun 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Dec 7",
+    "Dec 8",
+    "Dec 9",
+    "Dec 11"
+   ],
+   "matches": [
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 7",
+     "d": "Dec 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 7",
+     "d": "Dec 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 0,
+     "date": "Dec 8",
+     "d": "Dec 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 8",
+     "d": "Dec 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 8",
+     "d": "Dec 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 8",
+     "d": "Dec 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 8",
+     "d": "Dec 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 3,
+     "as_": 1,
+     "date": "Dec 9",
+     "d": "Dec 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Misr Al-Maqasah",
+     "hs": 3,
+     "as_": 1,
+     "date": "Dec 9",
+     "d": "Dec 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Dec 11",
+     "d": "Dec 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "Dec 13",
+    "Dec 14",
+    "Dec 15"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Misr Al-Maqasah",
+     "hs": 2,
+     "as_": 2,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Dakhleya",
+     "hs": 4,
+     "as_": 1,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ala'ab Damanhour",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Dec 14",
+     "d": "Dec 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Al-Masry (Port Said)",
+     "hs": 3,
+     "as_": 1,
+     "date": "Dec 14",
+     "d": "Dec 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 14",
+     "d": "Dec 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Semouha",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 15",
+     "d": "Dec 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 15",
+     "d": "Dec 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "Dec 17",
+    "Dec 18",
+    "Dec 20",
+    "Dec 21",
+    "Jan 10",
+    "Apr 5"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Dec 17",
+     "d": "Dec 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Razja'h",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Petrojet",
+     "hs": 4,
+     "as_": 1,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 0,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 21",
+     "d": "Dec 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 10",
+     "d": "Jan 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 5",
+     "d": "Apr 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "Dec 27",
+    "Dec 28",
+    "Dec 29",
+    "Jan 20"
+   ],
+   "matches": [
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Semouha",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Misr Al-Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 28",
+     "d": "Dec 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 29",
+     "d": "Dec 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 29",
+     "d": "Dec 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Dakhleya",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 20",
+     "d": "Jan 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "Jan 1",
+    "Jan 3"
+   ],
+   "matches": [
+    {
+     "h": "Al-Dakhleya",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jan 1",
+     "d": "Jan 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 1",
+     "d": "Jan 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 1",
+     "d": "Jan 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jan 1",
+     "d": "Jan 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "dates": [
+    "Jan 6",
+    "Jan 7",
+    "Jan 8",
+    "Jan 11",
+    "Jan 20"
+   ],
+   "matches": [
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Jan 6",
+     "d": "Jan 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 7",
+     "d": "Jan 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 7",
+     "d": "Jan 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 7",
+     "d": "Jan 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Misr Al-Maqasah",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jan 8",
+     "d": "Jan 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Semouha",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jan 8",
+     "d": "Jan 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Dakhleya",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 8",
+     "d": "Jan 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jan 11",
+     "d": "Jan 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Masry (Port Said)",
+     "hs": 4,
+     "as_": 1,
+     "date": "Jan 20",
+     "d": "Jan 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Petrojet",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 20",
+     "d": "Jan 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "dates": [
+    "Jan 20",
+    "Jan 26",
+    "Jan 27",
+    "Jan 29"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jan 20",
+     "d": "Jan 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ittihad Al-Shorta",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 26",
+     "d": "Jan 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 26",
+     "d": "Jan 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 26",
+     "d": "Jan 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jan 26",
+     "d": "Jan 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 27",
+     "d": "Jan 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jan 27",
+     "d": "Jan 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 27",
+     "d": "Jan 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Jan 27",
+     "d": "Jan 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 29",
+     "d": "Jan 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "dates": [
+    "Jan 30",
+    "Jan 31",
+    "Feb 2",
+    "Feb 3"
+   ],
+   "matches": [
+    {
+     "h": "Razja'h",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Jan 30",
+     "d": "Jan 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Misr Al-Maqasah",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Dakhleya",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jan 31",
+     "d": "Jan 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 3,
+     "as_": 1,
+     "date": "Feb 2",
+     "d": "Feb 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "dates": [
+    "Feb 4",
+    "Feb 5",
+    "Feb 7",
+    "Feb 8"
+   ],
+   "matches": [
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 3,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Dakhleya",
+     "hs": 3,
+     "as_": 2,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Petrojet",
+     "hs": 1,
+     "as_": 2,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Misr Al-Maqasah",
+     "hs": 3,
+     "as_": 2,
+     "date": "Feb 5",
+     "d": "Feb 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 5",
+     "d": "Feb 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Feb 7",
+     "d": "Feb 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Feb 7",
+     "d": "Feb 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "dates": [
+    "Feb 8",
+    "May 1",
+    "May 2",
+    "Jul 2",
+    "Jul 29"
+   ],
+   "matches": [
+    {
+     "h": "Petrojet",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Ala'ab Damanhour",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Razja'h",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 2",
+     "d": "May 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jul 2",
+     "d": "Jul 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Jul 29",
+     "d": "Jul 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "dates": [
+    "Mar 30",
+    "Mar 31"
+   ],
+   "matches": [
+    {
+     "h": "Semouha",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Mar 30",
+     "d": "Mar 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 30",
+     "d": "Mar 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Mar 30",
+     "d": "Mar 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Mar 30",
+     "d": "Mar 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Mar 30",
+     "d": "Mar 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 31",
+     "d": "Mar 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Ala'ab Damanhour",
+     "hs": 1,
+     "as_": 0,
+     "date": "Mar 31",
+     "d": "Mar 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Mar 31",
+     "d": "Mar 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Mar 31",
+     "d": "Mar 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 1,
+     "date": "Mar 31",
+     "d": "Mar 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "dates": [
+    "Apr 7",
+    "Apr 8",
+    "Apr 9",
+    "Aug 3"
+   ],
+   "matches": [
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Misr Al-Maqasah",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Apr 8",
+     "d": "Apr 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 8",
+     "d": "Apr 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 3,
+     "date": "Apr 9",
+     "d": "Apr 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 9",
+     "d": "Apr 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 3",
+     "d": "Aug 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "dates": [
+    "Apr 14",
+    "Apr 15",
+    "Apr 18"
+   ],
+   "matches": [
+    {
+     "h": "Semouha",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 0,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 5,
+     "as_": 0,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 15",
+     "d": "Apr 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Dakhleya",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 15",
+     "d": "Apr 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 15",
+     "d": "Apr 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 15",
+     "d": "Apr 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Razja'h",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "dates": [
+    "Apr 22",
+    "Apr 23",
+    "Jun 1"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Misr Al-Maqasah",
+     "hs": 2,
+     "as_": 0,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 4,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Petrojet",
+     "hs": 3,
+     "as_": 2,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 23",
+     "d": "Apr 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 23",
+     "d": "Apr 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Apr 23",
+     "d": "Apr 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jun 1",
+     "d": "Jun 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 27,
+   "dates": [
+    "Apr 27",
+    "Apr 28"
+   ],
+   "matches": [
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Razja'h",
+     "hs": 3,
+     "as_": 2,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 0,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Dakhleya",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 28,
+   "dates": [
+    "May 5",
+    "May 6",
+    "May 7"
+   ],
+   "matches": [
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Ittihad Al-Shorta",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 4,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Misr Al-Maqasah",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 3,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 7",
+     "d": "May 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 29,
+   "dates": [
+    "May 9",
+    "May 10",
+    "May 11"
+   ],
+   "matches": [
+    {
+     "h": "Petrojet",
+     "a": "Al-Dakhleya",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ala'ab Damanhour",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 4,
+     "as_": 0,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 30,
+   "dates": [
+    "May 12",
+    "May 13",
+    "May 14",
+    "May 15",
+    "Jul 6"
+   ],
+   "matches": [
+    {
+     "h": "Wadi Degla",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 12",
+     "d": "May 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 4,
+     "date": "May 13",
+     "d": "May 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 13",
+     "d": "May 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 13",
+     "d": "May 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Razja'h",
+     "hs": 3,
+     "as_": 0,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Misr Al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jul 6",
+     "d": "Jul 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 31,
+   "dates": [
+    "May 17",
+    "May 18",
+    "Jul 2",
+    "Jul 28"
+   ],
+   "matches": [
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 17",
+     "d": "May 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 5,
+     "as_": 1,
+     "date": "May 17",
+     "d": "May 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Ala'ab Damanhour",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Dakhleya",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 2",
+     "d": "Jul 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 28",
+     "d": "Jul 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 32,
+   "dates": [
+    "May 23",
+    "May 24"
+   ],
+   "matches": [
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Razja'h",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Ittihad Al-Shorta",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "dates": [
+    "May 27",
+    "May 28"
+   ],
+   "matches": [
+    {
+     "h": "Razja'h",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Dakhleya",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Misr Al-Maqasah",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 5,
+     "as_": 1,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 33,
+   "dates": [
+    "Jun 1",
+    "Jun 2",
+    "Jun 3",
+    "Jun 5",
+    "Jun 6",
+    "Jul 6"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 1",
+     "d": "Jun 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 4,
+     "as_": 1,
+     "date": "Jun 2",
+     "d": "Jun 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Misr Al-Maqasah",
+     "hs": 3,
+     "as_": 6,
+     "date": "Jun 2",
+     "d": "Jun 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Ala'ab Damanhour",
+     "hs": 1,
+     "as_": 5,
+     "date": "Jun 2",
+     "d": "Jun 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 3",
+     "d": "Jun 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jun 3",
+     "d": "Jun 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Dakhleya",
+     "hs": 3,
+     "as_": 3,
+     "date": "Jun 5",
+     "d": "Jun 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 2,
+     "as_": 4,
+     "date": "Jun 5",
+     "d": "Jun 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 6",
+     "d": "Jun 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jul 6",
+     "d": "Jul 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 34,
+   "dates": [
+    "Jun 16",
+    "Jun 17"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 4,
+     "as_": 0,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Wadi Degla",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 35,
+   "dates": [
+    "Jun 20",
+    "Jun 21"
+   ],
+   "matches": [
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Al-Nasr (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Al-Dakhleya",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 20",
+     "d": "Jun 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Misr Al-Maqasah",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 21",
+     "d": "Jun 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 21",
+     "d": "Jun 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 21",
+     "d": "Jun 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 36,
+   "dates": [
+    "Jun 23",
+    "Jun 24",
+    "Jun 25"
+   ],
+   "matches": [
+    {
+     "h": "Petrojet",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jun 23",
+     "d": "Jun 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Razja'h",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 23",
+     "d": "Jun 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jun 23",
+     "d": "Jun 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 24",
+     "d": "Jun 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 24",
+     "d": "Jun 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Ittihad Al-Shorta",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 37,
+   "dates": [
+    "Jul 1",
+    "Jul 2",
+    "Jul 6",
+    "Jul 21"
+   ],
+   "matches": [
+    {
+     "h": "Ittihad (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 1",
+     "d": "Jul 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Assiouty (Meidoum)",
+     "a": "Al-Dakhleya",
+     "hs": 2,
+     "as_": 4,
+     "date": "Jul 1",
+     "d": "Jul 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Razja'h",
+     "a": "Haras al-Hodoud (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jul 1",
+     "d": "Jul 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Petrojet",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jul 1",
+     "d": "Jul 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad Al-Shorta",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 1",
+     "d": "Jul 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ala'ab Damanhour",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Jul 2",
+     "d": "Jul 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Semouha",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jul 2",
+     "d": "Jul 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Misr Al-Maqasah",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 6",
+     "d": "Jul 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jul 21",
+     "d": "Jul 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 38,
+   "dates": [
+    "Jul 6",
+    "Jul 11",
+    "Jul 12",
+    "Jul 15",
+    "Aug 2"
+   ],
+   "matches": [
+    {
+     "h": "Semouha",
+     "a": "Al-Assiouty (Meidoum)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jul 6",
+     "d": "Jul 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Razja'h",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Dakhleya",
+     "a": "Ala'ab Damanhour",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras al-Hodoud (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Al-Maqasah",
+     "a": "Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Ittihad Al-Shorta",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jul 12",
+     "d": "Jul 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Nasr (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 4,
+     "date": "Jul 15",
+     "d": "Jul 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 2",
+     "d": "Aug 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  }
+ ]
+}
