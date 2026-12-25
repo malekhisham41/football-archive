@@ -1,0 +1,3629 @@
+{
+ "table": [
+  {
+   "pos": 1,
+   "team": "Zamalek (Cairo)",
+   "p": 34,
+   "w": 24,
+   "d": 8,
+   "l": 2,
+   "gf": 61,
+   "ga": 21,
+   "pts": 80,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Al-Ahly (Cairo)",
+   "p": 34,
+   "w": 22,
+   "d": 10,
+   "l": 2,
+   "gf": 72,
+   "ga": 29,
+   "pts": 76,
+   "note": ""
+  },
+  {
+   "pos": 4,
+   "team": "Pyramids FC",
+   "p": 34,
+   "w": 13,
+   "d": 16,
+   "l": 5,
+   "gf": 57,
+   "ga": 37,
+   "pts": 55,
+   "note": ""
+  },
+  {
+   "pos": 3,
+   "team": "Semouha (Alexandria)",
+   "p": 34,
+   "w": 12,
+   "d": 18,
+   "l": 4,
+   "gf": 55,
+   "ga": 42,
+   "pts": 54,
+   "note": ""
+  },
+  {
+   "pos": 5,
+   "team": "Al-Masry (Port Said)",
+   "p": 34,
+   "w": 13,
+   "d": 11,
+   "l": 10,
+   "gf": 44,
+   "ga": 38,
+   "pts": 50,
+   "note": ""
+  },
+  {
+   "pos": 6,
+   "team": "ENPPI (Cairo)",
+   "p": 34,
+   "w": 12,
+   "d": 13,
+   "l": 9,
+   "gf": 39,
+   "ga": 35,
+   "pts": 49,
+   "note": ""
+  },
+  {
+   "pos": 7,
+   "team": "Al-Ittihad (Alexandria)",
+   "p": 34,
+   "w": 12,
+   "d": 12,
+   "l": 10,
+   "gf": 38,
+   "ga": 36,
+   "pts": 48,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "Al-Jaish (Cairo)",
+   "p": 34,
+   "w": 10,
+   "d": 12,
+   "l": 12,
+   "gf": 41,
+   "ga": 37,
+   "pts": 42,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "Mokawloon al-Arab (Cairo)",
+   "p": 34,
+   "w": 11,
+   "d": 8,
+   "l": 15,
+   "gf": 38,
+   "ga": 48,
+   "pts": 41,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Ceramica Cleopatra (Cairo)",
+   "p": 34,
+   "w": 8,
+   "d": 15,
+   "l": 11,
+   "gf": 41,
+   "ga": 46,
+   "pts": 39,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Misr al-Maqasah",
+   "p": 34,
+   "w": 10,
+   "d": 8,
+   "l": 16,
+   "gf": 37,
+   "ga": 55,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Al-Gouna",
+   "p": 34,
+   "w": 8,
+   "d": 14,
+   "l": 12,
+   "gf": 36,
+   "ga": 43,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 13,
+   "team": "Ismaily (Ismailiya)",
+   "p": 34,
+   "w": 10,
+   "d": 11,
+   "l": 13,
+   "gf": 42,
+   "ga": 44,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 14,
+   "team": "Ghazl Al-Mehalla",
+   "p": 34,
+   "w": 7,
+   "d": 14,
+   "l": 13,
+   "gf": 28,
+   "ga": 47,
+   "pts": 35,
+   "note": ""
+  },
+  {
+   "pos": 15,
+   "team": "National Bank",
+   "p": 34,
+   "w": 6,
+   "d": 17,
+   "l": 11,
+   "gf": 39,
+   "ga": 44,
+   "pts": 35,
+   "note": ""
+  },
+  {
+   "pos": 16,
+   "team": "Wadi Degla",
+   "p": 34,
+   "w": 5,
+   "d": 15,
+   "l": 14,
+   "gf": 31,
+   "ga": 40,
+   "pts": 30,
+   "note": "Relegated"
+  },
+  {
+   "pos": 17,
+   "team": "Intag Harby",
+   "p": 34,
+   "w": 5,
+   "d": 13,
+   "l": 16,
+   "gf": 37,
+   "ga": 62,
+   "pts": 28,
+   "note": "Relegated"
+  },
+  {
+   "pos": 18,
+   "team": "Aswan",
+   "p": 34,
+   "w": 6,
+   "d": 9,
+   "l": 19,
+   "gf": 29,
+   "ga": 61,
+   "pts": 27,
+   "note": "Relegated"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "dates": [
+    "Dec 11",
+    "Dec 12",
+    "Dec 13",
+    "Dec 14"
+   ],
+   "matches": [
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Aswan",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 11",
+     "d": "Dec 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 11",
+     "d": "Dec 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Dec 11",
+     "d": "Dec 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 12",
+     "d": "Dec 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Dec 12",
+     "d": "Dec 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 3,
+     "as_": 1,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 14",
+     "d": "Dec 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Dec 16",
+    "Dec 17",
+    "Dec 18"
+   ],
+   "matches": [
+    {
+     "h": "Aswan",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 16",
+     "d": "Dec 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "National Bank",
+     "hs": 3,
+     "as_": 1,
+     "date": "Dec 16",
+     "d": "Dec 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 16",
+     "d": "Dec 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 17",
+     "d": "Dec 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Intag Harby",
+     "hs": 3,
+     "as_": 3,
+     "date": "Dec 17",
+     "d": "Dec 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 17",
+     "d": "Dec 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 18",
+     "d": "Dec 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Dec 21",
+    "Dec 22",
+    "Dec 28",
+    "Jan 11",
+    "Jan 12"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 21",
+     "d": "Dec 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Aswan",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 21",
+     "d": "Dec 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 22",
+     "d": "Dec 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 22",
+     "d": "Dec 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Dec 28",
+     "d": "Dec 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 4,
+     "as_": 0,
+     "date": "Dec 28",
+     "d": "Dec 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 11",
+     "d": "Jan 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 12",
+     "d": "Jan 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Dec 24",
+    "Dec 25",
+    "Dec 26",
+    "Dec 27",
+    "Mar 1",
+    "Apr 18"
+   ],
+   "matches": [
+    {
+     "h": "Wadi Degla",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 24",
+     "d": "Dec 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 25",
+     "d": "Dec 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "National Bank",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 25",
+     "d": "Dec 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 26",
+     "d": "Dec 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 26",
+     "d": "Dec 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 27",
+     "d": "Dec 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Mar 1",
+     "d": "Mar 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Dec 29",
+    "Dec 30",
+    "Jan 1",
+    "Jan 2"
+   ],
+   "matches": [
+    {
+     "h": "Aswan",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Dec 29",
+     "d": "Dec 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 30",
+     "d": "Dec 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 0,
+     "date": "Dec 30",
+     "d": "Dec 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 30",
+     "d": "Dec 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Intag Harby",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jan 1",
+     "d": "Jan 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 1",
+     "d": "Jan 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 2",
+     "d": "Jan 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jan 2",
+     "d": "Jan 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jan 2",
+     "d": "Jan 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Jan 7",
+    "Jan 8",
+    "Jan 9",
+    "Jan 17",
+    "Jan 18"
+   ],
+   "matches": [
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 7",
+     "d": "Jan 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jan 8",
+     "d": "Jan 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jan 8",
+     "d": "Jan 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Aswan",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 9",
+     "d": "Jan 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jan 9",
+     "d": "Jan 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 17",
+     "d": "Jan 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 18",
+     "d": "Jan 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Jan 3",
+    "Jan 12",
+    "Jan 14",
+    "Jan 15"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jan 3",
+     "d": "Jan 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jan 12",
+     "d": "Jan 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Intag Harby",
+     "hs": 4,
+     "as_": 1,
+     "date": "Jan 12",
+     "d": "Jan 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jan 12",
+     "d": "Jan 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 14",
+     "d": "Jan 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jan 14",
+     "d": "Jan 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 15",
+     "d": "Jan 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jan 15",
+     "d": "Jan 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jan 15",
+     "d": "Jan 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Jan 17",
+    "Jan 18",
+    "Jan 19",
+    "Jan 20",
+    "Jan 26",
+    "Jan 30",
+    "Feb 21",
+    "Feb 25"
+   ],
+   "matches": [
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jan 18",
+     "d": "Jan 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jan 19",
+     "d": "Jan 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Jan 20",
+     "d": "Jan 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jan 26",
+     "d": "Jan 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 30",
+     "d": "Jan 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Aswan",
+     "hs": 1,
+     "as_": 3,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 25",
+     "d": "Feb 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Jan 21",
+    "Jan 22",
+    "Jan 23",
+    "Jan 24",
+    "Feb 26",
+    "Feb 3"
+   ],
+   "matches": [
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jan 21",
+     "d": "Jan 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Intag Harby",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jan 22",
+     "d": "Jan 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jan 22",
+     "d": "Jan 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 23",
+     "d": "Jan 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jan 24",
+     "d": "Jan 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "National Bank",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jan 24",
+     "d": "Jan 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Feb 26",
+     "d": "Feb 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 4,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Jan 26",
+    "Jan 28",
+    "Jan 29",
+    "Jan 30",
+    "Feb 3",
+    "Mar 9"
+   ],
+   "matches": [
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 26",
+     "d": "Jan 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 4,
+     "as_": 1,
+     "date": "Jan 28",
+     "d": "Jan 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jan 29",
+     "d": "Jan 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Aswan",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jan 29",
+     "d": "Jan 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Jan 29",
+     "d": "Jan 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jan 30",
+     "d": "Jan 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 9",
+     "d": "Mar 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Feb 2",
+    "Feb 3",
+    "Feb 11",
+    "Feb 20",
+    "Apr 21"
+   ],
+   "matches": [
+    {
+     "h": "Aswan",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 2",
+     "d": "Feb 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Intag Harby",
+     "hs": 2,
+     "as_": 3,
+     "date": "Feb 2",
+     "d": "Feb 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "National Bank",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 2",
+     "d": "Feb 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 3,
+     "as_": 2,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 11",
+     "d": "Feb 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Wadi Degla",
+     "hs": 3,
+     "as_": 1,
+     "date": "Feb 20",
+     "d": "Feb 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 21",
+     "d": "Apr 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Feb 6",
+    "Feb 7",
+    "Feb 8",
+    "Mar 10"
+   ],
+   "matches": [
+    {
+     "h": "Intag Harby",
+     "a": "Aswan",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 6",
+     "d": "Feb 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 6",
+     "d": "Feb 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 6",
+     "d": "Feb 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 7",
+     "d": "Feb 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 7",
+     "d": "Feb 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Mar 10",
+     "d": "Mar 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "Feb 11",
+    "Feb 12",
+    "Feb 17",
+    "Feb 21",
+    "Feb 25",
+    "Feb 28",
+    "Mar 2",
+    "Apr 24"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 11",
+     "d": "Feb 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 12",
+     "d": "Feb 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Feb 17",
+     "d": "Feb 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 1,
+     "date": "Feb 25",
+     "d": "Feb 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "National Bank",
+     "hs": 0,
+     "as_": 2,
+     "date": "Feb 28",
+     "d": "Feb 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 2",
+     "d": "Mar 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Apr 24",
+     "d": "Apr 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "Feb 16",
+    "Feb 17",
+    "Feb 21",
+    "Feb 22",
+    "Feb 25",
+    "Feb 28",
+    "Mar 1"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Aswan",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 17",
+     "d": "Feb 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 17",
+     "d": "Feb 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 17",
+     "d": "Feb 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 22",
+     "d": "Feb 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 25",
+     "d": "Feb 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Feb 28",
+     "d": "Feb 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 1",
+     "d": "Mar 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "Mar 2",
+    "Mar 4",
+    "Mar 5",
+    "Mar 6",
+    "Mar 11",
+    "Apr 27"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Semouha (Alexandria)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Mar 2",
+     "d": "Mar 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 2",
+     "d": "Mar 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 5",
+     "d": "Mar 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Intag Harby",
+     "hs": 2,
+     "as_": 0,
+     "date": "Mar 5",
+     "d": "Mar 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 5",
+     "d": "Mar 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "Mar 6",
+     "d": "Mar 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Mar 11",
+     "d": "Mar 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "Mar 12",
+    "Mar 13",
+    "Mar 14",
+    "Mar 15",
+    "Mar 16",
+    "Apr 14",
+    "Apr 22",
+    "Apr 30"
+   ],
+   "matches": [
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Aswan",
+     "hs": 5,
+     "as_": 0,
+     "date": "Mar 12",
+     "d": "Mar 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 13",
+     "d": "Mar 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 1,
+     "date": "Mar 14",
+     "d": "Mar 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 16",
+     "d": "Mar 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 16",
+     "d": "Mar 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "dates": [
+    "Apr 2",
+    "Apr 3",
+    "Apr 5",
+    "Apr 16",
+    "Apr 17",
+    "Apr 26",
+    "Jul 29"
+   ],
+   "matches": [
+    {
+     "h": "Wadi Degla",
+     "a": "Intag Harby",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 2",
+     "d": "Apr 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 2",
+     "d": "Apr 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 3",
+     "d": "Apr 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 3",
+     "d": "Apr 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 4,
+     "as_": 2,
+     "date": "Apr 5",
+     "d": "Apr 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 16",
+     "d": "Apr 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "National Bank",
+     "hs": 4,
+     "as_": 1,
+     "date": "Apr 26",
+     "d": "Apr 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Jul 29",
+     "d": "Jul 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "dates": [
+    "Apr 6",
+    "Apr 7",
+    "Apr 11",
+    "Apr 24",
+    "Apr 29",
+    "Jul 11"
+   ],
+   "matches": [
+    {
+     "h": "Aswan",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 6",
+     "d": "Apr 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 4,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "National Bank",
+     "hs": 4,
+     "as_": 2,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 7",
+     "d": "Apr 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 11",
+     "d": "Apr 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 24",
+     "d": "Apr 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Jul 11",
+     "d": "Jul 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "dates": [
+    "Apr 11",
+    "Apr 22",
+    "Apr 30",
+    "May 1",
+    "May 2",
+    "May 3"
+   ],
+   "matches": [
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 11",
+     "d": "Apr 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Aswan",
+     "hs": 3,
+     "as_": 0,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 2",
+     "d": "May 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 2",
+     "d": "May 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "dates": [
+    "May 4",
+    "May 5",
+    "May 6"
+   ],
+   "matches": [
+    {
+     "h": "Intag Harby",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 3,
+     "date": "May 4",
+     "d": "May 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 3,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Gouna",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 5",
+     "d": "May 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 3,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "dates": [
+    "May 8",
+    "May 9",
+    "May 10"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 8",
+     "d": "May 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Misr al-Maqasah",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 2,
+     "as_": 4,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 3,
+     "as_": 1,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Aswan",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "dates": [
+    "May 14",
+    "May 15",
+    "Jul 8",
+    "Aug 4"
+   ],
+   "matches": [
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Aswan",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 3,
+     "as_": 1,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Pyramids FC",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jul 8",
+     "d": "Jul 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 4",
+     "d": "Aug 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "dates": [
+    "May 19",
+    "May 20",
+    "May 21",
+    "Jul 26",
+    "Aug 7"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 19",
+     "d": "May 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 4,
+     "date": "May 19",
+     "d": "May 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 20",
+     "d": "May 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 20",
+     "d": "May 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 20",
+     "d": "May 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Intag Harby",
+     "hs": 4,
+     "as_": 2,
+     "date": "May 21",
+     "d": "May 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 21",
+     "d": "May 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 26",
+     "d": "Jul 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 4,
+     "as_": 0,
+     "date": "Aug 7",
+     "d": "Aug 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "dates": [
+    "May 24",
+    "May 25",
+    "May 26",
+    "Jul 16",
+    "Jul 25"
+   ],
+   "matches": [
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 25",
+     "d": "May 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 25",
+     "d": "May 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 25",
+     "d": "May 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 26",
+     "d": "May 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jul 16",
+     "d": "Jul 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Jul 25",
+     "d": "Jul 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "dates": [
+    "May 28",
+    "May 29",
+    "May 30",
+    "Jul 22",
+    "Aug 4"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 29",
+     "d": "May 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 30",
+     "d": "May 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 30",
+     "d": "May 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 30",
+     "d": "May 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 22",
+     "d": "Jul 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Aug 4",
+     "d": "Aug 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "dates": [
+    "Jun 15",
+    "Jun 16",
+    "Jun 17",
+    "Jun 18",
+    "Jul 8"
+   ],
+   "matches": [
+    {
+     "h": "Intag Harby",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jun 15",
+     "d": "Jun 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Jun 15",
+     "d": "Jun 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 3,
+     "as_": 1,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Aswan",
+     "hs": 3,
+     "as_": 0,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 18",
+     "d": "Jun 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jul 8",
+     "d": "Jul 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 27,
+   "dates": [
+    "Jun 25",
+    "Jun 27",
+    "Jun 28",
+    "Jul 1"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 4,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Intag Harby",
+     "hs": 2,
+     "as_": 3,
+     "date": "Jun 25",
+     "d": "Jun 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "National Bank",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jun 27",
+     "d": "Jun 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Jun 27",
+     "d": "Jun 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 28",
+     "d": "Jun 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 28",
+     "d": "Jun 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jul 1",
+     "d": "Jul 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 28,
+   "dates": [
+    "Jul 2",
+    "Jul 4",
+    "Jul 5",
+    "Aug 7"
+   ],
+   "matches": [
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Aswan",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 2",
+     "d": "Jul 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 2",
+     "d": "Jul 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 4",
+     "d": "Jul 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 4",
+     "d": "Jul 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 4,
+     "date": "Jul 4",
+     "d": "Jul 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 5",
+     "d": "Jul 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jul 5",
+     "d": "Jul 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 3,
+     "as_": 0,
+     "date": "Aug 7",
+     "d": "Aug 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 29,
+   "dates": [
+    "Aug 8",
+    "Aug 9",
+    "Aug 10",
+    "Aug 11"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 8",
+     "d": "Aug 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Intag Harby",
+     "hs": 2,
+     "as_": 2,
+     "date": "Aug 8",
+     "d": "Aug 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 8",
+     "d": "Aug 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 3,
+     "as_": 1,
+     "date": "Aug 8",
+     "d": "Aug 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 9",
+     "d": "Aug 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 10",
+     "d": "Aug 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 10",
+     "d": "Aug 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 11",
+     "d": "Aug 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 30,
+   "dates": [
+    "Aug 12",
+    "Aug 13",
+    "Aug 14",
+    "Aug 15"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 12",
+     "d": "Aug 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 12",
+     "d": "Aug 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 4,
+     "as_": 2,
+     "date": "Aug 13",
+     "d": "Aug 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 13",
+     "d": "Aug 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Aug 14",
+     "d": "Aug 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 14",
+     "d": "Aug 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 14",
+     "d": "Aug 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 15",
+     "d": "Aug 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 31,
+   "dates": [
+    "Aug 16",
+    "Aug 17",
+    "Aug 18"
+   ],
+   "matches": [
+    {
+     "h": "Aswan",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 16",
+     "d": "Aug 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 16",
+     "d": "Aug 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 16",
+     "d": "Aug 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 17",
+     "d": "Aug 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 17",
+     "d": "Aug 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 17",
+     "d": "Aug 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 17",
+     "d": "Aug 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "National Bank",
+     "hs": 3,
+     "as_": 5,
+     "date": "Aug 18",
+     "d": "Aug 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 32,
+   "dates": [
+    "Aug 19",
+    "Aug 20",
+    "Aug 21"
+   ],
+   "matches": [
+    {
+     "h": "Pyramids FC",
+     "a": "Aswan",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 19",
+     "d": "Aug 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 2,
+     "date": "Aug 20",
+     "d": "Aug 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 20",
+     "d": "Aug 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 4,
+     "as_": 2,
+     "date": "Aug 20",
+     "d": "Aug 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 20",
+     "d": "Aug 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 21",
+     "d": "Aug 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 3,
+     "as_": 2,
+     "date": "Aug 21",
+     "d": "Aug 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 3,
+     "as_": 1,
+     "date": "Aug 21",
+     "d": "Aug 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 33,
+   "dates": [
+    "Aug 23",
+    "Aug 24",
+    "Aug 25"
+   ],
+   "matches": [
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 23",
+     "d": "Aug 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Aug 23",
+     "d": "Aug 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "National Bank",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 3,
+     "as_": 3,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Intag Harby",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Aswan",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 5,
+     "date": "Aug 25",
+     "d": "Aug 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 34,
+   "dates": [
+    "Aug 26",
+    "Aug 27",
+    "Aug 28"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 26",
+     "d": "Aug 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Aug 27",
+     "d": "Aug 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Aswan",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 27",
+     "d": "Aug 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 6,
+     "as_": 0,
+     "date": "Aug 28",
+     "d": "Aug 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 28",
+     "d": "Aug 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 3,
+     "date": "Aug 28",
+     "d": "Aug 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 2,
+     "date": "Aug 28",
+     "d": "Aug 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 28",
+     "d": "Aug 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  }
+ ]
+}

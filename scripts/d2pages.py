@@ -44,13 +44,17 @@ def d2_finish(season_page, season_label, src):
 
 
 def d2_tie_block(n, h, a, l1, l2, agg, note, sc1='', sc2=''):
+    import re as _re
+
+    def _s(x):
+        return _re.sub(r'[^0-9-]', '', x or '')
     def sc_pair(seg, hs, as_):
         hg, ag = es_scorers(seg, hs, as_)
         return cl_goals(hg, 'h'), cl_goals(ag, 'a')
-    x1, y1 = (l1 or '').split('-') if '-' in (l1 or '') else ('0', '0')
+    x1, y1 = (_s(l1).split('-') + ['0', '0'])[:2] if '-' in _s(l1) else ('0', '0')
     gh1 = ga1 = gh2 = ga2 = ''
     if l2:
-        x2, y2 = (l2 or '').split('-') if '-' in (l2 or '') else ('0', '0')
+        x2, y2 = (_s(l2).split('-') + ['0', '0'])[:2] if '-' in _s(l2) else ('0', '0')
         gh1, ga1 = sc_pair(sc1, x1, y1)
         gh2, ga2 = sc_pair(sc2, y2, x2)
     else:
