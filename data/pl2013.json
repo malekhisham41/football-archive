@@ -261,7 +261,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 5,
      "as": 0,
      "date": "Aug 18",
@@ -269,8 +269,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Tottenham",
+     "h": "Newcastle United",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 1,
      "date": "Aug 18",
@@ -278,8 +278,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Swansea",
+     "h": "Queens Park Rangers",
+     "a": "Swansea City",
      "hs": 0,
      "as": 5,
      "date": "Aug 18",
@@ -288,7 +288,7 @@
     },
     {
      "h": "Reading",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 1,
      "date": "Aug 18",
@@ -296,7 +296,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Liverpool",
      "hs": 3,
      "as": 0,
@@ -305,7 +305,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Aston Villa",
      "hs": 1,
      "as": 0,
@@ -314,7 +314,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Southampton",
      "hs": 3,
      "as": 2,
@@ -323,7 +323,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Chelsea",
      "hs": 0,
      "as": 2,
@@ -333,7 +333,7 @@
     },
     {
      "h": "Everton",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 1,
      "as": 0,
      "date": "Aug 20",
@@ -361,7 +361,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 0,
      "date": "Aug 25",
@@ -369,7 +369,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Fulham",
      "hs": 3,
      "as": 2,
@@ -378,8 +378,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "QPR",
+     "h": "Norwich City",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 1,
      "date": "Aug 25",
@@ -388,7 +388,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 0,
      "as": 2,
      "date": "Aug 25",
@@ -396,8 +396,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "West Ham",
+     "h": "Swansea City",
+     "a": "West Ham United",
      "hs": 3,
      "as": 0,
      "date": "Aug 25",
@@ -405,8 +405,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "West Bromwich",
+     "h": "Tottenham Hotspur",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 1,
      "date": "Aug 25",
@@ -415,7 +415,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 2,
      "as": 2,
      "date": "Aug 26",
@@ -423,7 +423,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Arsenal",
      "hs": 0,
      "as": 0,
@@ -460,8 +460,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "QPR",
+     "h": "Manchester City",
+     "a": "Queens Park Rangers",
      "hs": 3,
      "as": 1,
      "date": "Sep 1",
@@ -469,7 +469,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Sunderland",
      "hs": 2,
      "as": 2,
@@ -478,8 +478,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Norwich",
+     "h": "Tottenham Hotspur",
+     "a": "Norwich City",
      "hs": 1,
      "as": 1,
      "date": "Sep 1",
@@ -487,7 +487,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Everton",
      "hs": 2,
      "as": 0,
@@ -496,7 +496,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Fulham",
      "hs": 3,
      "as": 0,
@@ -505,8 +505,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Stoke",
+     "h": "Wigan Athletic",
+     "a": "Stoke City",
      "hs": 2,
      "as": 2,
      "date": "Sep 1",
@@ -523,7 +523,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Aston Villa",
      "hs": 1,
      "as": 1,
@@ -533,7 +533,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 2,
      "as": 3,
      "date": "Sep 2",
@@ -561,7 +561,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 2,
      "as": 0,
      "date": "Sep 15",
@@ -570,7 +570,7 @@
     },
     {
      "h": "Fulham",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 3,
      "as": 0,
      "date": "Sep 15",
@@ -578,8 +578,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "Wigan",
+     "h": "Manchester United",
+     "a": "Wigan Athletic",
      "hs": 4,
      "as": 0,
      "date": "Sep 15",
@@ -587,8 +587,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "West Ham",
+     "h": "Norwich City",
+     "a": "West Ham United",
      "hs": 0,
      "as": 0,
      "date": "Sep 15",
@@ -596,7 +596,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Chelsea",
      "hs": 0,
      "as": 0,
@@ -605,8 +605,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Manchester C",
+     "h": "Stoke City",
+     "a": "Manchester City",
      "hs": 1,
      "as": 1,
      "date": "Sep 15",
@@ -624,7 +624,7 @@
     },
     {
      "h": "Reading",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 3,
      "date": "Sep 16",
@@ -633,7 +633,7 @@
     },
     {
      "h": "Everton",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 2,
      "date": "Sep 17",
@@ -651,7 +651,7 @@
    "matches": [
     {
      "h": "Chelsea",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 0,
      "date": "Sep 22",
@@ -668,7 +668,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Everton",
      "hs": 0,
      "as": 3,
@@ -677,7 +677,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Reading",
      "hs": 1,
      "as": 0,
@@ -686,7 +686,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Sunderland",
      "hs": 1,
      "as": 1,
@@ -695,7 +695,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Fulham",
      "hs": 1,
      "as": 2,
@@ -705,7 +705,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 1,
      "as": 2,
      "date": "Sep 23",
@@ -713,7 +713,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Arsenal",
      "hs": 1,
      "as": 1,
@@ -722,8 +722,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Norwich",
+     "h": "Newcastle United",
+     "a": "Norwich City",
      "hs": 1,
      "as": 0,
      "date": "Sep 23",
@@ -731,8 +731,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "QPR",
+     "h": "Tottenham Hotspur",
+     "a": "Queens Park Rangers",
      "hs": 2,
      "as": 1,
      "date": "Sep 23",
@@ -769,7 +769,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 1,
      "as": 2,
      "date": "Sep 29",
@@ -777,8 +777,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "Tottenham",
+     "h": "Manchester United",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 3,
      "date": "Sep 29",
@@ -786,7 +786,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Liverpool",
      "hs": 2,
      "as": 5,
@@ -796,7 +796,7 @@
     },
     {
      "h": "Reading",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 2,
      "date": "Sep 29",
@@ -804,8 +804,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Swansea",
+     "h": "Stoke City",
+     "a": "Swansea City",
      "hs": 2,
      "as": 0,
      "date": "Sep 29",
@@ -814,7 +814,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 1,
      "as": 0,
      "date": "Sep 29",
@@ -823,7 +823,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 1,
      "date": "Sep 30",
@@ -831,8 +831,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "West Ham",
+     "h": "Queens Park Rangers",
+     "a": "West Ham United",
      "hs": 1,
      "as": 2,
      "date": "Oct 1",
@@ -850,7 +850,7 @@
    "matches": [
     {
      "h": "Chelsea",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 4,
      "as": 1,
      "date": "Oct 6",
@@ -858,7 +858,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Sunderland",
      "hs": 3,
      "as": 0,
@@ -867,7 +867,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Reading",
      "hs": 2,
      "as": 2,
@@ -876,8 +876,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "QPR",
+     "h": "West Bromwich Albion",
+     "a": "Queens Park Rangers",
      "hs": 3,
      "as": 2,
      "date": "Oct 6",
@@ -885,7 +885,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Arsenal",
      "hs": 1,
      "as": 3,
@@ -894,7 +894,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Everton",
      "hs": 2,
      "as": 2,
@@ -904,7 +904,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 0,
      "as": 0,
      "date": "Oct 7",
@@ -912,8 +912,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Manchester U",
+     "h": "Newcastle United",
+     "a": "Manchester United",
      "hs": 0,
      "as": 3,
      "date": "Oct 7",
@@ -930,7 +930,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Aston Villa",
      "hs": 2,
      "as": 0,
@@ -966,8 +966,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "Stoke",
+     "h": "Manchester United",
+     "a": "Stoke City",
      "hs": 4,
      "as": 2,
      "date": "Oct 20",
@@ -975,7 +975,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Arsenal",
      "hs": 1,
      "as": 0,
@@ -984,8 +984,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Wigan",
+     "h": "Swansea City",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 1,
      "date": "Oct 20",
@@ -993,7 +993,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Chelsea",
      "hs": 2,
      "as": 4,
@@ -1002,8 +1002,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Manchester C",
+     "h": "West Bromwich Albion",
+     "a": "Manchester City",
      "hs": 1,
      "as": 2,
      "date": "Oct 20",
@@ -1011,7 +1011,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Southampton",
      "hs": 4,
      "as": 1,
@@ -1020,7 +1020,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Everton",
      "hs": 1,
      "as": 1,
@@ -1030,7 +1030,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 1,
      "date": "Oct 21",
@@ -1048,7 +1048,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 0,
      "date": "Oct 27",
@@ -1057,7 +1057,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 1,
      "as": 1,
      "date": "Oct 27",
@@ -1065,8 +1065,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Swansea",
+     "h": "Manchester City",
+     "a": "Swansea City",
      "hs": 1,
      "as": 0,
      "date": "Oct 27",
@@ -1083,7 +1083,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Sunderland",
      "hs": 0,
      "as": 0,
@@ -1092,8 +1092,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "West Ham",
+     "h": "Wigan Athletic",
+     "a": "West Ham United",
      "hs": 2,
      "as": 1,
      "date": "Oct 27",
@@ -1102,7 +1102,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 2,
      "as": 3,
      "date": "Oct 28",
@@ -1119,8 +1119,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "West Bromwich",
+     "h": "Newcastle United",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 1,
      "date": "Oct 28",
@@ -1129,7 +1129,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 2,
      "date": "Oct 28",
@@ -1156,7 +1156,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Arsenal",
      "hs": 2,
      "as": 1,
@@ -1165,8 +1165,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Stoke",
+     "h": "Norwich City",
+     "a": "Stoke City",
      "hs": 1,
      "as": 0,
      "date": "Nov 3",
@@ -1183,7 +1183,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Chelsea",
      "hs": 1,
      "as": 1,
@@ -1192,8 +1192,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Wigan",
+     "h": "Tottenham Hotspur",
+     "a": "Wigan Athletic",
      "hs": 0,
      "as": 1,
      "date": "Nov 3",
@@ -1201,8 +1201,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Manchester C",
+     "h": "West Ham United",
+     "a": "Manchester City",
      "hs": 0,
      "as": 0,
      "date": "Nov 3",
@@ -1211,7 +1211,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 1,
      "date": "Nov 4",
@@ -1219,7 +1219,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Reading",
      "hs": 1,
      "as": 1,
@@ -1228,7 +1228,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Southampton",
      "hs": 2,
      "as": 0,
@@ -1256,7 +1256,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 2,
      "as": 3,
      "date": "Nov 10",
@@ -1274,7 +1274,7 @@
     },
     {
      "h": "Reading",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 0,
      "as": 0,
      "date": "Nov 10",
@@ -1283,7 +1283,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 1,
      "as": 1,
      "date": "Nov 10",
@@ -1291,8 +1291,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "QPR",
+     "h": "Stoke City",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 0,
      "date": "Nov 10",
@@ -1300,8 +1300,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "West Bromwich",
+     "h": "Wigan Athletic",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 2,
      "date": "Nov 10",
@@ -1318,8 +1318,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Tottenham",
+     "h": "Manchester City",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 1,
      "date": "Nov 11",
@@ -1327,8 +1327,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "West Ham",
+     "h": "Newcastle United",
+     "a": "West Ham United",
      "hs": 0,
      "as": 1,
      "date": "Nov 11",
@@ -1347,7 +1347,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 5,
      "as": 2,
      "date": "Nov 17",
@@ -1356,7 +1356,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 3,
      "as": 0,
      "date": "Nov 17",
@@ -1364,7 +1364,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Aston Villa",
      "hs": 5,
      "as": 0,
@@ -1373,8 +1373,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Swansea",
+     "h": "Newcastle United",
+     "a": "Swansea City",
      "hs": 1,
      "as": 2,
      "date": "Nov 17",
@@ -1382,8 +1382,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Manchester U",
+     "h": "Norwich City",
+     "a": "Manchester United",
      "hs": 1,
      "as": 0,
      "date": "Nov 17",
@@ -1391,7 +1391,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Southampton",
      "hs": 1,
      "as": 3,
@@ -1409,7 +1409,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Chelsea",
      "hs": 2,
      "as": 1,
@@ -1427,8 +1427,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Stoke",
+     "h": "West Ham United",
+     "a": "Stoke City",
      "hs": 1,
      "as": 1,
      "date": "Nov 19",
@@ -1455,7 +1455,7 @@
     },
     {
      "h": "Everton",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 1,
      "as": 1,
      "date": "Nov 24",
@@ -1463,8 +1463,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "QPR",
+     "h": "Manchester United",
+     "a": "Queens Park Rangers",
      "hs": 3,
      "as": 1,
      "date": "Nov 24",
@@ -1472,7 +1472,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Fulham",
      "hs": 1,
      "as": 0,
@@ -1482,7 +1482,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 4,
      "date": "Nov 24",
@@ -1490,7 +1490,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Reading",
      "hs": 3,
      "as": 2,
@@ -1500,7 +1500,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 0,
      "as": 0,
      "date": "Nov 25",
@@ -1509,7 +1509,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 0,
      "date": "Nov 25",
@@ -1517,7 +1517,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Liverpool",
      "hs": 0,
      "as": 0,
@@ -1526,8 +1526,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "West Ham",
+     "h": "Tottenham Hotspur",
+     "a": "West Ham United",
      "hs": 3,
      "as": 1,
      "date": "Nov 25",
@@ -1554,7 +1554,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 0,
      "as": 0,
      "date": "Nov 27",
@@ -1580,8 +1580,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "West Ham",
+     "h": "Manchester United",
+     "a": "West Ham United",
      "hs": 1,
      "as": 0,
      "date": "Nov 28",
@@ -1590,7 +1590,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 1,
      "as": 1,
      "date": "Nov 28",
@@ -1598,8 +1598,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Newcastle",
+     "h": "Stoke City",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 1,
      "date": "Nov 28",
@@ -1607,8 +1607,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "West Bromwich",
+     "h": "Swansea City",
+     "a": "West Bromwich Albion",
      "hs": 3,
      "as": 1,
      "date": "Nov 28",
@@ -1616,7 +1616,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Liverpool",
      "hs": 2,
      "as": 1,
@@ -1625,8 +1625,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Manchester C",
+     "h": "Wigan Athletic",
+     "a": "Manchester City",
      "hs": 0,
      "as": 2,
      "date": "Nov 28",
@@ -1645,7 +1645,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 0,
      "as": 2,
      "date": "Dec 1",
@@ -1654,7 +1654,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 0,
      "as": 3,
      "date": "Dec 1",
@@ -1671,7 +1671,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Everton",
      "hs": 1,
      "as": 1,
@@ -1680,7 +1680,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Aston Villa",
      "hs": 1,
      "as": 1,
@@ -1690,7 +1690,7 @@
     },
     {
      "h": "Reading",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 3,
      "as": 4,
      "date": "Dec 1",
@@ -1698,8 +1698,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Stoke",
+     "h": "West Bromwich Albion",
+     "a": "Stoke City",
      "hs": 0,
      "as": 1,
      "date": "Dec 1",
@@ -1707,7 +1707,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Chelsea",
      "hs": 3,
      "as": 1,
@@ -1716,7 +1716,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Sunderland",
      "hs": 2,
      "as": 1,
@@ -1725,8 +1725,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Wigan",
+     "h": "Newcastle United",
+     "a": "Wigan Athletic",
      "hs": 3,
      "as": 0,
      "date": "Dec 3",
@@ -1745,7 +1745,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 0,
      "date": "Dec 8",
@@ -1754,7 +1754,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 0,
      "as": 0,
      "date": "Dec 8",
@@ -1780,8 +1780,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Norwich",
+     "h": "Swansea City",
+     "a": "Norwich City",
      "hs": 3,
      "as": 4,
      "date": "Dec 8",
@@ -1789,8 +1789,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "QPR",
+     "h": "Wigan Athletic",
+     "a": "Queens Park Rangers",
      "hs": 2,
      "as": 2,
      "date": "Dec 8",
@@ -1799,7 +1799,7 @@
     },
     {
      "h": "Everton",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 1,
      "date": "Dec 9",
@@ -1807,8 +1807,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Manchester U",
+     "h": "Manchester City",
+     "a": "Manchester United",
      "hs": 2,
      "as": 3,
      "date": "Dec 9",
@@ -1816,7 +1816,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Liverpool",
      "hs": 2,
      "as": 3,
@@ -1826,7 +1826,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 1,
      "date": "Dec 10",
@@ -1854,7 +1854,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Sunderland",
      "hs": 3,
      "as": 1,
@@ -1863,8 +1863,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Manchester C",
+     "h": "Newcastle United",
+     "a": "Manchester City",
      "hs": 1,
      "as": 3,
      "date": "Dec 15",
@@ -1872,8 +1872,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Wigan",
+     "h": "Norwich City",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 1,
      "date": "Dec 15",
@@ -1881,7 +1881,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Fulham",
      "hs": 2,
      "as": 1,
@@ -1890,7 +1890,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Everton",
      "hs": 1,
      "as": 1,
@@ -1899,8 +1899,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Swansea",
+     "h": "Tottenham Hotspur",
+     "a": "Swansea City",
      "hs": 1,
      "as": 0,
      "date": "Dec 16",
@@ -1908,8 +1908,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "West Ham",
+     "h": "West Bromwich Albion",
+     "a": "West Ham United",
      "hs": 0,
      "as": 0,
      "date": "Dec 16",
@@ -1953,7 +1953,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Reading",
      "hs": 1,
      "as": 0,
@@ -1962,8 +1962,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "QPR",
+     "h": "Newcastle United",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 0,
      "date": "Dec 22",
@@ -1980,8 +1980,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Stoke",
+     "h": "Tottenham Hotspur",
+     "a": "Stoke City",
      "hs": 0,
      "as": 0,
      "date": "Dec 22",
@@ -1989,8 +1989,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Norwich",
+     "h": "West Bromwich Albion",
+     "a": "Norwich City",
      "hs": 2,
      "as": 1,
      "date": "Dec 22",
@@ -1998,7 +1998,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Everton",
      "hs": 1,
      "as": 2,
@@ -2007,7 +2007,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Arsenal",
      "hs": 0,
      "as": 1,
@@ -2025,8 +2025,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Manchester U",
+     "h": "Swansea City",
+     "a": "Manchester United",
      "hs": 1,
      "as": 1,
      "date": "Dec 23",
@@ -2044,7 +2044,7 @@
    "matches": [
     {
      "h": "Aston Villa",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 0,
      "as": 4,
      "date": "Dec 26",
@@ -2053,7 +2053,7 @@
     },
     {
      "h": "Everton",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 1,
      "date": "Dec 26",
@@ -2070,8 +2070,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "Newcastle",
+     "h": "Manchester United",
+     "a": "Newcastle United",
      "hs": 4,
      "as": 3,
      "date": "Dec 26",
@@ -2079,7 +2079,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Chelsea",
      "hs": 0,
      "as": 1,
@@ -2088,8 +2088,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "West Bromwich",
+     "h": "Queens Park Rangers",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 2,
      "date": "Dec 26",
@@ -2098,7 +2098,7 @@
     },
     {
      "h": "Reading",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 0,
      "as": 0,
      "date": "Dec 26",
@@ -2106,7 +2106,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Liverpool",
      "hs": 3,
      "as": 1,
@@ -2116,7 +2116,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 1,
      "as": 0,
      "date": "Dec 26",
@@ -2125,7 +2125,7 @@
     },
     {
      "h": "Arsenal",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 5,
      "as": 1,
      "date": "Jan 23",
@@ -2143,7 +2143,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 7,
      "as": 3,
      "date": "Dec 29",
@@ -2152,7 +2152,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 0,
      "as": 3,
      "date": "Dec 29",
@@ -2161,7 +2161,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 1,
      "as": 2,
      "date": "Dec 29",
@@ -2169,8 +2169,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "West Bromwich",
+     "h": "Manchester United",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 0,
      "date": "Dec 29",
@@ -2178,8 +2178,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Manchester C",
+     "h": "Norwich City",
+     "a": "Manchester City",
      "hs": 3,
      "as": 4,
      "date": "Dec 29",
@@ -2188,7 +2188,7 @@
     },
     {
      "h": "Reading",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 1,
      "as": 0,
      "date": "Dec 29",
@@ -2196,7 +2196,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Southampton",
      "hs": 3,
      "as": 3,
@@ -2206,7 +2206,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 2,
      "date": "Dec 29",
@@ -2223,7 +2223,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Liverpool",
      "hs": 0,
      "as": 3,
@@ -2241,8 +2241,8 @@
    ],
    "matches": [
     {
-     "h": "Manchester C",
-     "a": "Stoke",
+     "h": "Manchester City",
+     "a": "Stoke City",
      "hs": 3,
      "as": 0,
      "date": "Jan 1",
@@ -2259,7 +2259,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Aston Villa",
      "hs": 2,
      "as": 2,
@@ -2268,7 +2268,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Reading",
      "hs": 3,
      "as": 1,
@@ -2277,7 +2277,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Fulham",
      "hs": 1,
      "as": 2,
@@ -2286,8 +2286,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Norwich",
+     "h": "West Ham United",
+     "a": "Norwich City",
      "hs": 2,
      "as": 1,
      "date": "Jan 1",
@@ -2295,8 +2295,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Manchester U",
+     "h": "Wigan Athletic",
+     "a": "Manchester United",
      "hs": 0,
      "as": 4,
      "date": "Jan 1",
@@ -2305,7 +2305,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 0,
      "as": 1,
      "date": "Jan 2",
@@ -2322,7 +2322,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Everton",
      "hs": 1,
      "as": 2,
@@ -2350,7 +2350,7 @@
     },
     {
      "h": "Everton",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 0,
      "as": 0,
      "date": "Jan 12",
@@ -2359,7 +2359,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 1,
      "as": 1,
      "date": "Jan 12",
@@ -2367,8 +2367,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Newcastle",
+     "h": "Norwich City",
+     "a": "Newcastle United",
      "hs": 0,
      "as": 0,
      "date": "Jan 12",
@@ -2376,8 +2376,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Tottenham",
+     "h": "Queens Park Rangers",
+     "a": "Tottenham Hotspur",
      "hs": 0,
      "as": 0,
      "date": "Jan 12",
@@ -2386,7 +2386,7 @@
     },
     {
      "h": "Reading",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 3,
      "as": 2,
      "date": "Jan 12",
@@ -2394,7 +2394,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Chelsea",
      "hs": 0,
      "as": 4,
@@ -2404,7 +2404,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 3,
      "as": 0,
      "date": "Jan 12",
@@ -2413,7 +2413,7 @@
     },
     {
      "h": "Arsenal",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 0,
      "as": 2,
      "date": "Jan 13",
@@ -2421,7 +2421,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Liverpool",
      "hs": 2,
      "as": 1,
@@ -2441,7 +2441,7 @@
    "matches": [
     {
      "h": "Liverpool",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 5,
      "as": 0,
      "date": "Jan 19",
@@ -2449,7 +2449,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Fulham",
      "hs": 2,
      "as": 0,
@@ -2458,7 +2458,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Reading",
      "hs": 1,
      "as": 2,
@@ -2467,8 +2467,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Stoke",
+     "h": "Swansea City",
+     "a": "Stoke City",
      "hs": 3,
      "as": 1,
      "date": "Jan 19",
@@ -2476,7 +2476,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Aston Villa",
      "hs": 2,
      "as": 2,
@@ -2485,8 +2485,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "QPR",
+     "h": "West Ham United",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 1,
      "date": "Jan 19",
@@ -2494,7 +2494,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Sunderland",
      "hs": 2,
      "as": 3,
@@ -2512,8 +2512,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Manchester U",
+     "h": "Tottenham Hotspur",
+     "a": "Manchester United",
      "hs": 1,
      "as": 1,
      "date": "Jan 20",
@@ -2540,7 +2540,7 @@
    "matches": [
     {
      "h": "Aston Villa",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 2,
      "date": "Jan 29",
@@ -2548,8 +2548,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Manchester C",
+     "h": "Queens Park Rangers",
+     "a": "Manchester City",
      "hs": 0,
      "as": 0,
      "date": "Jan 29",
@@ -2557,8 +2557,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Wigan",
+     "h": "Stoke City",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 2,
      "date": "Jan 29",
@@ -2567,7 +2567,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 0,
      "as": 0,
      "date": "Jan 29",
@@ -2585,7 +2585,7 @@
     },
     {
      "h": "Everton",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 1,
      "date": "Jan 30",
@@ -2594,7 +2594,7 @@
     },
     {
      "h": "Fulham",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 3,
      "as": 1,
      "date": "Jan 30",
@@ -2602,7 +2602,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Southampton",
      "hs": 2,
      "as": 1,
@@ -2611,8 +2611,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Tottenham",
+     "h": "Norwich City",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 1,
      "date": "Jan 30",
@@ -2639,7 +2639,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 0,
      "date": "Feb 2",
@@ -2657,7 +2657,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 0,
      "as": 1,
      "date": "Feb 2",
@@ -2665,7 +2665,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Chelsea",
      "hs": 3,
      "as": 2,
@@ -2674,8 +2674,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Norwich",
+     "h": "Queens Park Rangers",
+     "a": "Norwich City",
      "hs": 0,
      "as": 0,
      "date": "Feb 2",
@@ -2692,8 +2692,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Swansea",
+     "h": "West Ham United",
+     "a": "Swansea City",
      "hs": 1,
      "as": 0,
      "date": "Feb 2",
@@ -2701,7 +2701,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Southampton",
      "hs": 2,
      "as": 2,
@@ -2710,7 +2710,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Liverpool",
      "hs": 2,
      "as": 2,
@@ -2719,8 +2719,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Tottenham",
+     "h": "West Bromwich Albion",
+     "a": "Tottenham Hotspur",
      "hs": 0,
      "as": 1,
      "date": "Feb 3",
@@ -2739,7 +2739,7 @@
    "matches": [
     {
      "h": "Chelsea",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 4,
      "as": 1,
      "date": "Feb 9",
@@ -2747,7 +2747,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Fulham",
      "hs": 0,
      "as": 0,
@@ -2757,7 +2757,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 3,
      "as": 1,
      "date": "Feb 9",
@@ -2765,7 +2765,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Reading",
      "hs": 2,
      "as": 1,
@@ -2783,8 +2783,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "QPR",
+     "h": "Swansea City",
+     "a": "Queens Park Rangers",
      "hs": 4,
      "as": 1,
      "date": "Feb 9",
@@ -2792,8 +2792,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Newcastle",
+     "h": "Tottenham Hotspur",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 1,
      "date": "Feb 9",
@@ -2802,7 +2802,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 2,
      "as": 1,
      "date": "Feb 10",
@@ -2810,7 +2810,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Everton",
      "hs": 2,
      "as": 0,
@@ -2820,7 +2820,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 0,
      "as": 2,
      "date": "Feb 11",
@@ -2840,7 +2840,7 @@
    "matches": [
     {
      "h": "Liverpool",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 5,
      "as": 0,
      "date": "Feb 17",
@@ -2858,7 +2858,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 0,
      "date": "Feb 23",
@@ -2866,7 +2866,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Everton",
      "hs": 2,
      "as": 1,
@@ -2875,8 +2875,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Manchester U",
+     "h": "Queens Park Rangers",
+     "a": "Manchester United",
      "hs": 0,
      "as": 2,
      "date": "Feb 23",
@@ -2885,7 +2885,7 @@
     },
     {
      "h": "Reading",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 0,
      "as": 3,
      "date": "Feb 23",
@@ -2893,7 +2893,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Sunderland",
      "hs": 2,
      "as": 1,
@@ -2902,7 +2902,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Chelsea",
      "hs": 2,
      "as": 0,
@@ -2911,7 +2911,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Southampton",
      "hs": 4,
      "as": 2,
@@ -2920,8 +2920,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Tottenham",
+     "h": "West Ham United",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 3,
      "date": "Feb 25",
@@ -2939,8 +2939,8 @@
    ],
    "matches": [
     {
-     "h": "Manchester U",
-     "a": "Norwich",
+     "h": "Manchester United",
+     "a": "Norwich City",
      "hs": 4,
      "as": 0,
      "date": "Mar 2",
@@ -2958,7 +2958,7 @@
     },
     {
      "h": "Southampton",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 2,
      "date": "Mar 2",
@@ -2966,8 +2966,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "West Ham",
+     "h": "Stoke City",
+     "a": "West Ham United",
      "hs": 0,
      "as": 1,
      "date": "Mar 2",
@@ -2984,8 +2984,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Newcastle",
+     "h": "Swansea City",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 0,
      "date": "Mar 2",
@@ -2994,7 +2994,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 0,
      "date": "Mar 2",
@@ -3002,7 +3002,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Liverpool",
      "hs": 0,
      "as": 4,
@@ -3011,7 +3011,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Arsenal",
      "hs": 2,
      "as": 1,
@@ -3021,7 +3021,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 0,
      "as": 1,
      "date": "Mar 4",
@@ -3049,8 +3049,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Swansea",
+     "h": "West Bromwich Albion",
+     "a": "Swansea City",
      "hs": 2,
      "as": 1,
      "date": "Mar 9",
@@ -3058,7 +3058,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Sunderland",
      "hs": 3,
      "as": 1,
@@ -3067,7 +3067,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Southampton",
      "hs": 0,
      "as": 0,
@@ -3076,8 +3076,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Stoke",
+     "h": "Newcastle United",
+     "a": "Stoke City",
      "hs": 2,
      "as": 1,
      "date": "Mar 10",
@@ -3086,7 +3086,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 3,
      "as": 2,
      "date": "Mar 10",
@@ -3103,8 +3103,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Manchester U",
+     "h": "West Ham United",
+     "a": "Manchester United",
      "hs": 2,
      "as": 2,
      "date": "Apr 17",
@@ -3112,8 +3112,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Wigan",
+     "h": "Manchester City",
+     "a": "Wigan Athletic",
      "hs": 1,
      "as": 0,
      "date": "Apr 17",
@@ -3140,7 +3140,7 @@
    "matches": [
     {
      "h": "Everton",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 2,
      "as": 0,
      "date": "Mar 16",
@@ -3148,8 +3148,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "West Bromwich",
+     "h": "Stoke City",
+     "a": "West Bromwich Albion",
      "hs": 0,
      "as": 0,
      "date": "Mar 16",
@@ -3166,7 +3166,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Arsenal",
      "hs": 0,
      "as": 2,
@@ -3176,7 +3176,7 @@
     },
     {
      "h": "Aston Villa",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 3,
      "as": 2,
      "date": "Mar 16",
@@ -3184,7 +3184,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Reading",
      "hs": 1,
      "as": 0,
@@ -3194,7 +3194,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 1,
      "as": 1,
      "date": "Mar 17",
@@ -3202,7 +3202,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Fulham",
      "hs": 0,
      "as": 1,
@@ -3211,8 +3211,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Newcastle",
+     "h": "Wigan Athletic",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 1,
      "date": "Mar 17",
@@ -3221,7 +3221,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 2,
      "as": 0,
      "date": "Mar 17",
@@ -3240,7 +3240,7 @@
    "matches": [
     {
      "h": "Sunderland",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 0,
      "as": 1,
      "date": "Mar 30",
@@ -3257,8 +3257,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Norwich",
+     "h": "Wigan Athletic",
+     "a": "Norwich City",
      "hs": 1,
      "as": 0,
      "date": "Mar 30",
@@ -3266,8 +3266,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "West Bromwich",
+     "h": "West Ham United",
+     "a": "West Bromwich Albion",
      "hs": 3,
      "as": 1,
      "date": "Mar 30",
@@ -3275,8 +3275,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Tottenham",
+     "h": "Swansea City",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 2,
      "date": "Mar 30",
@@ -3293,8 +3293,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Newcastle",
+     "h": "Manchester City",
+     "a": "Newcastle United",
      "hs": 4,
      "as": 0,
      "date": "Mar 30",
@@ -3303,7 +3303,7 @@
     },
     {
      "h": "Everton",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 0,
      "date": "Mar 30",
@@ -3321,7 +3321,7 @@
     },
     {
      "h": "Fulham",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 3,
      "as": 2,
      "date": "Apr 1",
@@ -3348,8 +3348,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "Swansea",
+     "h": "Norwich City",
+     "a": "Swansea City",
      "hs": 2,
      "as": 2,
      "date": "Apr 6",
@@ -3357,7 +3357,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Aston Villa",
      "hs": 1,
      "as": 3,
@@ -3366,7 +3366,7 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
+     "h": "West Bromwich Albion",
      "a": "Arsenal",
      "hs": 1,
      "as": 2,
@@ -3376,7 +3376,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 0,
      "as": 0,
      "date": "Apr 7",
@@ -3384,7 +3384,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Everton",
      "hs": 2,
      "as": 2,
@@ -3402,7 +3402,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Fulham",
      "hs": 1,
      "as": 0,
@@ -3411,8 +3411,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Wigan",
+     "h": "Queens Park Rangers",
+     "a": "Wigan Athletic",
      "hs": 1,
      "as": 1,
      "date": "Apr 7",
@@ -3420,8 +3420,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "Manchester C",
+     "h": "Manchester United",
+     "a": "Manchester City",
      "hs": 1,
      "as": 2,
      "date": "Apr 8",
@@ -3450,7 +3450,7 @@
     },
     {
      "h": "Everton",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 2,
      "as": 0,
      "date": "Apr 13",
@@ -3468,7 +3468,7 @@
     },
     {
      "h": "Southampton",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 1,
      "as": 1,
      "date": "Apr 13",
@@ -3477,7 +3477,7 @@
     },
     {
      "h": "Arsenal",
-     "a": "Norwich",
+     "a": "Norwich City",
      "hs": 3,
      "as": 1,
      "date": "Apr 13",
@@ -3485,7 +3485,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Sunderland",
      "hs": 0,
      "as": 3,
@@ -3494,8 +3494,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Manchester U",
+     "h": "Stoke City",
+     "a": "Manchester United",
      "hs": 0,
      "as": 2,
      "date": "Apr 14",
@@ -3503,8 +3503,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "West Bromwich",
+     "h": "Manchester City",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 0,
      "date": "May 7",
@@ -3512,8 +3512,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Swansea",
+     "h": "Wigan Athletic",
+     "a": "Swansea City",
      "hs": 2,
      "as": 3,
      "date": "May 7",
@@ -3522,7 +3522,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 2,
      "date": "May 8",
@@ -3549,8 +3549,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Newcastle",
+     "h": "West Bromwich Albion",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 1,
      "date": "Apr 20",
@@ -3558,7 +3558,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Reading",
      "hs": 2,
      "as": 1,
@@ -3576,8 +3576,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Stoke",
+     "h": "Queens Park Rangers",
+     "a": "Stoke City",
      "hs": 0,
      "as": 2,
      "date": "Apr 20",
@@ -3585,7 +3585,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Southampton",
      "hs": 0,
      "as": 0,
@@ -3594,8 +3594,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Wigan",
+     "h": "West Ham United",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 0,
      "date": "Apr 20",
@@ -3603,8 +3603,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Manchester C",
+     "h": "Tottenham Hotspur",
+     "a": "Manchester City",
      "hs": 3,
      "as": 1,
      "date": "Apr 21",
@@ -3621,7 +3621,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Aston Villa",
      "hs": 3,
      "as": 0,
@@ -3649,8 +3649,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "West Ham",
+     "h": "Manchester City",
+     "a": "West Ham United",
      "hs": 2,
      "as": 1,
      "date": "Apr 27",
@@ -3658,7 +3658,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Liverpool",
      "hs": 0,
      "as": 6,
@@ -3668,7 +3668,7 @@
     },
     {
      "h": "Southampton",
-     "a": "West Bromwich",
+     "a": "West Bromwich Albion",
      "hs": 0,
      "as": 3,
      "date": "Apr 27",
@@ -3676,8 +3676,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Norwich",
+     "h": "Stoke City",
+     "a": "Norwich City",
      "hs": 1,
      "as": 0,
      "date": "Apr 27",
@@ -3685,8 +3685,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Tottenham",
+     "h": "Wigan Athletic",
+     "a": "Tottenham Hotspur",
      "hs": 2,
      "as": 2,
      "date": "Apr 27",
@@ -3695,7 +3695,7 @@
     },
     {
      "h": "Arsenal",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 1,
      "as": 1,
      "date": "Apr 28",
@@ -3704,7 +3704,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Swansea",
+     "a": "Swansea City",
      "hs": 2,
      "as": 0,
      "date": "Apr 28",
@@ -3713,7 +3713,7 @@
     },
     {
      "h": "Reading",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 0,
      "as": 0,
      "date": "Apr 28",
@@ -3749,7 +3749,7 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
+     "h": "Norwich City",
      "a": "Aston Villa",
      "hs": 1,
      "as": 2,
@@ -3758,7 +3758,7 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
+     "h": "Queens Park Rangers",
      "a": "Arsenal",
      "hs": 0,
      "as": 1,
@@ -3767,8 +3767,8 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
-     "a": "Manchester C",
+     "h": "Swansea City",
+     "a": "Manchester City",
      "hs": 0,
      "as": 0,
      "date": "May 4",
@@ -3776,7 +3776,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Southampton",
      "hs": 1,
      "as": 0,
@@ -3785,8 +3785,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Wigan",
+     "h": "West Bromwich Albion",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 3,
      "date": "May 4",
@@ -3794,8 +3794,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Newcastle",
+     "h": "West Ham United",
+     "a": "Newcastle United",
      "hs": 0,
      "as": 0,
      "date": "May 4",
@@ -3812,7 +3812,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Chelsea",
      "hs": 0,
      "as": 1,
@@ -3822,7 +3822,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 1,
      "date": "May 6",
@@ -3850,7 +3850,7 @@
     },
     {
      "h": "Everton",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 2,
      "as": 0,
      "date": "May 12",
@@ -3867,8 +3867,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "Swansea",
+     "h": "Manchester United",
+     "a": "Swansea City",
      "hs": 2,
      "as": 1,
      "date": "May 12",
@@ -3876,8 +3876,8 @@
      "scorers": ""
     },
     {
-     "h": "Norwich",
-     "a": "West Bromwich",
+     "h": "Norwich City",
+     "a": "West Bromwich Albion",
      "hs": 4,
      "as": 0,
      "date": "May 12",
@@ -3885,8 +3885,8 @@
      "scorers": ""
     },
     {
-     "h": "QPR",
-     "a": "Newcastle",
+     "h": "Queens Park Rangers",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 2,
      "date": "May 12",
@@ -3894,8 +3894,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Tottenham",
+     "h": "Stoke City",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 2,
      "date": "May 12",
@@ -3913,7 +3913,7 @@
     },
     {
      "h": "Arsenal",
-     "a": "Wigan",
+     "a": "Wigan Athletic",
      "hs": 4,
      "as": 1,
      "date": "May 14",
@@ -3922,7 +3922,7 @@
     },
     {
      "h": "Reading",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 0,
      "as": 2,
      "date": "May 14",
@@ -3940,7 +3940,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "QPR",
+     "a": "Queens Park Rangers",
      "hs": 1,
      "as": 0,
      "date": "May 14",
@@ -3948,8 +3948,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Norwich",
+     "h": "Manchester City",
+     "a": "Norwich City",
      "hs": 2,
      "as": 3,
      "date": "May 14",
@@ -3957,7 +3957,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Arsenal",
      "hs": 0,
      "as": 1,
@@ -3967,7 +3967,7 @@
     },
     {
      "h": "Southampton",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 1,
      "as": 1,
      "date": "May 14",
@@ -3975,7 +3975,7 @@
      "scorers": ""
     },
     {
-     "h": "Swansea",
+     "h": "Swansea City",
      "a": "Fulham",
      "hs": 0,
      "as": 3,
@@ -3984,7 +3984,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Sunderland",
      "hs": 1,
      "as": 0,
@@ -3993,8 +3993,8 @@
      "scorers": ""
     },
     {
-     "h": "West Bromwich",
-     "a": "Manchester U",
+     "h": "West Bromwich Albion",
+     "a": "Manchester United",
      "hs": 5,
      "as": 5,
      "date": "May 14",
@@ -4002,7 +4002,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Reading",
      "hs": 4,
      "as": 2,
@@ -4011,7 +4011,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Aston Villa",
      "hs": 2,
      "as": 2,
