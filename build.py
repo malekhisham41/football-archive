@@ -11632,7 +11632,7 @@ build_season_2016(); build_pages_2016()
 SEASON17_COMPS = [
   ("Premier League", "England", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/premier-league-2016-17.html"),
   ("Champions League", "Europe", "8 groups &#183; knockout from the last 16", "open", "c/champions-league-2016-17.html"),
-  ("La Liga", "Spain", "Club names in the source do not resolve yet", "mapped", ""),
+  ("La Liga", "Spain", "20 clubs &#183; 38 rounds &#183; every result", "open", "c/la-liga-2016-17.html"),
   ("Egyptian Premier League", "Egypt", "Final table", "open", "c/egyptian-premier-league-2016-17.html"),
   ("FA Cup", "England", "First round to the final", "open", "c/fa-cup-2016-17.html"),
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2016-17.html"),
@@ -11648,10 +11648,10 @@ def build_season_2017():
         out='season-2016-17.html', page_title='Season 2016/17 — Anno Zero',
         season_label='2016/17', season_num='2016<em>/17</em>',
         sub='The seventeenth season &#183; every competition from the source',
-        facts=[('Competitions open', '7 of 10'), ('Premier League', 'Chelsea &#183; 93 pts'),
+        facts=[('Competitions open', '8 of 10'), ('Premier League', 'Chelsea &#183; 93 pts'),
                ('Opened', '13 August 2016'), ('Final day', '21 May 2017')],
         comps=SEASON17_COMPS, table_file='', club_prefix='pl2017-',
-        stand='Seven of the ten competitions are open. La Liga for this season is held back: the source writes two different clubs with the same short name, so its table cannot be recomputed until that is resolved, and printing it now would put one club&#8217;s record on another.',
+        stand='Eight of the ten competitions are open, with the full round-by-round record for the Premier League and La Liga. The CAF Champions League and the Africa Cup of Nations follow.',
         src=d2_src('2016/17'), foot_src=d2_src('2016/17')))
 
 
@@ -11662,6 +11662,8 @@ def build_pages_2017():
     _j.dump(_r, open(os.path.join(OUT, 'data', 'pl2017_rounds.json'), 'w'), indent=1)
     build_pl_season('2016/17', 'pl2017_rounds.json', 'pl2017_table.json', 'premier-league-2016-17',
                     'season-2016-17.html', '13 August 2016', '21 May 2017', 'Chelsea')
+    build_la_liga_season('2016/17', 'es2016-17.json', 'la-liga-2016-17', 'season-2016-17.html',
+                         'Real Madrid &#183; 93 pts', '19 August 2016 &#8212; 21 May 2017')
     d2_table_only(dict(
         file='eg2016-17.json', out='egyptian-premier-league-2016-17.html', season_page='season-2016-17.html',
         season_label='2016/17', page_title='Egyptian Premier League 2016/17 — Anno Zero', foot_src=d2_src('2016/17'),

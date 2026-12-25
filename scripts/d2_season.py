@@ -36,7 +36,11 @@ def main(arg):
 
     # La Liga
     try:
-        es = P.es_parse('span' + Y, {'Madrid': 'Real Madrid CF', 'Atletico': 'Atlético de Madrid'})
+        es = P.es_parse('span' + Y, {'Madrid': 'Real Madrid CF', 'Atletico': 'Atlético de Madrid',
+                                     'Deportivo': 'RC Deportivo (La Coruña)',
+                                     'Alavés': 'Deportivo Alavés (Vitoria)',
+                                     'Alaves': 'Deportivo Alavés (Vitoria)',
+                                     'Dep. La Coruña': 'RC Deportivo (La Coruña)'})
         save(es, f'es{y1}-{str(y2)[2:]}.json')
         r = [(m['h'], m['a'], m['hg'], m['ag']) for x in es['rounds'] for m in x['matches']]
         _, bad = P.check_table(es['table'], r, 'ES')
