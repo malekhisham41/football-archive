@@ -1,0 +1,3584 @@
+{
+ "table": [
+  {
+   "pos": 1,
+   "team": "Zamalek (Cairo)",
+   "p": 34,
+   "w": 24,
+   "d": 5,
+   "l": 5,
+   "gf": 62,
+   "ga": 29,
+   "pts": 77,
+   "note": "Champions"
+  },
+  {
+   "pos": 2,
+   "team": "Pyramids FC",
+   "p": 34,
+   "w": 22,
+   "d": 5,
+   "l": 7,
+   "gf": 56,
+   "ga": 25,
+   "pts": 71,
+   "note": ""
+  },
+  {
+   "pos": 3,
+   "team": "Al-Ahly (Cairo)",
+   "p": 34,
+   "w": 20,
+   "d": 10,
+   "l": 4,
+   "gf": 62,
+   "ga": 21,
+   "pts": 70,
+   "note": ""
+  },
+  {
+   "pos": 4,
+   "team": "Al-Jaish (Cairo)",
+   "p": 34,
+   "w": 14,
+   "d": 14,
+   "l": 6,
+   "gf": 27,
+   "ga": 24,
+   "pts": 56,
+   "note": ""
+  },
+  {
+   "pos": 5,
+   "team": "Future SC (Cairo)",
+   "p": 34,
+   "w": 16,
+   "d": 8,
+   "l": 10,
+   "gf": 49,
+   "ga": 34,
+   "pts": 56,
+   "note": ""
+  },
+  {
+   "pos": 6,
+   "team": "Semouha (Alexandria)",
+   "p": 34,
+   "w": 11,
+   "d": 14,
+   "l": 9,
+   "gf": 44,
+   "ga": 45,
+   "pts": 47,
+   "note": ""
+  },
+  {
+   "pos": 7,
+   "team": "National Bank",
+   "p": 34,
+   "w": 11,
+   "d": 13,
+   "l": 10,
+   "gf": 40,
+   "ga": 41,
+   "pts": 46,
+   "note": ""
+  },
+  {
+   "pos": 8,
+   "team": "Pharco FC (Alexandria)",
+   "p": 34,
+   "w": 9,
+   "d": 15,
+   "l": 10,
+   "gf": 21,
+   "ga": 22,
+   "pts": 42,
+   "note": ""
+  },
+  {
+   "pos": 9,
+   "team": "ENPPI (Cairo)",
+   "p": 34,
+   "w": 8,
+   "d": 15,
+   "l": 11,
+   "gf": 37,
+   "ga": 39,
+   "pts": 39,
+   "note": ""
+  },
+  {
+   "pos": 10,
+   "team": "Mokawloon al-Arab (Cairo)",
+   "p": 34,
+   "w": 8,
+   "d": 14,
+   "l": 12,
+   "gf": 30,
+   "ga": 31,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 11,
+   "team": "Ismaily (Ismailiya)",
+   "p": 34,
+   "w": 9,
+   "d": 11,
+   "l": 14,
+   "gf": 27,
+   "ga": 39,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 12,
+   "team": "Al-Ittihad (Alexandria)",
+   "p": 34,
+   "w": 9,
+   "d": 11,
+   "l": 14,
+   "gf": 40,
+   "ga": 52,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 13,
+   "team": "Al-Masry (Port Said)",
+   "p": 34,
+   "w": 8,
+   "d": 14,
+   "l": 12,
+   "gf": 40,
+   "ga": 41,
+   "pts": 38,
+   "note": ""
+  },
+  {
+   "pos": 14,
+   "team": "Ceramica Cleopatra (Cairo)",
+   "p": 34,
+   "w": 7,
+   "d": 16,
+   "l": 11,
+   "gf": 34,
+   "ga": 41,
+   "pts": 37,
+   "note": ""
+  },
+  {
+   "pos": 15,
+   "team": "Ghazl Al-Mehalla",
+   "p": 34,
+   "w": 7,
+   "d": 15,
+   "l": 12,
+   "gf": 26,
+   "ga": 37,
+   "pts": 36,
+   "note": ""
+  },
+  {
+   "pos": 16,
+   "team": "Al-Gouna",
+   "p": 34,
+   "w": 9,
+   "d": 9,
+   "l": 16,
+   "gf": 33,
+   "ga": 46,
+   "pts": 36,
+   "note": "Relegated"
+  },
+  {
+   "pos": 17,
+   "team": "El-Sharkeyah Leldukhan",
+   "p": 34,
+   "w": 7,
+   "d": 12,
+   "l": 15,
+   "gf": 33,
+   "ga": 56,
+   "pts": 33,
+   "note": "Relegated"
+  },
+  {
+   "pos": 18,
+   "team": "Misr al-Maqasah",
+   "p": 34,
+   "w": 2,
+   "d": 9,
+   "l": 23,
+   "gf": 12,
+   "ga": 50,
+   "pts": 15,
+   "note": "Relegated"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "dates": [
+    "Oct 25",
+    "Oct 26",
+    "Oct 27",
+    "Oct 28"
+   ],
+   "matches": [
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 4,
+     "as_": 4,
+     "date": "Oct 25",
+     "d": "Oct 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Oct 25",
+     "d": "Oct 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 0,
+     "date": "Oct 26",
+     "d": "Oct 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Oct 26",
+     "d": "Oct 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Oct 26",
+     "d": "Oct 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 27",
+     "d": "Oct 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 4,
+     "date": "Oct 27",
+     "d": "Oct 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Oct 30",
+    "Oct 31",
+    "Nov 1"
+   ],
+   "matches": [
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Future SC (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Oct 30",
+     "d": "Oct 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Oct 30",
+     "d": "Oct 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Oct 31",
+     "d": "Oct 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 0,
+     "date": "Oct 31",
+     "d": "Oct 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 2,
+     "date": "Oct 31",
+     "d": "Oct 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Oct 31",
+     "d": "Oct 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 0,
+     "date": "Oct 31",
+     "d": "Oct 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Nov 1",
+     "d": "Nov 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 2,
+     "as_": 3,
+     "date": "Nov 1",
+     "d": "Nov 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Nov 4",
+    "Nov 5"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Nov 4",
+     "d": "Nov 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 4",
+     "d": "Nov 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 4",
+     "d": "Nov 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Nov 4",
+     "d": "Nov 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 3,
+     "as_": 0,
+     "date": "Nov 5",
+     "d": "Nov 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 5",
+     "d": "Nov 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 3,
+     "as_": 5,
+     "date": "Nov 5",
+     "d": "Nov 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Nov 18",
+    "Nov 19"
+   ],
+   "matches": [
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 0,
+     "date": "Nov 18",
+     "d": "Nov 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Future SC (Cairo)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Nov 18",
+     "d": "Nov 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 18",
+     "d": "Nov 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 18",
+     "d": "Nov 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Nov 19",
+     "d": "Nov 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Pyramids FC",
+     "hs": 2,
+     "as_": 2,
+     "date": "Nov 19",
+     "d": "Nov 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 19",
+     "d": "Nov 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Nov 19",
+     "d": "Nov 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 19",
+     "d": "Nov 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Nov 21",
+    "Nov 22",
+    "Nov 23",
+    "Dec 25"
+   ],
+   "matches": [
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 21",
+     "d": "Nov 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Nov 21",
+     "d": "Nov 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 3,
+     "as_": 0,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 22",
+     "d": "Nov 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Nov 23",
+     "d": "Nov 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Nov 23",
+     "d": "Nov 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Dec 25",
+     "d": "Dec 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "dates": [
+    "Nov 25",
+    "Nov 26",
+    "Nov 27",
+    "Dec 13",
+    "Dec 25"
+   ],
+   "matches": [
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Nov 25",
+     "d": "Nov 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 4,
+     "as_": 1,
+     "date": "Nov 25",
+     "d": "Nov 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Nov 25",
+     "d": "Nov 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Nov 26",
+     "d": "Nov 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Future SC (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Nov 26",
+     "d": "Nov 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 2,
+     "date": "Nov 27",
+     "d": "Nov 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Misr al-Maqasah",
+     "hs": 3,
+     "as_": 2,
+     "date": "Dec 13",
+     "d": "Dec 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 25",
+     "d": "Dec 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Dec 20",
+    "Dec 21",
+    "Dec 26"
+   ],
+   "matches": [
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 4,
+     "as_": 4,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 0,
+     "as_": 0,
+     "date": "Dec 20",
+     "d": "Dec 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Dec 21",
+     "d": "Dec 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 3,
+     "as_": 0,
+     "date": "Dec 21",
+     "d": "Dec 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Dec 21",
+     "d": "Dec 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Dec 26",
+     "d": "Dec 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Dec 24",
+    "Dec 25",
+    "Feb 9",
+    "Feb 10",
+    "Mar 8"
+   ],
+   "matches": [
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Dec 24",
+     "d": "Dec 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Dec 24",
+     "d": "Dec 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Dec 24",
+     "d": "Dec 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 4,
+     "as_": 0,
+     "date": "Dec 25",
+     "d": "Dec 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 9",
+     "d": "Feb 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 9",
+     "d": "Feb 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Future SC (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 10",
+     "d": "Feb 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 3,
+     "as_": 0,
+     "date": "Mar 8",
+     "d": "Mar 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Feb 14",
+    "Feb 15",
+    "Feb 16",
+    "Feb 17",
+    "Jul 5"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 14",
+     "d": "Feb 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 14",
+     "d": "Feb 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 15",
+     "d": "Feb 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 16",
+     "d": "Feb 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 16",
+     "d": "Feb 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 16",
+     "d": "Feb 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 17",
+     "d": "Feb 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jul 5",
+     "d": "Jul 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Feb 21",
+    "Feb 22",
+    "Feb 23",
+    "Feb 24",
+    "Mar 2"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 22",
+     "d": "Feb 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 22",
+     "d": "Feb 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 4,
+     "as_": 0,
+     "date": "Feb 22",
+     "d": "Feb 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Feb 23",
+     "d": "Feb 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 23",
+     "d": "Feb 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Future SC (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Mar 2",
+     "d": "Mar 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Feb 25",
+    "Feb 27",
+    "Feb 28",
+    "Mar 1",
+    "Mar 3",
+    "Apr 6"
+   ],
+   "matches": [
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 25",
+     "d": "Feb 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 27",
+     "d": "Feb 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 28",
+     "d": "Feb 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 28",
+     "d": "Feb 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 1",
+     "d": "Mar 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Mar 1",
+     "d": "Mar 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Mar 1",
+     "d": "Mar 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Mar 3",
+     "d": "Mar 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 3,
+     "date": "Apr 6",
+     "d": "Apr 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Mar 4",
+    "Mar 7",
+    "Mar 8",
+    "Mar 9",
+    "Apr 6"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "Mar 4",
+     "d": "Mar 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 7",
+     "d": "Mar 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 1,
+     "date": "Mar 7",
+     "d": "Mar 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 8",
+     "d": "Mar 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 8",
+     "d": "Mar 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Mar 9",
+     "d": "Mar 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 6",
+     "d": "Apr 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "Mar 15",
+    "Mar 16",
+    "Mar 17",
+    "Apr 9"
+   ],
+   "matches": [
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 4,
+     "as_": 0,
+     "date": "Mar 15",
+     "d": "Mar 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 16",
+     "d": "Mar 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 16",
+     "d": "Mar 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 16",
+     "d": "Mar 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 2,
+     "date": "Mar 17",
+     "d": "Mar 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 17",
+     "d": "Mar 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 9",
+     "d": "Apr 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 9",
+     "d": "Apr 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 9",
+     "d": "Apr 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "Apr 12",
+    "Apr 14",
+    "Apr 15",
+    "May 6",
+    "Jun 15"
+   ],
+   "matches": [
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 12",
+     "d": "Apr 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Future SC (Cairo)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Apr 15",
+     "d": "Apr 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 4,
+     "as_": 1,
+     "date": "Jun 15",
+     "d": "Jun 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "Apr 18",
+    "Apr 19",
+    "Apr 20",
+    "May 21",
+    "May 26"
+   ],
+   "matches": [
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 18",
+     "d": "Apr 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 19",
+     "d": "Apr 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 19",
+     "d": "Apr 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 20",
+     "d": "Apr 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 21",
+     "d": "May 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 3,
+     "date": "May 26",
+     "d": "May 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Future SC (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 26",
+     "d": "May 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "Apr 25",
+    "Apr 26",
+    "Apr 27",
+    "Apr 28"
+   ],
+   "matches": [
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 3,
+     "as_": 2,
+     "date": "Apr 25",
+     "d": "Apr 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 25",
+     "d": "Apr 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 26",
+     "d": "Apr 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 26",
+     "d": "Apr 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 27",
+     "d": "Apr 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "dates": [
+    "Apr 29",
+    "Apr 30",
+    "May 1"
+   ],
+   "matches": [
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 2,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Future SC (Cairo)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 3,
+     "as_": 0,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 1",
+     "d": "May 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "dates": [
+    "May 9",
+    "May 10",
+    "May 11",
+    "Aug 21"
+   ],
+   "matches": [
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Future SC (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 10",
+     "d": "May 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Semouha (Alexandria)",
+     "hs": 2,
+     "as_": 5,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 21",
+     "d": "Aug 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "dates": [
+    "May 15",
+    "May 16",
+    "May 17",
+    "May 18"
+   ],
+   "matches": [
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 16",
+     "d": "May 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Misr al-Maqasah",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 17",
+     "d": "May 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 4,
+     "as_": 3,
+     "date": "May 17",
+     "d": "May 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 17",
+     "d": "May 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "dates": [
+    "May 21",
+    "May 22",
+    "May 23",
+    "May 24",
+    "Jun 19"
+   ],
+   "matches": [
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Semouha (Alexandria)",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 21",
+     "d": "May 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 21",
+     "d": "May 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 22",
+     "d": "May 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 4,
+     "as_": 1,
+     "date": "May 22",
+     "d": "May 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Future SC (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 22",
+     "d": "May 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 22",
+     "d": "May 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jun 19",
+     "d": "Jun 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "dates": [
+    "May 27",
+    "May 28",
+    "May 29",
+    "May 30",
+    "Jul 30"
+   ],
+   "matches": [
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 29",
+     "d": "May 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Masry (Port Said)",
+     "hs": 3,
+     "as_": 1,
+     "date": "May 29",
+     "d": "May 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jul 30",
+     "d": "Jul 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "dates": [
+    "Jun 17",
+    "Jun 18",
+    "Jun 22"
+   ],
+   "matches": [
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 3,
+     "as_": 3,
+     "date": "Jun 17",
+     "d": "Jun 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Future SC (Cairo)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jun 18",
+     "d": "Jun 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jun 18",
+     "d": "Jun 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jun 18",
+     "d": "Jun 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 3,
+     "date": "Jun 22",
+     "d": "Jun 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jun 22",
+     "d": "Jun 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "dates": [
+    "Jun 26",
+    "Jun 27",
+    "Jun 28",
+    "Jun 29"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jun 26",
+     "d": "Jun 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 2,
+     "as_": 3,
+     "date": "Jun 27",
+     "d": "Jun 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 27",
+     "d": "Jun 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 27",
+     "d": "Jun 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jun 28",
+     "d": "Jun 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jun 28",
+     "d": "Jun 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "ENPPI (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jun 29",
+     "d": "Jun 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 3,
+     "as_": 2,
+     "date": "Jun 29",
+     "d": "Jun 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "dates": [
+    "Jul 12",
+    "Jul 13",
+    "Jul 14"
+   ],
+   "matches": [
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jul 12",
+     "d": "Jul 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jul 12",
+     "d": "Jul 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Future SC (Cairo)",
+     "hs": 4,
+     "as_": 0,
+     "date": "Jul 12",
+     "d": "Jul 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jul 13",
+     "d": "Jul 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Semouha (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jul 13",
+     "d": "Jul 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jul 13",
+     "d": "Jul 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Misr al-Maqasah",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 14",
+     "d": "Jul 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 5,
+     "as_": 0,
+     "date": "Jul 14",
+     "d": "Jul 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "dates": [
+    "Jul 16",
+    "Jul 17",
+    "Jul 18"
+   ],
+   "matches": [
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jul 16",
+     "d": "Jul 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jul 16",
+     "d": "Jul 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 17",
+     "d": "Jul 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "National Bank",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 17",
+     "d": "Jul 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 17",
+     "d": "Jul 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 18",
+     "d": "Jul 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jul 18",
+     "d": "Jul 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Jul 18",
+     "d": "Jul 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "dates": [
+    "Jul 21",
+    "Jul 22",
+    "Jul 23",
+    "Jul 24"
+   ],
+   "matches": [
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 2,
+     "date": "Jul 21",
+     "d": "Jul 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jul 22",
+     "d": "Jul 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Jul 22",
+     "d": "Jul 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 22",
+     "d": "Jul 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 0,
+     "as_": 0,
+     "date": "Jul 23",
+     "d": "Jul 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jul 24",
+     "d": "Jul 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 4,
+     "date": "Jul 24",
+     "d": "Jul 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Semouha (Alexandria)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Jul 24",
+     "d": "Jul 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 27,
+   "dates": [
+    "Jul 26",
+    "Jul 27",
+    "Jul 28"
+   ],
+   "matches": [
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 2,
+     "date": "Jul 26",
+     "d": "Jul 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 26",
+     "d": "Jul 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 0,
+     "date": "Jul 27",
+     "d": "Jul 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 27",
+     "d": "Jul 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 27",
+     "d": "Jul 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Jul 28",
+     "d": "Jul 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 28",
+     "d": "Jul 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 28",
+     "d": "Jul 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 28,
+   "dates": [
+    "Jul 30",
+    "Jul 31",
+    "Aug 1",
+    "Aug 2",
+    "Aug 3"
+   ],
+   "matches": [
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Jul 30",
+     "d": "Jul 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jul 31",
+     "d": "Jul 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Jul 31",
+     "d": "Jul 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 1",
+     "d": "Aug 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 3,
+     "as_": 0,
+     "date": "Aug 1",
+     "d": "Aug 1",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Future SC (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 2",
+     "d": "Aug 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 3",
+     "d": "Aug 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 29,
+   "dates": [
+    "Aug 4",
+    "Aug 5",
+    "Aug 6",
+    "Aug 7"
+   ],
+   "matches": [
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Aug 4",
+     "d": "Aug 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 4",
+     "d": "Aug 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 4",
+     "d": "Aug 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "National Bank",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 5",
+     "d": "Aug 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 4,
+     "date": "Aug 5",
+     "d": "Aug 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 6",
+     "d": "Aug 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 6",
+     "d": "Aug 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 6",
+     "d": "Aug 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Aug 7",
+     "d": "Aug 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 30,
+   "dates": [
+    "Aug 8",
+    "Aug 9",
+    "Aug 10",
+    "Aug 11"
+   ],
+   "matches": [
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 8",
+     "d": "Aug 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 8",
+     "d": "Aug 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 5,
+     "as_": 0,
+     "date": "Aug 9",
+     "d": "Aug 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 10",
+     "d": "Aug 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Future SC (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 10",
+     "d": "Aug 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 10",
+     "d": "Aug 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 11",
+     "d": "Aug 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 31,
+   "dates": [
+    "Aug 17",
+    "Aug 18",
+    "Aug 19",
+    "Aug 20"
+   ],
+   "matches": [
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 17",
+     "d": "Aug 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 17",
+     "d": "Aug 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 4,
+     "as_": 1,
+     "date": "Aug 18",
+     "d": "Aug 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 18",
+     "d": "Aug 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 18",
+     "d": "Aug 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 3,
+     "date": "Aug 19",
+     "d": "Aug 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 19",
+     "d": "Aug 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Semouha (Alexandria)",
+     "hs": 5,
+     "as_": 1,
+     "date": "Aug 19",
+     "d": "Aug 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "National Bank",
+     "hs": 3,
+     "as_": 0,
+     "date": "Aug 20",
+     "d": "Aug 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 32,
+   "dates": [
+    "Aug 22",
+    "Aug 23",
+    "Aug 24"
+   ],
+   "matches": [
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 22",
+     "d": "Aug 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 22",
+     "d": "Aug 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 23",
+     "d": "Aug 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Al-Gouna",
+     "hs": 2,
+     "as_": 2,
+     "date": "Aug 23",
+     "d": "Aug 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Ittihad (Alexandria)",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 23",
+     "d": "Aug 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "ENPPI (Cairo)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 24",
+     "d": "Aug 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 33,
+   "dates": [
+    "Aug 26",
+    "Aug 27"
+   ],
+   "matches": [
+    {
+     "h": "Misr al-Maqasah",
+     "a": "Semouha (Alexandria)",
+     "hs": 0,
+     "as_": 2,
+     "date": "Aug 26",
+     "d": "Aug 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ittihad (Alexandria)",
+     "a": "Mokawloon al-Arab (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 26",
+     "d": "Aug 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Gouna",
+     "a": "Future SC (Cairo)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 26",
+     "d": "Aug 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Masry (Port Said)",
+     "a": "Zamalek (Cairo)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 26",
+     "d": "Aug 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ceramica Cleopatra (Cairo)",
+     "a": "Pyramids FC",
+     "hs": 0,
+     "as_": 2,
+     "date": "Aug 26",
+     "d": "Aug 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI (Cairo)",
+     "a": "Ismaily (Ismailiya)",
+     "hs": 2,
+     "as_": 0,
+     "date": "Aug 27",
+     "d": "Aug 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pharco FC (Alexandria)",
+     "a": "Ghazl Al-Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Aug 27",
+     "d": "Aug 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "El-Sharkeyah Leldukhan",
+     "a": "National Bank",
+     "hs": 2,
+     "as_": 3,
+     "date": "Aug 27",
+     "d": "Aug 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Jaish (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 27",
+     "d": "Aug 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 34,
+   "dates": [
+    "Aug 29",
+    "Aug 30"
+   ],
+   "matches": [
+    {
+     "h": "Future SC (Cairo)",
+     "a": "Misr al-Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Aug 29",
+     "d": "Aug 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "a": "Ceramica Cleopatra (Cairo)",
+     "hs": 4,
+     "as_": 0,
+     "date": "Aug 30",
+     "d": "Aug 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha (Alexandria)",
+     "a": "Pharco FC (Alexandria)",
+     "hs": 0,
+     "as_": 0,
+     "date": "Aug 30",
+     "d": "Aug 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily (Ismailiya)",
+     "a": "Al-Jaish (Cairo)",
+     "hs": 0,
+     "as_": 1,
+     "date": "Aug 30",
+     "d": "Aug 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon al-Arab (Cairo)",
+     "a": "Al-Masry (Port Said)",
+     "hs": 2,
+     "as_": 1,
+     "date": "Aug 30",
+     "d": "Aug 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Pyramids FC",
+     "a": "Al-Gouna",
+     "hs": 1,
+     "as_": 3,
+     "date": "Aug 30",
+     "d": "Aug 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek (Cairo)",
+     "a": "El-Sharkeyah Leldukhan",
+     "hs": 1,
+     "as_": 2,
+     "date": "Aug 30",
+     "d": "Aug 30",
+     "sc": "*1] promoted club Coca Cola were renamed Future SC *2] El-Sharkeyah Leldukhan aka Eastern Company SC",
+     "scorers": "*1] promoted club Coca Cola were renamed Future SC *2] El-Sharkeyah Leldukhan aka Eastern Company SC",
+     "att": ""
+    }
+   ]
+  }
+ ]
+}

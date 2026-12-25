@@ -1,0 +1,224 @@
+[
+ {
+  "name": "1/8 Finals",
+  "dates": [
+   "Jan 15",
+   "Jan 16",
+   "Jan 19",
+   "Jan 20"
+  ],
+  "matches": [
+   {
+    "date": "Jan 15",
+    "h": "RCD Mallorca",
+    "a": "RCD Espanyol",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 15",
+    "h": "Girona FC",
+    "a": "Rayo Vallecano",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 15",
+    "h": "Real Sporting (Gijón)",
+    "a": "Cádiz CF",
+    "score": "0-0",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": "aet, 2-4 pen"
+   },
+   {
+    "date": "Jan 16",
+    "h": "Atlético Baleares",
+    "a": "Valencia CF",
+    "score": "0-1",
+    "hs": 0,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 16",
+    "h": "Real Betis",
+    "a": "Sevilla FC",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 19",
+    "h": "Real Sociedad",
+    "a": "Atlético de Madrid",
+    "score": "2-0",
+    "hs": 2,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 20",
+    "h": "Elche CF",
+    "a": "Real Madrid",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Jan 20",
+    "h": "Athletic Club (Bilbao)",
+    "a": "FC Barcelona",
+    "score": "3-2",
+    "hs": 3,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "dates": [
+   "Feb 2",
+   "Feb 3"
+  ],
+  "matches": [
+   {
+    "date": "Feb 2",
+    "h": "Rayo Vallecano",
+    "a": "RCD Mallorca",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Feb 2",
+    "h": "Valencia CF",
+    "a": "Cádiz CF",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Feb 3",
+    "h": "Real Sociedad",
+    "a": "Real Betis",
+    "score": "0-4",
+    "hs": 0,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Feb 3",
+    "h": "Athletic Club (Bilbao)",
+    "a": "Real Madrid",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "dates": [],
+  "legs": [
+   {
+    "name": "First Legs",
+    "dates": [
+     "Feb 9",
+     "Feb 10"
+    ],
+    "matches": [
+     {
+      "date": "Feb 9",
+      "h": "Rayo Vallecano",
+      "a": "Real Betis",
+      "score": "1-2",
+      "hs": 1,
+      "as_": 2,
+      "sc": "",
+      "note": ""
+     },
+     {
+      "date": "Feb 10",
+      "h": "Athletic Club (Bilbao)",
+      "a": "Valencia CF",
+      "score": "1-1",
+      "hs": 1,
+      "as_": 1,
+      "sc": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Second Legs",
+    "dates": [
+     "Mar 2",
+     "Mar 3"
+    ],
+    "matches": [
+     {
+      "date": "Mar 2",
+      "h": "Valencia CF",
+      "a": "Athletic Club (Bilbao)",
+      "score": "1-0",
+      "hs": 1,
+      "as_": 0,
+      "sc": "",
+      "note": ""
+     },
+     {
+      "date": "Mar 3",
+      "h": "Real Betis",
+      "a": "Rayo Vallecano",
+      "score": "1-1",
+      "hs": 1,
+      "as_": 1,
+      "sc": "",
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "dates": [
+   "Apr 23, Sevilla"
+  ],
+  "matches": [
+   {
+    "date": "Apr 23, Sevilla",
+    "h": "Real Betis",
+    "a": "Valencia CF",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 5-4 pen"
+   }
+  ]
+ }
+]
