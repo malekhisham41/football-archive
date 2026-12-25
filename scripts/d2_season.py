@@ -82,15 +82,15 @@ def main(arg):
     # Champions League and Europa League
     try:
         cl = E.ec_parse('ec' + str(y1) + str(y2)[2:], r'^UEFA Champions League \d{4}-\d{2}$',
-                        r'^Europa League \d{4}/\d{2}$')
+                        r'^Europa League \d{4}-\d{2}$')
         save(cl, f'cl{Y}.json')
         print('  CL', [(r['name'], len(r['ties'])) for r in cl['rounds']], 'groups', len(cl['groups']),
               'bad', E.check_groups(cl['groups'])[:2])
     except Exception as e:
         print('  CL failed:', e)
     try:
-        el = E.ec_parse('ec' + str(y1) + str(y2)[2:], r'^Europa League \d{4}/\d{2}$',
-                        r'^(Europa League \d{4}-\d{2}|Super Cup)')
+        el = E.ec_parse('ec' + str(y1) + str(y2)[2:], r'^Europa League \d{4}-\d{2}$',
+                        r'^(Europa League \d{4}-\d{2} \||Super Cup|Europa League 20\d\d/\d\d \|)')
         save(el, f'europa{Y}.json')
         print('  EL', [(r['name'], len(r['ties'])) for r in el['rounds']], 'groups', len(el['groups']),
               'bad', E.check_groups(el['groups'])[:2])

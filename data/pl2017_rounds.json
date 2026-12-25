@@ -8,8 +8,8 @@
   ],
   "matches": [
    {
-    "h": "Hull",
-    "a": "Leicester",
+    "h": "Hull City",
+    "a": "Leicester City",
     "hs": 2,
     "as": 1,
     "date": "Aug 13",
@@ -18,7 +18,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 0,
     "as": 1,
     "date": "Aug 13",
@@ -26,8 +26,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "West Bromwich",
+    "h": "Crystal Palace",
+    "a": "West Bromwich Albion",
     "hs": 0,
     "as": 1,
     "date": "Aug 13",
@@ -36,7 +36,7 @@
    },
    {
     "h": "Everton",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 1,
     "date": "Aug 13",
@@ -45,7 +45,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 1,
     "as": 1,
     "date": "Aug 13",
@@ -62,7 +62,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Sunderland",
     "hs": 2,
     "as": 1,
@@ -71,8 +71,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "Manchester U",
+    "h": "AFC Bournemouth",
+    "a": "Manchester United",
     "hs": 1,
     "as": 3,
     "date": "Aug 14",
@@ -90,7 +90,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 2,
     "as": 1,
     "date": "Aug 15",
@@ -108,7 +108,7 @@
   ],
   "matches": [
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Southampton",
     "hs": 2,
     "as": 0,
@@ -117,8 +117,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Manchester C",
+    "h": "Stoke City",
+    "a": "Manchester City",
     "hs": 1,
     "as": 4,
     "date": "Aug 20",
@@ -135,8 +135,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Hull",
+    "h": "Swansea City",
+    "a": "Hull City",
     "hs": 0,
     "as": 2,
     "date": "Aug 20",
@@ -144,8 +144,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Crystal P",
+    "h": "Tottenham Hotspur",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 0,
     "date": "Aug 20",
@@ -162,7 +162,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Everton",
     "hs": 1,
     "as": 2,
@@ -171,7 +171,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Arsenal",
     "hs": 0,
     "as": 0,
@@ -189,8 +189,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Bournemouth",
+    "h": "West Ham United",
+    "a": "AFC Bournemouth",
     "hs": 1,
     "as": 0,
     "date": "Aug 21",
@@ -207,7 +207,7 @@
   ],
   "matches": [
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Liverpool",
     "hs": 1,
     "as": 1,
@@ -225,8 +225,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Bournemouth",
+    "h": "Crystal Palace",
+    "a": "AFC Bournemouth",
     "hs": 1,
     "as": 1,
     "date": "Aug 27",
@@ -235,7 +235,7 @@
    },
    {
     "h": "Everton",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 1,
     "as": 0,
     "date": "Aug 27",
@@ -243,8 +243,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Swansea",
+    "h": "Leicester City",
+    "a": "Swansea City",
     "hs": 2,
     "as": 1,
     "date": "Aug 27",
@@ -270,8 +270,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Manchester U",
+    "h": "Hull City",
+    "a": "Manchester United",
     "hs": 0,
     "as": 1,
     "date": "Aug 27",
@@ -279,7 +279,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Middlesbrough",
     "hs": 0,
     "as": 0,
@@ -288,8 +288,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "West Ham",
+    "h": "Manchester City",
+    "a": "West Ham United",
     "hs": 3,
     "as": 1,
     "date": "Aug 28",
@@ -307,8 +307,8 @@
   ],
   "matches": [
    {
-    "h": "Manchester U",
-    "a": "Manchester C",
+    "h": "Manchester United",
+    "a": "Manchester City",
     "hs": 1,
     "as": 2,
     "date": "Sep 10",
@@ -325,8 +325,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "West Bromwich",
+    "h": "AFC Bournemouth",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 0,
     "date": "Sep 10",
@@ -335,7 +335,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 1,
     "date": "Sep 10",
@@ -344,7 +344,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 2,
     "date": "Sep 10",
@@ -352,8 +352,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Tottenham",
+    "h": "Stoke City",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 4,
     "date": "Sep 10",
@@ -361,7 +361,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Watford",
     "hs": 2,
     "as": 4,
@@ -371,7 +371,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 4,
     "as": 1,
     "date": "Sep 10",
@@ -379,7 +379,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Chelsea",
     "hs": 2,
     "as": 2,
@@ -416,7 +416,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Arsenal",
     "hs": 1,
     "as": 4,
@@ -425,7 +425,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Burnley",
     "hs": 3,
     "as": 0,
@@ -434,8 +434,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Bournemouth",
+    "h": "Manchester City",
+    "a": "AFC Bournemouth",
     "hs": 4,
     "as": 0,
     "date": "Sep 17",
@@ -443,8 +443,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "West Ham",
+    "h": "West Bromwich Albion",
+    "a": "West Ham United",
     "hs": 4,
     "as": 2,
     "date": "Sep 17",
@@ -462,7 +462,7 @@
    },
    {
     "h": "Watford",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 3,
     "as": 1,
     "date": "Sep 18",
@@ -470,8 +470,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Stoke",
+    "h": "Crystal Palace",
+    "a": "Stoke City",
     "hs": 4,
     "as": 1,
     "date": "Sep 18",
@@ -480,7 +480,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 1,
     "as": 0,
     "date": "Sep 18",
@@ -488,7 +488,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Sunderland",
     "hs": 1,
     "as": 0,
@@ -507,8 +507,8 @@
   ],
   "matches": [
    {
-    "h": "Manchester U",
-    "a": "Leicester",
+    "h": "Manchester United",
+    "a": "Leicester City",
     "hs": 4,
     "as": 1,
     "date": "Sep 24",
@@ -516,7 +516,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Everton",
     "hs": 1,
     "as": 0,
@@ -526,7 +526,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 5,
     "as": 1,
     "date": "Sep 24",
@@ -535,7 +535,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 2,
     "date": "Sep 24",
@@ -543,8 +543,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "West Bromwich",
+    "h": "Stoke City",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 1,
     "date": "Sep 24",
@@ -553,7 +553,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 2,
     "as": 3,
     "date": "Sep 24",
@@ -561,8 +561,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Manchester C",
+    "h": "Swansea City",
+    "a": "Manchester City",
     "hs": 1,
     "as": 3,
     "date": "Sep 24",
@@ -579,7 +579,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Southampton",
     "hs": 0,
     "as": 3,
@@ -608,7 +608,7 @@
   "matches": [
    {
     "h": "Everton",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 1,
     "date": "Sep 30",
@@ -616,7 +616,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Liverpool",
     "hs": 1,
     "as": 2,
@@ -625,7 +625,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Chelsea",
     "hs": 0,
     "as": 2,
@@ -635,7 +635,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 1,
     "date": "Oct 1",
@@ -644,7 +644,7 @@
    },
    {
     "h": "Watford",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 2,
     "as": 2,
     "date": "Oct 1",
@@ -652,7 +652,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 1,
@@ -661,8 +661,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Stoke",
+    "h": "Manchester United",
+    "a": "Stoke City",
     "hs": 1,
     "as": 1,
     "date": "Oct 2",
@@ -670,7 +670,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Southampton",
     "hs": 0,
     "as": 0,
@@ -679,8 +679,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Manchester C",
+    "h": "Tottenham Hotspur",
+    "a": "Manchester City",
     "hs": 2,
     "as": 0,
     "date": "Oct 2",
@@ -708,7 +708,7 @@
   "matches": [
    {
     "h": "Chelsea",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 3,
     "as": 0,
     "date": "Oct 15",
@@ -717,7 +717,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 3,
     "as": 2,
     "date": "Oct 15",
@@ -725,8 +725,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "Hull",
+    "h": "AFC Bournemouth",
+    "a": "Hull City",
     "hs": 6,
     "as": 1,
     "date": "Oct 15",
@@ -734,7 +734,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Everton",
     "hs": 1,
     "as": 1,
@@ -743,7 +743,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Sunderland",
     "hs": 2,
     "as": 0,
@@ -752,8 +752,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Tottenham",
+    "h": "West Bromwich Albion",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 1,
     "date": "Oct 15",
@@ -761,8 +761,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "West Ham",
+    "h": "Crystal Palace",
+    "a": "West Ham United",
     "hs": 0,
     "as": 1,
     "date": "Oct 15",
@@ -789,7 +789,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 0,
     "date": "Oct 17",
@@ -806,8 +806,8 @@
   ],
   "matches": [
    {
-    "h": "Bournemouth",
-    "a": "Tottenham",
+    "h": "AFC Bournemouth",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 0,
     "date": "Oct 22",
@@ -833,8 +833,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Stoke",
+    "h": "Hull City",
+    "a": "Stoke City",
     "hs": 0,
     "as": 2,
     "date": "Oct 22",
@@ -842,8 +842,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Crystal P",
+    "h": "Leicester City",
+    "a": "Crystal Palace",
     "hs": 3,
     "as": 1,
     "date": "Oct 22",
@@ -851,7 +851,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Watford",
     "hs": 0,
     "as": 0,
@@ -860,7 +860,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Sunderland",
     "hs": 1,
     "as": 0,
@@ -870,7 +870,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 1,
     "date": "Oct 22",
@@ -878,7 +878,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Southampton",
     "hs": 1,
     "as": 1,
@@ -888,7 +888,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 4,
     "as": 0,
     "date": "Oct 23",
@@ -915,7 +915,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Burnley",
     "hs": 0,
     "as": 0,
@@ -925,7 +925,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 2,
     "as": 0,
     "date": "Oct 29",
@@ -933,8 +933,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Leicester",
+    "h": "Tottenham Hotspur",
+    "a": "Leicester City",
     "hs": 1,
     "as": 1,
     "date": "Oct 29",
@@ -943,7 +943,7 @@
    },
    {
     "h": "Watford",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 0,
     "date": "Oct 29",
@@ -951,8 +951,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Manchester C",
+    "h": "West Bromwich Albion",
+    "a": "Manchester City",
     "hs": 0,
     "as": 4,
     "date": "Oct 29",
@@ -960,7 +960,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Liverpool",
     "hs": 2,
     "as": 4,
@@ -970,7 +970,7 @@
    },
    {
     "h": "Everton",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 2,
     "as": 0,
     "date": "Oct 30",
@@ -987,8 +987,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Swansea",
+    "h": "Stoke City",
+    "a": "Swansea City",
     "hs": 3,
     "as": 1,
     "date": "Oct 31",
@@ -1005,7 +1005,7 @@
   ],
   "matches": [
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Sunderland",
     "hs": 1,
     "as": 2,
@@ -1015,7 +1015,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 3,
     "as": 2,
     "date": "Nov 5",
@@ -1023,7 +1023,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 1,
@@ -1032,8 +1032,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Stoke",
+    "h": "West Ham United",
+    "a": "Stoke City",
     "hs": 1,
     "as": 1,
     "date": "Nov 5",
@@ -1051,7 +1051,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 1,
     "date": "Nov 6",
@@ -1059,7 +1059,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Southampton",
     "hs": 2,
     "as": 1,
@@ -1077,8 +1077,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Manchester U",
+    "h": "Swansea City",
+    "a": "Manchester United",
     "hs": 1,
     "as": 3,
     "date": "Nov 6",
@@ -1086,8 +1086,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "West Bromwich",
+    "h": "Leicester City",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 2,
     "date": "Nov 6",
@@ -1105,7 +1105,7 @@
   ],
   "matches": [
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Arsenal",
     "hs": 1,
     "as": 1,
@@ -1114,8 +1114,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Manchester C",
+    "h": "Crystal Palace",
+    "a": "Manchester City",
     "hs": 1,
     "as": 2,
     "date": "Nov 19",
@@ -1124,7 +1124,7 @@
    },
    {
     "h": "Everton",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 1,
     "as": 1,
     "date": "Nov 19",
@@ -1141,8 +1141,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Bournemouth",
+    "h": "Stoke City",
+    "a": "AFC Bournemouth",
     "hs": 0,
     "as": 1,
     "date": "Nov 19",
@@ -1151,7 +1151,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 3,
     "as": 0,
     "date": "Nov 19",
@@ -1160,7 +1160,7 @@
    },
    {
     "h": "Watford",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 2,
     "as": 1,
     "date": "Nov 19",
@@ -1168,8 +1168,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "West Ham",
+    "h": "Tottenham Hotspur",
+    "a": "West Ham United",
     "hs": 3,
     "as": 2,
     "date": "Nov 19",
@@ -1186,7 +1186,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Burnley",
     "hs": 4,
     "as": 0,
@@ -1205,7 +1205,7 @@
   "matches": [
    {
     "h": "Burnley",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 1,
     "as": 2,
     "date": "Nov 26",
@@ -1213,8 +1213,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "West Bromwich",
+    "h": "Hull City",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 1,
     "date": "Nov 26",
@@ -1222,7 +1222,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Middlesbrough",
     "hs": 2,
     "as": 2,
@@ -1240,8 +1240,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Crystal P",
+    "h": "Swansea City",
+    "a": "Crystal Palace",
     "hs": 5,
     "as": 4,
     "date": "Nov 26",
@@ -1250,7 +1250,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 1,
     "date": "Nov 26",
@@ -1259,7 +1259,7 @@
    },
    {
     "h": "Watford",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 0,
     "as": 1,
     "date": "Nov 27",
@@ -1268,7 +1268,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 3,
     "as": 1,
     "date": "Nov 27",
@@ -1276,8 +1276,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "West Ham",
+    "h": "Manchester United",
+    "a": "West Ham United",
     "hs": 1,
     "as": 1,
     "date": "Nov 27",
@@ -1304,7 +1304,7 @@
   ],
   "matches": [
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Chelsea",
     "hs": 1,
     "as": 3,
@@ -1313,7 +1313,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Southampton",
     "hs": 3,
     "as": 0,
@@ -1322,7 +1322,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Burnley",
     "hs": 2,
     "as": 0,
@@ -1332,7 +1332,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 2,
     "as": 1,
     "date": "Dec 3",
@@ -1340,8 +1340,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Swansea",
+    "h": "Tottenham Hotspur",
+    "a": "Swansea City",
     "hs": 5,
     "as": 0,
     "date": "Dec 3",
@@ -1349,7 +1349,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Watford",
     "hs": 3,
     "as": 1,
@@ -1358,7 +1358,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Arsenal",
     "hs": 1,
     "as": 5,
@@ -1367,7 +1367,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Liverpool",
     "hs": 4,
     "as": 3,
@@ -1377,7 +1377,7 @@
    },
    {
     "h": "Everton",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 1,
     "as": 1,
     "date": "Dec 4",
@@ -1386,7 +1386,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 1,
     "as": 0,
     "date": "Dec 5",
@@ -1413,7 +1413,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 3,
     "as": 1,
     "date": "Dec 10",
@@ -1422,7 +1422,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 3,
     "as": 2,
     "date": "Dec 10",
@@ -1430,8 +1430,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Crystal P",
+    "h": "Hull City",
+    "a": "Crystal Palace",
     "hs": 3,
     "as": 3,
     "date": "Dec 10",
@@ -1439,7 +1439,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Sunderland",
     "hs": 3,
     "as": 0,
@@ -1448,8 +1448,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Manchester C",
+    "h": "Leicester City",
+    "a": "Manchester City",
     "hs": 4,
     "as": 2,
     "date": "Dec 10",
@@ -1458,7 +1458,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 0,
     "date": "Dec 11",
@@ -1466,8 +1466,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Tottenham",
+    "h": "Manchester United",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 0,
     "date": "Dec 11",
@@ -1485,7 +1485,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 2,
     "as": 2,
     "date": "Dec 11",
@@ -1502,8 +1502,8 @@
   ],
   "matches": [
    {
-    "h": "Bournemouth",
-    "a": "Leicester",
+    "h": "AFC Bournemouth",
+    "a": "Leicester City",
     "hs": 1,
     "as": 0,
     "date": "Dec 13",
@@ -1538,7 +1538,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Burnley",
     "hs": 1,
     "as": 0,
@@ -1547,8 +1547,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Manchester U",
+    "h": "Crystal Palace",
+    "a": "Manchester United",
     "hs": 1,
     "as": 2,
     "date": "Dec 14",
@@ -1556,7 +1556,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Watford",
     "hs": 2,
     "as": 0,
@@ -1565,7 +1565,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Southampton",
     "hs": 0,
     "as": 0,
@@ -1574,8 +1574,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Hull",
+    "h": "Tottenham Hotspur",
+    "a": "Hull City",
     "hs": 3,
     "as": 0,
     "date": "Dec 14",
@@ -1583,8 +1583,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Swansea",
+    "h": "West Bromwich Albion",
+    "a": "Swansea City",
     "hs": 3,
     "as": 1,
     "date": "Dec 14",
@@ -1602,7 +1602,7 @@
   ],
   "matches": [
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Chelsea",
     "hs": 0,
     "as": 1,
@@ -1612,7 +1612,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 3,
     "as": 0,
     "date": "Dec 17",
@@ -1620,8 +1620,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Leicester",
+    "h": "Stoke City",
+    "a": "Leicester City",
     "hs": 2,
     "as": 2,
     "date": "Dec 17",
@@ -1638,8 +1638,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Hull",
+    "h": "West Ham United",
+    "a": "Hull City",
     "hs": 1,
     "as": 0,
     "date": "Dec 17",
@@ -1647,8 +1647,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Manchester U",
+    "h": "West Bromwich Albion",
+    "a": "Manchester United",
     "hs": 0,
     "as": 2,
     "date": "Dec 17",
@@ -1656,7 +1656,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Southampton",
     "hs": 1,
     "as": 3,
@@ -1665,7 +1665,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Arsenal",
     "hs": 2,
     "as": 1,
@@ -1674,7 +1674,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Burnley",
     "hs": 2,
     "as": 1,
@@ -1703,7 +1703,7 @@
   "matches": [
    {
     "h": "Watford",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 1,
     "date": "Dec 26",
@@ -1712,7 +1712,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 0,
     "date": "Dec 26",
@@ -1730,7 +1730,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 3,
     "as": 0,
     "date": "Dec 26",
@@ -1738,7 +1738,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Everton",
     "hs": 0,
     "as": 2,
@@ -1747,7 +1747,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Sunderland",
     "hs": 3,
     "as": 1,
@@ -1756,8 +1756,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "West Ham",
+    "h": "Swansea City",
+    "a": "West Ham United",
     "hs": 1,
     "as": 4,
     "date": "Dec 26",
@@ -1765,8 +1765,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Manchester C",
+    "h": "Hull City",
+    "a": "Manchester City",
     "hs": 0,
     "as": 3,
     "date": "Dec 26",
@@ -1775,7 +1775,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 4,
     "as": 1,
     "date": "Dec 27",
@@ -1784,7 +1784,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 4,
     "date": "Dec 28",
@@ -1802,7 +1802,7 @@
   ],
   "matches": [
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Everton",
     "hs": 2,
     "as": 2,
@@ -1821,7 +1821,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 4,
     "as": 2,
     "date": "Dec 31",
@@ -1829,8 +1829,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "West Ham",
+    "h": "Leicester City",
+    "a": "West Ham United",
     "hs": 1,
     "as": 0,
     "date": "Dec 31",
@@ -1838,7 +1838,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Middlesbrough",
     "hs": 2,
     "as": 1,
@@ -1848,7 +1848,7 @@
    },
    {
     "h": "Southampton",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 2,
     "date": "Dec 31",
@@ -1856,8 +1856,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Bournemouth",
+    "h": "Swansea City",
+    "a": "AFC Bournemouth",
     "hs": 0,
     "as": 3,
     "date": "Dec 31",
@@ -1866,7 +1866,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 1,
     "as": 0,
     "date": "Dec 31",
@@ -1875,7 +1875,7 @@
    },
    {
     "h": "Watford",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 4,
     "date": "Jan 1",
@@ -1884,7 +1884,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 2,
     "as": 0,
     "date": "Jan 1",
@@ -1903,7 +1903,7 @@
   "matches": [
    {
     "h": "Middlesbrough",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 0,
     "as": 0,
     "date": "Jan 2",
@@ -1920,7 +1920,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Burnley",
     "hs": 2,
     "as": 1,
@@ -1938,8 +1938,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Hull",
+    "h": "West Bromwich Albion",
+    "a": "Hull City",
     "hs": 3,
     "as": 1,
     "date": "Jan 2",
@@ -1947,8 +1947,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Manchester U",
+    "h": "West Ham United",
+    "a": "Manchester United",
     "hs": 0,
     "as": 2,
     "date": "Jan 2",
@@ -1956,7 +1956,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Arsenal",
     "hs": 3,
     "as": 3,
@@ -1965,8 +1965,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Swansea",
+    "h": "Crystal Palace",
+    "a": "Swansea City",
     "hs": 1,
     "as": 2,
     "date": "Jan 3",
@@ -1974,7 +1974,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Watford",
     "hs": 2,
     "as": 0,
@@ -1983,7 +1983,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Chelsea",
     "hs": 2,
     "as": 0,
@@ -2001,8 +2001,8 @@
   ],
   "matches": [
    {
-    "h": "Tottenham",
-    "a": "West Bromwich",
+    "h": "Tottenham Hotspur",
+    "a": "West Bromwich Albion",
     "hs": 4,
     "as": 0,
     "date": "Jan 14",
@@ -2019,8 +2019,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Bournemouth",
+    "h": "Hull City",
+    "a": "AFC Bournemouth",
     "hs": 3,
     "as": 1,
     "date": "Jan 14",
@@ -2029,7 +2029,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 1,
     "as": 3,
     "date": "Jan 14",
@@ -2037,7 +2037,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Arsenal",
     "hs": 0,
     "as": 4,
@@ -2055,8 +2055,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Crystal P",
+    "h": "West Ham United",
+    "a": "Crystal Palace",
     "hs": 3,
     "as": 0,
     "date": "Jan 14",
@@ -2064,7 +2064,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Chelsea",
     "hs": 0,
     "as": 3,
@@ -2074,7 +2074,7 @@
    },
    {
     "h": "Everton",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 4,
     "as": 0,
     "date": "Jan 15",
@@ -2082,7 +2082,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Liverpool",
     "hs": 1,
     "as": 1,
@@ -2101,7 +2101,7 @@
   "matches": [
    {
     "h": "Liverpool",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 2,
     "as": 3,
     "date": "Jan 21",
@@ -2109,7 +2109,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Watford",
     "hs": 2,
     "as": 2,
@@ -2118,7 +2118,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Everton",
     "hs": 0,
     "as": 1,
@@ -2128,7 +2128,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 3,
     "date": "Jan 21",
@@ -2136,8 +2136,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Manchester U",
+    "h": "Stoke City",
+    "a": "Manchester United",
     "hs": 1,
     "as": 1,
     "date": "Jan 21",
@@ -2145,7 +2145,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Sunderland",
     "hs": 2,
     "as": 0,
@@ -2154,8 +2154,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Tottenham",
+    "h": "Manchester City",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 2,
     "date": "Jan 21",
@@ -2164,7 +2164,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 3,
     "as": 0,
     "date": "Jan 22",
@@ -2182,7 +2182,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 2,
     "as": 0,
     "date": "Jan 22",
@@ -2208,8 +2208,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "Crystal P",
+    "h": "AFC Bournemouth",
+    "a": "Crystal Palace",
     "hs": 0,
     "as": 2,
     "date": "Jan 31",
@@ -2218,7 +2218,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 1,
     "as": 0,
     "date": "Jan 31",
@@ -2227,7 +2227,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 1,
     "as": 1,
     "date": "Jan 31",
@@ -2236,7 +2236,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 0,
     "date": "Jan 31",
@@ -2244,7 +2244,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Southampton",
     "hs": 2,
     "as": 1,
@@ -2262,8 +2262,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Manchester C",
+    "h": "West Ham United",
+    "a": "Manchester City",
     "hs": 0,
     "as": 4,
     "date": "Feb 1",
@@ -2271,8 +2271,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Hull",
+    "h": "Manchester United",
+    "a": "Hull City",
     "hs": 0,
     "as": 0,
     "date": "Feb 1",
@@ -2280,7 +2280,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Everton",
     "hs": 1,
     "as": 1,
@@ -2307,7 +2307,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Liverpool",
     "hs": 2,
     "as": 0,
@@ -2317,7 +2317,7 @@
    },
    {
     "h": "Everton",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 6,
     "as": 3,
     "date": "Feb 4",
@@ -2325,7 +2325,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Sunderland",
     "hs": 0,
     "as": 4,
@@ -2334,8 +2334,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Stoke",
+    "h": "West Bromwich Albion",
+    "a": "Stoke City",
     "hs": 1,
     "as": 0,
     "date": "Feb 4",
@@ -2344,7 +2344,7 @@
    },
    {
     "h": "Southampton",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 3,
     "date": "Feb 4",
@@ -2361,7 +2361,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 0,
@@ -2370,8 +2370,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Swansea",
+    "h": "Manchester City",
+    "a": "Swansea City",
     "hs": 2,
     "as": 1,
     "date": "Feb 5",
@@ -2379,8 +2379,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Manchester U",
+    "h": "Leicester City",
+    "a": "Manchester United",
     "hs": 0,
     "as": 3,
     "date": "Feb 5",
@@ -2399,7 +2399,7 @@
   "matches": [
    {
     "h": "Arsenal",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 2,
     "as": 0,
     "date": "Feb 11",
@@ -2407,7 +2407,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Watford",
     "hs": 2,
     "as": 0,
@@ -2425,8 +2425,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "West Bromwich",
+    "h": "West Ham United",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 2,
     "date": "Feb 11",
@@ -2434,8 +2434,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Crystal P",
+    "h": "Stoke City",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 0,
     "date": "Feb 11",
@@ -2453,7 +2453,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 2,
     "as": 0,
     "date": "Feb 11",
@@ -2470,8 +2470,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Leicester",
+    "h": "Swansea City",
+    "a": "Leicester City",
     "hs": 2,
     "as": 0,
     "date": "Feb 12",
@@ -2479,8 +2479,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "Manchester C",
+    "h": "AFC Bournemouth",
+    "a": "Manchester City",
     "hs": 0,
     "as": 2,
     "date": "Feb 13",
@@ -2500,7 +2500,7 @@
   ],
   "matches": [
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Burnley",
     "hs": 1,
     "as": 1,
@@ -2510,7 +2510,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 3,
     "as": 1,
     "date": "Feb 25",
@@ -2518,8 +2518,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Bournemouth",
+    "h": "West Bromwich Albion",
+    "a": "AFC Bournemouth",
     "hs": 2,
     "as": 1,
     "date": "Feb 25",
@@ -2536,7 +2536,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Middlesbrough",
     "hs": 1,
     "as": 0,
@@ -2546,7 +2546,7 @@
    },
    {
     "h": "Watford",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 1,
     "date": "Feb 25",
@@ -2554,8 +2554,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Stoke",
+    "h": "Tottenham Hotspur",
+    "a": "Stoke City",
     "hs": 4,
     "as": 0,
     "date": "Feb 26",
@@ -2563,7 +2563,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Liverpool",
     "hs": 3,
     "as": 1,
@@ -2572,8 +2572,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Manchester U",
+    "h": "Manchester City",
+    "a": "Manchester United",
     "hs": 0,
     "as": 0,
     "date": "Apr 27",
@@ -2600,8 +2600,8 @@
   ],
   "matches": [
    {
-    "h": "Manchester U",
-    "a": "Bournemouth",
+    "h": "Manchester United",
+    "a": "AFC Bournemouth",
     "hs": 1,
     "as": 1,
     "date": "Mar 4",
@@ -2609,8 +2609,8 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
-    "a": "Crystal P",
+    "h": "West Bromwich Albion",
+    "a": "Crystal Palace",
     "hs": 0,
     "as": 2,
     "date": "Mar 4",
@@ -2618,8 +2618,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Hull",
+    "h": "Leicester City",
+    "a": "Hull City",
     "hs": 3,
     "as": 1,
     "date": "Mar 4",
@@ -2636,7 +2636,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Burnley",
     "hs": 3,
     "as": 2,
@@ -2645,7 +2645,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Middlesbrough",
     "hs": 2,
     "as": 0,
@@ -2663,7 +2663,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Everton",
     "hs": 3,
     "as": 2,
@@ -2673,7 +2673,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 0,
     "as": 2,
     "date": "Mar 5",
@@ -2681,7 +2681,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Chelsea",
     "hs": 1,
     "as": 2,
@@ -2703,8 +2703,8 @@
   ],
   "matches": [
    {
-    "h": "Manchester C",
-    "a": "Stoke",
+    "h": "Manchester City",
+    "a": "Stoke City",
     "hs": 0,
     "as": 0,
     "date": "Mar 8",
@@ -2713,7 +2713,7 @@
    },
    {
     "h": "Everton",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 3,
     "as": 0,
     "date": "Mar 11",
@@ -2721,8 +2721,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Swansea",
+    "h": "Hull City",
+    "a": "Swansea City",
     "hs": 2,
     "as": 1,
     "date": "Mar 11",
@@ -2730,8 +2730,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "West Ham",
+    "h": "AFC Bournemouth",
+    "a": "West Ham United",
     "hs": 3,
     "as": 2,
     "date": "Mar 11",
@@ -2749,7 +2749,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 1,
     "as": 0,
     "date": "Apr 26",
@@ -2757,8 +2757,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Tottenham",
+    "h": "Crystal Palace",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 1,
     "date": "Apr 26",
@@ -2785,7 +2785,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 0,
     "date": "May 17",
@@ -2802,7 +2802,7 @@
   ],
   "matches": [
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Arsenal",
     "hs": 3,
     "as": 1,
@@ -2811,8 +2811,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Leicester",
+    "h": "West Ham United",
+    "a": "Leicester City",
     "hs": 2,
     "as": 3,
     "date": "Mar 18",
@@ -2820,7 +2820,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Watford",
     "hs": 1,
     "as": 0,
@@ -2829,7 +2829,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Chelsea",
     "hs": 1,
     "as": 2,
@@ -2848,7 +2848,7 @@
    },
    {
     "h": "Everton",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 4,
     "as": 0,
     "date": "Mar 18",
@@ -2856,8 +2856,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "Swansea",
+    "h": "AFC Bournemouth",
+    "a": "Swansea City",
     "hs": 2,
     "as": 0,
     "date": "Mar 18",
@@ -2866,7 +2866,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 1,
     "as": 3,
     "date": "Mar 19",
@@ -2874,7 +2874,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Southampton",
     "hs": 2,
     "as": 1,
@@ -2883,7 +2883,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
+    "h": "Manchester City",
     "a": "Liverpool",
     "hs": 1,
     "as": 1,
@@ -2911,7 +2911,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Tottenham",
+    "a": "Tottenham Hotspur",
     "hs": 0,
     "as": 2,
     "date": "Apr 1",
@@ -2920,7 +2920,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 2,
     "date": "Apr 1",
@@ -2928,8 +2928,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Stoke",
+    "h": "Leicester City",
+    "a": "Stoke City",
     "hs": 2,
     "as": 0,
     "date": "Apr 1",
@@ -2937,8 +2937,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "West Bromwich",
+    "h": "Manchester United",
+    "a": "West Bromwich Albion",
     "hs": 0,
     "as": 0,
     "date": "Apr 1",
@@ -2955,8 +2955,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "West Ham",
+    "h": "Hull City",
+    "a": "West Ham United",
     "hs": 2,
     "as": 1,
     "date": "Apr 1",
@@ -2965,7 +2965,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 0,
     "as": 0,
     "date": "Apr 1",
@@ -2973,7 +2973,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Middlesbrough",
     "hs": 0,
     "as": 0,
@@ -2983,7 +2983,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 2,
     "date": "Apr 2",
@@ -3000,7 +3000,7 @@
   ],
   "matches": [
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Sunderland",
     "hs": 2,
     "as": 0,
@@ -3010,7 +3010,7 @@
    },
    {
     "h": "Watford",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 0,
     "date": "Apr 4",
@@ -3019,7 +3019,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 1,
     "as": 0,
     "date": "Apr 4",
@@ -3027,7 +3027,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Everton",
     "hs": 1,
     "as": 1,
@@ -3037,7 +3037,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 3,
     "as": 1,
     "date": "Apr 5",
@@ -3045,8 +3045,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Tottenham",
+    "h": "Swansea City",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 3,
     "date": "Apr 5",
@@ -3055,7 +3055,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 3,
     "as": 0,
     "date": "Apr 5",
@@ -3063,7 +3063,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Middlesbrough",
     "hs": 4,
     "as": 2,
@@ -3073,7 +3073,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 2,
     "as": 2,
     "date": "Apr 5",
@@ -3082,7 +3082,7 @@
    },
    {
     "h": "Chelsea",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 1,
     "date": "Apr 5",
@@ -3099,7 +3099,7 @@
   ],
   "matches": [
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Watford",
     "hs": 4,
     "as": 0,
@@ -3117,8 +3117,8 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
-    "a": "Swansea",
+    "h": "West Ham United",
+    "a": "Swansea City",
     "hs": 1,
     "as": 0,
     "date": "Apr 8",
@@ -3126,7 +3126,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Southampton",
     "hs": 0,
     "as": 1,
@@ -3135,7 +3135,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Liverpool",
     "hs": 1,
     "as": 2,
@@ -3144,8 +3144,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Hull",
+    "h": "Manchester City",
+    "a": "Hull City",
     "hs": 3,
     "as": 1,
     "date": "Apr 8",
@@ -3153,7 +3153,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Chelsea",
     "hs": 1,
     "as": 3,
@@ -3163,7 +3163,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 3,
     "date": "Apr 9",
@@ -3172,7 +3172,7 @@
    },
    {
     "h": "Everton",
-    "a": "Leicester",
+    "a": "Leicester City",
     "hs": 4,
     "as": 2,
     "date": "Apr 9",
@@ -3180,7 +3180,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Arsenal",
     "hs": 3,
     "as": 0,
@@ -3199,8 +3199,8 @@
   ],
   "matches": [
    {
-    "h": "Tottenham",
-    "a": "Bournemouth",
+    "h": "Tottenham Hotspur",
+    "a": "AFC Bournemouth",
     "hs": 4,
     "as": 0,
     "date": "Apr 15",
@@ -3218,7 +3218,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 2,
     "as": 2,
     "date": "Apr 15",
@@ -3227,7 +3227,7 @@
    },
    {
     "h": "Watford",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 1,
     "as": 0,
     "date": "Apr 15",
@@ -3235,8 +3235,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "Hull",
+    "h": "Stoke City",
+    "a": "Hull City",
     "hs": 3,
     "as": 1,
     "date": "Apr 15",
@@ -3244,8 +3244,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Leicester",
+    "h": "Crystal Palace",
+    "a": "Leicester City",
     "hs": 2,
     "as": 2,
     "date": "Apr 15",
@@ -3254,7 +3254,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 0,
     "as": 3,
     "date": "Apr 15",
@@ -3262,7 +3262,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Liverpool",
     "hs": 0,
     "as": 1,
@@ -3271,7 +3271,7 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
+    "h": "Manchester United",
     "a": "Chelsea",
     "hs": 2,
     "as": 0,
@@ -3301,7 +3301,7 @@
   ],
   "matches": [
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Everton",
     "hs": 0,
     "as": 0,
@@ -3310,7 +3310,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Middlesbrough",
     "hs": 4,
     "as": 0,
@@ -3319,7 +3319,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Watford",
     "hs": 2,
     "as": 0,
@@ -3328,8 +3328,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "Stoke",
+    "h": "Swansea City",
+    "a": "Stoke City",
     "hs": 2,
     "as": 0,
     "date": "Apr 22",
@@ -3338,7 +3338,7 @@
    },
    {
     "h": "Burnley",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 0,
     "as": 2,
     "date": "Apr 23",
@@ -3347,7 +3347,7 @@
    },
    {
     "h": "Liverpool",
-    "a": "Crystal P",
+    "a": "Crystal Palace",
     "hs": 1,
     "as": 2,
     "date": "Apr 23",
@@ -3373,8 +3373,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "West Bromwich",
+    "h": "Manchester City",
+    "a": "West Bromwich Albion",
     "hs": 3,
     "as": 1,
     "date": "May 16",
@@ -3382,8 +3382,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Tottenham",
+    "h": "Leicester City",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 6,
     "date": "May 18",
@@ -3401,8 +3401,8 @@
   ],
   "matches": [
    {
-    "h": "West Bromwich",
-    "a": "Leicester",
+    "h": "West Bromwich Albion",
+    "a": "Leicester City",
     "hs": 0,
     "as": 1,
     "date": "Apr 29",
@@ -3411,7 +3411,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Bournemouth",
+    "a": "AFC Bournemouth",
     "hs": 0,
     "as": 1,
     "date": "Apr 29",
@@ -3419,8 +3419,8 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
-    "a": "West Ham",
+    "h": "Stoke City",
+    "a": "West Ham United",
     "hs": 0,
     "as": 0,
     "date": "Apr 29",
@@ -3429,7 +3429,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Hull",
+    "a": "Hull City",
     "hs": 0,
     "as": 0,
     "date": "Apr 29",
@@ -3437,7 +3437,7 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
+    "h": "Crystal Palace",
     "a": "Burnley",
     "hs": 0,
     "as": 2,
@@ -3446,8 +3446,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Swansea",
+    "h": "Manchester United",
+    "a": "Swansea City",
     "hs": 1,
     "as": 1,
     "date": "Apr 30",
@@ -3465,7 +3465,7 @@
    },
    {
     "h": "Middlesbrough",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 2,
     "as": 2,
     "date": "Apr 30",
@@ -3473,7 +3473,7 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
+    "h": "Tottenham Hotspur",
     "a": "Arsenal",
     "hs": 2,
     "as": 0,
@@ -3502,8 +3502,8 @@
   ],
   "matches": [
    {
-    "h": "West Ham",
-    "a": "Tottenham",
+    "h": "West Ham United",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 0,
     "date": "May 5",
@@ -3511,8 +3511,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Crystal P",
+    "h": "Manchester City",
+    "a": "Crystal Palace",
     "hs": 5,
     "as": 0,
     "date": "May 6",
@@ -3521,7 +3521,7 @@
    },
    {
     "h": "Burnley",
-    "a": "West Bromwich",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 2,
     "date": "May 6",
@@ -3529,7 +3529,7 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
+    "h": "Leicester City",
     "a": "Watford",
     "hs": 3,
     "as": 0,
@@ -3538,8 +3538,8 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
-    "a": "Stoke",
+    "h": "AFC Bournemouth",
+    "a": "Stoke City",
     "hs": 2,
     "as": 2,
     "date": "May 6",
@@ -3547,7 +3547,7 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
+    "h": "Hull City",
     "a": "Sunderland",
     "hs": 0,
     "as": 2,
@@ -3556,7 +3556,7 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
+    "h": "Swansea City",
     "a": "Everton",
     "hs": 1,
     "as": 0,
@@ -3575,7 +3575,7 @@
    },
    {
     "h": "Arsenal",
-    "a": "Manchester U",
+    "a": "Manchester United",
     "hs": 2,
     "as": 0,
     "date": "May 7",
@@ -3611,7 +3611,7 @@
     "scorers": ""
    },
    {
-    "h": "West Bromwich",
+    "h": "West Bromwich Albion",
     "a": "Chelsea",
     "hs": 0,
     "as": 1,
@@ -3620,8 +3620,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester C",
-    "a": "Leicester",
+    "h": "Manchester City",
+    "a": "Leicester City",
     "hs": 2,
     "as": 1,
     "date": "May 13",
@@ -3630,7 +3630,7 @@
    },
    {
     "h": "Sunderland",
-    "a": "Swansea",
+    "a": "Swansea City",
     "hs": 0,
     "as": 2,
     "date": "May 13",
@@ -3647,7 +3647,7 @@
     "scorers": ""
    },
    {
-    "h": "Bournemouth",
+    "h": "AFC Bournemouth",
     "a": "Burnley",
     "hs": 2,
     "as": 1,
@@ -3656,7 +3656,7 @@
     "scorers": ""
    },
    {
-    "h": "Stoke",
+    "h": "Stoke City",
     "a": "Arsenal",
     "hs": 1,
     "as": 4,
@@ -3665,8 +3665,8 @@
     "scorers": ""
    },
    {
-    "h": "Crystal P",
-    "a": "Hull",
+    "h": "Crystal Palace",
+    "a": "Hull City",
     "hs": 4,
     "as": 0,
     "date": "May 14",
@@ -3674,7 +3674,7 @@
     "scorers": ""
    },
    {
-    "h": "West Ham",
+    "h": "West Ham United",
     "a": "Liverpool",
     "hs": 0,
     "as": 4,
@@ -3683,8 +3683,8 @@
     "scorers": ""
    },
    {
-    "h": "Tottenham",
-    "a": "Manchester U",
+    "h": "Tottenham Hotspur",
+    "a": "Manchester United",
     "hs": 2,
     "as": 1,
     "date": "May 14",
@@ -3702,7 +3702,7 @@
    },
    {
     "h": "Burnley",
-    "a": "West Ham",
+    "a": "West Ham United",
     "hs": 1,
     "as": 2,
     "date": "May 14",
@@ -3719,8 +3719,8 @@
     "scorers": ""
    },
    {
-    "h": "Hull",
-    "a": "Tottenham",
+    "h": "Hull City",
+    "a": "Tottenham Hotspur",
     "hs": 1,
     "as": 7,
     "date": "May 14",
@@ -3728,8 +3728,8 @@
     "scorers": ""
    },
    {
-    "h": "Leicester",
-    "a": "Bournemouth",
+    "h": "Leicester City",
+    "a": "AFC Bournemouth",
     "hs": 1,
     "as": 1,
     "date": "May 14",
@@ -3746,8 +3746,8 @@
     "scorers": ""
    },
    {
-    "h": "Manchester U",
-    "a": "Crystal P",
+    "h": "Manchester United",
+    "a": "Crystal Palace",
     "hs": 2,
     "as": 0,
     "date": "May 14",
@@ -3756,7 +3756,7 @@
    },
    {
     "h": "Southampton",
-    "a": "Stoke",
+    "a": "Stoke City",
     "hs": 0,
     "as": 1,
     "date": "May 14",
@@ -3764,8 +3764,8 @@
     "scorers": ""
    },
    {
-    "h": "Swansea",
-    "a": "West Bromwich",
+    "h": "Swansea City",
+    "a": "West Bromwich Albion",
     "hs": 2,
     "as": 1,
     "date": "May 14",
@@ -3774,7 +3774,7 @@
    },
    {
     "h": "Watford",
-    "a": "Manchester C",
+    "a": "Manchester City",
     "hs": 0,
     "as": 5,
     "date": "May 14",
