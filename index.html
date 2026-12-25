@@ -96,10 +96,11 @@
     num.innerHTML = parts[0] + '<em>/' + parts[1] + '</em>';
     selLabel.textContent = 'Season ' + lab;
     if (open) {
-      cta.href = 'season-2000-01.html'; cta.classList.remove('off');
+      const nx = String((Number(y) + 1) % 100).padStart(2, '0');
+      cta.href = 'season-' + y + '-' + nx + '.html'; cta.classList.remove('off');
       ctaText.textContent = 'Open ' + lab;
       line.innerHTML = 'The season as it began.<br>Nothing after it has happened yet.';
-      note.innerHTML = '<b>One season is open.</b>Stage 01 — the opening,<br>August to September 2000.';
+      note.innerHTML = '<b>' + lab + ' is open.</b>Every competition of the season,<br>each table built from its own results.';
     } else {
       cta.href = '#'; cta.classList.add('off');
       ctaText.textContent = 'In research';
