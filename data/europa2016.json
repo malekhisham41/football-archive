@@ -1,0 +1,3606 @@
+{
+ "rounds": [
+  {
+   "name": "First Qualifying Phase",
+   "meta": "Jul 2 and 9",
+   "ties": [
+    {
+     "h": "Balzan Youth",
+     "hc": "Mlt",
+     "a": "Zeljeznicar Sarajevo",
+     "ac": "Bos",
+     "l1": "0-2",
+     "l2": "0-1",
+     "agg": "0-3a",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ProgrÃ¨s Niedercorn",
+     "hc": "Lux",
+     "a": "Shamrock Rovers",
+     "ac": "Ire",
+     "l1": "0-0",
+     "l2": "0-3",
+     "agg": "0-3b",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Renova Cepciste",
+     "hc": "Mac",
+     "a": "Dacia Chisinau",
+     "ac": "Mol",
+     "l1": "0-1",
+     "l2": "1-4",
+     "agg": "1-5c",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ordabasi Shimkent",
+     "hc": "Kaz",
+     "a": "Beitar Jerusalem",
+     "ac": "Isr",
+     "l1": "0-0",
+     "l2": "1-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shirak Gyumri",
+     "hc": "Arm",
+     "a": "Zrinjski Mostar",
+     "ac": "Bos",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Alashkert Martuni",
+     "hc": "Arm",
+     "a": "Saint Johnstone (Perth)",
+     "ac": "Sco",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2d",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Kruoja Pakruojis",
+     "hc": "Lit",
+     "a": "Jagiellonia Bialystok",
+     "ac": "Pol",
+     "l1": "0-1",
+     "l2": "0-8",
+     "agg": "0-9e",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "LaÃ§i",
+     "hc": "Alb",
+     "a": "Inter Baki",
+     "ac": "Aze",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Atlantas Klaipeda",
+     "hc": "Lit",
+     "a": "Beroe Stara Zagora",
+     "ac": "Bul",
+     "l1": "0-2",
+     "l2": "1-3",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Dinamo Batumi",
+     "hc": "Geo",
+     "a": "Omonia Lefkosia",
+     "ac": "Cyp",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2f",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Dinamo Tbilisi",
+     "hc": "Geo",
+     "a": "FK Qabala",
+     "ac": "Aze",
+     "l1": "2-1",
+     "l2": "0-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Lahti",
+     "hc": "Fin",
+     "a": "IF Elfsborg (BorÃ¥s)",
+     "ac": "Swe",
+     "l1": "2-2",
+     "l2": "0-5",
+     "agg": "2-7",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK AqtÃ¶be",
+     "hc": "Kaz",
+     "a": "Kalju NÃµmme",
+     "ac": "Est",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1g",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK Jelgava",
+     "hc": "Lat",
+     "a": "Litex Lovech",
+     "ac": "Bul",
+     "l1": "1-1",
+     "l2": "2-2",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Flora Tallinn",
+     "hc": "Est",
+     "a": "Rabotnicki Skopje",
+     "ac": "Mac",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "KukÃ«si",
+     "hc": "Alb",
+     "a": "Tarpeda Zhodzina",
+     "ac": "Bls",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0h",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Neftchi Baki",
+     "hc": "Aze",
+     "a": "Mladost Podgorica",
+     "ac": "Mng",
+     "l1": "2-2",
+     "l2": "1-1",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Olimpic Sarajevo",
+     "hc": "Bos",
+     "a": "Spartak Trnava",
+     "ac": "Svk",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1*i",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "SJK (SeinÃ¤joki)",
+     "hc": "Fin",
+     "a": "FH (HafnarfjÃ¶rÃ°ur)",
+     "ac": "Isl",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2j",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Skonto Riga",
+     "hc": "Lat",
+     "a": "Saint Patrick's Athletic",
+     "ac": "Ire",
+     "l1": "2-1",
+     "l2": "2-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "UE Sant JuliÃ",
+     "hc": "And",
+     "a": "Randers FC",
+     "ac": "Den",
+     "l1": "0-1",
+     "l2": "0-3",
+     "agg": "0-4k",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "VPS (Vaasa)",
+     "hc": "Fin",
+     "a": "AIK (Solna)",
+     "ac": "Swe",
+     "l1": "2-2",
+     "l2": "0-4",
+     "agg": "2-6l",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Debreceni VSC",
+     "hc": "Hun",
+     "a": "Sutjeska Niksic",
+     "ac": "Mng",
+     "l1": "3-0",
+     "l2": "0-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Kalev SillamÃ¤e",
+     "hc": "Est",
+     "a": "Hajduk Split",
+     "ac": "Cro",
+     "l1": "1-1",
+     "l2": "2-6",
+     "agg": "3-7m",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "BrÃ¸ndby IF",
+     "hc": "Den",
+     "a": "Juvenes/Dogana",
+     "ac": "SMa",
+     "l1": "9-0",
+     "l2": "2-0",
+     "agg": "11-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Botosani",
+     "hc": "Rom",
+     "a": "Spartaki Tskhinvali",
+     "ac": "Geo",
+     "l1": "1-1",
+     "l2": "3-1",
+     "agg": "4-2n",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Differdange 03",
+     "hc": "Lux",
+     "a": "Bala Town",
+     "ac": "Wal",
+     "l1": "3-1",
+     "l2": "1-2",
+     "agg": "4-3o",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Saxan Ceadir Lunga",
+     "hc": "Mol",
+     "a": "Apollon (Lemesos)",
+     "ac": "Cyp",
+     "l1": "0-2",
+     "l2": "0-2",
+     "agg": "0-4p",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sheriff Tiraspol",
+     "hc": "Mol",
+     "a": "Odds BK (Skien)",
+     "ac": "Nor",
+     "l1": "0-3",
+     "l2": "0-0",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "StrÃ¸msgodset IF (Drammen)",
+     "hc": "Nor",
+     "a": "Partizani TiranÃ«",
+     "ac": "Alb",
+     "l1": "3-1",
+     "l2": "1-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK Trakai",
+     "hc": "Lit",
+     "a": "HB (TÃ³rshavn)",
+     "ac": "Far",
+     "l1": "3-0",
+     "l2": "4-1",
+     "agg": "7-1q",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Europa",
+     "hc": "Gib",
+     "a": "Slovan Bratislava",
+     "ac": "Svk",
+     "l1": "0-6",
+     "l2": "0-3",
+     "agg": "0-9",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Airbus UK (Broughton)",
+     "hc": "Wal",
+     "a": "Lokomotiva Zagreb",
+     "ac": "Cro",
+     "l1": "1-3",
+     "l2": "2-2",
+     "agg": "3-5r",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Domzale",
+     "hc": "Sln",
+     "a": "Cukaricki (Beograd)",
+     "ac": "Ser",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Go Ahead Eagles",
+     "hc": "Net",
+     "a": "FerencvÃ¡ros",
+     "ac": "Hun",
+     "l1": "1-1",
+     "l2": "1-4",
+     "agg": "2-5s",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Celje",
+     "hc": "Sln",
+     "a": "Slask Wroclaw",
+     "ac": "Pol",
+     "l1": "0-1",
+     "l2": "1-3",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "VÃ­kingur",
+     "hc": "Far",
+     "a": "Rosenborg BK (Trondheim)",
+     "ac": "Nor",
+     "l1": "0-2",
+     "l2": "0-0",
+     "agg": "0-2t",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Newtown",
+     "hc": "Wal",
+     "a": "Valletta",
+     "ac": "Mlt",
+     "l1": "2-1",
+     "l2": "2-1",
+     "agg": "4-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Budocnost Podgorica",
+     "hc": "Mng",
+     "a": "Spartaks Jurmala",
+     "ac": "Lat",
+     "l1": "1-3",
+     "l2": "0-0",
+     "agg": "1-3u",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "La Fiorita",
+     "hc": "SMa",
+     "a": "FC Vaduz",
+     "ac": "Lie",
+     "l1": "0-5",
+     "l2": "1-5",
+     "agg": "1-10",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MTK (Budapest)",
+     "hc": "Hun",
+     "a": "Vojvodina (Novi Sad)",
+     "ac": "Ser",
+     "l1": "0-0",
+     "l2": "1-3",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Birkirkara",
+     "hc": "Mlt",
+     "a": "Ulysses Yerevan",
+     "ac": "Arm",
+     "l1": "0-0",
+     "l2": "3-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cork City",
+     "hc": "Ire",
+     "a": "KR (ReykjavÃ­k)",
+     "ac": "Isl",
+     "l1": "1-1",
+     "l2": "1-2",
+     "agg": "2-3",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Crvena zvezda (Beograd)",
+     "hc": "Ser",
+     "a": "Qayrat Almati",
+     "ac": "Kaz",
+     "l1": "0-2",
+     "l2": "1-2",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Glenavon",
+     "hc": "Nir",
+     "a": "Shakhtsyor Salihorsk",
+     "ac": "Bls",
+     "l1": "1-2",
+     "l2": "0-3",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Linfield",
+     "hc": "Nir",
+     "a": "NSÃ (RunavÃ­k)",
+     "ac": "Far",
+     "l1": "2-0",
+     "l2": "3-4",
+     "agg": "5-4v",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "UCD",
+     "hc": "Ire",
+     "a": "F91 Dudelange",
+     "ac": "Lux",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "West Ham United",
+     "hc": "Eng",
+     "a": "FC Lusitans",
+     "ac": "And",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Glentoran",
+     "hc": "Nir",
+     "a": "MSK Zilina",
+     "ac": "Svk",
+     "l1": "1-4",
+     "l2": "0-3",
+     "agg": "1-7",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shkendija 79 Tetovo",
+     "hc": "Mac",
+     "a": "Aberdeen",
+     "ac": "Sco",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1*w",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Vikingur (ReykjavÃ­k)",
+     "hc": "Isl",
+     "a": "Koper",
+     "ac": "Sln",
+     "l1": "0-1",
+     "l2": "2-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Second Qualifying Phase",
+   "meta": "Jul 16 and 23",
+   "ties": [
+    {
+     "h": "Qayrat Almati",
+     "hc": "Kaz",
+     "a": "Alashkert Martuni",
+     "ac": "Arm",
+     "l1": "3-0",
+     "l2": "1-2",
+     "agg": "4-2a",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK Jelgava",
+     "hc": "Lat",
+     "a": "Rabotnicki Skopje",
+     "ac": "Mac",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Dacia Chisinau",
+     "hc": "Mol",
+     "a": "MSK Zilina",
+     "ac": "Svk",
+     "l1": "1-2",
+     "l2": "2-4",
+     "agg": "3-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Randers FC",
+     "hc": "Den",
+     "a": "IF Elfsborg (BorÃ¥s)",
+     "ac": "Swe",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1b",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Skonto Riga",
+     "hc": "Lat",
+     "a": "Debreceni VSC",
+     "ac": "Hun",
+     "l1": "2-2",
+     "l2": "2-9",
+     "agg": "4-11",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shakhtsyor Salihorsk",
+     "hc": "Bls",
+     "a": "Wolfsberger AC",
+     "ac": "Aut",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3c",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AIK (Solna)",
+     "hc": "Swe",
+     "a": "Shirak Gyumri",
+     "ac": "Arm",
+     "l1": "2-0",
+     "l2": "2-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Apollon (Lemesos)",
+     "hc": "Cyp",
+     "a": "FK Trakai",
+     "ac": "Lit",
+     "l1": "4-0",
+     "l2": "0-0",
+     "agg": "4-0d",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Beroe Stara Zagora",
+     "hc": "Bul",
+     "a": "BrÃ¸ndby IF",
+     "ac": "Den",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cherno more (Varna)",
+     "hc": "Bul",
+     "a": "Dynama Minsk",
+     "ac": "Bls",
+     "l1": "1-1",
+     "l2": "0-4",
+     "agg": "1-5e",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Koper",
+     "hc": "Sln",
+     "a": "Hajduk Split",
+     "ac": "Cro",
+     "l1": "3-2",
+     "l2": "1-4",
+     "agg": "4-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MladÃ¡ Boleslav",
+     "hc": "Cze",
+     "a": "StrÃ¸msgodset IF (Drammen)",
+     "ac": "Nor",
+     "l1": "1-2",
+     "l2": "1-0",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Hapoel Beer-Sheva",
+     "hc": "Isr",
+     "a": "FC Thun",
+     "ac": "Sui",
+     "l1": "1-1",
+     "l2": "1-2",
+     "agg": "2-3f",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Charleroi SC",
+     "hc": "Bel",
+     "a": "Beitar Jerusalem",
+     "ac": "Isr",
+     "l1": "5-1",
+     "l2": "4-1",
+     "agg": "9-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "KukÃ«si",
+     "hc": "Alb",
+     "a": "Mladost Podgorica",
+     "ac": "Mng",
+     "l1": "0-1",
+     "l2": "4-2",
+     "agg": "4-3g",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC KÃ¸benhavn",
+     "hc": "Den",
+     "a": "Newtown",
+     "ac": "Wal",
+     "l1": "2-0",
+     "l2": "3-1",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Vaduz",
+     "hc": "Lie",
+     "a": "Kalju NÃµmme",
+     "ac": "Est",
+     "l1": "3-1",
+     "l2": "2-0",
+     "agg": "5-1h",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Lokomotiva Zagreb",
+     "hc": "Cro",
+     "a": "PAOK (Thessaloniki)",
+     "ac": "Gre",
+     "l1": "2-1",
+     "l2": "0-6",
+     "agg": "2-7",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Trabzonspor",
+     "hc": "Tur",
+     "a": "FC Differdange 03",
+     "ac": "Lux",
+     "l1": "1-0",
+     "l2": "2-1",
+     "agg": "3-1i",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Spartak Trnava",
+     "hc": "Svk",
+     "a": "Linfield",
+     "ac": "Nir",
+     "l1": "2-1",
+     "l2": "3-1",
+     "agg": "5-2j",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Slovan Bratislava",
+     "hc": "Svk",
+     "a": "UCD",
+     "ac": "Ire",
+     "l1": "1-0",
+     "l2": "5-1",
+     "agg": "6-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cukaricki (Beograd)",
+     "hc": "Ser",
+     "a": "FK Qabala",
+     "ac": "Aze",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2k",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FerencvÃ¡ros",
+     "hc": "Hun",
+     "a": "Zeljeznicar Sarajevo",
+     "ac": "Bos",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Jagiellonia Bialystok",
+     "hc": "Pol",
+     "a": "Omonia Lefkosia",
+     "ac": "Cyp",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Slask Wroclaw",
+     "hc": "Pol",
+     "a": "IFK GÃ¶teborg",
+     "ac": "Swe",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Vojvodina (Novi Sad)",
+     "hc": "Ser",
+     "a": "Spartaks Jurmala",
+     "ac": "Lat",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1m",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Inverness Caled. Thistle",
+     "hc": "Sco",
+     "a": "Astra Giurgiu",
+     "ac": "Rom",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "West Ham United",
+     "hc": "Eng",
+     "a": "Birkirkara",
+     "ac": "Mlt",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Legia Warszawa",
+     "hc": "Pol",
+     "a": "FC Botosani",
+     "ac": "Rom",
+     "l1": "1-0",
+     "l2": "3-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Rijeka",
+     "hc": "Cro",
+     "a": "Aberdeen",
+     "ac": "Sco",
+     "l1": "0-3",
+     "l2": "2-2",
+     "agg": "2-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shamrock Rovers",
+     "hc": "Ire",
+     "a": "Odds BK (Skien)",
+     "ac": "Nor",
+     "l1": "0-2",
+     "l2": "1-2",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FH (HafnarfjÃ¶rÃ°ur)",
+     "hc": "Isl",
+     "a": "Inter Baki",
+     "ac": "Aze",
+     "l1": "1-2",
+     "l2": "2-2",
+     "agg": "3-4",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "KR (ReykjavÃ­k)",
+     "hc": "Isl",
+     "a": "Rosenborg BK (Trondheim)",
+     "ac": "Nor",
+     "l1": "0-1",
+     "l2": "0-3",
+     "agg": "0-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Third Qualifying Phase",
+   "meta": "Jul 30 and Aug 6",
+   "ties": [
+    {
+     "h": "Jablonec",
+     "hc": "Cze",
+     "a": "FC KÃ¸benhavn",
+     "ac": "Den",
+     "l1": "0-1",
+     "l2": "3-2",
+     "agg": "3-3a",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Qayrat Almati",
+     "hc": "Kaz",
+     "a": "Aberdeen",
+     "ac": "Sco",
+     "l1": "2-1",
+     "l2": "1-1",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "IF Elfsborg (BorÃ¥s)",
+     "hc": "Swe",
+     "a": "Odds BK (Skien)",
+     "ac": "Nor",
+     "l1": "2-1",
+     "l2": "0-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AIK (Solna)",
+     "hc": "Swe",
+     "a": "Atromitos (Athinai)",
+     "ac": "Gre",
+     "l1": "1-3",
+     "l2": "0-1",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Apollon (Lemesos)",
+     "hc": "Cyp",
+     "a": "FK Qabala",
+     "ac": "Aze",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2b",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK Krasnodar",
+     "hc": "Rus",
+     "a": "Slovan Bratislava",
+     "ac": "Svk",
+     "l1": "2-0",
+     "l2": "3-3",
+     "agg": "5-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "PAOK (Thessaloniki)",
+     "hc": "Gre",
+     "a": "Spartak Trnava",
+     "ac": "Svk",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1c",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "SC Rheindorf Altach",
+     "hc": "Aut",
+     "a": "VitÃ³ria SC (GuimarÃ£es)",
+     "ac": "Por",
+     "l1": "2-1",
+     "l2": "4-1",
+     "agg": "6-2d",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Slovan Liberec",
+     "hc": "Cze",
+     "a": "Ironi Kiriat-Shmona",
+     "ac": "Isr",
+     "l1": "2-1",
+     "l2": "3-0",
+     "agg": "5-1e",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "SK Sturm Graz",
+     "hc": "Aut",
+     "a": "Rubin Kazan",
+     "ac": "Rus",
+     "l1": "2-3",
+     "l2": "1-1",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AZ (Alkmaar)",
+     "hc": "Net",
+     "a": "Istanbul Basaksehir",
+     "ac": "Tur",
+     "l1": "2-0",
+     "l2": "2-1",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Thun",
+     "hc": "Sui",
+     "a": "FC Vaduz",
+     "ac": "Lie",
+     "l1": "0-0",
+     "l2": "2-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC ZÃ¼rich",
+     "hc": "Sui",
+     "a": "Dynama Minsk",
+     "ac": "Bls",
+     "l1": "0-1",
+     "l2": "1-1",
+     "agg": "1-2f",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MSK Zilina",
+     "hc": "Svk",
+     "a": "Vorskla Poltava",
+     "ac": "Ukr",
+     "l1": "2-0",
+     "l2": "1-3",
+     "agg": "3-3",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASA Targu Mures",
+     "hc": "Rom",
+     "a": "AS Saint-Etienne",
+     "ac": "Fra",
+     "l1": "0-3",
+     "l2": "2-1",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "BrÃ¸ndby IF",
+     "hc": "Den",
+     "a": "Omonia Lefkosia",
+     "ac": "Cyp",
+     "l1": "0-0",
+     "l2": "2-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Debreceni VSC",
+     "hc": "Hun",
+     "a": "Rosenborg BK (Trondheim)",
+     "ac": "Nor",
+     "l1": "2-3",
+     "l2": "1-3",
+     "agg": "3-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "KukÃ«si",
+     "hc": "Alb",
+     "a": "Legia Warszawa",
+     "ac": "Pol",
+     "l1": "0-1",
+     "l2": "",
+     "agg": "0-4g",
+     "note": "the source prints only two columns for this tie",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Rabotnicki Skopje",
+     "hc": "Mac",
+     "a": "Trabzonspor",
+     "ac": "Tur",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Charleroi SC",
+     "hc": "Bel",
+     "a": "Zorja Luhans'k",
+     "ac": "Ukr",
+     "l1": "0-2",
+     "l2": "0-3",
+     "agg": "0-5h",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Girondins Bordeaux",
+     "hc": "Fra",
+     "a": "AEK (Larnaka)",
+     "ac": "Cyp",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Standard CL (LiÃ¨ge)",
+     "hc": "Bel",
+     "a": "Zeljeznicar Sarajevo",
+     "ac": "Bos",
+     "l1": "2-1",
+     "l2": "1-0",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Athletic Bilbao",
+     "hc": "Esp",
+     "a": "Inter Baki",
+     "ac": "Aze",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "West Ham United",
+     "hc": "Eng",
+     "a": "Astra Giurgiu",
+     "ac": "Rom",
+     "l1": "2-2",
+     "l2": "1-2",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "CF \"Os Belenenses\"",
+     "hc": "Por",
+     "a": "IFK GÃ¶teborg",
+     "ac": "Swe",
+     "l1": "2-1",
+     "l2": "0-0",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Hajduk Split",
+     "hc": "Cro",
+     "a": "StrÃ¸msgodset IF (Drammen)",
+     "ac": "Nor",
+     "l1": "2-0",
+     "l2": "2-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sampdoria (Genova)",
+     "hc": "Ita",
+     "a": "Vojvodina (Novi Sad)",
+     "ac": "Ser",
+     "l1": "0-4",
+     "l2": "2-0",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Southampton",
+     "hc": "Eng",
+     "a": "Vitesse (Arnhem)",
+     "ac": "Net",
+     "l1": "3-0",
+     "l2": "2-0",
+     "agg": "5-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Wolfsberger AC",
+     "hc": "Aut",
+     "a": "Borussia Dortmund",
+     "ac": "Ger",
+     "l1": "0-1",
+     "l2": "0-5",
+     "agg": "0-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "meta": "Aug 20 and 27",
+   "ties": [
+    {
+     "h": "Dynama Minsk",
+     "hc": "Bls",
+     "a": "Red Bull Salzburg",
+     "ac": "Aut",
+     "l1": "2-0",
+     "l2": "0-2",
+     "agg": "2-2a",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Astra Giurgiu",
+     "hc": "Rom",
+     "a": "AZ (Alkmaar)",
+     "ac": "Net",
+     "l1": "3-2",
+     "l2": "0-2",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK Qabala",
+     "hc": "Aze",
+     "a": "Panathinaikos",
+     "ac": "Gre",
+     "l1": "0-0",
+     "l2": "2-2",
+     "agg": "2-2b",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ajax",
+     "hc": "Net",
+     "a": "Jablonec",
+     "ac": "Cze",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FK Krasnodar",
+     "hc": "Rus",
+     "a": "HJK (Helsinki)",
+     "ac": "Fin",
+     "l1": "5-1",
+     "l2": "0-0",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Molde FK",
+     "hc": "Nor",
+     "a": "Standard CL (LiÃ¨ge)",
+     "ac": "Bel",
+     "l1": "2-0",
+     "l2": "1-3",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "PAOK (Thessaloniki)",
+     "hc": "Gre",
+     "a": "BrÃ¸ndby IF",
+     "ac": "Den",
+     "l1": "5-0",
+     "l2": "1-1",
+     "agg": "6-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Slovan Liberec",
+     "hc": "Cze",
+     "a": "Hajduk Split",
+     "ac": "Cro",
+     "l1": "1-0",
+     "l2": "1-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sparta Praha",
+     "hc": "Cze",
+     "a": "FC Thun",
+     "ac": "Sui",
+     "l1": "3-1",
+     "l2": "3-3",
+     "agg": "6-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zorja Luhans'k",
+     "hc": "Ukr",
+     "a": "Legia Warszawa",
+     "ac": "Pol",
+     "l1": "0-1",
+     "l2": "2-3",
+     "agg": "2-4c",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Milsami Orhei",
+     "hc": "Mol",
+     "a": "AS Saint-Etienne",
+     "ac": "Fra",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2d",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Atromitos (Athinai)",
+     "hc": "Gre",
+     "a": "FenerbahÃ§e SK (Istanbul)",
+     "ac": "Tur",
+     "l1": "0-1",
+     "l2": "0-3",
+     "agg": "0-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "BSC Young Boys (Bern)",
+     "hc": "Sui",
+     "a": "Qarabag Agdam",
+     "ac": "Aze",
+     "l1": "0-1",
+     "l2": "0-3",
+     "agg": "0-4e",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Rabotnicki Skopje",
+     "hc": "Mac",
+     "a": "Rubin Kazan",
+     "ac": "Rus",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Steaua Bucuresti",
+     "hc": "Rom",
+     "a": "Rosenborg BK (Trondheim)",
+     "ac": "Nor",
+     "l1": "0-3",
+     "l2": "1-0",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MSK Zilina",
+     "hc": "Svk",
+     "a": "Athletic Bilbao",
+     "ac": "Esp",
+     "l1": "3-2",
+     "l2": "0-1",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Girondins Bordeaux",
+     "hc": "Fra",
+     "a": "Qayrat Almati",
+     "ac": "Kaz",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Odds BK (Skien)",
+     "hc": "Nor",
+     "a": "Borussia Dortmund",
+     "ac": "Ger",
+     "l1": "3-4",
+     "l2": "2-7",
+     "agg": "5-11",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "SC Rheindorf Altach",
+     "hc": "Aut",
+     "a": "CF \"Os Belenenses\"",
+     "ac": "Por",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1f",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Viktoria Plzen",
+     "hc": "Cze",
+     "a": "Vojvodina (Novi Sad)",
+     "ac": "Ser",
+     "l1": "3-0",
+     "l2": "2-0",
+     "agg": "5-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Lech Poznan",
+     "hc": "Pol",
+     "a": "Videoton (SzÃ©kesfehÃ©rvÃ¡r)",
+     "ac": "Hun",
+     "l1": "3-0",
+     "l2": "1-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Southampton",
+     "hc": "Eng",
+     "a": "FC Midtjylland",
+     "ac": "Den",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Intermediate Round",
+   "meta": "Feb 18 and 25",
+   "ties": [
+    {
+     "h": "FenerbahÃ§e SK (Istanbul)",
+     "hc": "Tur",
+     "a": "Lokomotiv Moskva",
+     "ac": "Rus",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1x",
+     "note": "decided on the away goals rule",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "RSC Anderlecht",
+     "hc": "Bel",
+     "a": "Olympiakos (Piraeus)",
+     "ac": "Gre",
+     "l1": "1-0",
+     "l2": "2-1",
+     "agg": "3-1",
+     "note": "after extra time",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Borussia Dortmund",
+     "hc": "Ger",
+     "a": "FC Porto",
+     "ac": "Por",
+     "l1": "2-0",
+     "l2": "1-0",
+     "agg": "3-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Midtjylland",
+     "hc": "Den",
+     "a": "Manchester United",
+     "ac": "Eng",
+     "l1": "2-1",
+     "l2": "1-5",
+     "agg": "3-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AC Fiorentina",
+     "hc": "Ita",
+     "a": "Tottenham Hotspur",
+     "ac": "Eng",
+     "l1": "1-1",
+     "l2": "0-3",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Saint-Etienne",
+     "hc": "Fra",
+     "a": "FC Basel",
+     "ac": "Sui",
+     "l1": "3-2",
+     "l2": "1-2",
+     "agg": "4-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sevilla FC",
+     "hc": "Esp",
+     "a": "Molde FK",
+     "ac": "Nor",
+     "l1": "3-0",
+     "l2": "0-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Villarreal CF",
+     "hc": "Esp",
+     "a": "SSC Napoli",
+     "ac": "Ita",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Augsburg",
+     "hc": "Ger",
+     "a": "Liverpool",
+     "ac": "Eng",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Sion",
+     "hc": "Sui",
+     "a": "SC Braga",
+     "ac": "Por",
+     "l1": "1-2",
+     "l2": "2-2",
+     "agg": "3-4y",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Galatasaray SK",
+     "hc": "Tur",
+     "a": "Lazio (Roma)",
+     "ac": "Ita",
+     "l1": "1-1",
+     "l2": "1-3",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Olympique Marseille",
+     "hc": "Fra",
+     "a": "Athletic Bilbao",
+     "ac": "Esp",
+     "l1": "0-1",
+     "l2": "1-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shakhtar Donetsk",
+     "hc": "Ukr",
+     "a": "Schalke 04",
+     "ac": "Ger",
+     "l1": "0-0",
+     "l2": "3-0",
+     "agg": "3-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sparta Praha",
+     "hc": "Cze",
+     "a": "FK Krasnodar",
+     "ac": "Rus",
+     "l1": "1-0",
+     "l2": "3-0",
+     "agg": "4-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sporting CP (Lisboa)",
+     "hc": "Por",
+     "a": "Bayer Leverkusen",
+     "ac": "Ger",
+     "l1": "0-1",
+     "l2": "1-3",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Valencia CF",
+     "hc": "Esp",
+     "a": "SK Rapid Wien",
+     "ac": "Aut",
+     "l1": "6-0",
+     "l2": "4-0",
+     "agg": "10-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "1/8 Finals",
+   "meta": "Mar 10 and 17",
+   "ties": [
+    {
+     "h": "Liverpool",
+     "hc": "Eng",
+     "a": "Manchester United",
+     "ac": "Eng",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Borussia Dortmund",
+     "hc": "Ger",
+     "a": "Tottenham Hotspur",
+     "ac": "Eng",
+     "l1": "3-0",
+     "l2": "2-1",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Shakhtar Donetsk",
+     "hc": "Ukr",
+     "a": "RSC Anderlecht",
+     "ac": "Bel",
+     "l1": "3-1",
+     "l2": "1-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Basel",
+     "hc": "Sui",
+     "a": "Sevilla FC",
+     "ac": "Esp",
+     "l1": "0-0",
+     "l2": "0-3",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Villarreal CF",
+     "hc": "Esp",
+     "a": "Bayer Leverkusen",
+     "ac": "Ger",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Athletic Bilbao",
+     "hc": "Esp",
+     "a": "Valencia CF",
+     "ac": "Esp",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Sparta Praha",
+     "hc": "Cze",
+     "a": "Lazio (Roma)",
+     "ac": "Ita",
+     "l1": "1-1",
+     "l2": "3-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FenerbahÃ§e SK (Istanbul)",
+     "hc": "Tur",
+     "a": "SC Braga",
+     "ac": "Por",
+     "l1": "1-0",
+     "l2": "1-4",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Quarter-Finals",
+   "meta": "Apr 7 and 14",
+   "ties": [
+    {
+     "h": "SC Braga",
+     "hc": "Por",
+     "a": "Shakhtar Donetsk",
+     "ac": "Ukr",
+     "l1": "1-2",
+     "l2": "0-4",
+     "agg": "1-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Villarreal CF",
+     "hc": "Esp",
+     "a": "Sparta Praha",
+     "ac": "Cze",
+     "l1": "2-1",
+     "l2": "4-2",
+     "agg": "6-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Athletic Bilbao",
+     "hc": "Esp",
+     "a": "Sevilla FC",
+     "ac": "Esp",
+     "l1": "1-2",
+     "l2": "2-1",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Borussia Dortmund",
+     "hc": "Ger",
+     "a": "Liverpool",
+     "ac": "Eng",
+     "l1": "1-1",
+     "l2": "3-4",
+     "agg": "4-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semi-Finals",
+   "meta": "Apr 28 and May 5",
+   "ties": [
+    {
+     "h": "Shakhtar Donetsk",
+     "hc": "Ukr",
+     "a": "Sevilla FC",
+     "ac": "Esp",
+     "l1": "2-2",
+     "l2": "1-3",
+     "agg": "3-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Villarreal CF",
+     "hc": "Esp",
+     "a": "Liverpool",
+     "ac": "Eng",
+     "l1": "1-0",
+     "l2": "0-3",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Group A",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Ajax",
+     "hs": 2,
+     "a": "Celtic",
+     "as_": 2
+    },
+    {
+     "date": "Sep 17",
+     "h": "FenerbahÃ§e SK (Istanbul)",
+     "hs": 1,
+     "a": "Molde FK",
+     "as_": 3
+    },
+    {
+     "date": "Oct  1",
+     "h": "Celtic",
+     "hs": 2,
+     "a": "FenerbahÃ§e SK (Istanbul)",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "Molde FK",
+     "hs": 1,
+     "a": "Ajax",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "FenerbahÃ§e SK (Istanbul)",
+     "hs": 1,
+     "a": "Ajax",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Molde FK",
+     "hs": 3,
+     "a": "Celtic",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Ajax",
+     "hs": 0,
+     "a": "FenerbahÃ§e SK (Istanbul)",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Celtic",
+     "hs": 1,
+     "a": "Molde FK",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "Celtic",
+     "hs": 1,
+     "a": "Ajax",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "Molde FK",
+     "hs": 0,
+     "a": "FenerbahÃ§e SK (Istanbul)",
+     "as_": 2
+    },
+    {
+     "date": "Dec 10",
+     "h": "Ajax",
+     "hs": 1,
+     "a": "Molde FK",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "FenerbahÃ§e SK (Istanbul)",
+     "hs": 1,
+     "a": "Celtic",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Molde FK",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 10,
+     "ga": 7,
+     "pts": 11
+    },
+    {
+     "team": "FenerbahÃ§e SK (Istanbul)",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 9
+    },
+    {
+     "team": "Ajax",
+     "p": 6,
+     "w": 1,
+     "d": 4,
+     "l": 1,
+     "gf": 6,
+     "ga": 6,
+     "pts": 7
+    },
+    {
+     "team": "Celtic",
+     "p": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "gf": 8,
+     "ga": 12,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "Group B",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "FC Sion",
+     "hs": 2,
+     "a": "Rubin Kazan",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "Girondins Bordeaux",
+     "hs": 1,
+     "a": "Liverpool",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Liverpool",
+     "hs": 1,
+     "a": "FC Sion",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Rubin Kazan",
+     "hs": 0,
+     "a": "Girondins Bordeaux",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Girondins Bordeaux",
+     "hs": 0,
+     "a": "FC Sion",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Liverpool",
+     "hs": 1,
+     "a": "Rubin Kazan",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "FC Sion",
+     "hs": 1,
+     "a": "Girondins Bordeaux",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Rubin Kazan",
+     "hs": 0,
+     "a": "Liverpool",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "Rubin Kazan",
+     "hs": 2,
+     "a": "FC Sion",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Liverpool",
+     "hs": 2,
+     "a": "Girondins Bordeaux",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "FC Sion",
+     "hs": 0,
+     "a": "Liverpool",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "Girondins Bordeaux",
+     "hs": 2,
+     "a": "Rubin Kazan",
+     "as_": 2
+    }
+   ],
+   "table": [
+    {
+     "team": "Liverpool",
+     "p": 6,
+     "w": 2,
+     "d": 4,
+     "l": 0,
+     "gf": 6,
+     "ga": 4,
+     "pts": 10
+    },
+    {
+     "team": "FC Sion",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 5,
+     "ga": 5,
+     "pts": 9
+    },
+    {
+     "team": "Rubin Kazan",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 6,
+     "ga": 6,
+     "pts": 6
+    },
+    {
+     "team": "Girondins Bordeaux",
+     "p": 6,
+     "w": 0,
+     "d": 4,
+     "l": 2,
+     "gf": 5,
+     "ga": 7,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "Group C",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Borussia Dortmund",
+     "hs": 2,
+     "a": "FK Krasnodar",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "FK Qabala",
+     "hs": 0,
+     "a": "PAOK (Thessaloniki)",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "FK Krasnodar",
+     "hs": 2,
+     "a": "FK Qabala",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "PAOK (Thessaloniki)",
+     "hs": 1,
+     "a": "Borussia Dortmund",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "FK Qabala",
+     "hs": 1,
+     "a": "Borussia Dortmund",
+     "as_": 3
+    },
+    {
+     "date": "Oct 22",
+     "h": "PAOK (Thessaloniki)",
+     "hs": 0,
+     "a": "FK Krasnodar",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Borussia Dortmund",
+     "hs": 4,
+     "a": "FK Qabala",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "FK Krasnodar",
+     "hs": 2,
+     "a": "PAOK (Thessaloniki)",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "FK Krasnodar",
+     "hs": 1,
+     "a": "Borussia Dortmund",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "PAOK (Thessaloniki)",
+     "hs": 0,
+     "a": "FK Qabala",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "Borussia Dortmund",
+     "hs": 0,
+     "a": "PAOK (Thessaloniki)",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "FK Qabala",
+     "hs": 0,
+     "a": "FK Krasnodar",
+     "as_": 3
+    }
+   ],
+   "table": [
+    {
+     "team": "FK Krasnodar",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 9,
+     "ga": 4,
+     "pts": 13
+    },
+    {
+     "team": "Borussia Dortmund",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 10,
+     "ga": 5,
+     "pts": 10
+    },
+    {
+     "team": "PAOK (Thessaloniki)",
+     "p": 6,
+     "w": 1,
+     "d": 4,
+     "l": 1,
+     "gf": 3,
+     "ga": 3,
+     "pts": 7
+    },
+    {
+     "team": "FK Qabala",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 2,
+     "ga": 12,
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "name": "Group D",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "FC Midtjylland",
+     "hs": 1,
+     "a": "Legia Warszawa",
+     "as_": 0
+    },
+    {
+     "date": "Sep 17",
+     "h": "SSC Napoli",
+     "hs": 5,
+     "a": "Club Brugge KV",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Legia Warszawa",
+     "hs": 0,
+     "a": "SSC Napoli",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "Club Brugge KV",
+     "hs": 1,
+     "a": "FC Midtjylland",
+     "as_": 3
+    },
+    {
+     "date": "Oct 22",
+     "h": "FC Midtjylland",
+     "hs": 1,
+     "a": "SSC Napoli",
+     "as_": 4
+    },
+    {
+     "date": "Oct 22",
+     "h": "Legia Warszawa",
+     "hs": 1,
+     "a": "Club Brugge KV",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "SSC Napoli",
+     "hs": 5,
+     "a": "FC Midtjylland",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Club Brugge KV",
+     "hs": 1,
+     "a": "Legia Warszawa",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Legia Warszawa",
+     "hs": 1,
+     "a": "FC Midtjylland",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Club Brugge KV",
+     "hs": 0,
+     "a": "SSC Napoli",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "FC Midtjylland",
+     "hs": 1,
+     "a": "Club Brugge KV",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "SSC Napoli",
+     "hs": 5,
+     "a": "Legia Warszawa",
+     "as_": 2
+    }
+   ],
+   "table": [
+    {
+     "team": "SSC Napoli",
+     "p": 6,
+     "w": 6,
+     "d": 0,
+     "l": 0,
+     "gf": 22,
+     "ga": 3,
+     "pts": 18
+    },
+    {
+     "team": "FC Midtjylland",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 12,
+     "pts": 7
+    },
+    {
+     "team": "Club Brugge KV",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 4,
+     "ga": 11,
+     "pts": 5
+    },
+    {
+     "team": "Legia Warszawa",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 4,
+     "ga": 10,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "Group E",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "SK Rapid Wien",
+     "hs": 2,
+     "a": "Villarreal CF",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "Viktoria Plzen",
+     "hs": 2,
+     "a": "Dynama Minsk",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Dynama Minsk",
+     "hs": 0,
+     "a": "SK Rapid Wien",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Villarreal CF",
+     "hs": 1,
+     "a": "Viktoria Plzen",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "SK Rapid Wien",
+     "hs": 3,
+     "a": "Viktoria Plzen",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "Villarreal CF",
+     "hs": 4,
+     "a": "Dynama Minsk",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Dynama Minsk",
+     "hs": 1,
+     "a": "Villarreal CF",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "Viktoria Plzen",
+     "hs": 1,
+     "a": "SK Rapid Wien",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "Dynama Minsk",
+     "hs": 1,
+     "a": "Viktoria Plzen",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Villarreal CF",
+     "hs": 1,
+     "a": "SK Rapid Wien",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "SK Rapid Wien",
+     "hs": 2,
+     "a": "Dynama Minsk",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "Viktoria Plzen",
+     "hs": 3,
+     "a": "Villarreal CF",
+     "as_": 3
+    }
+   ],
+   "table": [
+    {
+     "team": "SK Rapid Wien",
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 10,
+     "ga": 6,
+     "pts": 15
+    },
+    {
+     "team": "Villarreal CF",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 12,
+     "ga": 6,
+     "pts": 13
+    },
+    {
+     "team": "Viktoria Plzen",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 8,
+     "ga": 10,
+     "pts": 4
+    },
+    {
+     "team": "Dynama Minsk",
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 3,
+     "ga": 11,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "Group F",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "FC Groningen",
+     "hs": 0,
+     "a": "Olympique Marseille",
+     "as_": 3
+    },
+    {
+     "date": "Sep 17",
+     "h": "Slovan Liberec",
+     "hs": 0,
+     "a": "SC Braga",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Olympique Marseille",
+     "hs": 0,
+     "a": "Slovan Liberec",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "SC Braga",
+     "hs": 1,
+     "a": "FC Groningen",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Slovan Liberec",
+     "hs": 1,
+     "a": "FC Groningen",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "SC Braga",
+     "hs": 3,
+     "a": "Olympique Marseille",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "FC Groningen",
+     "hs": 0,
+     "a": "Slovan Liberec",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Olympique Marseille",
+     "hs": 1,
+     "a": "SC Braga",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Olympique Marseille",
+     "hs": 2,
+     "a": "FC Groningen",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "SC Braga",
+     "hs": 2,
+     "a": "Slovan Liberec",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "FC Groningen",
+     "hs": 0,
+     "a": "SC Braga",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "Slovan Liberec",
+     "hs": 2,
+     "a": "Olympique Marseille",
+     "as_": 4
+    }
+   ],
+   "table": [
+    {
+     "team": "SC Braga",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 4,
+     "pts": 13
+    },
+    {
+     "team": "Olympique Marseille",
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 12,
+     "ga": 7,
+     "pts": 12
+    },
+    {
+     "team": "Slovan Liberec",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 8,
+     "pts": 7
+    },
+    {
+     "team": "FC Groningen",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 2,
+     "ga": 8,
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "name": "Group G",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Dnipro Dnipropetrovsk",
+     "hs": 1,
+     "a": "Lazio (Roma)",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "AS Saint-Etienne",
+     "hs": 2,
+     "a": "Rosenborg BK (Trondheim)",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "Lazio (Roma)",
+     "hs": 3,
+     "a": "AS Saint-Etienne",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "Rosenborg BK (Trondheim)",
+     "hs": 0,
+     "a": "Dnipro Dnipropetrovsk",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Dnipro Dnipropetrovsk",
+     "hs": 0,
+     "a": "AS Saint-Etienne",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Lazio (Roma)",
+     "hs": 3,
+     "a": "Rosenborg BK (Trondheim)",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "AS Saint-Etienne",
+     "hs": 3,
+     "a": "Dnipro Dnipropetrovsk",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Rosenborg BK (Trondheim)",
+     "hs": 0,
+     "a": "Lazio (Roma)",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "Lazio (Roma)",
+     "hs": 3,
+     "a": "Dnipro Dnipropetrovsk",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "Rosenborg BK (Trondheim)",
+     "hs": 1,
+     "a": "AS Saint-Etienne",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "Dnipro Dnipropetrovsk",
+     "hs": 3,
+     "a": "Rosenborg BK (Trondheim)",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "AS Saint-Etienne",
+     "hs": 1,
+     "a": "Lazio (Roma)",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Lazio (Roma)",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 13,
+     "ga": 6,
+     "pts": 14
+    },
+    {
+     "team": "AS Saint-Etienne",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 10,
+     "ga": 7,
+     "pts": 9
+    },
+    {
+     "team": "Dnipro Dnipropetrovsk",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 8,
+     "pts": 7
+    },
+    {
+     "team": "Rosenborg BK (Trondheim)",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 4,
+     "ga": 12,
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "name": "Group H",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "SkÃ«nderbeu KorÃ§Ã«",
+     "hs": 0,
+     "a": "Besiktas JK (Istanbul)",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "Sporting CP (Lisboa)",
+     "hs": 1,
+     "a": "Lokomotiv Moskva",
+     "as_": 3
+    },
+    {
+     "date": "Oct  1",
+     "h": "Besiktas JK (Istanbul)",
+     "hs": 1,
+     "a": "Sporting CP (Lisboa)",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Lokomotiv Moskva",
+     "hs": 2,
+     "a": "SkÃ«nderbeu KorÃ§Ã«",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "Lokomotiv Moskva",
+     "hs": 1,
+     "a": "Besiktas JK (Istanbul)",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Sporting CP (Lisboa)",
+     "hs": 5,
+     "a": "SkÃ«nderbeu KorÃ§Ã«",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Besiktas JK (Istanbul)",
+     "hs": 1,
+     "a": "Lokomotiv Moskva",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "SkÃ«nderbeu KorÃ§Ã«",
+     "hs": 3,
+     "a": "Sporting CP (Lisboa)",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Besiktas JK (Istanbul)",
+     "hs": 2,
+     "a": "SkÃ«nderbeu KorÃ§Ã«",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Lokomotiv Moskva",
+     "hs": 2,
+     "a": "Sporting CP (Lisboa)",
+     "as_": 4
+    },
+    {
+     "date": "Dec 10",
+     "h": "SkÃ«nderbeu KorÃ§Ã«",
+     "hs": 0,
+     "a": "Lokomotiv Moskva",
+     "as_": 3
+    },
+    {
+     "date": "Dec 10",
+     "h": "Sporting CP (Lisboa)",
+     "hs": 3,
+     "a": "Besiktas JK (Istanbul)",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Lokomotiv Moskva",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 12,
+     "ga": 7,
+     "pts": 11
+    },
+    {
+     "team": "Sporting CP (Lisboa)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 11,
+     "pts": 10
+    },
+    {
+     "team": "Besiktas JK (Istanbul)",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 9
+    },
+    {
+     "team": "SkÃ«nderbeu KorÃ§Ã«",
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 4,
+     "ga": 13,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "Group I",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "AC Fiorentina",
+     "hs": 1,
+     "a": "FC Basel",
+     "as_": 2
+    },
+    {
+     "date": "Sep 17",
+     "h": "Lech Poznan",
+     "hs": 0,
+     "a": "CF \"Os Belenenses\"",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "CF \"Os Belenenses\"",
+     "hs": 0,
+     "a": "AC Fiorentina",
+     "as_": 4
+    },
+    {
+     "date": "Oct  1",
+     "h": "FC Basel",
+     "hs": 2,
+     "a": "Lech Poznan",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "FC Basel",
+     "hs": 1,
+     "a": "CF \"Os Belenenses\"",
+     "as_": 2
+    },
+    {
+     "date": "Oct 22",
+     "h": "AC Fiorentina",
+     "hs": 1,
+     "a": "Lech Poznan",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "CF \"Os Belenenses\"",
+     "hs": 0,
+     "a": "FC Basel",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "Lech Poznan",
+     "hs": 0,
+     "a": "AC Fiorentina",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "CF \"Os Belenenses\"",
+     "hs": 0,
+     "a": "Lech Poznan",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "FC Basel",
+     "hs": 2,
+     "a": "AC Fiorentina",
+     "as_": 2
+    },
+    {
+     "date": "Dec 10",
+     "h": "AC Fiorentina",
+     "hs": 1,
+     "a": "CF \"Os Belenenses\"",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "Lech Poznan",
+     "hs": 0,
+     "a": "FC Basel",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "FC Basel",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 5,
+     "pts": 13
+    },
+    {
+     "team": "AC Fiorentina",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "team": "Lech Poznan",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 2,
+     "ga": 6,
+     "pts": 5
+    },
+    {
+     "team": "CF \"Os Belenenses\"",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 2,
+     "ga": 8,
+     "pts": 5
+    }
+   ]
+  },
+  {
+   "name": "Group J",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "RSC Anderlecht",
+     "hs": 1,
+     "a": "AS Monaco",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "Tottenham Hotspur",
+     "hs": 3,
+     "a": "Qarabag Agdam",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "AS Monaco",
+     "hs": 1,
+     "a": "Tottenham Hotspur",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Qarabag Agdam",
+     "hs": 1,
+     "a": "RSC Anderlecht",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "RSC Anderlecht",
+     "hs": 2,
+     "a": "Tottenham Hotspur",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "AS Monaco",
+     "hs": 1,
+     "a": "Qarabag Agdam",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Qarabag Agdam",
+     "hs": 1,
+     "a": "AS Monaco",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "Tottenham Hotspur",
+     "hs": 2,
+     "a": "RSC Anderlecht",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "AS Monaco",
+     "hs": 0,
+     "a": "RSC Anderlecht",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "Qarabag Agdam",
+     "hs": 0,
+     "a": "Tottenham Hotspur",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "RSC Anderlecht",
+     "hs": 2,
+     "a": "Qarabag Agdam",
+     "as_": 1
+    },
+    {
+     "date": "Dec 10",
+     "h": "Tottenham Hotspur",
+     "hs": 4,
+     "a": "AS Monaco",
+     "as_": 1
+    }
+   ],
+   "table": [
+    {
+     "team": "Tottenham Hotspur",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 12,
+     "ga": 6,
+     "pts": 13
+    },
+    {
+     "team": "RSC Anderlecht",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "team": "AS Monaco",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 5,
+     "ga": 9,
+     "pts": 6
+    },
+    {
+     "team": "Qarabag Agdam",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 4,
+     "ga": 8,
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "name": "Group K",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "APOEL Lefkosia",
+     "hs": 0,
+     "a": "Schalke 04",
+     "as_": 3
+    },
+    {
+     "date": "Sep 17",
+     "h": "Asteras Tripolis",
+     "hs": 1,
+     "a": "Sparta Praha",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "Schalke 04",
+     "hs": 4,
+     "a": "Asteras Tripolis",
+     "as_": 0
+    },
+    {
+     "date": "Oct  1",
+     "h": "Sparta Praha",
+     "hs": 2,
+     "a": "APOEL Lefkosia",
+     "as_": 0
+    },
+    {
+     "date": "Oct 22",
+     "h": "APOEL Lefkosia",
+     "hs": 2,
+     "a": "Asteras Tripolis",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Schalke 04",
+     "hs": 2,
+     "a": "Sparta Praha",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "Asteras Tripolis",
+     "hs": 2,
+     "a": "APOEL Lefkosia",
+     "as_": 0
+    },
+    {
+     "date": "Nov  5",
+     "h": "Sparta Praha",
+     "hs": 1,
+     "a": "Schalke 04",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "Schalke 04",
+     "hs": 1,
+     "a": "APOEL Lefkosia",
+     "as_": 0
+    },
+    {
+     "date": "Nov 26",
+     "h": "Sparta Praha",
+     "hs": 1,
+     "a": "Asteras Tripolis",
+     "as_": 0
+    },
+    {
+     "date": "Dec 10",
+     "h": "APOEL Lefkosia",
+     "hs": 1,
+     "a": "Sparta Praha",
+     "as_": 3
+    },
+    {
+     "date": "Dec 10",
+     "h": "Asteras Tripolis",
+     "hs": 0,
+     "a": "Schalke 04",
+     "as_": 4
+    }
+   ],
+   "table": [
+    {
+     "team": "Schalke 04",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 15,
+     "ga": 3,
+     "pts": 14
+    },
+    {
+     "team": "Sparta Praha",
+     "p": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "gf": 10,
+     "ga": 5,
+     "pts": 12
+    },
+    {
+     "team": "Asteras Tripolis",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 4,
+     "ga": 12,
+     "pts": 4
+    },
+    {
+     "team": "APOEL Lefkosia",
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 3,
+     "ga": 12,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "name": "Group L",
+   "matches": [
+    {
+     "date": "Sep 17",
+     "h": "Athletic Bilbao",
+     "hs": 3,
+     "a": "FC Augsburg",
+     "as_": 1
+    },
+    {
+     "date": "Sep 17",
+     "h": "Partizan (Beograd)",
+     "hs": 3,
+     "a": "AZ (Alkmaar)",
+     "as_": 2
+    },
+    {
+     "date": "Oct  1",
+     "h": "AZ (Alkmaar)",
+     "hs": 2,
+     "a": "Athletic Bilbao",
+     "as_": 1
+    },
+    {
+     "date": "Oct  1",
+     "h": "FC Augsburg",
+     "hs": 1,
+     "a": "Partizan (Beograd)",
+     "as_": 3
+    },
+    {
+     "date": "Oct 22",
+     "h": "AZ (Alkmaar)",
+     "hs": 0,
+     "a": "FC Augsburg",
+     "as_": 1
+    },
+    {
+     "date": "Oct 22",
+     "h": "Partizan (Beograd)",
+     "hs": 0,
+     "a": "Athletic Bilbao",
+     "as_": 2
+    },
+    {
+     "date": "Nov  5",
+     "h": "Athletic Bilbao",
+     "hs": 5,
+     "a": "Partizan (Beograd)",
+     "as_": 1
+    },
+    {
+     "date": "Nov  5",
+     "h": "FC Augsburg",
+     "hs": 4,
+     "a": "AZ (Alkmaar)",
+     "as_": 1
+    },
+    {
+     "date": "Nov 26",
+     "h": "AZ (Alkmaar)",
+     "hs": 1,
+     "a": "Partizan (Beograd)",
+     "as_": 2
+    },
+    {
+     "date": "Nov 26",
+     "h": "FC Augsburg",
+     "hs": 2,
+     "a": "Athletic Bilbao",
+     "as_": 3
+    },
+    {
+     "date": "Dec 10",
+     "h": "Athletic Bilbao",
+     "hs": 2,
+     "a": "AZ (Alkmaar)",
+     "as_": 2
+    },
+    {
+     "date": "Dec 10",
+     "h": "Partizan (Beograd)",
+     "hs": 1,
+     "a": "FC Augsburg",
+     "as_": 3
+    }
+   ],
+   "table": [
+    {
+     "team": "Athletic Bilbao",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 16,
+     "ga": 8,
+     "pts": 13
+    },
+    {
+     "team": "FC Augsburg",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 12,
+     "ga": 11,
+     "pts": 9
+    },
+    {
+     "team": "Partizan (Beograd)",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 10,
+     "ga": 14,
+     "pts": 9
+    },
+    {
+     "team": "AZ (Alkmaar)",
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 8,
+     "ga": 13,
+     "pts": 4
+    }
+   ]
+  }
+ ]
+}

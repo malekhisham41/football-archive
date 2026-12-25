@@ -124,6 +124,34 @@ def d2_cup(cfg):
     print(cfg['out'], "built:", total, "matches")
 
 
+def _group_check(groups):
+    bad = []
+    for g in groups:
+        calc = {}
+        for m in g['matches']:
+            for team, gf, ga in ((m['h'], m['hs'], m['as_']), (m['a'], m['as_'], m['hs'])):
+                c = calc.setdefault(team, dict(p=0, w=0, d=0, l=0, gf=0, ga=0, pts=0))
+                c['p'] += 1
+                c['gf'] += gf
+                c['ga'] += ga
+                if gf > ga:
+                    c['w'] += 1
+                    c['pts'] += 3
+                elif gf == ga:
+                    c['d'] += 1
+                    c['pts'] += 1
+                else:
+                    c['l'] += 1
+        for row in g['table']:
+            c = calc.get(row['team'])
+            if not c:
+                bad.append((g['name'], row['team'], 'no matches'))
+                continue
+            if any(c[k] != row[k] for k in ('p', 'w', 'd', 'l', 'gf', 'ga', 'pts')):
+                bad.append((g['name'], row['team'], {k: (c[k], row[k]) for k in ('p', 'w', 'd', 'l', 'gf', 'ga', 'pts') if c[k] != row[k]}))
+    return bad
+
+
 def d2_euro(cfg):
     """Champions League and Europa League: qualifying rounds, groups, knockout, final."""
     import json
@@ -141,8 +169,15 @@ def d2_euro(cfg):
                                for i, m in enumerate(g['matches'], 1))
                 out += (f'<div class="grp"><div class="grp-head"><h3>{g["name"]}</h3><div class="fill"></div>'
                         f'<div class="meta">{len(g["matches"])} matches</div></div>' + cl_table(g['table']) + rows + '</div>')
+            bad = _group_check(d['groups'])
+            badnames = sorted({b[0] for b in bad})
+            if bad:
+                gmeta = (f"{len(d['groups'])} groups of four &#183; home and away &#183; "
+                         f"{len(d['groups']) - len(badnames)} of {len(d['groups'])} group tables recompute exactly; the source&#8217;s own table disagrees with its results in " + ", ".join(badnames))
+            else:
+                gmeta = f"{len(d['groups'])} groups of four &#183; home and away &#183; every table recomputed from the results"
             parts += (f'<div class="sec-head" id="r{no}"><div class="no">{no:02d}</div><h2>Group phase</h2>'
-                      f'<div class="fill"></div><div class="meta">{len(d["groups"])} groups of four &#183; home and away &#183; tables recomputed from the results</div></div>{out}')
+                      f'<div class="fill"></div><div class="meta">{gmeta}</div></div>{out}')
             no += 1
             continue
         r = by.get(key)
