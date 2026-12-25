@@ -1,0 +1,224 @@
+[
+ {
+  "name": "1/8 Finals",
+  "dates": [
+   "Jan 16",
+   "Jan 17",
+   "Jan 18"
+  ],
+  "matches": [
+   {
+    "date": "Jan 16",
+    "h": "Getafe CF",
+    "a": "Sevilla FC",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 16",
+    "h": "Athletic Club (Bilbao)",
+    "a": "Deportivo Alavés",
+    "score": "2-0",
+    "hs": 2,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 16",
+    "h": "CD Tenerife",
+    "a": "RCD Mallorca",
+    "score": "0-1",
+    "hs": 0,
+    "as_": 1,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Jan 17",
+    "h": "Valencia CF",
+    "a": "RC Celta (Vigo)",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 17",
+    "h": "CA Osasuna",
+    "a": "Real Sociedad",
+    "score": "0-2",
+    "hs": 0,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 17",
+    "h": "Girona FC",
+    "a": "Rayo Vallecano",
+    "score": "3-1",
+    "hs": 3,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 18",
+    "h": "Unionistas de Salamanca",
+    "a": "FC Barcelona",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 18",
+    "h": "Atlético de Madrid",
+    "a": "Real Madrid",
+    "score": "4-2",
+    "hs": 4,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "dates": [
+   "Jan 23",
+   "Jan 24",
+   "Jan 25"
+  ],
+  "matches": [
+   {
+    "date": "Jan 23",
+    "h": "RC Celta (Vigo)",
+    "a": "Real Sociedad",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 24",
+    "h": "RCD Mallorca",
+    "a": "Girona FC",
+    "score": "3-2",
+    "hs": 3,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Jan 24",
+    "h": "Athletic Club (Bilbao)",
+    "a": "FC Barcelona",
+    "score": "4-2",
+    "hs": 4,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Jan 25",
+    "h": "Atlético de Madrid",
+    "a": "Sevilla FC",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "dates": [],
+  "legs": [
+   {
+    "name": "First Legs",
+    "dates": [
+     "Feb 6",
+     "Feb 7"
+    ],
+    "matches": [
+     {
+      "date": "Feb 6",
+      "h": "RCD Mallorca",
+      "a": "Real Sociedad",
+      "score": "0-0",
+      "hs": 0,
+      "as_": 0,
+      "sc": "",
+      "note": ""
+     },
+     {
+      "date": "Feb 7",
+      "h": "Atlético de Madrid",
+      "a": "Athletic Club (Bilbao)",
+      "score": "0-1",
+      "hs": 0,
+      "as_": 1,
+      "sc": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Second Legs",
+    "dates": [
+     "Feb 27",
+     "Feb 29"
+    ],
+    "matches": [
+     {
+      "date": "Feb 27",
+      "h": "Real Sociedad",
+      "a": "RCD Mallorca",
+      "score": "1-1",
+      "hs": 1,
+      "as_": 1,
+      "sc": "",
+      "note": "aet, 4-5 pen"
+     },
+     {
+      "date": "Feb 29",
+      "h": "Athletic Club (Bilbao)",
+      "a": "Atlético de Madrid",
+      "score": "3-0",
+      "hs": 3,
+      "as_": 0,
+      "sc": "",
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "dates": [
+   "Apr 6, Sevilla"
+  ],
+  "matches": [
+   {
+    "date": "Apr 6, Sevilla",
+    "h": "Athletic Club (Bilbao)",
+    "a": "RCD Mallorca",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 4-2 pen"
+   }
+  ]
+ }
+]
