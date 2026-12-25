@@ -10948,7 +10948,7 @@ SEASON11_COMPS = [
   ("League Cup", "England", "93 matches &#183; first round to the final", "open", "c/league-cup-2010-11.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2010-11.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2010-11.html"),
-  ("CAF Champions League 2011", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2011", "Africa", "Esp&#233;rance (Tunis) &#183; every tie", "open", "c/caf-champions-league-2010-11.html"),
   ("Africa Cup of Nations 2012 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11059,7 +11059,7 @@ SEASON12_COMPS = [
   ("League Cup", "England", "93 matches &#183; first round to the final", "open", "c/league-cup-2011-12.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2011-12.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2011-12.html"),
-  ("CAF Champions League 2012", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2012", "Africa", "Al-Ahly (Cairo) &#183; every tie", "open", "c/caf-champions-league-2011-12.html"),
   ("Africa Cup of Nations 2012 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11184,7 +11184,7 @@ SEASON13_COMPS = [
   ("League Cup", "England", "93 matches &#183; first round to the final", "open", "c/league-cup-2012-13.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2012-13.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2012-13.html"),
-  ("CAF Champions League 2013", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2013", "Africa", "Al-Ahly (Cairo) &#183; every tie", "open", "c/caf-champions-league-2012-13.html"),
   ("Africa Cup of Nations 2013 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11297,7 +11297,7 @@ SEASON14_COMPS = [
   ("League Cup", "England", "93 matches &#183; first round to the final", "open", "c/league-cup-2013-14.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2013-14.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2013-14.html"),
-  ("CAF Champions League 2014", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2014", "Africa", "ES S&#233;tif &#183; every tie", "open", "c/caf-champions-league-2013-14.html"),
   ("Africa Cup of Nations 2015 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11410,7 +11410,7 @@ SEASON15_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2014-15.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2014-15.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2014-15.html"),
-  ("CAF Champions League 2015", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2015", "Africa", "TP Mazembe &#183; every tie", "open", "c/caf-champions-league-2014-15.html"),
   ("Africa Cup of Nations 2015 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11524,7 +11524,7 @@ SEASON16_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2015-16.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2015-16.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2015-16.html"),
-  ("CAF Champions League 2016", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2016", "Africa", "Mamelodi Sundowns &#183; every tie", "open", "c/caf-champions-league-2015-16.html"),
   ("Africa Cup of Nations 2017 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11638,7 +11638,7 @@ SEASON17_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2016-17.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2016-17.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2016-17.html"),
-  ("CAF Champions League 2017", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2017", "Africa", "WAC Casablanca &#183; every tie", "open", "c/caf-champions-league-2016-17.html"),
   ("Africa Cup of Nations 2017 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11752,7 +11752,7 @@ SEASON18_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2017-18.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2017-18.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2017-18.html"),
-  ("CAF Champions League 2018", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2018", "Africa", "Esp&#233;rance (Tunis) &#183; every tie", "open", "c/caf-champions-league-2017-18.html"),
   ("Africa Cup of Nations 2019 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11868,7 +11868,7 @@ SEASON19_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2018-19.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2018-19.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2018-19.html"),
-  ("CAF Champions League 2019", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2018/19", "Africa", "Esp&#233;rance (Tunis) &#183; every tie", "open", "c/caf-champions-league-2018-19.html"),
   ("Africa Cup of Nations 2019 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -11985,7 +11985,7 @@ SEASON20_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2019-20.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2019-20.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2019-20.html"),
-  ("CAF Champions League 2020", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2019/20", "Africa", "Al-Ahly (Cairo) &#183; every tie", "open", "c/caf-champions-league-2019-20.html"),
   ("Africa Cup of Nations", "Africa", "No edition fell inside this season", "mapped", ""),
 ]
 
@@ -12100,7 +12100,7 @@ SEASON21_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2020-21.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2020-21.html"),
   ("Europa League", "Europe", "12 groups &#183; qualifying rounds to the final", "open", "c/europa-league-2020-21.html"),
-  ("CAF Champions League 2021", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2020/21", "Africa", "Al-Ahly (Cairo) &#183; every tie", "open", "c/caf-champions-league-2020-21.html"),
   ("Africa Cup of Nations 2021 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -12215,7 +12215,7 @@ SEASON22_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2021-22.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2021-22.html"),
   ("Europa League", "Europe", "12 groups &#183; play-off round to the final", "open", "c/europa-league-2021-22.html"),
-  ("CAF Champions League 2022", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2021/22", "Africa", "WAC Casablanca &#183; every tie", "open", "c/caf-champions-league-2021-22.html"),
   ("Africa Cup of Nations 2021 finals", "Africa", "In build", "mapped", ""),
 ]
 
@@ -12327,7 +12327,7 @@ SEASON23_COMPS = [
   ("League Cup", "England", "First round to the final", "open", "c/league-cup-2022-23.html"),
   ("Copa del Rey", "Spain", "First round to the final", "open", "c/copa-del-rey-2022-23.html"),
   ("Europa League", "Europe", "Play-off round to the final", "open", "c/europa-league-2022-23.html"),
-  ("CAF Champions League 2023", "Africa", "In build", "mapped", ""),
+  ("CAF Champions League 2022/23", "Africa", "Al-Ahly (Cairo) &#183; every tie", "open", "c/caf-champions-league-2022-23.html"),
   ("Africa Cup of Nations", "Africa", "No edition fell inside this season", "mapped", ""),
 ]
 
@@ -12657,6 +12657,13 @@ def build_pages_2025():
 
 
 build_season_2025(); build_pages_2025()
+
+# CAF_BLOCK
+import json as _cafj
+_CAF_CFGS = _cafj.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scripts', '_caf_cfgs.json')))
+for _c in _CAF_CFGS:
+    d2_caf(_c)
+
 if __name__ == "__main__":
     build_home(); build_season(); build_comps(); build_premier_league(); build_champions_league(); build_la_liga(); build_egypt_pl(); build_club_pages(); build_es_club_pages(); build_cl_club_pages(); build_eg_club_pages(); build_egypt_cup(); build_caf(); build_uefa_cup(); build_fa_cup(); build_league_cup(); build_africa_cups(); build_caf_super_cup(); build_copa_del_rey(); build_supercopa(); build_olympics(); build_intertoto(); build_afcon_qual(); build_arab_cup(); build_caf_2002(); build_cl_2002(); build_fa_cup_2002(); build_copa_2002(); build_league_cup_2002(); build_uefa_2002(); build_wc_2002(); build_afcon_2002(); build_pl_club_pages_2002(); build_pl_club_pages_2002("pl2002.json", "pl2002_table.json", "pl2002_personnel.json", "pl2002-", "2002/03", "premier-league-2002-03.html", SRC_2002); build_cl_2003(); build_season_2005(); build_pl_season("2004/05", "pl2005.json", "pl2005_table.json", "premier-league-2004-05", "season-2004-05.html", "14 August 2004", "15 May 2005", "Chelsea"); build_pl_club_pages_2002("pl2005.json", "pl2005_table.json", "pl2005_personnel.json", "pl2005-", "2004/05", "premier-league-2004-05.html", SRC_2004); build_la_liga_season("2004/05", "es2004-05.json", "la-liga-2004-05", "season-2004-05.html", "Barcelona &#183; 84 pts", "28 August 2004 &#8212; 29 May 2005"); build_league_club_pages_2002("La Liga", "es2004-05.json", "es2004-05.json", "la-liga-2004-05.html", "La Liga", None, "es2004-", "2004/05", SRC_2004, "RSSSF archive of the 2004/05 Spanish season"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2004-05.json", "egyptian-premier-league-2004-05", "season-2004-05.html", "2004/05", "Al Ahly &#183; 74 pts", "September 2004 &#8212; May 2005", "All results, dates, scorers and the final table from the RSSSF archive of the 2004/05 Egyptian season. Single source for this season."); build_league_club_pages_2002("Egyptian Premier League", "eg2004-05.json", "eg2004-05.json", "egyptian-premier-league-2004-05.html", "Egyptian Premier League", None, "eg2004-", "2004/05", SRC_2004, "RSSSF archive of the 2004/05 Egyptian season"); build_caf_2004(); build_caf_2005(); build_caf_2006(); build_caf_2007(); build_afcon_2004(); build_uefa_2004(); build_uefa_2005(); build_uefa_2006(); build_uefa_2007(); build_copa_2004(); build_copa_2005(); build_copa_2006(); build_copa_2007(); build_league_cup_2004(); build_league_cup_2005(); build_league_cup_2006(); build_league_cup_2007(); build_fa_cup_2004(); build_fa_cup_2005(); build_fa_cup_2006(); build_fa_cup_2007(); build_cl_2004(); build_cl_2005(); build_cl_club_pages_2002("cl2005.json", "cl2004-", "2004/05", "champions-league-2004-05.html", SRC_2004); build_cl_club_pages_2002("cl2004.json", "cl2003-", "2003/04", "champions-league-2003-04.html", SRC_2003); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2003-04.json", "egyptian-premier-league-2003-04", "season-2003-04.html", "2003/04", "Zamalek &#183; 68 pts", "August 2003 &#8212; July 2004", "All results, dates, scorers and the final table from the RSSSF archive of the 2003/04 Egyptian season. Single source for this season. The table here reconciles exactly with the 182 results."); build_league_club_pages_2002("Egyptian Premier League", "eg2003-04.json", "eg2003-04.json", "egyptian-premier-league-2003-04.html", "Egyptian Premier League", None, "eg2003-", "2003/04", SRC_2003, "RSSSF archive of the 2003/04 Egyptian season"); build_la_liga_season("2003/04", "es2003-04.json", "la-liga-2003-04", "season-2003-04.html", "Valencia &#183; 77 pts", "30 August 2003 &#8212; 23 May 2004"); build_league_club_pages_2002("La Liga", "es2003-04.json", "es2003-04.json", "la-liga-2003-04.html", "La Liga", None, "es2003-", "2003/04", SRC_2003, "RSSSF archive of the 2003/04 Spanish season"); build_season_2006(); build_season_2007(); build_season_2008(); build_uefa_2010(); build_caf_2010(); build_league_cup_2010(); build_copa_2010(); build_fa_cup_2010(); build_cl_2010(); build_cl_club_pages_2002("cl2010.json", "cl2009-", "2009/10", "champions-league-2009-10.html", SRC_2009); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2009-10.json", "egyptian-premier-league-2009-10", "season-2009-10.html", "2009/10", "Al Ahly &#183; 65 pts", "6 August 2009 &#8212; 17 May 2010", "All 240 results, their dates and the final table from the RSSSF archive of the 2009/10 Egyptian season. Single source for this season, and it carries no goalscorers, so the match rows show scores only. The table reconciles exactly with the 240 results, with one match the source records as awarded: Al-Gouna against Ghazl Al-Mehalla in round 11 was originally 1&#8211;0 but awarded 0&#8211;2 because Gouna fielded a suspended player."); build_league_club_pages_2002("Egyptian Premier League", "eg2009-10.json", "eg2009-10.json", "egyptian-premier-league-2009-10.html", "Egyptian Premier League", None, "eg2009-", "2009/10", SRC_2009, "RSSSF archive of the 2009/10 Egyptian season"); build_la_liga_season("2009/10", "es2009-10.json", "la-liga-2009-10", "season-2009-10.html", "Barcelona &#183; 99 pts", "29 August 2009 &#8212; 16 May 2010"); build_league_club_pages_2002("La Liga", "es2009-10.json", "es2009-10.json", "la-liga-2009-10.html", "La Liga", None, "es2009-", "2009/10", SRC_2009, "RSSSF archive of the 2009/10 Spanish season"); build_season_2010(); build_pl_season("2009/10", "pl2010.json", "pl2010_table.json", "premier-league-2009-10", "season-2009-10.html", "15 August 2009", "9 May 2010", "Chelsea", extra_note=" Portsmouth’s row carries a nine-point deduction: their results give 28 points and the table prints 19."); build_pl_club_pages_2002("pl2010.json", "pl2010_table.json", "pl2010_personnel.json", "pl2010-", "2009/10", "premier-league-2009-10.html", SRC_2009); build_afcon_2010(); build_caf_2009(); build_uefa_2009(); build_copa_2009(); build_league_cup_2009(); build_fa_cup_2009(); build_cl_2009(); build_cl_club_pages_2002("cl2009.json", "cl2008-", "2008/09", "champions-league-2008-09.html", SRC_2008); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2008-09.json", "egyptian-premier-league-2008-09", "season-2008-09.html", "2008/09", "Al Ahly &#183; 63 pts, then 1&#8211;0 in the play-off", "8 August 2008 &#8212; 24 May 2009", "All 240 results, their dates and the final table from the RSSSF archive of the 2008/09 Egyptian season. Single source for this season, and it carries no goalscorers beyond the play-off, so the match rows show scores only. The table reconciles exactly with the 240 results. Al Ahly and Ismaily finished level on 63 points and the title was settled by a championship play-off on 24 May 2009, which Al Ahly won 1&#8211;0 with a fifth-minute goal from Fl&#225;vio Amado; the source prints that match after the final table rather than inside the 30 rounds, so it is not part of the 240."); build_league_club_pages_2002("Egyptian Premier League", "eg2008-09.json", "eg2008-09.json", "egyptian-premier-league-2008-09.html", "Egyptian Premier League", None, "eg2008-", "2008/09", SRC_2008, "RSSSF archive of the 2008/09 Egyptian season"); build_la_liga_season("2008/09", "es2008-09.json", "la-liga-2008-09", "season-2008-09.html", "Barcelona &#183; 87 pts", "30 August 2008 &#8212; 31 May 2009"); build_league_club_pages_2002("La Liga", "es2008-09.json", "es2008-09.json", "la-liga-2008-09.html", "La Liga", None, "es2008-", "2008/09", SRC_2008, "RSSSF archive of the 2008/09 Spanish season"); build_season_2009(); build_pl_season("2008/09", "pl2009.json", "pl2009_table.json", "premier-league-2008-09", "season-2008-09.html", "16 August 2008", "24 May 2009", "Manchester United"); build_pl_club_pages_2002("pl2009.json", "pl2009_table.json", "pl2009_personnel.json", "pl2009-", "2008/09", "premier-league-2008-09.html", SRC_2008); build_caf_2008(); build_uefa_2008(); build_copa_2008(); build_league_cup_2008(); build_fa_cup_2008(); build_cl_2008(); build_cl_club_pages_2002("cl2008.json", "cl2007-", "2007/08", "champions-league-2007-08.html", SRC_2007); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2007-08.json", "egyptian-premier-league-2007-08", "season-2007-08.html", "2007/08", "Al Ahly &#183; 70 pts", "13 August 2007 &#8212; 22 May 2008", "All 240 results, their dates and the final table from the RSSSF archive of the 2007/08 Egyptian season. Single source for this season, and it carries no goalscorers for this season, so the match rows show scores only. The table here reconciles exactly with the 240 results, including one match the source records as awarded: Al-Masry against Zamalek in round 8 was abandoned at 0-1 in the 85th minute and awarded 0-2 to Zamalek."); build_league_club_pages_2002("Egyptian Premier League", "eg2007-08.json", "eg2007-08.json", "egyptian-premier-league-2007-08.html", "Egyptian Premier League", None, "eg2007-", "2007/08", SRC_2007, "RSSSF archive of the 2007/08 Egyptian season"); build_la_liga_season("2007/08", "es2007-08.json", "la-liga-2007-08", "season-2007-08.html", "Real Madrid &#183; 85 pts", "25 August 2007 &#8212; 18 May 2008"); build_league_club_pages_2002("La Liga", "es2007-08.json", "es2007-08.json", "la-liga-2007-08.html", "La Liga", None, "es2007-", "2007/08", SRC_2007, "RSSSF archive of the 2007/08 Spanish season"); build_pl_season("2007/08", "pl2008.json", "pl2008_table.json", "premier-league-2007-08", "season-2007-08.html", "11 August 2007", "11 May 2008", "Manchester United"); build_pl_club_pages_2002("pl2008.json", "pl2008_table.json", "pl2008_personnel.json", "pl2008-", "2007/08", "premier-league-2007-08.html", SRC_2007); build_cl_2007(); build_cl_club_pages_2002("cl2007.json", "cl2006-", "2006/07", "champions-league-2006-07.html", SRC_2006); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2006-07.json", "egyptian-premier-league-2006-07", "season-2006-07.html", "2006/07", "Al Ahly &#183; 73 pts", "August 2006 &#8212; May 2007", "All results, dates, scorers and the final table from the RSSSF archive of the 2006/07 Egyptian season. Single source for this season. The table here reconciles exactly with the 240 results."); build_league_club_pages_2002("Egyptian Premier League", "eg2006-07.json", "eg2006-07.json", "egyptian-premier-league-2006-07.html", "Egyptian Premier League", None, "eg2006-", "2006/07", SRC_2006, "RSSSF archive of the 2006/07 Egyptian season"); build_la_liga_season("2006/07", "es2006-07.json", "la-liga-2006-07", "season-2006-07.html", "Real Madrid &#183; 76 pts", "26 August 2006 &#8212; 17 June 2007"); build_league_club_pages_2002("La Liga", "es2006-07.json", "es2006-07.json", "la-liga-2006-07.html", "La Liga", None, "es2006-", "2006/07", SRC_2006, "RSSSF archive of the 2006/07 Spanish season"); build_pl_season("2006/07", "pl2007.json", "pl2007_table.json", "premier-league-2006-07", "season-2006-07.html", "19 August 2006", "13 May 2007", "Manchester United"); build_pl_club_pages_2002("pl2007.json", "pl2007_table.json", "pl2007_personnel.json", "pl2007-", "2006/07", "premier-league-2006-07.html", SRC_2006); build_cl_2006(); build_cl_club_pages_2002("cl2006.json", "cl2005-", "2005/06", "champions-league-2005-06.html", SRC_2005); build_la_liga_season("2005/06", "es2005-06.json", "la-liga-2005-06", "season-2005-06.html", "Barcelona &#183; 82 pts", "27 August 2005 &#8212; 20 May 2006"); build_league_club_pages_2002("La Liga", "es2005-06.json", "es2005-06.json", "la-liga-2005-06.html", "La Liga", None, "es2005-", "2005/06", SRC_2005, "RSSSF archive of the 2005/06 Spanish season"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2005-06.json", "egyptian-premier-league-2005-06", "season-2005-06.html", "2005/06", "Al Ahly &#183; 72 pts", "September 2005 &#8212; May 2006", "All results, dates, scorers and the final table from the RSSSF archive of the 2005/06 Egyptian season. Single source for this season. The table here reconciles exactly with the 182 results."); build_league_club_pages_2002("Egyptian Premier League", "eg2005-06.json", "eg2005-06.json", "egyptian-premier-league-2005-06.html", "Egyptian Premier League", None, "eg2005-", "2005/06", SRC_2005, "RSSSF archive of the 2005/06 Egyptian season"); build_pl_season("2005/06", "pl2006.json", "pl2006_table.json", "premier-league-2005-06", "season-2005-06.html", "13 August 2005", "7 May 2006", "Chelsea"); build_pl_club_pages_2002("pl2006.json", "pl2006_table.json", "pl2006_personnel.json", "pl2006-", "2005/06", "premier-league-2005-06.html", SRC_2005); build_season_2004(); build_pl_season("2003/04", "pl2003.json", "pl2003_table.json", "premier-league-2003-04", "season-2003-04.html", "16 August 2003", "15 May 2004", "Arsenal"); build_pl_club_pages_2002("pl2003.json", "pl2003_table.json", "pl2003_personnel.json", "pl2003-", "2003/04", "premier-league-2003-04.html", SRC_2003); build_afcon_qual_2004(); build_afcon_qual_2006(); build_afcon_qual_2008(); build_afcon_2008(); build_caf_2003(); build_uefa_2003(); build_copa_2003(); build_league_cup_2003(); build_fa_cup_2003(); build_cl_club_pages_2002(); build_cl_club_pages_2002("cl2003.json", "cl2002-", "2002/03", "champions-league-2002-03.html", SRC_2002); build_league_club_pages_2002("La Liga", "es2001-02.json", "es2001-02_table.json", "la-liga-2001-02.html", "La Liga", None, "es2001-"); build_league_club_pages_2002("Egyptian Premier League", "eg2002-03.json", "eg2002-03.json", "egyptian-premier-league-2002-03.html", "Egyptian Premier League", None, "eg2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Egyptian season"); build_league_club_pages_2002("Egyptian Premier League", "eg2001-02.json", "eg2001-02.json", "egyptian-premier-league-2001-02.html", "Egyptian Premier League", None, "eg2001-"); build_pl_season("2001/02", "pl2001.json", "pl2001_table.json", "premier-league-2001-02", "season-2001-02.html", "18 August 2001", "11 May 2002", "Arsenal"); build_season_2002(); build_season_2003(); build_pl_season("2002/03", "pl2002.json", "pl2002_table.json", "premier-league-2002-03", "season-2002-03.html", "17 August 2002", "11 May 2003", "Manchester United"); build_la_liga_season("2002/03", "es2002-03.json", "la-liga-2002-03", "season-2002-03.html", "Real Madrid &#183; 78 pts", "31 August 2002 &#8212; 22 June 2003"); build_league_club_pages_2002("La Liga", "es2002-03.json", "es2002-03.json", "la-liga-2002-03.html", "La Liga", None, "es2002-", "2002/03", SRC_2002, "RSSSF archive of the 2002/03 Spanish season"); build_la_liga_season("2001/02", "es2001-02.json", "la-liga-2001-02", "season-2001-02.html", "Valencia &#183; 75 pts", "25 August 2001 &#8212; 12 May 2002"); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2002-03.json", "egyptian-premier-league-2002-03", "season-2002-03.html", "2002/03", "Zamalek &#183; 67 pts", "September 2002 &#8212; May 2003", "All results, dates, scorers and the final table from the RSSSF archive of the 2002/03 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_league_season("Egyptian<br>Premier League", "Domestic &#183; Egypt", "eg2001-02.json", "egyptian-premier-league-2001-02", "season-2001-02.html", "2001/02", "Ismaily &#183; 66 pts", "21 September 2001 &#8212; May 2002", "All results, dates, scorers and the final table from the RSSSF archive of the 2001/02 Egyptian season. Single source so far for this season. The table here reconciles exactly with the 182 results."); build_cup_season("egcup2002.json", "egypt-cup-2001-02", "season-2001-02.html", "2001/02", "Egypt<br>Cup", "Domestic &#183; Egypt", "Zamalek won the cup in Cairo", "Cairo Stadium &#183; 16 June 2002", "Abdulhalim Ali 61&#8242;", "Zamalek won the 2002 final 1&#8211;0 against Baladia Mahala, Abdulhalim Ali scoring just after the hour. They had come through a 3&#8211;3 aggregate with Sohag in the second round and beaten Ghazl Mahala over two legs in the semi-final, a goalless first leg then 2&#8211;1 away.", "Every tie from the first round to the final, both legs and the aggregate, with scorers where the source gives them. Not carried: lineups, attendances except the final, and video.", "Every result and date from the RSSSF archive of the 2001/02 Egyptian season. Single source.")
     print("built:", sorted(os.listdir(OUT)))

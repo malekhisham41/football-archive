@@ -1,0 +1,839 @@
+{
+ "rounds": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Feb 18 and Mar 2",
+   "ties": [
+    {
+     "h": "ASFA Yennenga",
+     "hc": "BFa",
+     "a": "ASO Chlef",
+     "ac": "Alg",
+     "l1": "0-0",
+     "l2": "1-4",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Foullah Edifice",
+     "hc": "Chd",
+     "a": "JSM Béjaïa",
+     "ac": "Alg",
+     "l1": "0-0",
+     "l2": "1-3",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Young Africans",
+     "hc": "Tan",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Brikama United",
+     "hc": "Gam",
+     "a": "US Ouakam",
+     "ac": "Sen",
+     "l1": "0-1",
+     "l2": "1-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ports Authority",
+     "hc": "SLe",
+     "a": "Horoya AC",
+     "ac": "Gui",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Tusker",
+     "hc": "Ken",
+     "a": "APR",
+     "ac": "Rwa",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Coin Nord (Mitsamiouli)",
+     "hc": "Com",
+     "a": "Ethiopian Coffee",
+     "ac": "Eth",
+     "l1": "2-0",
+     "l2": "1-4",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASGNN (Niamey)",
+     "hc": "Ngr",
+     "a": "Tonnerre",
+     "ac": "Ben",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "URA (Kampala)",
+     "hc": "Uga",
+     "a": "LCS",
+     "ac": "Les",
+     "l1": "3-0",
+     "l2": "0-0",
+     "agg": "3-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Green Mamba",
+     "hc": "Swa",
+     "a": "FC Platinum",
+     "ac": "Zim",
+     "l1": "2-4",
+     "l2": "0-4",
+     "agg": "2-8",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Orlando Pirates",
+     "hc": "SAf",
+     "a": "Recreativo do Libolo",
+     "ac": "Ang",
+     "l1": "1-3",
+     "l2": "1-1",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "DFC 8ième Arrondissement",
+     "hc": "CAf",
+     "a": "Les Astres (Douala)",
+     "ac": "Cmr",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "won on away goals",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Missile",
+     "hc": "Gab",
+     "a": "Africa Sports",
+     "ac": "IvC",
+     "l1": "3-2",
+     "l2": "0-2",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "CD Elá Nguema",
+     "hc": "EqG",
+     "a": "Dolphins (Port Harcourt)",
+     "ac": "Nga",
+     "l1": "0-3",
+     "l2": "0-3",
+     "agg": "0-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "LISCR",
+     "hc": "Lbr",
+     "a": "Berekum Chelsea",
+     "ac": "Gha",
+     "l1": "0-2",
+     "l2": "0-3",
+     "agg": "0-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Japan Actuel's FC",
+     "hc": "Mad",
+     "a": "Power Dynamos",
+     "ac": "Zam",
+     "l1": "1-5",
+     "l2": "0-3",
+     "agg": "1-8",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AFAD (Djékanou)",
+     "hc": "IvC",
+     "a": "Diables Noirs",
+     "ac": "CoB",
+     "l1": "1-0",
+     "l2": "1-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mafunzo",
+     "hc": "Zan",
+     "a": "Liga Muçulmana",
+     "ac": "Moz",
+     "l1": "0-2",
+     "l2": "0-3",
+     "agg": "0-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Vita Club",
+     "hc": "CoK",
+     "a": "Athlético Olympic",
+     "ac": "Bdi",
+     "l1": "5-0",
+     "l2": "1-4",
+     "agg": "6-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "meta": "Mar 23 and Apr 7",
+   "ties": [
+    {
+     "h": "JSM Béjaïa",
+     "hc": "Alg",
+     "a": "AFAD (Djékanou)",
+     "ac": "IvC",
+     "l1": "1-2",
+     "l2": "0-3",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASO Chlef",
+     "hc": "Alg",
+     "a": "AS Vita Club",
+     "ac": "CoK",
+     "l1": "0-0",
+     "l2": "3-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "DFC 8ième Arrondissement",
+     "hc": "CAf",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "0-3",
+     "l2": "1-5",
+     "agg": "1-8",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "APR",
+     "hc": "Rwa",
+     "a": "Etoile du Sahel",
+     "ac": "Tun",
+     "l1": "0-0",
+     "l2": "2-3",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Brikama United",
+     "hc": "Gam",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "1-1",
+     "l2": "1-3",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Platinum",
+     "hc": "Zim",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "2-2",
+     "l2": "0-3",
+     "agg": "2-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "URA (Kampala)",
+     "hc": "Uga",
+     "a": "Djoliba AC",
+     "ac": "Mli",
+     "l1": "0-2",
+     "l2": "0-2",
+     "agg": "",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Liga Muçulmana",
+     "hc": "Moz",
+     "a": "Dynamos",
+     "ac": "Zim",
+     "l1": "2-2",
+     "l2": "0-1",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Power Dynamos",
+     "hc": "Zam",
+     "a": "TP Mazembe",
+     "ac": "CoK",
+     "l1": "1-1",
+     "l2": "0-6",
+     "agg": "1-7",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "Africa Sports",
+     "ac": "IvC",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "won on away goals",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Horoya AC",
+     "hc": "Gui",
+     "a": "MAS Fès",
+     "ac": "Mor",
+     "l1": "1-1",
+     "l2": "0-3",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ethiopian Coffee",
+     "hc": "Eth",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "0-0",
+     "l2": "0-3",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Recreativo do Libolo",
+     "hc": "Ang",
+     "a": "Sunshine Stars (Akure)",
+     "ac": "Nga",
+     "l1": "4-1",
+     "l2": "0-3",
+     "agg": "4-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Dolphins (Port Harcourt)",
+     "hc": "Nga",
+     "a": "Cotonsport (Garoua)",
+     "ac": "Cmr",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Berekum Chelsea",
+     "hc": "Gha",
+     "a": "Raja Casablanca",
+     "ac": "Mor",
+     "l1": "5-0",
+     "l2": "0-3",
+     "agg": "5-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Tonnerre",
+     "hc": "Ben",
+     "a": "Stade Malien (Bamako)",
+     "ac": "Mli",
+     "l1": "0-0",
+     "l2": "2-5",
+     "agg": "2-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Second Round",
+   "meta": "Apr 28 and May 12",
+   "ties": [
+    {
+     "h": "Etoile du Sahel",
+     "hc": "Tun",
+     "a": "AFAD (Djékanou)",
+     "ac": "IvC",
+     "l1": "4-1",
+     "l2": "0-1",
+     "agg": "4-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "MAS Fès",
+     "hc": "Mor",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "0-2",
+     "l2": "0-2",
+     "agg": "0-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Djoliba AC",
+     "hc": "Mli",
+     "a": "Sunshine Stars (Akure)",
+     "ac": "Nga",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Espérance (Tunis)",
+     "hc": "Tun",
+     "a": "Dynamos",
+     "ac": "Zim",
+     "l1": "6-0",
+     "l2": "1-1",
+     "agg": "7-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Hilal (Omdurman)",
+     "hc": "Sud",
+     "a": "ASO Chlef",
+     "ac": "Alg",
+     "l1": "1-1",
+     "l2": "1-1",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "TP Mazembe",
+     "hc": "CoK",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Berekum Chelsea",
+     "hc": "Gha",
+     "a": "Cotonsport (Garoua)",
+     "ac": "Cmr",
+     "l1": "0-0",
+     "l2": "2-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Malien (Bamako)",
+     "hc": "Mli",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "meta": "Oct 6 and 21",
+   "ties": [
+    {
+     "h": "Sunshine Stars (Akure)",
+     "hc": "Nga",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "3-3",
+     "l2": "0-1",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "TP Mazembe",
+     "hc": "CoK",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "0-0",
+     "l2": "0-1",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "meta": "Nov 4 and 17",
+   "ties": [
+    {
+     "h": "Al-Ahly (Cairo)",
+     "hc": "Egy",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "1-1",
+     "l2": "2-1",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Espérance (Tunis)",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 3,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "Sunshine Stars (Akure)",
+     "p": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 4,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "ASO Chlef",
+     "p": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "gf": 4,
+     "ga": 7,
+     "pts": 3
+    }
+   ],
+   "matches": [
+    {
+     "date": "7 Jul",
+     "h": "ASO Chlef-Etoile du Sahel",
+     "a": "",
+     "hs": 0,
+     "as_": 1,
+     "unresolved": true
+    },
+    {
+     "date": "8 Jul",
+     "h": "Sunshine Stars (Akure)",
+     "a": "Espérance (Tunis)",
+     "hs": 0,
+     "as_": 2
+    },
+    {
+     "date": "20 Jul",
+     "h": "Espérance (Tunis)",
+     "a": "ASO Chlef",
+     "hs": 3,
+     "as_": 2
+    },
+    {
+     "date": "21 Jul",
+     "h": "Etoile du Sahel-Sunshine Stars",
+     "a": "",
+     "hs": 0,
+     "as_": 0,
+     "unresolved": true
+    },
+    {
+     "date": "5 Aug",
+     "h": "Sunshine Stars (Akure)",
+     "a": "ASO Chlef",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "5 Aug",
+     "h": "Espérance-Etoile du Sahel",
+     "a": "",
+     "hs": 1,
+     "as_": 0,
+     "unresolved": true
+    },
+    {
+     "date": "17 Aug",
+     "h": "ASO Chlef",
+     "a": "Sunshine Stars (Akure)",
+     "hs": 1,
+     "as_": 2
+    },
+    {
+     "date": "18 Aug",
+     "h": "Etoile du Sahel-Espérance",
+     "a": "",
+     "hs": 0,
+     "as_": 2,
+     "unresolved": true
+    },
+    {
+     "date": "2 Sep",
+     "h": "Espérance (Tunis)",
+     "a": "Sunshine Stars (Akure)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "14 Sep",
+     "h": "ASO Chlef",
+     "a": "Espérance (Tunis)",
+     "hs": 1,
+     "as_": 0
+    }
+   ],
+   "meta": ""
+  },
+  {
+   "name": "B",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Al-Ahly (Cairo)",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 6,
+     "pts": 11
+    },
+    {
+     "pos": 2,
+     "team": "TP Mazembe (Lubumbashi)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Berekum Chelsea",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 9,
+     "ga": 10,
+     "pts": 9
+    },
+    {
+     "pos": 4,
+     "team": "Zamalek (Cairo)",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 5,
+     "ga": 10,
+     "pts": 2
+    }
+   ],
+   "matches": [
+    {
+     "date": "7 Jul",
+     "h": "Berekum Chelsea",
+     "a": "Zamalek (Cairo)",
+     "hs": 3,
+     "as_": 2
+    },
+    {
+     "date": "8 Jul",
+     "h": "Al-Ahly (Cairo)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hs": 2,
+     "as_": 1
+    },
+    {
+     "date": "22 Jul",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Berekum Chelsea",
+     "hs": 2,
+     "as_": 2
+    },
+    {
+     "date": "22 Jul",
+     "h": "Zamalek (Cairo)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "4 Aug",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Zamalek (Cairo)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "4 Aug",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Berekum Chelsea",
+     "hs": 4,
+     "as_": 1
+    },
+    {
+     "date": "19 Aug",
+     "h": "Berekum Chelsea",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "19 Aug",
+     "h": "Zamalek (Cairo)",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hs": 1,
+     "as_": 2
+    },
+    {
+     "date": "1 Sep",
+     "h": "Zamalek (Cairo)",
+     "a": "Berekum Chelsea",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "2 Sep",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "16 Sep",
+     "h": "Berekum Chelsea",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "16 Sep",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Zamalek (Cairo)",
+     "hs": 1,
+     "as_": 1
+    }
+   ],
+   "meta": ""
+  }
+ ]
+}

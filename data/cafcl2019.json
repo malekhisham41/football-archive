@@ -1,0 +1,1157 @@
+{
+ "rounds": [
+  {
+   "name": "First Round",
+   "meta": "Nov 27 and Dec 4",
+   "ties": [
+    {
+     "h": "AS Ali Sabieh/Djib. Tél.",
+     "hc": "Dji",
+     "a": "Jimma Aba Jifar",
+     "ac": "Eth",
+     "l1": "1-3",
+     "l2": "2-2",
+     "agg": "3-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS SONIDEP (Niamey)",
+     "hc": "Ngr",
+     "a": "Zesco United (Ndola)",
+     "ac": "Zam",
+     "l1": "1-2",
+     "l2": "0-3",
+     "agg": "1-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASFB (Bobo-Dioulasso)",
+     "hc": "BuF",
+     "a": "Cotonsport (Garoua)",
+     "ac": "Cmr",
+     "l1": "3-1",
+     "l2": "1-3",
+     "agg": "4-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Nasr (Benghazi)",
+     "hc": "Lby",
+     "a": "Al-Hilal (Wau)",
+     "ac": "SSu",
+     "l1": "5-1",
+     "l2": "4-2",
+     "agg": "9-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASC Jaraaf (Dakar)",
+     "hc": "Sen",
+     "a": "US Koroki (Tchamba)",
+     "ac": "Tog",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Township Rollers",
+     "hc": "Bot",
+     "a": "Bantu United",
+     "ac": "Les",
+     "l1": "1-1",
+     "l2": "1-1",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Volcan Club (Moroni)",
+     "hc": "Com",
+     "a": "African Stars (Windhoek)",
+     "ac": "Nam",
+     "l1": "0-0",
+     "l2": "1-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "SCAF Tocages (Bangui)",
+     "hc": "CAf",
+     "a": "Stade Malien (Bamako)",
+     "ac": "Mli",
+     "l1": "0-1",
+     "l2": "0-4",
+     "agg": "0-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "CS Constantine",
+     "hc": "Alg",
+     "a": "GAMTEL",
+     "ac": "Gam",
+     "l1": "0-0",
+     "l2": "1-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Hilal (Omdurman)",
+     "hc": "Sud",
+     "a": "JKU SC",
+     "ac": "Zan",
+     "l1": "4-0",
+     "l2": "2-0",
+     "agg": "6-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "JS Saoura",
+     "hc": "Alg",
+     "a": "SC Gagnoa",
+     "ac": "IvC",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "IR Tanger",
+     "hc": "Mor",
+     "a": "Elect-Sport (N'Djaména)",
+     "ac": "Chd",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Simba SC (Dar-es-Salaam)",
+     "hc": "Tan",
+     "a": "Mbabane Swallows",
+     "ac": "Swa",
+     "l1": "4-1",
+     "l2": "4-0",
+     "agg": "8-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "APR",
+     "hc": "Rwa",
+     "a": "Club Africain (Tunis)",
+     "ac": "Tun",
+     "l1": "0-0",
+     "l2": "1-3",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Horoya AC (Conakry)",
+     "hc": "Gui",
+     "a": "Barrack Yg. Controllers",
+     "ac": "Lbr",
+     "l1": "1-0",
+     "l2": "1-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "CNaPS Sport",
+     "hc": "Mad",
+     "a": "FC Platinum (Zvishavane)",
+     "ac": "Zim",
+     "l1": "1-1",
+     "l2": "0-1",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Le Messager Ngozi",
+     "hc": "Bdi",
+     "a": "Ismaily",
+     "ac": "Egy",
+     "l1": "0-1",
+     "l2": "1-2",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "UD Songo",
+     "hc": "Moz",
+     "a": "Nkana FC (Kitwe)",
+     "ac": "Zam",
+     "l1": "1-2",
+     "l2": "0-1",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Leones Vegetarianos",
+     "hc": "EqG",
+     "a": "Mamelodi Sundowns",
+     "ac": "SAf",
+     "l1": "0-2",
+     "l2": "1-5",
+     "agg": "1-7",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "UMS de Loum",
+     "hc": "Cam",
+     "a": "Lobi Stars (Makurdi)",
+     "ac": "Nga",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Primeiro de Agosto",
+     "hc": "Ang",
+     "a": "AS Otohô",
+     "ac": "CoB",
+     "l1": "4-2",
+     "l2": "0-2",
+     "agg": "4-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASEC Mimosas (Abidjan)",
+     "hc": "IvC",
+     "a": "Mangasport (Moanda)",
+     "ac": "Gab",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Gor Mahia (Nairobi)",
+     "hc": "Ken",
+     "a": "Nyasa Big Bullets",
+     "ac": "Mlw",
+     "l1": "1-0",
+     "l2": "0-1",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "FC Nouadhibou",
+     "hc": "Mtn",
+     "a": "Al-Ahli (Benghazi)",
+     "ac": "Lby",
+     "l1": "2-1",
+     "l2": "0-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Merreikh (Omdurman)",
+     "hc": "Sud",
+     "a": "Vipers (Wakiso)",
+     "ac": "Uga",
+     "l1": "2-1",
+     "l2": "0-1",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Orlando Pirates",
+     "hc": "Saf",
+     "a": "Lightstars",
+     "ac": "Sey",
+     "l1": "5-1",
+     "l2": "3-1",
+     "agg": "8-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Second Round",
+   "meta": "Dec 14 and 22",
+   "ties": [
+    {
+     "h": "CS Constantine",
+     "hc": "Alg",
+     "a": "Vipers (Wakiso)",
+     "ac": "Uga",
+     "l1": "1-0",
+     "l2": "2-0",
+     "agg": "3-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Ahly (Cairo)",
+     "hc": "Egy",
+     "a": "Jimma Aba Jifar",
+     "ac": "Eth",
+     "l1": "2-0",
+     "l2": "0-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Nasr (Benghazi)",
+     "hc": "Lby",
+     "a": "Horoya AC (Conakry)",
+     "ac": "Gui",
+     "l1": "3-0",
+     "l2": "2-6",
+     "agg": "5-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Orlando Pirates",
+     "hc": "Saf",
+     "a": "African Stars (Windhoek)",
+     "ac": "Nam",
+     "l1": "0-0",
+     "l2": "1-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "WAC Casablanca",
+     "hc": "Mor",
+     "a": "ASC Jaraaf (Dakar)",
+     "ac": "Sen",
+     "l1": "2-0",
+     "l2": "1-3",
+     "agg": "3-3",
+     "note": "won on away goals",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Nkana FC (Kitwe)",
+     "hc": "Zam",
+     "a": "Simba SC (Dar-es-Salaam)",
+     "ac": "Tan",
+     "l1": "2-1",
+     "l2": "1-3",
+     "agg": "3-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "JS Saoura",
+     "hc": "Alg",
+     "a": "IR Tanger",
+     "ac": "Mor",
+     "l1": "2-0",
+     "l2": "0-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Malien (Bamako)",
+     "hc": "Mli",
+     "a": "ASEC Mimosas (Abidjan)",
+     "ac": "IvC",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Gor Mahia (Nairobi)",
+     "hc": "Ken",
+     "a": "Lobi Stars (Makurdi)",
+     "ac": "Nga",
+     "l1": "3-1",
+     "l2": "0-2",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "TP Mazembe (Lubumbashi)",
+     "hc": "CoK",
+     "a": "Zesco United (Ndola)",
+     "ac": "Zam",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Otohô",
+     "hc": "CoB",
+     "a": "FC Platinum (Zvishavane)",
+     "ac": "Zim",
+     "l1": "1-1",
+     "l2": "0-0",
+     "agg": "1-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Ahli (Benghazi)",
+     "hc": "Lby",
+     "a": "Mamelodi Sundowns",
+     "ac": "SAf",
+     "l1": "0-0",
+     "l2": "0-4",
+     "agg": "0-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Ismaily",
+     "hc": "Egy",
+     "a": "Cotonsport (Garoua)",
+     "ac": "Cmr",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Vita Club (Kinshasa)",
+     "hc": "CoK",
+     "a": "Bantu United",
+     "ac": "Les",
+     "l1": "4-1",
+     "l2": "1-1",
+     "agg": "5-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Club Africain (Tunis)",
+     "hc": "Tun",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "3-1",
+     "l2": "0-1",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Quarter-Finals",
+   "meta": "Apr 6 and 13",
+   "ties": [
+    {
+     "h": "CS Constantine",
+     "hc": "Alg",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "2-3",
+     "l2": "1-3",
+     "agg": "3-6",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mamelodi Sundowns",
+     "hc": "SAf",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "5-0",
+     "l2": "0-1",
+     "agg": "5-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Horoya AC (Conakry)",
+     "hc": "Gui",
+     "a": "WAC Casablanca",
+     "ac": "Mor",
+     "l1": "0-0",
+     "l2": "0-5",
+     "agg": "0-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Simba SC (Dar-es-Salaam)",
+     "hc": "Tan",
+     "a": "TP Mazembe (Lubumbashi)",
+     "ac": "CoK",
+     "l1": "0-0",
+     "l2": "1-4",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "meta": "Apr 26 and May 4",
+   "ties": [
+    {
+     "h": "WAC Casablanca",
+     "hc": "Mor",
+     "a": "Mamelodi Sundowns",
+     "ac": "SAf",
+     "l1": "2-1",
+     "l2": "0-0",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Espérance (Tunis)",
+     "hc": "Tun",
+     "a": "TP Mazembe (Lubumbashi)",
+     "ac": "CoK",
+     "l1": "1-0",
+     "l2": "0-0",
+     "agg": "1-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "meta": "May 24 and 31",
+   "ties": [
+    {
+     "h": "WAC Casablanca",
+     "hc": "Mor",
+     "a": "Espérance (Tunis)",
+     "ac": "Tun",
+     "l1": "1-1",
+     "l2": "1-4",
+     "agg": "",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ],
+   "venue": "the 2nd leg was to be replayed; on Jul 31, after appeals by both Espérance and"
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "table": [
+    {
+     "pos": 1,
+     "team": "WAC Casablanca",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "pos": 2,
+     "team": "Mamelodi Sundowns (Pretoria)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 5,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Lobi Stars (Makurdi)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 6,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "ASEC Mimosas (Abidjan)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 10,
+     "pts": 7
+    }
+   ],
+   "matches": [
+    {
+     "date": "11 Jan",
+     "h": "Lobi Stars (Makurdi)",
+     "a": "Mamelodi Sundowns (Pretoria)",
+     "hs": 2,
+     "as_": 1
+    },
+    {
+     "date": "11 Jan",
+     "h": "WAC Casablanca",
+     "a": "ASEC Mimosas (Abidjan)",
+     "hs": 5,
+     "as_": 2
+    },
+    {
+     "date": "19 Jan",
+     "h": "ASEC Mimosas (Abidjan)",
+     "a": "Lobi Stars (Makurdi)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "19 Jan",
+     "h": "Mamelodi Sundowns (Pretoria)",
+     "a": "WAC Casablanca",
+     "hs": 2,
+     "as_": 1
+    },
+    {
+     "date": "1 Feb",
+     "h": "Mamelodi Sundowns (Pretoria)",
+     "a": "ASEC Mimosas (Abidjan)",
+     "hs": 3,
+     "as_": 1
+    },
+    {
+     "date": "2 Feb",
+     "h": "Lobi Stars (Makurdi)",
+     "a": "WAC Casablanca",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "12 Feb",
+     "h": "ASEC Mimosas (Abidjan)",
+     "a": "Mamelodi Sundowns (Pretoria)",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "WAC Casablanca",
+     "a": "Lobi Stars (Makurdi)",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "9 Mar",
+     "h": "ASEC Mimosas (Abidjan)",
+     "a": "WAC Casablanca",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "9 Mar",
+     "h": "Mamelodi Sundowns (Pretoria)",
+     "a": "Lobi Stars (Makurdi)",
+     "hs": 3,
+     "as_": 0
+    },
+    {
+     "date": "16 Mar",
+     "h": "Lobi Stars (Makurdi)",
+     "a": "ASEC Mimosas (Abidjan)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "16 Mar",
+     "h": "WAC Casablanca",
+     "a": "Mamelodi Sundowns (Pretoria)",
+     "hs": 1,
+     "as_": 0
+    }
+   ],
+   "meta": ""
+  },
+  {
+   "name": "B",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Espérance (Tunis)",
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 9,
+     "ga": 2,
+     "pts": 14
+    },
+    {
+     "pos": 2,
+     "team": "Horoya AC (Conakry)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 7,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Orlando Pirates (Johannesburg)",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 6,
+     "ga": 6,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "team": "FC Platinum (Zvishavane)",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 3,
+     "ga": 9,
+     "pts": 2
+    }
+   ],
+   "matches": [
+    {
+     "date": "11 Jan",
+     "h": "Horoya AC (Conakry)",
+     "a": "Espérance (Tunis)",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "12 Jan",
+     "h": "FC Platinum (Zvishavane)",
+     "a": "Orlando Pirates (Johannesburg)",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "18 Jan",
+     "h": "Espérance (Tunis)",
+     "a": "FC Platinum (Zvishavane)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "18 Jan",
+     "h": "Orlando Pirates (Johannesburg)",
+     "a": "Horoya AC (Conakry)",
+     "hs": 3,
+     "as_": 0
+    },
+    {
+     "date": "2 Feb",
+     "h": "FC Platinum (Zvishavane)",
+     "a": "Horoya AC (Conakry)",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "2 Feb",
+     "h": "Orlando Pirates (Johannesburg)",
+     "a": "Espérance (Tunis)",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "Espérance (Tunis)",
+     "a": "Orlando Pirates (Johannesburg)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "Horoya AC (Conakry)",
+     "a": "FC Platinum (Zvishavane)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "8 Mar",
+     "h": "Espérance (Tunis)",
+     "a": "Horoya AC (Conakry)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "8 Mar",
+     "h": "Orlando Pirates (Johannesburg)",
+     "a": "FC Platinum (Zvishavane)",
+     "hs": 2,
+     "as_": 2
+    },
+    {
+     "date": "16 Mar",
+     "h": "FC Platinum (Zvishavane)",
+     "a": "Espérance (Tunis)",
+     "hs": 1,
+     "as_": 2
+    },
+    {
+     "date": "16 Mar",
+     "h": "Horoya AC (Conakry)",
+     "a": "Orlando Pirates (Johannesburg)",
+     "hs": 2,
+     "as_": 1
+    }
+   ],
+   "meta": ""
+  },
+  {
+   "name": "C",
+   "table": [
+    {
+     "pos": 1,
+     "team": "TP Mazembe (Lubumbashi)",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 13,
+     "ga": 4,
+     "pts": 11
+    },
+    {
+     "pos": 2,
+     "team": "CS Constantine",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Club Africain",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 5,
+     "ga": 9,
+     "pts": 10
+    },
+    {
+     "pos": 4,
+     "team": "Ismaily",
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 4,
+     "ga": 11,
+     "pts": 2
+    }
+   ],
+   "matches": [
+    {
+     "date": "11 Jan",
+     "h": "Club Africain",
+     "a": "CS Constantine",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "12 Jan",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Ismaily",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "18 Jan",
+     "h": "Ismaily",
+     "a": "Club Africain",
+     "hs": 0,
+     "as_": 3
+    },
+    {
+     "date": "19 Jan",
+     "h": "CS Constantine",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hs": 3,
+     "as_": 0
+    },
+    {
+     "date": "2 Feb",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "Club Africain",
+     "hs": 8,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "Club Africain",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "Ismaily",
+     "a": "CS Constantine",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "2 Mar",
+     "h": "CS Constantine",
+     "a": "Ismaily",
+     "hs": 3,
+     "as_": 2
+    },
+    {
+     "date": "8 Mar",
+     "h": "CS Constantine",
+     "a": "Club Africain",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "8 Mar",
+     "h": "Ismaily",
+     "a": "TP Mazembe (Lubumbashi)",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "16 Mar",
+     "h": "TP Mazembe (Lubumbashi)",
+     "a": "CS Constantine",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "16 Mar",
+     "h": "Club Africain",
+     "a": "Ismaily",
+     "hs": 1,
+     "as_": 0
+    }
+   ],
+   "meta": ""
+  },
+  {
+   "name": "D",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Al-Ahly (Cairo)",
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 3,
+     "pts": 10
+    },
+    {
+     "pos": 2,
+     "team": "Simba SC (Dar-es-Salaam)",
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 13,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "JS Saoura",
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 9,
+     "pts": 8
+    },
+    {
+     "pos": 4,
+     "team": "AS Vita Club (Kinshasa)",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 9,
+     "ga": 7,
+     "pts": 7
+    }
+   ],
+   "matches": [
+    {
+     "date": "12 Jan",
+     "h": "Simba SC (Dar-es-Salaam)",
+     "a": "JS Saoura",
+     "hs": 3,
+     "as_": 0
+    },
+    {
+     "date": "12 Jan",
+     "h": "Al-Ahly (Cairo)",
+     "a": "AS Vita Club (Kinshasa)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "18 Jan",
+     "h": "JS Saoura",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "19 Jan",
+     "h": "AS Vita Club (Kinshasa)",
+     "a": "Simba SC (Dar-es-Salaam)",
+     "hs": 5,
+     "as_": 0
+    },
+    {
+     "date": "2 Feb",
+     "h": "AS Vita Club (Kinshasa)",
+     "a": "JS Saoura",
+     "hs": 2,
+     "as_": 2
+    },
+    {
+     "date": "2 Feb",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Simba SC (Dar-es-Salaam)",
+     "hs": 5,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "Simba SC (Dar-es-Salaam)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "12 Feb",
+     "h": "JS Saoura",
+     "a": "AS Vita Club (Kinshasa)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "9 Mar",
+     "h": "AS Vita Club (Kinshasa)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "9 Mar",
+     "h": "JS Saoura",
+     "a": "Simba SC (Dar-es-Salaam)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "16 Mar",
+     "h": "Al-Ahly (Cairo)",
+     "a": "JS Saoura",
+     "hs": 3,
+     "as_": 0
+    },
+    {
+     "date": "16 Mar",
+     "h": "Simba SC (Dar-es-Salaam)",
+     "a": "AS Vita Club (Kinshasa)",
+     "hs": 2,
+     "as_": 1
+    }
+   ],
+   "meta": ""
+  }
+ ]
+}

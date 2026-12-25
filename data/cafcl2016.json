@@ -1,0 +1,851 @@
+{
+ "rounds": [
+  {
+   "name": "Preliminary Round",
+   "meta": "Feb 12 and 27",
+   "ties": [
+    {
+     "h": "OC Khouribga",
+     "hc": "Mor",
+     "a": "GAMTEL",
+     "ac": "Gam",
+     "l1": "2-1",
+     "l2": "2-1",
+     "agg": "4-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Vipers SC (Wakiso)",
+     "hc": "Uga",
+     "a": "Enyimba (Aba)",
+     "ac": "Nga",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Gor Mahia (Nairobi)",
+     "hc": "Ken",
+     "a": "CNaPS Sport",
+     "ac": "Mad",
+     "l1": "1-2",
+     "l2": "0-1",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cercle de Joachim",
+     "hc": "Mts",
+     "a": "Young Africans",
+     "ac": "Tan",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Chicken Inn (Bulawayo)",
+     "hc": "Zim",
+     "a": "Mamelodi Sundowns",
+     "ac": "SAf",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mafunzo",
+     "hc": "Zan",
+     "a": "AS Vita Club (Kinshasa)",
+     "ac": "CoK",
+     "l1": "0-3",
+     "l2": "0-1",
+     "agg": "0-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Recreativo Libolo",
+     "hc": "Ang",
+     "a": "Racing de Micomeseng",
+     "ac": "EqG",
+     "l1": "5-1",
+     "l2": "4-0",
+     "agg": "9-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mangasport (Moanda)",
+     "hc": "Gab",
+     "a": "Etoile du Congo (Brazz.)",
+     "ac": "CoB",
+     "l1": "0-0",
+     "l2": "0-3",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Douanes (Dakar)",
+     "hc": "Sen",
+     "a": "Horoya AC (Conakry)",
+     "ac": "Gui",
+     "l1": "0-0",
+     "l2": "0-4",
+     "agg": "0-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Malien (Bamako)",
+     "hc": "Mli",
+     "a": "RC Bobo Dioulasso",
+     "ac": "BuF",
+     "l1": "3-1",
+     "l2": "1-0",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zesco United (Ndola)",
+     "hc": "Zam",
+     "a": "Al-Ghazala (Wau)",
+     "ac": "SSu",
+     "l1": "2-0",
+     "l2": "1-0",
+     "agg": "3-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Onze Créateurs (Bamako)",
+     "hc": "Mli",
+     "a": "Al-Ahly (Tripoli)",
+     "ac": "Lby",
+     "l1": "1-2",
+     "l2": "0-0",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Club Africain",
+     "hc": "Tun",
+     "a": "AS Tanda",
+     "ac": "IvC",
+     "l1": "2-0",
+     "l2": "0-0",
+     "agg": "2-0",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Saint George",
+     "hc": "Eth",
+     "a": "Saint Michel United",
+     "ac": "Sey",
+     "l1": "3-0",
+     "l2": "1-1",
+     "agg": "4-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mbabane Swallows",
+     "hc": "Swa",
+     "a": "APR",
+     "ac": "Rwa",
+     "l1": "1-0",
+     "l2": "1-4",
+     "agg": "2-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Volcan Club",
+     "hc": "Com",
+     "a": "Kaizer Chiefs",
+     "ac": "SAf",
+     "l1": "0-4",
+     "l2": "0-7",
+     "agg": "",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Cotontchad (N'Djaména)",
+     "hc": "Chd",
+     "a": "ASEC (Abidjan)",
+     "ac": "IvC",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Lioli (Teyateyaneng)",
+     "hc": "Les",
+     "a": "Vital'ô (Bujumbura)",
+     "ac": "Bdi",
+     "l1": "1-2",
+     "l2": "1-0",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AshantiGold SC (Obuasi)",
+     "hc": "Gha",
+     "a": "MO Béjaïa",
+     "ac": "Alg",
+     "l1": "1-0",
+     "l2": "1-3",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Warri Wolves",
+     "hc": "Nga",
+     "a": "Sporting (Praia Cruz)",
+     "ac": "STP",
+     "l1": "w/o",
+     "l2": "",
+     "agg": "",
+     "note": "walkover",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Nimba United",
+     "hc": "Lbr",
+     "a": "Union de Douala",
+     "ac": "Cmr",
+     "l1": "1-3",
+     "l2": "0-1",
+     "agg": "1-4",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "WAC Casablanca",
+     "hc": "Mor",
+     "a": "AS Douanes (Niamey)",
+     "ac": "Ngr",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "First Round",
+   "meta": "Mar 12 and 19",
+   "ties": [
+    {
+     "h": "WAC Casablanca",
+     "hc": "Mor",
+     "a": "CNaPS Sport",
+     "ac": "Mad",
+     "l1": "5-1",
+     "l2": "1-2",
+     "agg": "6-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "APR",
+     "hc": "Rwa",
+     "a": "Young Africans",
+     "ac": "Tan",
+     "l1": "1-2",
+     "l2": "1-1",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Mamelodi Sundowns",
+     "hc": "SAf",
+     "a": "AC Léopards (Dolisie)",
+     "ac": "CoB",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Recreativo Libolo",
+     "hc": "Ang",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "0-0",
+     "l2": "0-2",
+     "agg": "0-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Al-Ahly (Tripoli)",
+     "hc": "Lby",
+     "a": "Al-Hilal (Omdurman)",
+     "ac": "Sud",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "won on away goals",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Kaizer Chiefs",
+     "hc": "SAf",
+     "a": "ASEC (Abidjan)",
+     "ac": "IvC",
+     "l1": "0-1",
+     "l2": "0-0",
+     "agg": "0-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Malien (Bamako)",
+     "hc": "Mli",
+     "a": "Cotonsport (Garoua)",
+     "ac": "Cmr",
+     "l1": "2-0",
+     "l2": "0-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Club Africain",
+     "hc": "Tun",
+     "a": "MO Béjaïa",
+     "ac": "Alg",
+     "l1": "1-0",
+     "l2": "0-2",
+     "agg": "1-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zesco United (Ndola)",
+     "hc": "Zam",
+     "a": "Horoya AC (Conakry)",
+     "ac": "Gui",
+     "l1": "4-1",
+     "l2": "0-2",
+     "agg": "4-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "Vital'ô (Bujumbura)",
+     "ac": "Bdi",
+     "l1": "5-1",
+     "l2": "1-2",
+     "agg": "6-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "OC Khouribga",
+     "hc": "Mor",
+     "a": "Etoile du Sahel (Sousse)",
+     "ac": "Tun",
+     "l1": "1-1",
+     "l2": "0-2",
+     "agg": "1-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Union de Douala",
+     "hc": "Cmr",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "0-1",
+     "l2": "0-2",
+     "agg": "0-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Warri Wolves",
+     "hc": "Nga",
+     "a": "Al-Merreikh (Omdurman)",
+     "ac": "Sud",
+     "l1": "0-1",
+     "l2": "0-1",
+     "agg": "0-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Etoile du Congo (Brazz.)",
+     "hc": "CoB",
+     "a": "ES Sétif",
+     "ac": "Alg",
+     "l1": "1-1",
+     "l2": "2-4",
+     "agg": "3-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Vita Club (Kinshasa)",
+     "hc": "CoK",
+     "a": "Ferroviário Maputo",
+     "ac": "Moz",
+     "l1": "1-0",
+     "l2": "1-1",
+     "agg": "2-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Saint George",
+     "hc": "Eth",
+     "a": "TP Mazembe",
+     "ac": "CoK",
+     "l1": "2-2",
+     "l2": "0-1",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Second Round",
+   "meta": "Apr 9 and 19",
+   "ties": [
+    {
+     "h": "Al-Merreikh (Omdurman)",
+     "hc": "Sud",
+     "a": "ES Sétif",
+     "ac": "Alg",
+     "l1": "2-2",
+     "l2": "0-0",
+     "agg": "2-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Stade Malien (Bamako)",
+     "hc": "Mli",
+     "a": "Zesco United (Ndola)",
+     "ac": "Zam",
+     "l1": "1-3",
+     "l2": "1-2",
+     "agg": "2-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "MO Béjaïa",
+     "ac": "Alg",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Young Africans",
+     "hc": "Tan",
+     "a": "Al-Ahly (Cairo)",
+     "ac": "Egy",
+     "l1": "1-1",
+     "l2": "1-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "ASEC (Abidjan)",
+     "hc": "IvC",
+     "a": "Al-Ahly (Tripoli)",
+     "ac": "Lby",
+     "l1": "2-0",
+     "l2": "1-2",
+     "agg": "3-2",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "WAC Casablanca",
+     "hc": "Mor",
+     "a": "TP Mazembe",
+     "ac": "CoK",
+     "l1": "2-0",
+     "l2": "1-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "AS Vita Club (Kinshasa)",
+     "hc": "CoK",
+     "a": "Mamelodi Sundowns",
+     "ac": "SAf",
+     "l1": "1-0",
+     "l2": "1-2",
+     "agg": "2-2",
+     "note": "won on away goals",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Enyimba (Aba)",
+     "hc": "Nga",
+     "a": "Etoile du Sahel (Sousse)",
+     "ac": "Tun",
+     "l1": "3-0",
+     "l2": "0-3",
+     "agg": "3-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "meta": "Sep 16 and 24",
+   "ties": [
+    {
+     "h": "Zamalek",
+     "hc": "Egy",
+     "a": "WAC Casablanca",
+     "ac": "Mor",
+     "l1": "4-0",
+     "l2": "2-5",
+     "agg": "6-5",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    },
+    {
+     "h": "Zesco United (Ndola)",
+     "hc": "Zam",
+     "a": "Mamelodi Sundowns",
+     "ac": "SAf",
+     "l1": "2-1",
+     "l2": "0-2",
+     "agg": "2-3",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "meta": "Oct 15 and 23",
+   "ties": [
+    {
+     "h": "Mamelodi Sundowns",
+     "hc": "SAf",
+     "a": "Zamalek",
+     "ac": "Egy",
+     "l1": "3-0",
+     "l2": "0-1",
+     "agg": "3-1",
+     "note": "",
+     "sc1": "",
+     "sc2": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "A",
+   "table": [
+    {
+     "pos": 1,
+     "team": "WAC Casablanca",
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 6,
+     "ga": 3,
+     "pts": 11
+    },
+    {
+     "pos": 2,
+     "team": "Zesco United (Ndola)",
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 10,
+     "ga": 9,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "Al-Ahly (Cairo)",
+     "p": 6,
+     "w": 1,
+     "d": 3,
+     "l": 2,
+     "gf": 6,
+     "ga": 7,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "team": "ASEC (Abidjan)",
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 5,
+     "ga": 8,
+     "pts": 5
+    }
+   ],
+   "matches": [
+    {
+     "date": "18 Jun",
+     "h": "Zesco United (Ndola)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 3,
+     "as_": 2
+    },
+    {
+     "date": "18 Jun",
+     "h": "ASEC (Abidjan)",
+     "a": "WAC Casablanca",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "28 Jun",
+     "h": "Al-Ahly (Cairo)",
+     "a": "ASEC (Abidjan)",
+     "hs": 1,
+     "as_": 2
+    },
+    {
+     "date": "29 Jun",
+     "h": "WAC Casablanca",
+     "a": "Zesco United (Ndola)",
+     "hs": 2,
+     "as_": 0
+    },
+    {
+     "date": "16 Jul",
+     "h": "Zesco United (Ndola)",
+     "a": "ASEC (Abidjan)",
+     "hs": 3,
+     "as_": 1
+    },
+    {
+     "date": "16 Jul",
+     "h": "Al-Ahly (Cairo)",
+     "a": "WAC Casablanca",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "27 Jul",
+     "h": "ASEC (Abidjan)",
+     "a": "Zesco United (Ndola)",
+     "hs": 1,
+     "as_": 1
+    },
+    {
+     "date": "27 Jul",
+     "h": "WAC Casablanca",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "12 Aug",
+     "h": "Al-Ahly (Cairo)",
+     "a": "Zesco United (Ndola)",
+     "hs": 2,
+     "as_": 2
+    },
+    {
+     "date": "14 Aug",
+     "h": "WAC Casablanca",
+     "a": "ASEC (Abidjan)",
+     "hs": 2,
+     "as_": 1
+    },
+    {
+     "date": "24 Aug",
+     "h": "ASEC (Abidjan)",
+     "a": "Al-Ahly (Cairo)",
+     "hs": 0,
+     "as_": 0
+    },
+    {
+     "date": "24 Aug",
+     "h": "Zesco United (Ndola)",
+     "a": "WAC Casablanca",
+     "hs": 1,
+     "as_": 1
+    }
+   ],
+   "meta": ""
+  },
+  {
+   "name": "B",
+   "table": [
+    {
+     "pos": 1,
+     "team": "Mamelodi Sundowns",
+     "p": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 5,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "Zamalek",
+     "p": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "gf": 3,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "team": "Enyimba (Aba)",
+     "p": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "gf": 4,
+     "ga": 5,
+     "pts": 3
+    }
+   ],
+   "matches": [
+    {
+     "date": "18 Jun",
+     "h": "ES Sétif-Mamelodi Sundowns",
+     "a": "",
+     "hs": 0,
+     "as_": 2,
+     "unresolved": true
+    },
+    {
+     "date": "19 Jun",
+     "h": "Enyimba (Aba)",
+     "a": "Zamalek",
+     "hs": 0,
+     "as_": 1
+    },
+    {
+     "date": "29 Jun",
+     "h": "Mamelodi Sundowns",
+     "a": "Enyimba (Aba)",
+     "hs": 2,
+     "as_": 1
+    },
+    {
+     "date": "17 Jul",
+     "h": "Zamalek",
+     "a": "Mamelodi Sundowns",
+     "hs": 1,
+     "as_": 2
+    },
+    {
+     "date": "27 Jul",
+     "h": "Mamelodi Sundowns",
+     "a": "Zamalek",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "15 Aug",
+     "h": "Zamalek",
+     "a": "Enyimba (Aba)",
+     "hs": 1,
+     "as_": 0
+    },
+    {
+     "date": "23 Aug",
+     "h": "Enyimba (Aba)",
+     "a": "Mamelodi Sundowns",
+     "hs": 3,
+     "as_": 1
+    }
+   ],
+   "meta": ""
+  }
+ ]
+}
