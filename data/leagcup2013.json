@@ -1,0 +1,1013 @@
+[
+ {
+  "name": "Round 1",
+  "dates": [
+   "Aug 11",
+   "Aug 12",
+   "Aug 13",
+   "Aug 14"
+  ],
+  "matches": [
+   {
+    "date": "Aug 11",
+    "h": "Bury",
+    "a": "Middlesbrough",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 11",
+    "h": "Carlisle United",
+    "a": "Accrington Stanley",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 11",
+    "h": "Cheltenham Town",
+    "a": "MK Dons",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 3-5 pen"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Crewe Alexandra",
+    "a": "Hartlepool United",
+    "score": "5-0",
+    "hs": 5,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 11",
+    "h": "Doncaster Rovers",
+    "a": "York City",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 4-2 pen"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Hull City",
+    "a": "Rotherham United",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 7-6 pen"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Leeds United",
+    "a": "Shrewsbury Town",
+    "score": "4-0",
+    "hs": 4,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 11",
+    "h": "Notts County",
+    "a": "Bradford City",
+    "score": "0-1",
+    "hs": 0,
+    "as_": 1,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Rochdale",
+    "a": "Barnsley",
+    "score": "3-4",
+    "hs": 3,
+    "as_": 4,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Sheffield United",
+    "a": "Burton Albion",
+    "score": "2-2",
+    "hs": 2,
+    "as_": 2,
+    "sc": "",
+    "note": "aet, 4-5 pen"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Walsall",
+    "a": "Brentford",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 11",
+    "h": "Watford",
+    "a": "Wycombe Wanderers",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 11",
+    "h": "Wolverhampton Wanderers",
+    "a": "Aldershot Town",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 7-6 pen"
+   },
+   {
+    "date": "Aug 12",
+    "h": "Blackpool",
+    "a": "Morecambe",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 13",
+    "h": "Fleetwood Town",
+    "a": "Nottingham Forest",
+    "score": "0-1",
+    "hs": 0,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 13",
+    "h": "Oldham Athletic",
+    "a": "Sheffield Wednesday",
+    "score": "2-4",
+    "hs": 2,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 13",
+    "h": "Preston North End",
+    "a": "Huddersfield Town",
+    "score": "2-0",
+    "hs": 2,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Birmingham City",
+    "a": "Barnet",
+    "score": "5-1",
+    "hs": 5,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Bristol City",
+    "a": "Gillingham",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Charlton Athletic",
+    "a": "Leyton Orient",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 3-4 pen"
+   },
+   {
+    "date": "Aug 14",
+    "h": "Chesterfield",
+    "a": "Tranmere Rovers",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 14",
+    "h": "Dagenham & Redbridge",
+    "a": "Coventry City",
+    "score": "0-1",
+    "hs": 0,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Derby County",
+    "a": "Scunthorpe United",
+    "score": "5-5",
+    "hs": 5,
+    "as_": 5,
+    "sc": "",
+    "note": "aet, 6-7 pen"
+   },
+   {
+    "date": "Aug 14",
+    "h": "Exeter City",
+    "a": "Crystal Palace",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Ipswich Town",
+    "a": "Bristol Rovers",
+    "score": "3-1",
+    "hs": 3,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Millwall",
+    "a": "Crawley Town",
+    "score": "2-2",
+    "hs": 2,
+    "as_": 2,
+    "sc": "",
+    "note": "aet, 1-4 pen"
+   },
+   {
+    "date": "Aug 14",
+    "h": "Northampton Town",
+    "a": "Cardiff City",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Oxford United",
+    "a": "Bournemouth",
+    "score": "0-0",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": "aet, 5-3 pen"
+   },
+   {
+    "date": "Aug 14",
+    "h": "Peterborough United",
+    "a": "Southend United",
+    "score": "4-0",
+    "hs": 4,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Plymouth Argyle",
+    "a": "Portsmouth",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Port Vale",
+    "a": "Burnley",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Stevenage",
+    "a": "AFC Wimbledon",
+    "score": "3-1",
+    "hs": 3,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Swindon Town",
+    "a": "Brighton & Hove Albion",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Torquay United",
+    "a": "Leicester City",
+    "score": "0-4",
+    "hs": 0,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 14",
+    "h": "Yeovil Town",
+    "a": "Colchester United",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 2",
+  "dates": [
+   "Aug 28",
+   "Aug 29",
+   "Aug 30"
+  ],
+  "matches": [
+   {
+    "date": "Aug 28",
+    "h": "Aston Villa",
+    "a": "Tranmere Rovers",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Burnley",
+    "a": "Plymouth Argyle",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 3-2 pen"
+   },
+   {
+    "date": "Aug 28",
+    "h": "Carlisle United",
+    "a": "Ipswich Town",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 28",
+    "h": "Coventry City",
+    "a": "Birmingham City",
+    "score": "3-2",
+    "hs": 3,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 28",
+    "h": "Crawley Town",
+    "a": "Bolton Wanderers",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Doncaster Rovers",
+    "a": "Hull City",
+    "score": "3-2",
+    "hs": 3,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Gillingham",
+    "a": "Middlesbrough",
+    "score": "0-2",
+    "hs": 0,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Leeds United",
+    "a": "Oxford United",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Leicester City",
+    "a": "Burton Albion",
+    "score": "2-4",
+    "hs": 2,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "MK Dons",
+    "a": "Blackburn Rovers",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Norwich City",
+    "a": "Scunthorpe United",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Nottingham Forest",
+    "a": "Wigan Athletic",
+    "score": "1-4",
+    "hs": 1,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Preston North End",
+    "a": "Crystal Palace",
+    "score": "4-1",
+    "hs": 4,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Queens Park Rangers",
+    "a": "Walsall",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Sheffield Wednesday",
+    "a": "Fulham",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Stevenage",
+    "a": "Southampton",
+    "score": "1-4",
+    "hs": 1,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Stoke City",
+    "a": "Swindon Town",
+    "score": "3-4",
+    "hs": 3,
+    "as_": 4,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Aug 28",
+    "h": "Sunderland",
+    "a": "Morecambe",
+    "score": "2-0",
+    "hs": 2,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Swansea City",
+    "a": "Barnsley",
+    "score": "3-1",
+    "hs": 3,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Watford",
+    "a": "Bradford City",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "West Ham United",
+    "a": "Crewe Alexandra",
+    "score": "2-0",
+    "hs": 2,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Reading",
+    "a": "Peterborough United",
+    "score": "3-2",
+    "hs": 3,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 28",
+    "h": "Yeovil Town",
+    "a": "West Bromwich Albion",
+    "score": "2-4",
+    "hs": 2,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 29",
+    "h": "Everton",
+    "a": "Leyton Orient",
+    "score": "5-0",
+    "hs": 5,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Aug 30",
+    "h": "Northampton Town",
+    "a": "Wolverhampton Wanderers",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 3",
+  "dates": [
+   "Sep 25",
+   "Sep 26"
+  ],
+  "matches": [
+   {
+    "date": "Sep 25",
+    "h": "Bradford City",
+    "a": "Burton Albion",
+    "score": "3-2",
+    "hs": 3,
+    "as_": 2,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Sep 25",
+    "h": "Chelsea",
+    "a": "Wolverhampton Wanderers",
+    "score": "6-0",
+    "hs": 6,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "Crawley Town",
+    "a": "Swansea City",
+    "score": "2-3",
+    "hs": 2,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "Leeds United",
+    "a": "Everton",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "Manchester City",
+    "a": "Aston Villa",
+    "score": "2-4",
+    "hs": 2,
+    "as_": 4,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Sep 25",
+    "h": "MK Dons",
+    "a": "Sunderland",
+    "score": "0-2",
+    "hs": 0,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "Preston North End",
+    "a": "Middlesbrough",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "Southampton",
+    "a": "Sheffield Wednesday",
+    "score": "2-0",
+    "hs": 2,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "Swindon Town",
+    "a": "Burnley",
+    "score": "3-1",
+    "hs": 3,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 25",
+    "h": "West Ham United",
+    "a": "Wigan Athletic",
+    "score": "1-4",
+    "hs": 1,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 26",
+    "h": "Arsenal",
+    "a": "Coventry City",
+    "score": "6-1",
+    "hs": 6,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 26",
+    "h": "Carlisle United",
+    "a": "Tottenham Hotspur",
+    "score": "0-3",
+    "hs": 0,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 26",
+    "h": "Manchester United",
+    "a": "Newcastle United",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 26",
+    "h": "Norwich City",
+    "a": "Doncaster Rovers",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 26",
+    "h": "Queens Park Rangers",
+    "a": "Reading",
+    "score": "2-3",
+    "hs": 2,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Sep 26",
+    "h": "West Bromwich Albion",
+    "a": "Liverpool",
+    "score": "1-2",
+    "hs": 1,
+    "as_": 2,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Round 4",
+  "dates": [
+   "Oct 30",
+   "Oct 31"
+  ],
+  "matches": [
+   {
+    "date": "Oct 30",
+    "h": "Leeds United",
+    "a": "Southampton",
+    "score": "3-0",
+    "hs": 3,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Oct 30",
+    "h": "Reading",
+    "a": "Arsenal",
+    "score": "5-7",
+    "hs": 5,
+    "as_": 7,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Oct 30",
+    "h": "Sunderland",
+    "a": "Middlesbrough",
+    "score": "0-1",
+    "hs": 0,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Oct 30",
+    "h": "Swindon Town",
+    "a": "Aston Villa",
+    "score": "2-3",
+    "hs": 2,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Oct 30",
+    "h": "Wigan Athletic",
+    "a": "Bradford City",
+    "score": "0-0",
+    "hs": 0,
+    "as_": 0,
+    "sc": "",
+    "note": "aet, 2-4 pen"
+   },
+   {
+    "date": "Oct 31",
+    "h": "Chelsea",
+    "a": "Manchester United",
+    "score": "5-4",
+    "hs": 5,
+    "as_": 4,
+    "sc": "",
+    "note": "aet"
+   },
+   {
+    "date": "Oct 31",
+    "h": "Norwich City",
+    "a": "Tottenham Hotspur",
+    "score": "2-1",
+    "hs": 2,
+    "as_": 1,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Oct 31",
+    "h": "Liverpool",
+    "a": "Swansea City",
+    "score": "1-3",
+    "hs": 1,
+    "as_": 3,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarterfinals",
+  "dates": [
+   "Dec 11",
+   "Dec 12",
+   "Dec 19"
+  ],
+  "matches": [
+   {
+    "date": "Dec 11",
+    "h": "Bradford City",
+    "a": "Arsenal",
+    "score": "1-1",
+    "hs": 1,
+    "as_": 1,
+    "sc": "",
+    "note": "aet, 3-2 pen"
+   },
+   {
+    "date": "Dec 11",
+    "h": "Norwich City",
+    "a": "Aston Villa",
+    "score": "1-4",
+    "hs": 1,
+    "as_": 4,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Dec 12",
+    "h": "Swansea City",
+    "a": "Middlesbrough",
+    "score": "1-0",
+    "hs": 1,
+    "as_": 0,
+    "sc": "",
+    "note": ""
+   },
+   {
+    "date": "Dec 19",
+    "h": "Leeds United",
+    "a": "Chelsea",
+    "score": "1-5",
+    "hs": 1,
+    "as_": 5,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "name": "Semifinals",
+  "dates": [],
+  "legs": [
+   {
+    "name": "First Legs",
+    "dates": [
+     "Jan 8",
+     "Jan 9"
+    ],
+    "matches": [
+     {
+      "date": "Jan 8",
+      "h": "Bradford City",
+      "a": "Aston Villa",
+      "score": "3-1",
+      "hs": 3,
+      "as_": 1,
+      "sc": "",
+      "note": ""
+     },
+     {
+      "date": "Jan 9",
+      "h": "Chelsea",
+      "a": "Swansea City",
+      "score": "0-2",
+      "hs": 0,
+      "as_": 2,
+      "sc": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Second Legs",
+    "dates": [
+     "Jan 22",
+     "Jan 23"
+    ],
+    "matches": [
+     {
+      "date": "Jan 22",
+      "h": "Aston Villa",
+      "a": "Bradford City",
+      "score": "2-1",
+      "hs": 2,
+      "as_": 1,
+      "sc": "",
+      "note": ""
+     },
+     {
+      "date": "Jan 23",
+      "h": "Swansea City",
+      "a": "Chelsea",
+      "score": "0-0",
+      "hs": 0,
+      "as_": 0,
+      "sc": "",
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Final",
+  "dates": [
+   "Feb 24, London"
+  ],
+  "matches": [
+   {
+    "date": "Feb 24, London",
+    "h": "Bradford City",
+    "a": "Swansea City",
+    "score": "0-5",
+    "hs": 0,
+    "as_": 5,
+    "sc": "",
+    "note": ""
+   }
+  ]
+ }
+]

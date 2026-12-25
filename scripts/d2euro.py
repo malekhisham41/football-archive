@@ -61,7 +61,7 @@ def ec_parse(name, start_re, stop_re, aliases=None):
                                             'ga': int(mm.group(7)), 'pts': int(mm.group(8))})
                 i += 1
                 continue
-            mg = re.match(r'^([A-Z][a-z]{2}\s+\d{1,2}):\s*(\S.*?)\s+\((\d)\)\s+(\d+)\s+(\S.*?)\s+\((\d)\)\s+(\d+)[a-z*]?\s*$', t)
+            mg = re.match(r'^([A-Z][a-z]{2}\s+\d{1,2}):\s*(\S.*?)\s*\((\d)\)\s+(\d+)\s+(\S.*?)\s*\((\d)\)\s+(\d+)[a-z*]?\s*$', t)
             if mg:
                 groups[-1]['matches'].append({'date': mg.group(1).strip(), 'h': mg.group(2).strip(),
                                               'hs': int(mg.group(4)), 'a': mg.group(5).strip(),

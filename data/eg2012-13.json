@@ -1,0 +1,1826 @@
+{
+ "table": [],
+ "rounds": [
+  {
+   "round": 1,
+   "dates": [
+    "Feb 2",
+    "Feb 3",
+    "Feb 4"
+   ],
+   "matches": [
+    {
+     "h": "Ahly",
+     "a": "G Mehalla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 2",
+     "d": "Feb 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Telefonad BS",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Maqasah",
+     "a": "ENPPI",
+     "hs": 1,
+     "as_": 2,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Haras Hodoud",
+     "hs": 1,
+     "as_": 2,
+     "date": "Feb 4",
+     "d": "Feb 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Feb 8",
+    "Feb 9",
+    "Feb 10"
+   ],
+   "matches": [
+    {
+     "h": "Gouna",
+     "a": "Misr Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "G Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras Hodoud",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 9",
+     "d": "Feb 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ahly",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 10",
+     "d": "Feb 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Feb 13",
+    "Feb 14",
+    "Feb 15"
+   ],
+   "matches": [
+    {
+     "h": "Telefonad BS",
+     "a": "Haras Hodoud",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 13",
+     "d": "Feb 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "G Mehalla",
+     "a": "Gouna",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 13",
+     "d": "Feb 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Ahly",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 14",
+     "d": "Feb 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "ENPPI",
+     "hs": 1,
+     "as_": 2,
+     "date": "Feb 15",
+     "d": "Feb 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Feb 18",
+    "Feb 19",
+    "Feb 21"
+   ],
+   "matches": [
+    {
+     "h": "Ahly",
+     "a": "Telefonad BS",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 18",
+     "d": "Feb 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Maqasah",
+     "a": "G Mehalla",
+     "hs": 0,
+     "as_": 2,
+     "date": "Feb 18",
+     "d": "Feb 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Gouna",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 3,
+     "date": "Feb 19",
+     "d": "Feb 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "Semouha",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Feb 25",
+    "Feb 26",
+    "Feb 28"
+   ],
+   "matches": [
+    {
+     "h": "Semouha",
+     "a": "Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 25",
+     "d": "Feb 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Misr Maqasah",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 26",
+     "d": "Feb 26",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "ENPPI",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 28",
+     "d": "Feb 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras Hodoud",
+     "a": "Ahly",
+     "hs": 3,
+     "as_": 0,
+     "date": "Feb 28",
+     "d": "Feb 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "dates": [
+    "Mar 4",
+    "Mar 5",
+    "Mar 6"
+   ],
+   "matches": [
+    {
+     "h": "Misr Maqasah",
+     "a": "Semouha",
+     "hs": 3,
+     "as_": 1,
+     "date": "Mar 4",
+     "d": "Mar 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Gouna",
+     "a": "Telefonad BS",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 5",
+     "d": "Mar 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "G Mehalla",
+     "a": "Wadi Degla",
+     "hs": 2,
+     "as_": 1,
+     "date": "Mar 5",
+     "d": "Mar 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "Haras Hodoud",
+     "hs": 4,
+     "as_": 0,
+     "date": "Mar 6",
+     "d": "Mar 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Mar 10",
+    "Mar 12",
+    "Mar 13"
+   ],
+   "matches": [
+    {
+     "h": "Haras Hodoud",
+     "a": "Gouna",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 10",
+     "d": "Mar 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ahly",
+     "a": "ENPPI",
+     "hs": 2,
+     "as_": 1,
+     "date": "Mar 10",
+     "d": "Mar 10",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "G Mehalla",
+     "hs": 5,
+     "as_": 1,
+     "date": "Mar 12",
+     "d": "Mar 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "Misr Maqasah",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 13",
+     "d": "Mar 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Mar 27",
+    "Mar 28",
+    "Mar 30"
+   ],
+   "matches": [
+    {
+     "h": "G Mehalla",
+     "a": "Telefonad BS",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 27",
+     "d": "Mar 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Maqasah",
+     "a": "Haras Hodoud",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 28",
+     "d": "Mar 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 3,
+     "date": "Mar 28",
+     "d": "Mar 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Gouna",
+     "a": "Ahly",
+     "hs": 0,
+     "as_": 2,
+     "date": "Mar 30",
+     "d": "Mar 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Mar 20",
+    "Apr 2",
+    "Apr 3"
+   ],
+   "matches": [
+    {
+     "h": "ENPPI",
+     "a": "Gouna",
+     "hs": 4,
+     "as_": 1,
+     "date": "Mar 20",
+     "d": "Mar 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "Wadi Degla",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 2",
+     "d": "Apr 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras Hodoud",
+     "a": "G Mehalla",
+     "hs": 3,
+     "as_": 1,
+     "date": "Apr 2",
+     "d": "Apr 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ahly",
+     "a": "Misr Maqasah",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 3",
+     "d": "Apr 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Apr 11",
+    "Apr 12",
+    "Apr 14",
+    "May 28"
+   ],
+   "matches": [
+    {
+     "h": "Haras Hodoud",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 11",
+     "d": "Apr 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "Misr Maqasah",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 12",
+     "d": "Apr 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 14",
+     "d": "Apr 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "G Mehalla",
+     "a": "Ahly",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Apr 21",
+    "Apr 22",
+    "Apr 23",
+    "Apr 25"
+   ],
+   "matches": [
+    {
+     "h": "Misr Maqasah",
+     "a": "Gouna",
+     "hs": 0,
+     "as_": 2,
+     "date": "Apr 21",
+     "d": "Apr 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Haras Hodoud",
+     "hs": 0,
+     "as_": 0,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "G Mehalla",
+     "a": "ENPPI",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 23",
+     "d": "Apr 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Wadi Degla",
+     "a": "Ahly",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 25",
+     "d": "Apr 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Apr 28",
+    "Apr 29",
+    "Apr 30"
+   ],
+   "matches": [
+    {
+     "h": "Haras Hodoud",
+     "a": "Telefonad BS",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Gouna",
+     "a": "G Mehalla",
+     "hs": 2,
+     "as_": 0,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "Wadi Degla",
+     "hs": 3,
+     "as_": 1,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ahly",
+     "a": "Semouha",
+     "hs": 2,
+     "as_": 0,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "May 6",
+    "May 8",
+    "May 9"
+   ],
+   "matches": [
+    {
+     "h": "Wadi Degla",
+     "a": "Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "G Mehalla",
+     "a": "Misr Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 8",
+     "d": "May 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "Ahly",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 8",
+     "d": "May 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "ENPPI",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "May 12",
+    "May 14"
+   ],
+   "matches": [
+    {
+     "h": "Misr Maqasah",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 12",
+     "d": "May 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ahly",
+     "a": "Haras Hodoud",
+     "hs": 2,
+     "as_": 1,
+     "date": "May 12",
+     "d": "May 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Gouna",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "Telefonad BS",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 14",
+     "d": "May 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "May 16",
+    "May 18",
+    "May 20",
+    "May 28"
+   ],
+   "matches": [
+    {
+     "h": "Wadi Degla",
+     "a": "G Mehalla",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 16",
+     "d": "May 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "Gouna",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 18",
+     "d": "May 18",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Misr Maqasah",
+     "hs": 3,
+     "as_": 0,
+     "date": "May 20",
+     "d": "May 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras Hodoud",
+     "a": "ENPPI",
+     "hs": 2,
+     "as_": 3,
+     "date": "May 28",
+     "d": "May 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "May 22",
+    "May 24"
+   ],
+   "matches": [
+    {
+     "h": "Gouna",
+     "a": "Haras Hodoud",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 22",
+     "d": "May 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "G Mehalla",
+     "a": "Semouha",
+     "hs": 0,
+     "as_": 2,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Misr Maqasah",
+     "a": "Telefonad BS",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "ENPPI",
+     "a": "Ahly",
+     "hs": 1,
+     "as_": 5,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Telefonad BS",
+     "a": "G Mehalla",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Haras Hodoud",
+     "a": "Misr Maqasah",
+     "hs": 1,
+     "as_": 1,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Semouha",
+     "a": "Wadi Degla",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ahly",
+     "a": "Gouna",
+     "hs": 4,
+     "as_": 1,
+     "date": "May 24",
+     "d": "May 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "dates": [
+    "Feb 2",
+    "Feb 3",
+    "Feb 5"
+   ],
+   "matches": [
+    {
+     "h": "Zamalek",
+     "a": "Ittihad",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 2",
+     "d": "Feb 2",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon",
+     "a": "Dakhleya",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Jaish",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 3",
+     "d": "Feb 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Shorta",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 5",
+     "d": "Feb 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "dates": [
+    "Feb 8",
+    "Feb 9",
+    "Feb 11"
+   ],
+   "matches": [
+    {
+     "h": "Ittihad",
+     "a": "Ismaily",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 8",
+     "d": "Feb 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Dakhleya",
+     "a": "Intag Harby",
+     "hs": 0,
+     "as_": 0,
+     "date": "Feb 9",
+     "d": "Feb 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Shorta",
+     "a": "Zamalek",
+     "hs": 2,
+     "as_": 3,
+     "date": "Feb 9",
+     "d": "Feb 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Mokawloon",
+     "hs": 2,
+     "as_": 1,
+     "date": "Feb 11",
+     "d": "Feb 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "dates": [
+    "Feb 13",
+    "Feb 14",
+    "Feb 15",
+    "Feb 22"
+   ],
+   "matches": [
+    {
+     "h": "Zamalek",
+     "a": "Dakhleya",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 13",
+     "d": "Feb 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Ittihad",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 14",
+     "d": "Feb 14",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Petrojet",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 15",
+     "d": "Feb 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Shorta",
+     "hs": 1,
+     "as_": 0,
+     "date": "Feb 22",
+     "d": "Feb 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "dates": [
+    "Feb 17",
+    "Feb 19",
+    "Feb 20",
+    "Feb 21"
+   ],
+   "matches": [
+    {
+     "h": "Dakhleya",
+     "a": "Ismaily",
+     "hs": 1,
+     "as_": 2,
+     "date": "Feb 17",
+     "d": "Feb 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Shorta",
+     "a": "Jaish",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 19",
+     "d": "Feb 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 1,
+     "date": "Feb 20",
+     "d": "Feb 20",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Zamalek",
+     "hs": 0,
+     "as_": 3,
+     "date": "Feb 21",
+     "d": "Feb 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "dates": [
+    "Feb 25",
+    "Feb 27",
+    "Mar 3"
+   ],
+   "matches": [
+    {
+     "h": "Zamalek",
+     "a": "Mokawloon",
+     "hs": 2,
+     "as_": 1,
+     "date": "Feb 25",
+     "d": "Feb 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Dakhleya",
+     "hs": 2,
+     "as_": 0,
+     "date": "Feb 27",
+     "d": "Feb 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad",
+     "a": "Shorta",
+     "hs": 0,
+     "as_": 1,
+     "date": "Feb 27",
+     "d": "Feb 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 1,
+     "date": "Mar 3",
+     "d": "Mar 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "dates": [
+    "Mar 5",
+    "Mar 7",
+    "Mar 8"
+   ],
+   "matches": [
+    {
+     "h": "Dakhleya",
+     "a": "Ittihad",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 5",
+     "d": "Mar 5",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Jaish",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 7",
+     "d": "Mar 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon",
+     "a": "Ismaily",
+     "hs": 1,
+     "as_": 3,
+     "date": "Mar 7",
+     "d": "Mar 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Zamalek",
+     "hs": 1,
+     "as_": 3,
+     "date": "Mar 8",
+     "d": "Mar 8",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "dates": [
+    "Mar 11",
+    "Mar 12",
+    "Mar 21"
+   ],
+   "matches": [
+    {
+     "h": "Ittihad",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 4,
+     "date": "Mar 11",
+     "d": "Mar 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Shorta",
+     "a": "Dakhleya",
+     "hs": 1,
+     "as_": 0,
+     "date": "Mar 11",
+     "d": "Mar 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Mokawloon",
+     "hs": 2,
+     "as_": 1,
+     "date": "Mar 12",
+     "d": "Mar 12",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 0,
+     "date": "Mar 21",
+     "d": "Mar 21",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "dates": [
+    "Mar 27",
+    "Mar 29",
+    "Mar 31"
+   ],
+   "matches": [
+    {
+     "h": "Intag Harby",
+     "a": "Jaish",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 27",
+     "d": "Mar 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Shorta",
+     "hs": 1,
+     "as_": 1,
+     "date": "Mar 29",
+     "d": "Mar 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek",
+     "a": "Ismaily",
+     "hs": 2,
+     "as_": 0,
+     "date": "Mar 29",
+     "d": "Mar 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon",
+     "a": "Ittihad",
+     "hs": 0,
+     "as_": 0,
+     "date": "Mar 31",
+     "d": "Mar 31",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "dates": [
+    "Mar 19",
+    "Apr 3",
+    "Apr 4"
+   ],
+   "matches": [
+    {
+     "h": "Jaish",
+     "a": "Zamalek",
+     "hs": 1,
+     "as_": 2,
+     "date": "Mar 19",
+     "d": "Mar 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Dakhleya",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 0,
+     "date": "Apr 3",
+     "d": "Apr 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 3",
+     "d": "Apr 3",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Shorta",
+     "a": "Mokawloon",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 4",
+     "d": "Apr 4",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "dates": [
+    "Apr 11",
+    "Apr 13",
+    "Apr 15",
+    "May 27"
+   ],
+   "matches": [
+    {
+     "h": "Shorta",
+     "a": "Intag Harby",
+     "hs": 4,
+     "as_": 1,
+     "date": "Apr 11",
+     "d": "Apr 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Ismaily",
+     "hs": 0,
+     "as_": 4,
+     "date": "Apr 13",
+     "d": "Apr 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Dakhleya",
+     "a": "Mokawloon",
+     "hs": 1,
+     "as_": 3,
+     "date": "Apr 15",
+     "d": "Apr 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad",
+     "a": "Zamalek",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "dates": [
+    "Apr 22",
+    "Apr 23",
+    "Apr 24",
+    "Apr 25"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon",
+     "a": "Petrojet",
+     "hs": 2,
+     "as_": 1,
+     "date": "Apr 22",
+     "d": "Apr 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Dakhleya",
+     "hs": 0,
+     "as_": 1,
+     "date": "Apr 23",
+     "d": "Apr 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek",
+     "a": "Shorta",
+     "hs": 1,
+     "as_": 0,
+     "date": "Apr 24",
+     "d": "Apr 24",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Ittihad",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 25",
+     "d": "Apr 25",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "dates": [
+    "Apr 28",
+    "Apr 29",
+    "Apr 30"
+   ],
+   "matches": [
+    {
+     "h": "Dakhleya",
+     "a": "Zamalek",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 28",
+     "d": "Apr 28",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Shorta",
+     "a": "Ismaily",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 29",
+     "d": "Apr 29",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad",
+     "a": "Jaish",
+     "hs": 1,
+     "as_": 2,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 1,
+     "date": "Apr 30",
+     "d": "Apr 30",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "dates": [
+    "May 6",
+    "May 7",
+    "May 9"
+   ],
+   "matches": [
+    {
+     "h": "Intag Harby",
+     "a": "Mokawloon",
+     "hs": 0,
+     "as_": 3,
+     "date": "May 6",
+     "d": "May 6",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Dakhleya",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 7",
+     "d": "May 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Shorta",
+     "hs": 3,
+     "as_": 2,
+     "date": "May 7",
+     "d": "May 7",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Zamalek",
+     "a": "Petrojet",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 9",
+     "d": "May 9",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "dates": [
+    "May 11",
+    "May 13",
+    "May 15"
+   ],
+   "matches": [
+    {
+     "h": "Shorta",
+     "a": "Ittihad",
+     "hs": 3,
+     "as_": 0,
+     "date": "May 11",
+     "d": "May 11",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Mokawloon",
+     "a": "Zamalek",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 13",
+     "d": "May 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Ismaily",
+     "hs": 1,
+     "as_": 3,
+     "date": "May 13",
+     "d": "May 13",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Dakhleya",
+     "a": "Jaish",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 15",
+     "d": "May 15",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "dates": [
+    "May 17",
+    "May 19",
+    "May 27",
+    "Jun 16"
+   ],
+   "matches": [
+    {
+     "h": "Zamalek",
+     "a": "Intag Harby",
+     "hs": 1,
+     "as_": 0,
+     "date": "May 17",
+     "d": "May 17",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Petrojet",
+     "hs": 0,
+     "as_": 0,
+     "date": "May 19",
+     "d": "May 19",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Mokawloon",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 27",
+     "d": "May 27",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad",
+     "a": "Dakhleya",
+     "hs": 0,
+     "as_": 1,
+     "date": "Jun 16",
+     "d": "Jun 16",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "dates": [
+    "May 22",
+    "May 23"
+   ],
+   "matches": [
+    {
+     "h": "Mokawloon",
+     "a": "Jaish",
+     "hs": 4,
+     "as_": 3,
+     "date": "May 22",
+     "d": "May 22",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Dakhleya",
+     "a": "Shorta",
+     "hs": 2,
+     "as_": 0,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Intag Harby",
+     "a": "Ismaily",
+     "hs": 0,
+     "as_": 1,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Petrojet",
+     "a": "Ittihad",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Jaish",
+     "a": "Intag Harby",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Shorta",
+     "a": "Petrojet",
+     "hs": 3,
+     "as_": 0,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ismaily",
+     "a": "Zamalek",
+     "hs": 1,
+     "as_": 2,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    },
+    {
+     "h": "Ittihad",
+     "a": "Mokawloon",
+     "hs": 2,
+     "as_": 2,
+     "date": "May 23",
+     "d": "May 23",
+     "sc": "",
+     "scorers": "",
+     "att": ""
+    }
+   ]
+  }
+ ]
+}

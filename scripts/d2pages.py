@@ -263,6 +263,19 @@ def d2_table_only(cfg):
     print(cfg['out'], "built:", len(table), "clubs")
 
 
+def d2_gap_page(cfg):
+    """A competition page that states plainly what the source carries and what it does not."""
+    body = d2_head(cfg['season_page'], cfg['kicker'], cfg['title'], cfg['sub'], cfg['facts'])
+    body += d2_note("What the source carries", cfg['note'])
+    body += d2_note("Sources", cfg['src'])
+    body += d2_finish(cfg['season_page'], cfg['season_label'], cfg['src'])
+    open(os.path.join(OUT, "c", cfg['out']), "w").write(
+        page(cfg['page_title'], body, root="../", active="season",
+             nav_season=cfg['season_page'], nav_label="Season " + cfg['season_label'],
+             foot_season="Season " + cfg['season_label'], foot_src=cfg['foot_src']))
+    print(cfg['out'], "built: gap page")
+
+
 def d2_season_page(cfg):
     """A season page listing its competitions and its Premier League clubs."""
     import json

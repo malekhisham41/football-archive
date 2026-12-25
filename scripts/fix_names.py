@@ -36,6 +36,12 @@ OVERRIDES = {
     'Haras Hodoud': 'Haras al-Hodoud (Alexandria)', 'Mokawloon': 'Mokawloon al-Arab (Cairo)',
     'Jaish': 'Al-Jaish (Cairo)', 'Intag Harby': 'Intag Harby', 'Semouha': 'Semouha',
     'Wadi Degla': 'Wadi Degla', 'Mansoura': 'Mansoura', 'Tersana': 'Al-Tersana',
+    'QPR': 'Queens Park Rangers', 'Man City': 'Manchester City', 'Man United': 'Manchester United',
+    'Newcastle': 'Newcastle United', 'Norwich': 'Norwich City', 'Stoke': 'Stoke City',
+    'Swansea': 'Swansea City', 'Tottenham': 'Tottenham Hotspur', 'West Ham': 'West Ham United',
+    'West Brom': 'West Bromwich Albion', 'Wigan': 'Wigan Athletic', 'Bolton': 'Bolton Wanderers',
+    'Blackburn': 'Blackburn Rovers', 'Cardiff': 'Cardiff City', 'Hull': 'Hull City',
+    'Crystal Palace': 'Crystal Palace', 'Leicester': 'Leicester City',
 }
 
 
@@ -51,10 +57,15 @@ def main():
         if 'table' in base or 'personnel' in base:
             continue
         d = json.load(open(fn))
-        if isinstance(d, dict) and 'grid' in d:
+        if isinstance(d, dict) and 'grid' in d and 'table' not in d:
             continue
         rounds = d['rounds'] if isinstance(d, dict) else d
         table = d.get('table') if isinstance(d, dict) else None
+        if not table:
+            cand = fn.replace('.json', '_table.json')
+            if os.path.exists(cand):
+                t2 = json.load(open(cand))
+                table = t2['table'] if isinstance(t2, dict) and 'table' in t2 else t2
         if not table:
             continue
         names = [t['team'] for t in table]

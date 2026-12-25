@@ -252,7 +252,7 @@
    "matches": [
     {
      "h": "Aston Villa",
-     "a": "West Ham",
+     "a": "West Ham United",
      "hs": 3,
      "as": 0,
      "date": "Aug 14",
@@ -260,7 +260,7 @@
      "scorers": "Downing 15, Petrov 40, Milner 66"
     },
     {
-     "h": "Blackburn",
+     "h": "Blackburn Rovers",
      "a": "Everton",
      "hs": 1,
      "as": 0,
@@ -269,7 +269,7 @@
      "scorers": "Kalinic 14"
     },
     {
-     "h": "Bolton",
+     "h": "Bolton Wanderers",
      "a": "Fulham",
      "hs": 0,
      "as": 0,
@@ -279,7 +279,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "WBA",
+     "a": "West Bromwich Albion",
      "hs": 6,
      "as": 0,
      "date": "Aug 14",
@@ -288,7 +288,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Birmingham",
+     "a": "Birmingham City",
      "hs": 2,
      "as": 2,
      "date": "Aug 14",
@@ -296,8 +296,8 @@
      "scorers": "Bent 24pen, Carr 56og; Dann 77, Ridgewell 88"
     },
     {
-     "h": "Tottenham",
-     "a": "Manchester C",
+     "h": "Tottenham Hotspur",
+     "a": "Manchester City",
      "hs": 0,
      "as": 0,
      "date": "Aug 14",
@@ -305,7 +305,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Blackpool",
      "hs": 0,
      "as": 4,
@@ -323,8 +323,8 @@
      "scorers": "Ngog 46; Reina 91og"
     },
     {
-     "h": "Manchester U",
-     "a": "Newcastle",
+     "h": "Manchester United",
+     "a": "Newcastle United",
      "hs": 3,
      "as": 0,
      "date": "Aug 16",
@@ -351,8 +351,8 @@
      "scorers": ""
     },
     {
-     "h": "Birmingham",
-     "a": "Blackburn",
+     "h": "Birmingham City",
+     "a": "Blackburn Rovers",
      "hs": 2,
      "as": 1,
      "date": "Aug 21",
@@ -361,7 +361,7 @@
     },
     {
      "h": "Everton",
-     "a": "Wolverhampton",
+     "a": "Wolverhampton Wanderers",
      "hs": 1,
      "as": 1,
      "date": "Aug 21",
@@ -369,8 +369,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Tottenham",
+     "h": "Stoke City",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 2,
      "date": "Aug 21",
@@ -378,7 +378,7 @@
      "scorers": ""
     },
     {
-     "h": "WBA",
+     "h": "West Bromwich Albion",
      "a": "Sunderland",
      "hs": 1,
      "as": 0,
@@ -387,8 +387,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Bolton",
+     "h": "West Ham United",
+     "a": "Bolton Wanderers",
      "hs": 1,
      "as": 3,
      "date": "Aug 21",
@@ -396,7 +396,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Chelsea",
      "hs": 0,
      "as": 6,
@@ -406,7 +406,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 2,
      "as": 2,
      "date": "Aug 22",
@@ -414,7 +414,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Aston Villa",
      "hs": 6,
      "as": 0,
@@ -423,7 +423,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Liverpool",
      "hs": 3,
      "as": 0,
@@ -441,7 +441,7 @@
    ],
    "matches": [
     {
-     "h": "Blackburn",
+     "h": "Blackburn Rovers",
      "a": "Arsenal",
      "hs": 1,
      "as": 2,
@@ -460,7 +460,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Stoke",
+     "a": "Stoke City",
      "hs": 2,
      "as": 0,
      "date": "Aug 28",
@@ -468,8 +468,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "West Ham",
+     "h": "Manchester United",
+     "a": "West Ham United",
      "hs": 3,
      "as": 0,
      "date": "Aug 28",
@@ -477,8 +477,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Wigan",
+     "h": "Tottenham Hotspur",
+     "a": "Wigan Athletic",
      "hs": 0,
      "as": 1,
      "date": "Aug 28",
@@ -495,8 +495,8 @@
      "scorers": ""
     },
     {
-     "h": "Bolton",
-     "a": "Birmingham",
+     "h": "Bolton Wanderers",
+     "a": "Birmingham City",
      "hs": 2,
      "as": 2,
      "date": "Aug 29",
@@ -505,7 +505,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "WBA",
+     "a": "West Bromwich Albion",
      "hs": 1,
      "as": 0,
      "date": "Aug 29",
@@ -514,7 +514,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 1,
      "as": 0,
      "date": "Aug 29",
@@ -533,7 +533,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "Bolton",
+     "a": "Bolton Wanderers",
      "hs": 4,
      "as": 1,
      "date": "Sep 11",
@@ -542,7 +542,7 @@
     },
     {
      "h": "Everton",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 3,
      "as": 3,
      "date": "Sep 11",
@@ -551,7 +551,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Wolverhampton",
+     "a": "Wolverhampton Wanderers",
      "hs": 2,
      "as": 1,
      "date": "Sep 11",
@@ -559,8 +559,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Blackburn",
+     "h": "Manchester City",
+     "a": "Blackburn Rovers",
      "hs": 1,
      "as": 1,
      "date": "Sep 11",
@@ -568,7 +568,7 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
+     "h": "Newcastle United",
      "a": "Blackpool",
      "hs": 0,
      "as": 2,
@@ -577,8 +577,8 @@
      "scorers": ""
     },
     {
-     "h": "WBA",
-     "a": "Tottenham",
+     "h": "West Bromwich Albion",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 1,
      "date": "Sep 11",
@@ -586,7 +586,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Chelsea",
      "hs": 1,
      "as": 3,
@@ -595,7 +595,7 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
+     "h": "Wigan Athletic",
      "a": "Sunderland",
      "hs": 1,
      "as": 1,
@@ -604,7 +604,7 @@
      "scorers": ""
     },
     {
-     "h": "Birmingham",
+     "h": "Birmingham City",
      "a": "Liverpool",
      "hs": 0,
      "as": 0,
@@ -613,7 +613,7 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
+     "h": "Stoke City",
      "a": "Aston Villa",
      "hs": 2,
      "as": 1,
@@ -632,7 +632,7 @@
    "matches": [
     {
      "h": "Aston Villa",
-     "a": "Bolton",
+     "a": "Bolton Wanderers",
      "hs": 1,
      "as": 1,
      "date": "Sep 18",
@@ -640,7 +640,7 @@
      "scorers": ""
     },
     {
-     "h": "Blackburn",
+     "h": "Blackburn Rovers",
      "a": "Fulham",
      "hs": 1,
      "as": 1,
@@ -650,7 +650,7 @@
     },
     {
      "h": "Everton",
-     "a": "Newcastle",
+     "a": "Newcastle United",
      "hs": 0,
      "as": 1,
      "date": "Sep 18",
@@ -658,8 +658,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "West Ham",
+     "h": "Stoke City",
+     "a": "West Ham United",
      "hs": 1,
      "as": 1,
      "date": "Sep 18",
@@ -676,8 +676,8 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
-     "a": "Wolverhampton",
+     "h": "Tottenham Hotspur",
+     "a": "Wolverhampton Wanderers",
      "hs": 3,
      "as": 1,
      "date": "Sep 18",
@@ -685,8 +685,8 @@
      "scorers": ""
     },
     {
-     "h": "WBA",
-     "a": "Birmingham",
+     "h": "West Bromwich Albion",
+     "a": "Birmingham City",
      "hs": 3,
      "as": 1,
      "date": "Sep 18",
@@ -703,7 +703,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
+     "h": "Manchester United",
      "a": "Liverpool",
      "hs": 3,
      "as": 2,
@@ -712,8 +712,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Manchester C",
+     "h": "Wigan Athletic",
+     "a": "Manchester City",
      "hs": 0,
      "as": 2,
      "date": "Sep 19",
@@ -731,7 +731,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "WBA",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 3,
      "date": "Sep 25",
@@ -739,8 +739,8 @@
      "scorers": ""
     },
     {
-     "h": "Birmingham",
-     "a": "Wigan",
+     "h": "Birmingham City",
+     "a": "Wigan Athletic",
      "hs": 0,
      "as": 0,
      "date": "Sep 25",
@@ -749,7 +749,7 @@
     },
     {
      "h": "Blackpool",
-     "a": "Blackburn",
+     "a": "Blackburn Rovers",
      "hs": 1,
      "as": 2,
      "date": "Sep 25",
@@ -775,7 +775,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Chelsea",
      "hs": 1,
      "as": 0,
@@ -784,8 +784,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Tottenham",
+     "h": "West Ham United",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 0,
      "date": "Sep 25",
@@ -793,8 +793,8 @@
      "scorers": ""
     },
     {
-     "h": "Bolton",
-     "a": "Manchester U",
+     "h": "Bolton Wanderers",
+     "a": "Manchester United",
      "hs": 2,
      "as": 2,
      "date": "Sep 26",
@@ -802,8 +802,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Stoke",
+     "h": "Newcastle United",
+     "a": "Stoke City",
      "hs": 1,
      "as": 2,
      "date": "Sep 26",
@@ -820,7 +820,7 @@
    ],
    "matches": [
     {
-     "h": "Birmingham",
+     "h": "Birmingham City",
      "a": "Everton",
      "hs": 0,
      "as": 2,
@@ -829,8 +829,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Blackburn",
+     "h": "Stoke City",
+     "a": "Blackburn Rovers",
      "hs": 1,
      "as": 0,
      "date": "Oct 2",
@@ -839,7 +839,7 @@
     },
     {
      "h": "Sunderland",
-     "a": "Manchester U",
+     "a": "Manchester United",
      "hs": 0,
      "as": 0,
      "date": "Oct 2",
@@ -847,7 +847,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Aston Villa",
      "hs": 2,
      "as": 1,
@@ -856,8 +856,8 @@
      "scorers": ""
     },
     {
-     "h": "WBA",
-     "a": "Bolton",
+     "h": "West Bromwich Albion",
+     "a": "Bolton Wanderers",
      "hs": 1,
      "as": 1,
      "date": "Oct 2",
@@ -865,7 +865,7 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
+     "h": "West Ham United",
      "a": "Fulham",
      "hs": 1,
      "as": 1,
@@ -874,8 +874,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Wolverhampton",
+     "h": "Wigan Athletic",
+     "a": "Wolverhampton Wanderers",
      "hs": 2,
      "as": 0,
      "date": "Oct 2",
@@ -901,8 +901,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
-     "a": "Newcastle",
+     "h": "Manchester City",
+     "a": "Newcastle United",
      "hs": 2,
      "as": 1,
      "date": "Oct 3",
@@ -921,7 +921,7 @@
    "matches": [
     {
      "h": "Arsenal",
-     "a": "Birmingham",
+     "a": "Birmingham City",
      "hs": 2,
      "as": 1,
      "date": "Oct 16",
@@ -938,8 +938,8 @@
      "scorers": ""
     },
     {
-     "h": "Bolton",
-     "a": "Stoke",
+     "h": "Bolton Wanderers",
+     "a": "Stoke City",
      "hs": 2,
      "as": 1,
      "date": "Oct 16",
@@ -948,7 +948,7 @@
     },
     {
      "h": "Fulham",
-     "a": "Tottenham",
+     "a": "Tottenham Hotspur",
      "hs": 1,
      "as": 2,
      "date": "Oct 16",
@@ -956,8 +956,8 @@
      "scorers": ""
     },
     {
-     "h": "Manchester U",
-     "a": "WBA",
+     "h": "Manchester United",
+     "a": "West Bromwich Albion",
      "hs": 2,
      "as": 2,
      "date": "Oct 16",
@@ -965,8 +965,8 @@
      "scorers": ""
     },
     {
-     "h": "Newcastle",
-     "a": "Wigan",
+     "h": "Newcastle United",
+     "a": "Wigan Athletic",
      "hs": 2,
      "as": 2,
      "date": "Oct 16",
@@ -975,7 +975,7 @@
     },
     {
      "h": "Blackpool",
-     "a": "Manchester C",
+     "a": "Manchester City",
      "hs": 2,
      "as": 3,
      "date": "Oct 17",
@@ -992,7 +992,7 @@
      "scorers": ""
     },
     {
-     "h": "Blackburn",
+     "h": "Blackburn Rovers",
      "a": "Sunderland",
      "hs": 0,
      "as": 0,
@@ -1010,7 +1010,7 @@
    ],
    "matches": [
     {
-     "h": "Birmingham",
+     "h": "Birmingham City",
      "a": "Blackpool",
      "hs": 2,
      "as": 0,
@@ -1020,7 +1020,7 @@
     },
     {
      "h": "Chelsea",
-     "a": "Wolverhampton",
+     "a": "Wolverhampton Wanderers",
      "hs": 2,
      "as": 0,
      "date": "Oct 23",
@@ -1037,7 +1037,7 @@
      "scorers": ""
     },
     {
-     "h": "Tottenham",
+     "h": "Tottenham Hotspur",
      "a": "Everton",
      "hs": 1,
      "as": 1,
@@ -1046,7 +1046,7 @@
      "scorers": ""
     },
     {
-     "h": "WBA",
+     "h": "West Bromwich Albion",
      "a": "Fulham",
      "hs": 2,
      "as": 1,
@@ -1055,8 +1055,8 @@
      "scorers": ""
     },
     {
-     "h": "West Ham",
-     "a": "Newcastle",
+     "h": "West Ham United",
+     "a": "Newcastle United",
      "hs": 1,
      "as": 2,
      "date": "Oct 23",
@@ -1064,8 +1064,8 @@
      "scorers": ""
     },
     {
-     "h": "Wigan",
-     "a": "Bolton",
+     "h": "Wigan Athletic",
+     "a": "Bolton Wanderers",
      "hs": 1,
      "as": 1,
      "date": "Oct 23",
@@ -1074,7 +1074,7 @@
     },
     {
      "h": "Liverpool",
-     "a": "Blackburn",
+     "a": "Blackburn Rovers",
      "hs": 2,
      "as": 1,
      "date": "Oct 24",
@@ -1082,7 +1082,7 @@
      "scorers": ""
     },
     {
-     "h": "Manchester C",
+     "h": "Manchester City",
      "a": "Arsenal",
      "hs": 0,
      "as": 3,
@@ -1091,8 +1091,8 @@
      "scorers": ""
     },
     {
-     "h": "Stoke",
-     "a": "Manchester U",
+     "h": "Stoke City",
+     "a": "Manchester United",
      "hs": 1,
      "as": 2,
      "date": "Oct 24",

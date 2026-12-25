@@ -102,6 +102,7 @@ def check_table(rows, results, label):
 
 # ---------------------------------------------------------------- Premier League
 MATCH = re.compile(r'^(\S.{0,30}?)\s{2,}(\d+)-(\d+)\s+(\S.*?)\s*$')
+MATCH2 = re.compile(r'^(\S[^0-9]{2,32}?)\s+(\d+)-(\d+)\s+(\S.*?)\s*$')
 CROSS = re.compile(r'^(\S.*?)\s+((?:\d+-\d+\s+){18}\d+-\d+)\s*$')
 
 
@@ -161,7 +162,7 @@ def pl_parse(name, team_map=None):
             elif last is not None:
                 last['sc'] = (last['sc'] + ' ' + txt).strip()
             continue
-        mm = MATCH.match(ln.rstrip())
+        mm = MATCH.match(ln.rstrip()) or MATCH2.match(ln.rstrip())
         if mm and not ln.startswith(' '):
             h, hs, as_, a = mm.groups()
             last = {'h': h.strip(), 'a': a.strip(), 'hs': int(hs), 'as': int(as_),
@@ -290,15 +291,17 @@ def eg_parse(name, overrides=None):
         return short
     rounds = []
     cur, date, last = None, '', None
+    seen = False
     for ln in L:
         t = ln.strip()
         m = re.match(r'^Round (\d+)\s*$', t)
         if m:
+            seen = True
             cur = {'round': int(m.group(1)), 'dates': [], 'matches': []}
             rounds.append(cur)
             date, last = '', None
             continue
-        if t.startswith('Second Level') or t.startswith('Egypt Cup') or t == 'Egypt Cup':
+        if seen and (t.startswith('Second Level') or t.startswith('Egypt Cup')):
             break
         if cur is None:
             continue
