@@ -6,7 +6,7 @@ The old season parsers kept the short names the match lists use ("Mallorca", "At
 rows and left the tables unable to recompute. This maps every match-row name onto its
 table name, and strips bracketed notes that leaked into a name.
 """
-import json, glob, os, re
+import json, glob, os, re, difflib
 import d2parse as P
 
 DATA = '/workspace/site/data'
@@ -81,8 +81,11 @@ def main():
             if k in norm:
                 return norm[k]
             cand = [n for n in names if k and k in P.norm(n)]
-            if len(cand) == 1:
-                return cand[0]
+            if cand:
+                return sorted(cand, key=lambda n: (len(P.norm(n).split()), len(n)))[0]
+            near = difflib.get_close_matches(raw, names, n=1, cutoff=0.55)
+            if near:
+                return near[0]
             return raw
 
         hit = 0
