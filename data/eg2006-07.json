@@ -4,14 +4,7 @@
    "round": 1,
    "dates": [
     "Aug 3",
-    "Mohamed Thabet Saroukh 5",
-    "Abdel Salam Nagah 10, 73",
-    "Popa Mesoah 66; Reda Ragab 40pen",
-    "Emad Moteab 38, Wael Gomaa 84",
-    "Aug 4",
-    "Mohamed Adel 16, Mohamed El-Faioumy 36; Medhat Ramadan 40pen",
-    "Mohamed Abdel Wahed 5pen, Mohamed Fadl 32pen, Mohamed Hommos 58",
-    "Amr Sobhi 90+1"
+    "Aug 4"
    ],
    "matches": [
     {
@@ -23,8 +16,8 @@
      "ag": 1,
      "date": "Aug 3",
      "d": "Aug 3",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Thabet Saroukh 5",
+     "scorers": "Mohamed Thabet Saroukh 5",
      "att": ""
     },
     {
@@ -34,10 +27,10 @@
      "as_": 2,
      "hg": 0,
      "ag": 2,
-     "date": "Mohamed Thabet Saroukh 5",
-     "d": "Mohamed Thabet Saroukh 5",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Abdel Salam Nagah 10, 73",
+     "scorers": "Abdel Salam Nagah 10, 73",
      "att": ""
     },
     {
@@ -47,10 +40,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Abdel Salam Nagah 10, 73",
-     "d": "Abdel Salam Nagah 10, 73",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Popa Mesoah 66; Reda Ragab 40pen",
+     "scorers": "Popa Mesoah 66; Reda Ragab 40pen",
      "att": ""
     },
     {
@@ -60,8 +53,8 @@
      "as_": 3,
      "hg": 2,
      "ag": 3,
-     "date": "Popa Mesoah 66; Reda Ragab 40pen",
-     "d": "Popa Mesoah 66; Reda Ragab 40pen",
+     "date": "",
+     "d": "",
      "sc": "Gomaa Mashhour 47pen, Mohamed Sayed Eid 72;",
      "scorers": "",
      "att": ""
@@ -73,8 +66,8 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Popa Mesoah 66; Reda Ragab 40pen",
-     "d": "Popa Mesoah 66; Reda Ragab 40pen",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -88,8 +81,8 @@
      "ag": 1,
      "date": "Aug 4",
      "d": "Aug 4",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Adel 16, Mohamed El-Faioumy 36; Medhat Ramadan 40pen",
+     "scorers": "Mohamed Adel 16, Mohamed El-Faioumy 36; Medhat Ramadan 40pen",
      "att": ""
     },
     {
@@ -99,10 +92,10 @@
      "as_": 0,
      "hg": 3,
      "ag": 0,
-     "date": "Mohamed Adel 16, Mohamed El-Faioumy 36; Medhat Ramadan 40pen",
-     "d": "Mohamed Adel 16, Mohamed El-Faioumy 36; Medhat Ramadan 40pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Abdel Wahed 5pen, Mohamed Fadl 32pen, Mohamed Hommos 58",
+     "scorers": "Mohamed Abdel Wahed 5pen, Mohamed Fadl 32pen, Mohamed Hommos 58",
      "att": ""
     },
     {
@@ -112,8 +105,8 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Mohamed Abdel Wahed 5pen, Mohamed Fadl 32pen, Mohamed Hommos 58",
-     "d": "Mohamed Abdel Wahed 5pen, Mohamed Fadl 32pen, Mohamed Hommos 58",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -125,13 +118,7 @@
    "dates": [
     "Aug 7",
     "Aug 10",
-    "Omar Gamal 65",
-    "Ahmed Eid Abdel Malek 55; Kamal Ali 3",
-    "arek El-Sayed 70, 73, Amr Zaki 86",
-    "Aug 11",
-    "amir Bo Allam 39; Hassan Moussa 86",
-    "Ahmed Hafez 66, Said Rabea 82, Omar Sanda 86; Ahmed Bougie 40",
-    "Mohamed El-Yamani 28, 37; Amr Serri 22"
+    "Aug 11"
    ],
    "matches": [
     {
@@ -156,8 +143,8 @@
      "ag": 1,
      "date": "Aug 10",
      "d": "Aug 10",
-     "sc": "",
-     "scorers": "",
+     "sc": "Omar Gamal 65",
+     "scorers": "Omar Gamal 65",
      "att": ""
     },
     {
@@ -167,10 +154,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Omar Gamal 65",
-     "d": "Omar Gamal 65",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Eid Abdel Malek 55; Kamal Ali 3",
+     "scorers": "Ahmed Eid Abdel Malek 55; Kamal Ali 3",
      "att": ""
     },
     {
@@ -180,8 +167,8 @@
      "as_": 3,
      "hg": 0,
      "ag": 3,
-     "date": "Ahmed Eid Abdel Malek 55; Kamal Ali 3",
-     "d": "Ahmed Eid Abdel Malek 55; Kamal Ali 3",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -195,8 +182,8 @@
      "ag": 1,
      "date": "Aug 11",
      "d": "Aug 11",
-     "sc": "",
-     "scorers": "",
+     "sc": "amir Bo Allam 39; Hassan Moussa 86",
+     "scorers": "amir Bo Allam 39; Hassan Moussa 86",
      "att": ""
     },
     {
@@ -206,8 +193,8 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "amir Bo Allam 39; Hassan Moussa 86",
-     "d": "amir Bo Allam 39; Hassan Moussa 86",
+     "date": "",
+     "d": "",
      "sc": "Mahmoud Abdel Hakim 18, Own Goal Sherif Omar 20, Jose 84;",
      "scorers": "",
      "att": ""
@@ -219,10 +206,10 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "amir Bo Allam 39; Hassan Moussa 86",
-     "d": "amir Bo Allam 39; Hassan Moussa 86",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Hafez 66, Said Rabea 82, Omar Sanda 86; Ahmed Bougie 40",
+     "scorers": "Ahmed Hafez 66, Said Rabea 82, Omar Sanda 86; Ahmed Bougie 40",
      "att": ""
     },
     {
@@ -232,8 +219,8 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Ahmed Hafez 66, Said Rabea 82, Omar Sanda 86; Ahmed Bougie 40",
-     "d": "Ahmed Hafez 66, Said Rabea 82, Omar Sanda 86; Ahmed Bougie 40",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -244,14 +231,7 @@
    "round": 3,
    "dates": [
     "Aug 20",
-    "Mohamed Adel 27; Daouda 62",
-    "Popa Mansoah 27",
-    "Amr Zaki 28, Abdel Halim Ali 42",
-    "Aug 21",
-    "Mohamed El-Hady 16; Ahmed Hassan 44, 90+3, Mohamed Ateya 58",
-    "Mohamed Samara 17; Flavio Amado 5, 76, Wael Reyadh Sheetos 43",
-    "Amr Allam 1",
-    "Mohamed Hommos 51; Reda Shehata 35"
+    "Aug 21"
    ],
    "matches": [
     {
@@ -263,8 +243,8 @@
      "ag": 1,
      "date": "Aug 20",
      "d": "Aug 20",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Adel 27; Daouda 62",
+     "scorers": "Mohamed Adel 27; Daouda 62",
      "att": ""
     },
     {
@@ -274,10 +254,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Adel 27; Daouda 62",
-     "d": "Mohamed Adel 27; Daouda 62",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Popa Mansoah 27",
+     "scorers": "Popa Mansoah 27",
      "att": ""
     },
     {
@@ -287,8 +267,8 @@
      "as_": 4,
      "hg": 2,
      "ag": 4,
-     "date": "Popa Mansoah 27",
-     "d": "Popa Mansoah 27",
+     "date": "",
+     "d": "",
      "sc": "Mahmoud Shiko 55pen, Adel Imam 90+2; Hassan Moussa 10,",
      "scorers": "",
      "att": ""
@@ -300,8 +280,8 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Popa Mansoah 27",
-     "d": "Popa Mansoah 27",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -315,8 +295,8 @@
      "ag": 3,
      "date": "Aug 21",
      "d": "Aug 21",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed El-Hady 16; Ahmed Hassan 44, 90+3, Mohamed Ateya 58",
+     "scorers": "Mohamed El-Hady 16; Ahmed Hassan 44, 90+3, Mohamed Ateya 58",
      "att": ""
     },
     {
@@ -326,10 +306,10 @@
      "as_": 3,
      "hg": 1,
      "ag": 3,
-     "date": "Mohamed El-Hady 16; Ahmed Hassan 44, 90+3, Mohamed Ateya 58",
-     "d": "Mohamed El-Hady 16; Ahmed Hassan 44, 90+3, Mohamed Ateya 58",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Samara 17; Flavio Amado 5, 76, Wael Reyadh Sheetos 43",
+     "scorers": "Mohamed Samara 17; Flavio Amado 5, 76, Wael Reyadh Sheetos 43",
      "att": ""
     },
     {
@@ -339,10 +319,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Samara 17; Flavio Amado 5, 76, Wael Reyadh Sheetos 43",
-     "d": "Mohamed Samara 17; Flavio Amado 5, 76, Wael Reyadh Sheetos 43",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Amr Allam 1",
+     "scorers": "Amr Allam 1",
      "att": ""
     },
     {
@@ -352,8 +332,8 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Amr Allam 1",
-     "d": "Amr Allam 1",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -364,11 +344,7 @@
    "round": 4,
    "dates": [
     "Aug 25",
-    "Hossam Abdel Al 83, Hassan Moussa 90+3",
     "Aug 26",
-    "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
-    "Moataz Hamed 70",
-    "Said Rabea 55; Mohamed El-Ghannam 83",
     "Nov 27"
    ],
    "matches": [
@@ -420,8 +396,8 @@
      "ag": 2,
      "date": "Aug 26",
      "d": "Aug 26",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
+     "scorers": "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
      "att": ""
     },
     {
@@ -431,8 +407,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
-     "d": "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -444,10 +420,10 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
-     "d": "Mohamed Koufi 76; Mohamed Fadl 27, Hosni Abd Rabbou 84pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Moataz Hamed 70",
+     "scorers": "Moataz Hamed 70",
      "att": ""
     },
     {
@@ -457,8 +433,8 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Moataz Hamed 70",
-     "d": "Moataz Hamed 70",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -482,15 +458,8 @@
    "round": 5,
    "dates": [
     "Sep 8",
-    "mr Sobhi 31, 65/ Ahmed Hassan 60",
-    "Rami Said 56, Mohamed Farouk 66; Khaled El-Adawi 42",
-    "Abdel Halim Ali 83; Ahmed Adel 33",
     "Sep 9",
-    "Reda Abdel Latif 43; Ahmed Shaaban 19, Alaa Ibrahim 81",
-    "Kamal Ali 16",
-    "Ayman Zain 46, Ibrahim Bahnasy 51; Ayman Said 25",
-    "Dec 22",
-    "Emad Moteab 38, 68"
+    "Dec 22"
    ],
    "matches": [
     {
@@ -502,8 +471,8 @@
      "ag": 3,
      "date": "Sep 8",
      "d": "Sep 8",
-     "sc": "",
-     "scorers": "",
+     "sc": "mr Sobhi 31, 65/ Ahmed Hassan 60",
+     "scorers": "mr Sobhi 31, 65/ Ahmed Hassan 60",
      "att": ""
     },
     {
@@ -513,8 +482,8 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "mr Sobhi 31, 65/ Ahmed Hassan 60",
-     "d": "mr Sobhi 31, 65/ Ahmed Hassan 60",
+     "date": "",
+     "d": "",
      "sc": "Mohamed Hommos 45+1, Abdullah El-Said 48, Sayed Meawwad 70;",
      "scorers": "",
      "att": ""
@@ -526,10 +495,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "mr Sobhi 31, 65/ Ahmed Hassan 60",
-     "d": "mr Sobhi 31, 65/ Ahmed Hassan 60",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Rami Said 56, Mohamed Farouk 66; Khaled El-Adawi 42",
+     "scorers": "Rami Said 56, Mohamed Farouk 66; Khaled El-Adawi 42",
      "att": ""
     },
     {
@@ -539,8 +508,8 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Rami Said 56, Mohamed Farouk 66; Khaled El-Adawi 42",
-     "d": "Rami Said 56, Mohamed Farouk 66; Khaled El-Adawi 42",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -554,8 +523,8 @@
      "ag": 2,
      "date": "Sep 9",
      "d": "Sep 9",
-     "sc": "",
-     "scorers": "",
+     "sc": "Reda Abdel Latif 43; Ahmed Shaaban 19, Alaa Ibrahim 81",
+     "scorers": "Reda Abdel Latif 43; Ahmed Shaaban 19, Alaa Ibrahim 81",
      "att": ""
     },
     {
@@ -565,10 +534,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Reda Abdel Latif 43; Ahmed Shaaban 19, Alaa Ibrahim 81",
-     "d": "Reda Abdel Latif 43; Ahmed Shaaban 19, Alaa Ibrahim 81",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Kamal Ali 16",
+     "scorers": "Kamal Ali 16",
      "att": ""
     },
     {
@@ -578,8 +547,8 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Kamal Ali 16",
-     "d": "Kamal Ali 16",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -603,11 +572,7 @@
    "round": 6,
    "dates": [
     "Sep 13",
-    "Sep 21",
-    "Mamdouh Abdel Hay 66; Reda Abdel Latif 87",
-    "Sherif Wasfy 55; Mohamed Shaaban Madkour 44",
-    "Ahmed Hassan 85, 90+3",
-    "Mohamed Sedeek 10, Osama Hosni 39, Flavio Amado 47, 90+1"
+    "Sep 21"
    ],
    "matches": [
     {
@@ -671,8 +636,8 @@
      "ag": 1,
      "date": "Sep 21",
      "d": "Sep 21",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mamdouh Abdel Hay 66; Reda Abdel Latif 87",
+     "scorers": "Mamdouh Abdel Hay 66; Reda Abdel Latif 87",
      "att": ""
     },
     {
@@ -682,10 +647,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Mamdouh Abdel Hay 66; Reda Abdel Latif 87",
-     "d": "Mamdouh Abdel Hay 66; Reda Abdel Latif 87",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Sherif Wasfy 55; Mohamed Shaaban Madkour 44",
+     "scorers": "Sherif Wasfy 55; Mohamed Shaaban Madkour 44",
      "att": ""
     },
     {
@@ -695,10 +660,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Sherif Wasfy 55; Mohamed Shaaban Madkour 44",
-     "d": "Sherif Wasfy 55; Mohamed Shaaban Madkour 44",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Hassan 85, 90+3",
+     "scorers": "Ahmed Hassan 85, 90+3",
      "att": ""
     },
     {
@@ -708,8 +673,8 @@
      "as_": 0,
      "hg": 4,
      "ag": 0,
-     "date": "Ahmed Hassan 85, 90+3",
-     "d": "Ahmed Hassan 85, 90+3",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -720,14 +685,7 @@
    "round": 7,
    "dates": [
     "Sep 25",
-    "Ahmed Zaghloul 80pen",
-    "Ramadan Ragab 85",
-    "Emad Moteab 18; Ashraf Sheeha 85",
-    "Hesham Hanafi 10, Mohamed Nagui \"Geddo\" 73, Mohamed Farouk 32, 87",
-    "Sep 26",
-    "Mohamed El-Hady 85",
-    "Magdi Atwa 56",
-    "Ahmed Abdullah 18, Ernest Papa Arko 20, 73"
+    "Sep 26"
    ],
    "matches": [
     {
@@ -739,8 +697,8 @@
      "ag": 0,
      "date": "Sep 25",
      "d": "Sep 25",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahmed Zaghloul 80pen",
+     "scorers": "Ahmed Zaghloul 80pen",
      "att": ""
     },
     {
@@ -750,10 +708,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Ahmed Zaghloul 80pen",
-     "d": "Ahmed Zaghloul 80pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ramadan Ragab 85",
+     "scorers": "Ramadan Ragab 85",
      "att": ""
     },
     {
@@ -763,10 +721,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Ramadan Ragab 85",
-     "d": "Ramadan Ragab 85",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Emad Moteab 18; Ashraf Sheeha 85",
+     "scorers": "Emad Moteab 18; Ashraf Sheeha 85",
      "att": ""
     },
     {
@@ -776,8 +734,8 @@
      "as_": 0,
      "hg": 4,
      "ag": 0,
-     "date": "Emad Moteab 18; Ashraf Sheeha 85",
-     "d": "Emad Moteab 18; Ashraf Sheeha 85",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -791,8 +749,8 @@
      "ag": 0,
      "date": "Sep 26",
      "d": "Sep 26",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed El-Hady 85",
+     "scorers": "Mohamed El-Hady 85",
      "att": ""
     },
     {
@@ -802,10 +760,10 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Mohamed El-Hady 85",
-     "d": "Mohamed El-Hady 85",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Magdi Atwa 56",
+     "scorers": "Magdi Atwa 56",
      "att": ""
     },
     {
@@ -815,8 +773,8 @@
      "as_": 3,
      "hg": 2,
      "ag": 3,
-     "date": "Magdi Atwa 56",
-     "d": "Magdi Atwa 56",
+     "date": "",
+     "d": "",
      "sc": "Abdel Hamid Hassan 30, Ateya Saber 33pen; Alaa Ibrahim 18,",
      "scorers": "",
      "att": ""
@@ -828,8 +786,8 @@
      "as_": 3,
      "hg": 0,
      "ag": 3,
-     "date": "Magdi Atwa 56",
-     "d": "Magdi Atwa 56",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -840,16 +798,8 @@
    "round": 8,
    "dates": [
     "Oct 12",
-    "Hamada Youssef 14pen, Sameh Youssef 53",
-    "Ernest Papa Arko 21, 73",
-    "Alaa Ibrahim 78; Hamada El-Sayed 7, Ahmed Fawzi 90",
-    "Ahmed Hassan 52, Omar Islam 90+2, Mohsen Hindawi 90+4; Samuel Tyra 65",
     "Oct 13",
-    "Samir Bo Allam 85; Hosni Abd Rabbou 88",
-    "Alaa Abdel Ghani 5, Amr Zaki 56, Gamal Hamza 85, Magdi Atwa 87",
-    "Samir Sabry 2, Farag Shalabi 80",
-    "Nov 2",
-    "Mohamed Aboutraika 33, Emad Moteab 90+3"
+    "Nov 2"
    ],
    "matches": [
     {
@@ -861,8 +811,8 @@
      "ag": 2,
      "date": "Oct 12",
      "d": "Oct 12",
-     "sc": "",
-     "scorers": "",
+     "sc": "Hamada Youssef 14pen, Sameh Youssef 53",
+     "scorers": "Hamada Youssef 14pen, Sameh Youssef 53",
      "att": ""
     },
     {
@@ -872,10 +822,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Hamada Youssef 14pen, Sameh Youssef 53",
-     "d": "Hamada Youssef 14pen, Sameh Youssef 53",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ernest Papa Arko 21, 73",
+     "scorers": "Ernest Papa Arko 21, 73",
      "att": ""
     },
     {
@@ -885,10 +835,10 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Ernest Papa Arko 21, 73",
-     "d": "Ernest Papa Arko 21, 73",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Alaa Ibrahim 78; Hamada El-Sayed 7, Ahmed Fawzi 90",
+     "scorers": "Alaa Ibrahim 78; Hamada El-Sayed 7, Ahmed Fawzi 90",
      "att": ""
     },
     {
@@ -898,8 +848,8 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "Alaa Ibrahim 78; Hamada El-Sayed 7, Ahmed Fawzi 90",
-     "d": "Alaa Ibrahim 78; Hamada El-Sayed 7, Ahmed Fawzi 90",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -913,8 +863,8 @@
      "ag": 1,
      "date": "Oct 13",
      "d": "Oct 13",
-     "sc": "",
-     "scorers": "",
+     "sc": "Samir Bo Allam 85; Hosni Abd Rabbou 88",
+     "scorers": "Samir Bo Allam 85; Hosni Abd Rabbou 88",
      "att": ""
     },
     {
@@ -924,10 +874,10 @@
      "as_": 0,
      "hg": 4,
      "ag": 0,
-     "date": "Samir Bo Allam 85; Hosni Abd Rabbou 88",
-     "d": "Samir Bo Allam 85; Hosni Abd Rabbou 88",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Alaa Abdel Ghani 5, Amr Zaki 56, Gamal Hamza 85, Magdi Atwa 87",
+     "scorers": "Alaa Abdel Ghani 5, Amr Zaki 56, Gamal Hamza 85, Magdi Atwa 87",
      "att": ""
     },
     {
@@ -937,8 +887,8 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Alaa Abdel Ghani 5, Amr Zaki 56, Gamal Hamza 85, Magdi Atwa 87",
-     "d": "Alaa Abdel Ghani 5, Amr Zaki 56, Gamal Hamza 85, Magdi Atwa 87",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -962,12 +912,7 @@
    "round": 9,
    "dates": [
     "Oct 17",
-    "Awule \"Junior\" Quaye 1, Amr Zaki 67",
-    "Oct 19",
-    "Abdel Sattar Sabry 68",
-    "Ateya Saber 78pen; Mahmoud Jackson 78pen, Ahmed Bougie 90",
-    "Said Rabea 89",
-    "Flavio Amado 5, Mohamed Aboutraika 33"
+    "Oct 19"
    ],
    "matches": [
     {
@@ -979,8 +924,8 @@
      "ag": 2,
      "date": "Oct 17",
      "d": "Oct 17",
-     "sc": "",
-     "scorers": "",
+     "sc": "Awule \"Junior\" Quaye 1, Amr Zaki 67",
+     "scorers": "Awule \"Junior\" Quaye 1, Amr Zaki 67",
      "att": ""
     },
     {
@@ -990,8 +935,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Awule \"Junior\" Quaye 1, Amr Zaki 67",
-     "d": "Awule \"Junior\" Quaye 1, Amr Zaki 67",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1003,8 +948,8 @@
      "as_": 0,
      "hg": 3,
      "ag": 0,
-     "date": "Awule \"Junior\" Quaye 1, Amr Zaki 67",
-     "d": "Awule \"Junior\" Quaye 1, Amr Zaki 67",
+     "date": "",
+     "d": "",
      "sc": "Abdullah El-Said 3, Hosni Abd Rabbou 45pen,",
      "scorers": "",
      "att": ""
@@ -1031,8 +976,8 @@
      "ag": 1,
      "date": "Oct 19",
      "d": "Oct 19",
-     "sc": "",
-     "scorers": "",
+     "sc": "Abdel Sattar Sabry 68",
+     "scorers": "Abdel Sattar Sabry 68",
      "att": ""
     },
     {
@@ -1042,10 +987,10 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Abdel Sattar Sabry 68",
-     "d": "Abdel Sattar Sabry 68",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ateya Saber 78pen; Mahmoud Jackson 78pen, Ahmed Bougie 90",
+     "scorers": "Ateya Saber 78pen; Mahmoud Jackson 78pen, Ahmed Bougie 90",
      "att": ""
     },
     {
@@ -1055,10 +1000,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Ateya Saber 78pen; Mahmoud Jackson 78pen, Ahmed Bougie 90",
-     "d": "Ateya Saber 78pen; Mahmoud Jackson 78pen, Ahmed Bougie 90",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Said Rabea 89",
+     "scorers": "Said Rabea 89",
      "att": ""
     },
     {
@@ -1068,8 +1013,8 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Said Rabea 89",
-     "d": "Said Rabea 89",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1080,13 +1025,8 @@
    "round": 10,
    "dates": [
     "Nov 5",
-    "Amr Zaki 71; Sami Abouzaid 34",
     "Nov 6",
-    "Alaa Ibrahim 49; Mohamed Nagui Geddo 59",
-    "Mohsen Tantawi 14, 25, Ahmed Hassan 81",
-    "Ahed Abdel Maguid 6",
-    "Dec 26",
-    "Samir Sabry 74; Flavio Amado 19, Emad Moteab 90+3"
+    "Dec 26"
    ],
    "matches": [
     {
@@ -1150,8 +1090,8 @@
      "ag": 1,
      "date": "Nov 6",
      "d": "Nov 6",
-     "sc": "",
-     "scorers": "",
+     "sc": "Alaa Ibrahim 49; Mohamed Nagui Geddo 59",
+     "scorers": "Alaa Ibrahim 49; Mohamed Nagui Geddo 59",
      "att": ""
     },
     {
@@ -1161,10 +1101,10 @@
      "as_": 0,
      "hg": 3,
      "ag": 0,
-     "date": "Alaa Ibrahim 49; Mohamed Nagui Geddo 59",
-     "d": "Alaa Ibrahim 49; Mohamed Nagui Geddo 59",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohsen Tantawi 14, 25, Ahmed Hassan 81",
+     "scorers": "Mohsen Tantawi 14, 25, Ahmed Hassan 81",
      "att": ""
     },
     {
@@ -1174,8 +1114,8 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohsen Tantawi 14, 25, Ahmed Hassan 81",
-     "d": "Mohsen Tantawi 14, 25, Ahmed Hassan 81",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1199,15 +1139,7 @@
    "round": 11,
    "dates": [
     "Nov 10",
-    "Mohamed Fadl 50, 68, 82",
-    "Ahmed Eid Abdel Malek 9, Hani Said 28; Mohamed Reao 45",
-    "Mahmoud El-Nady 29; Gamal Hamza 45+1, Amr Zaki 51",
-    "Ahmed Hassan 18, El-Bassiouny Mahmoud 75; Hussein Shoukry 45",
-    "Gasho 61, Popa Mensoah 89; Shaaban Abdel Wahed 3pen",
-    "Hossam Abdel Monem 24",
-    "ohamed Ashour El-Adham 72pen; Mano 35",
-    "Nov 19",
-    "ohamed Seddeek 19, Emad Moteab 20, Flavio Amado 46, 59"
+    "Nov 19"
    ],
    "matches": [
     {
@@ -1219,8 +1151,8 @@
      "ag": 3,
      "date": "Nov 10",
      "d": "Nov 10",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Fadl 50, 68, 82",
+     "scorers": "Mohamed Fadl 50, 68, 82",
      "att": ""
     },
     {
@@ -1230,10 +1162,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Mohamed Fadl 50, 68, 82",
-     "d": "Mohamed Fadl 50, 68, 82",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Eid Abdel Malek 9, Hani Said 28; Mohamed Reao 45",
+     "scorers": "Ahmed Eid Abdel Malek 9, Hani Said 28; Mohamed Reao 45",
      "att": ""
     },
     {
@@ -1243,10 +1175,10 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Ahmed Eid Abdel Malek 9, Hani Said 28; Mohamed Reao 45",
-     "d": "Ahmed Eid Abdel Malek 9, Hani Said 28; Mohamed Reao 45",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mahmoud El-Nady 29; Gamal Hamza 45+1, Amr Zaki 51",
+     "scorers": "Mahmoud El-Nady 29; Gamal Hamza 45+1, Amr Zaki 51",
      "att": ""
     },
     {
@@ -1256,10 +1188,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Mahmoud El-Nady 29; Gamal Hamza 45+1, Amr Zaki 51",
-     "d": "Mahmoud El-Nady 29; Gamal Hamza 45+1, Amr Zaki 51",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Hassan 18, El-Bassiouny Mahmoud 75; Hussein Shoukry 45",
+     "scorers": "Ahmed Hassan 18, El-Bassiouny Mahmoud 75; Hussein Shoukry 45",
      "att": ""
     },
     {
@@ -1269,10 +1201,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Ahmed Hassan 18, El-Bassiouny Mahmoud 75; Hussein Shoukry 45",
-     "d": "Ahmed Hassan 18, El-Bassiouny Mahmoud 75; Hussein Shoukry 45",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Gasho 61, Popa Mensoah 89; Shaaban Abdel Wahed 3pen",
+     "scorers": "Gasho 61, Popa Mensoah 89; Shaaban Abdel Wahed 3pen",
      "att": ""
     },
     {
@@ -1282,10 +1214,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Gasho 61, Popa Mensoah 89; Shaaban Abdel Wahed 3pen",
-     "d": "Gasho 61, Popa Mensoah 89; Shaaban Abdel Wahed 3pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Hossam Abdel Monem 24",
+     "scorers": "Hossam Abdel Monem 24",
      "att": ""
     },
     {
@@ -1295,8 +1227,8 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Hossam Abdel Monem 24",
-     "d": "Hossam Abdel Monem 24",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1320,13 +1252,6 @@
    "round": 12,
    "dates": [
     "Nov 23",
-    "Ahed Abdel Maguid 76",
-    "Mohamed Ali 89",
-    "Hosni Abd Rabbou 90",
-    "Ahmed Said 38, Mahmoud El-Attar 50, Mohamed Reao 81; Daouda 80",
-    "Flavio Amado 50, Mohamed Aboutraika 54, 68, Emad Moteab 66",
-    "Osama Mohamed 45, Mohamed Koufi 66",
-    "Hani Abdullah 13; Mohsen Hindawi 56",
     "Dec 26"
    ],
    "matches": [
@@ -1339,8 +1264,8 @@
      "ag": 0,
      "date": "Nov 23",
      "d": "Nov 23",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahed Abdel Maguid 76",
+     "scorers": "Ahed Abdel Maguid 76",
      "att": ""
     },
     {
@@ -1350,10 +1275,10 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Ahed Abdel Maguid 76",
-     "d": "Ahed Abdel Maguid 76",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Ali 89",
+     "scorers": "Mohamed Ali 89",
      "att": ""
     },
     {
@@ -1363,10 +1288,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Ali 89",
-     "d": "Mohamed Ali 89",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Hosni Abd Rabbou 90",
+     "scorers": "Hosni Abd Rabbou 90",
      "att": ""
     },
     {
@@ -1376,10 +1301,10 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "Hosni Abd Rabbou 90",
-     "d": "Hosni Abd Rabbou 90",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Said 38, Mahmoud El-Attar 50, Mohamed Reao 81; Daouda 80",
+     "scorers": "Ahmed Said 38, Mahmoud El-Attar 50, Mohamed Reao 81; Daouda 80",
      "att": ""
     },
     {
@@ -1389,10 +1314,10 @@
      "as_": 4,
      "hg": 0,
      "ag": 4,
-     "date": "Ahmed Said 38, Mahmoud El-Attar 50, Mohamed Reao 81; Daouda 80",
-     "d": "Ahmed Said 38, Mahmoud El-Attar 50, Mohamed Reao 81; Daouda 80",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Flavio Amado 50, Mohamed Aboutraika 54, 68, Emad Moteab 66",
+     "scorers": "Flavio Amado 50, Mohamed Aboutraika 54, 68, Emad Moteab 66",
      "att": ""
     },
     {
@@ -1402,10 +1327,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Flavio Amado 50, Mohamed Aboutraika 54, 68, Emad Moteab 66",
-     "d": "Flavio Amado 50, Mohamed Aboutraika 54, 68, Emad Moteab 66",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Osama Mohamed 45, Mohamed Koufi 66",
+     "scorers": "Osama Mohamed 45, Mohamed Koufi 66",
      "att": ""
     },
     {
@@ -1415,8 +1340,8 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Osama Mohamed 45, Mohamed Koufi 66",
-     "d": "Osama Mohamed 45, Mohamed Koufi 66",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1440,12 +1365,8 @@
    "round": 13,
    "dates": [
     "Dec 1",
-    "Ahmed Hassan Farag 44; Walid Soliman 85",
     "Dec 2",
-    "Mohamed Ali El-Sagheer 70, Ahmed Zaghloul 73; Bedair El-Sherbini 41",
-    "Ihab Abdel Aziz 39",
-    "Dec 3",
-    "Reda Ragab 53; Amr Zaki 23, 70"
+    "Dec 3"
    ],
    "matches": [
     {
@@ -1457,8 +1378,8 @@
      "ag": 1,
      "date": "Dec 1",
      "d": "Dec 1",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahmed Hassan Farag 44; Walid Soliman 85",
+     "scorers": "Ahmed Hassan Farag 44; Walid Soliman 85",
      "att": ""
     },
     {
@@ -1468,8 +1389,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Ahmed Hassan Farag 44; Walid Soliman 85",
-     "d": "Ahmed Hassan Farag 44; Walid Soliman 85",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1481,8 +1402,8 @@
      "as_": 1,
      "hg": 5,
      "ag": 1,
-     "date": "Ahmed Hassan Farag 44; Walid Soliman 85",
-     "d": "Ahmed Hassan Farag 44; Walid Soliman 85",
+     "date": "",
+     "d": "",
      "sc": "Emad Moteab 2, Shady Mohamed 33pen, Mohamed Shawki 45, Osama Hosni 64,",
      "scorers": "",
      "att": ""
@@ -1509,8 +1430,8 @@
      "ag": 1,
      "date": "Dec 2",
      "d": "Dec 2",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Ali El-Sagheer 70, Ahmed Zaghloul 73; Bedair El-Sherbini 41",
+     "scorers": "Mohamed Ali El-Sagheer 70, Ahmed Zaghloul 73; Bedair El-Sherbini 41",
      "att": ""
     },
     {
@@ -1520,8 +1441,8 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Mohamed Ali El-Sagheer 70, Ahmed Zaghloul 73; Bedair El-Sherbini 41",
-     "d": "Mohamed Ali El-Sagheer 70, Ahmed Zaghloul 73; Bedair El-Sherbini 41",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1535,8 +1456,8 @@
      "ag": 2,
      "date": "Dec 3",
      "d": "Dec 3",
-     "sc": "",
-     "scorers": "",
+     "sc": "Reda Ragab 53; Amr Zaki 23, 70",
+     "scorers": "Reda Ragab 53; Amr Zaki 23, 70",
      "att": ""
     },
     {
@@ -1546,8 +1467,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Reda Ragab 53; Amr Zaki 23, 70",
-     "d": "Reda Ragab 53; Amr Zaki 23, 70",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1558,14 +1479,8 @@
    "round": 14,
    "dates": [
     "Dec 7",
-    "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
-    "Mamdouh Abdel Hay 90+3",
     "Dec 8",
-    "Mohamed Samara 67; Hossam Hassan 77",
-    "Sameh Youssef 75",
-    "Basem Wagdi 69",
-    "Dec 30",
-    "Osama Hassan 55; Flavio Amado 30, 41"
+    "Dec 30"
    ],
    "matches": [
     {
@@ -1577,8 +1492,8 @@
      "ag": 1,
      "date": "Dec 7",
      "d": "Dec 7",
-     "sc": "",
-     "scorers": "",
+     "sc": "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
+     "scorers": "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
      "att": ""
     },
     {
@@ -1588,8 +1503,8 @@
      "as_": 0,
      "hg": 5,
      "ag": 0,
-     "date": "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
-     "d": "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
+     "date": "",
+     "d": "",
      "sc": "Mohamed Hommos 34, 74, Abdullah El-Said 39, Amr Samir 78,",
      "scorers": "",
      "att": ""
@@ -1601,8 +1516,8 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
-     "d": "Zika Jorait 55, Ahmed Abdel Ghani 87; Ahmed Abdel Zaher 40",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1616,8 +1531,8 @@
      "ag": 1,
      "date": "Dec 8",
      "d": "Dec 8",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Samara 67; Hossam Hassan 77",
+     "scorers": "Mohamed Samara 67; Hossam Hassan 77",
      "att": ""
     },
     {
@@ -1627,10 +1542,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Samara 67; Hossam Hassan 77",
-     "d": "Mohamed Samara 67; Hossam Hassan 77",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Sameh Youssef 75",
+     "scorers": "Sameh Youssef 75",
      "att": ""
     },
     {
@@ -1640,8 +1555,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Sameh Youssef 75",
-     "d": "Sameh Youssef 75",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1653,8 +1568,8 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Sameh Youssef 75",
-     "d": "Sameh Youssef 75",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1678,14 +1593,8 @@
    "round": 15,
    "dates": [
     "Dec 14",
-    "Amr Sobhi 78",
     "Dec 15",
-    "Abdel Hamid Hassan 90+2",
-    "Gomaa Mashhour 42og; Gomaa Mashhour 42",
-    "Said Rabea 29, Mohamed Ashour El-Adham 46",
-    "Rami Said 65; Mohamed El-Hady 30, Bedair El-Sherbini 76",
-    "Jan 7",
-    "Abdullah El-Said 10, Mohamed Fadl 45+1, 83"
+    "Jan 7"
    ],
    "matches": [
     {
@@ -1736,8 +1645,8 @@
      "ag": 1,
      "date": "Dec 15",
      "d": "Dec 15",
-     "sc": "",
-     "scorers": "",
+     "sc": "Abdel Hamid Hassan 90+2",
+     "scorers": "Abdel Hamid Hassan 90+2",
      "att": ""
     },
     {
@@ -1747,10 +1656,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Abdel Hamid Hassan 90+2",
-     "d": "Abdel Hamid Hassan 90+2",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Gomaa Mashhour 42og; Gomaa Mashhour 42",
+     "scorers": "Gomaa Mashhour 42og; Gomaa Mashhour 42",
      "att": ""
     },
     {
@@ -1760,10 +1669,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Gomaa Mashhour 42og; Gomaa Mashhour 42",
-     "d": "Gomaa Mashhour 42og; Gomaa Mashhour 42",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Said Rabea 29, Mohamed Ashour El-Adham 46",
+     "scorers": "Said Rabea 29, Mohamed Ashour El-Adham 46",
      "att": ""
     },
     {
@@ -1773,8 +1682,8 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Said Rabea 29, Mohamed Ashour El-Adham 46",
-     "d": "Said Rabea 29, Mohamed Ashour El-Adham 46",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1798,12 +1707,7 @@
    "round": 16,
    "dates": [
     "Jan 2",
-    "Abdullah Ragab 61; Sherif Omar 77, Mahmoud El-Attar \"Jackson\" 88",
-    "Osama Azab 41; Mohamed Fadl 22",
-    "Alaa Ibrahim 48",
-    "Jan 3",
-    "Ahmed Hassan \"Estakoza\" 70",
-    "hmed Abdel Ghani 19"
+    "Jan 3"
    ],
    "matches": [
     {
@@ -1815,8 +1719,8 @@
      "ag": 2,
      "date": "Jan 2",
      "d": "Jan 2",
-     "sc": "",
-     "scorers": "",
+     "sc": "Abdullah Ragab 61; Sherif Omar 77, Mahmoud El-Attar \"Jackson\" 88",
+     "scorers": "Abdullah Ragab 61; Sherif Omar 77, Mahmoud El-Attar \"Jackson\" 88",
      "att": ""
     },
     {
@@ -1826,10 +1730,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Abdullah Ragab 61; Sherif Omar 77, Mahmoud El-Attar \"Jackson\" 88",
-     "d": "Abdullah Ragab 61; Sherif Omar 77, Mahmoud El-Attar \"Jackson\" 88",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Osama Azab 41; Mohamed Fadl 22",
+     "scorers": "Osama Azab 41; Mohamed Fadl 22",
      "att": ""
     },
     {
@@ -1839,8 +1743,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Osama Azab 41; Mohamed Fadl 22",
-     "d": "Osama Azab 41; Mohamed Fadl 22",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1852,10 +1756,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Osama Azab 41; Mohamed Fadl 22",
-     "d": "Osama Azab 41; Mohamed Fadl 22",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Alaa Ibrahim 48",
+     "scorers": "Alaa Ibrahim 48",
      "att": ""
     },
     {
@@ -1865,8 +1769,8 @@
      "as_": 0,
      "hg": 4,
      "ag": 0,
-     "date": "Alaa Ibrahim 48",
-     "d": "Alaa Ibrahim 48",
+     "date": "",
+     "d": "",
      "sc": "Mahmoud Shaker 10, Medhat Ramadan 45, Ahed Abdel Maguid 71,",
      "scorers": "",
      "att": ""
@@ -1880,8 +1784,8 @@
      "ag": 1,
      "date": "Jan 3",
      "d": "Jan 3",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahmed Hassan \"Estakoza\" 70",
+     "scorers": "Ahmed Hassan \"Estakoza\" 70",
      "att": ""
     },
     {
@@ -1891,10 +1795,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Ahmed Hassan \"Estakoza\" 70",
-     "d": "Ahmed Hassan \"Estakoza\" 70",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "hmed Abdel Ghani 19",
+     "scorers": "hmed Abdel Ghani 19",
      "att": ""
     },
     {
@@ -1904,8 +1808,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "hmed Abdel Ghani 19",
-     "d": "hmed Abdel Ghani 19",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -1916,8 +1820,7 @@
    "round": 17,
    "dates": [
     "Jan 10",
-    "Jan 11",
-    "Abdel Halim Ali 6, Osama Hassan 30"
+    "Jan 11"
    ],
    "matches": [
     {
@@ -2030,14 +1933,7 @@
    "round": 18,
    "dates": [
     "Jan 14",
-    "Hani Hassan 84",
-    "Anwar Masoud 52",
-    "Jan 15",
-    "Alaa Ibrahim 20; Abdel Halim Ali 5, Awule \"Junior\" Quaye 89",
-    "Osama El-Sayed 33pen",
-    "Hossam Mabrouk 63",
-    "Amr Sobhi 30, Abdel Hamid Shabana 34; El-Sayed Hamdi 82",
-    "Hassan Moustafa 54"
+    "Jan 15"
    ],
    "matches": [
     {
@@ -2049,8 +1945,8 @@
      "ag": 0,
      "date": "Jan 14",
      "d": "Jan 14",
-     "sc": "",
-     "scorers": "",
+     "sc": "Hani Hassan 84",
+     "scorers": "Hani Hassan 84",
      "att": ""
     },
     {
@@ -2060,10 +1956,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Hani Hassan 84",
-     "d": "Hani Hassan 84",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Anwar Masoud 52",
+     "scorers": "Anwar Masoud 52",
      "att": ""
     },
     {
@@ -2073,8 +1969,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Anwar Masoud 52",
-     "d": "Anwar Masoud 52",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2088,8 +1984,8 @@
      "ag": 2,
      "date": "Jan 15",
      "d": "Jan 15",
-     "sc": "",
-     "scorers": "",
+     "sc": "Alaa Ibrahim 20; Abdel Halim Ali 5, Awule \"Junior\" Quaye 89",
+     "scorers": "Alaa Ibrahim 20; Abdel Halim Ali 5, Awule \"Junior\" Quaye 89",
      "att": ""
     },
     {
@@ -2099,10 +1995,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Alaa Ibrahim 20; Abdel Halim Ali 5, Awule \"Junior\" Quaye 89",
-     "d": "Alaa Ibrahim 20; Abdel Halim Ali 5, Awule \"Junior\" Quaye 89",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Osama El-Sayed 33pen",
+     "scorers": "Osama El-Sayed 33pen",
      "att": ""
     },
     {
@@ -2112,10 +2008,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Osama El-Sayed 33pen",
-     "d": "Osama El-Sayed 33pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Hossam Mabrouk 63",
+     "scorers": "Hossam Mabrouk 63",
      "att": ""
     },
     {
@@ -2125,10 +2021,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Hossam Mabrouk 63",
-     "d": "Hossam Mabrouk 63",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Amr Sobhi 30, Abdel Hamid Shabana 34; El-Sayed Hamdi 82",
+     "scorers": "Amr Sobhi 30, Abdel Hamid Shabana 34; El-Sayed Hamdi 82",
      "att": ""
     },
     {
@@ -2138,8 +2034,8 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Amr Sobhi 30, Abdel Hamid Shabana 34; El-Sayed Hamdi 82",
-     "d": "Amr Sobhi 30, Abdel Hamid Shabana 34; El-Sayed Hamdi 82",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2150,13 +2046,7 @@
    "round": 19,
    "dates": [
     "Jan 18",
-    "Ibrahim Halali 10; Ahed Abdel Maguid 60",
-    "Ahmed Eid Abdel Malek 16, 69; Rami Said 90",
-    "Jan 19",
-    "Awule \"Junior\" Quaye 37, 45+1, Moustafa Gaafar 57",
-    "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
-    "Mohamed Ibrahim 48",
-    "Emad Moteab 62, 74pen"
+    "Jan 19"
    ],
    "matches": [
     {
@@ -2168,8 +2058,8 @@
      "ag": 1,
      "date": "Jan 18",
      "d": "Jan 18",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ibrahim Halali 10; Ahed Abdel Maguid 60",
+     "scorers": "Ibrahim Halali 10; Ahed Abdel Maguid 60",
      "att": ""
     },
     {
@@ -2179,8 +2069,8 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Ibrahim Halali 10; Ahed Abdel Maguid 60",
-     "d": "Ibrahim Halali 10; Ahed Abdel Maguid 60",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2194,8 +2084,8 @@
      "ag": 0,
      "date": "Jan 19",
      "d": "Jan 19",
-     "sc": "",
-     "scorers": "",
+     "sc": "Awule \"Junior\" Quaye 37, 45+1, Moustafa Gaafar 57",
+     "scorers": "Awule \"Junior\" Quaye 37, 45+1, Moustafa Gaafar 57",
      "att": ""
     },
     {
@@ -2205,10 +2095,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Awule \"Junior\" Quaye 37, 45+1, Moustafa Gaafar 57",
-     "d": "Awule \"Junior\" Quaye 37, 45+1, Moustafa Gaafar 57",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
+     "scorers": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
      "att": ""
     },
     {
@@ -2218,8 +2108,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
-     "d": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2231,8 +2121,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
-     "d": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2244,10 +2134,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
-     "d": "Mohamed Abdel Wahed 3, Amr Samir 51; Alaa Ibrahim 49",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Ibrahim 48",
+     "scorers": "Mohamed Ibrahim 48",
      "att": ""
     },
     {
@@ -2257,8 +2147,8 @@
      "as_": 2,
      "hg": 0,
      "ag": 2,
-     "date": "Mohamed Ibrahim 48",
-     "d": "Mohamed Ibrahim 48",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2269,12 +2159,7 @@
    "round": 20,
    "dates": [
     "Feb 1",
-    "Mohamed Farouk 33",
-    "Feb 2",
-    "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
-    "Sami Abouzsaid 71, Ahmed Zahran 80pen",
-    "Celcio Halelio Abdul \"Mano\" 90+5pen",
-    "Amr Zaki 90+8pen"
+    "Feb 2"
    ],
    "matches": [
     {
@@ -2325,8 +2210,8 @@
      "ag": 0,
      "date": "Feb 2",
      "d": "Feb 2",
-     "sc": "",
-     "scorers": "",
+     "sc": "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
+     "scorers": "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
      "att": ""
     },
     {
@@ -2336,8 +2221,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
-     "d": "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2349,10 +2234,10 @@
      "as_": 2,
      "hg": 0,
      "ag": 2,
-     "date": "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
-     "d": "Abdel Hamid Hassan 1, Emad Moteab 22, Mohamed Shawki 67, Flavio Amado 81",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Sami Abouzsaid 71, Ahmed Zahran 80pen",
+     "scorers": "Sami Abouzsaid 71, Ahmed Zahran 80pen",
      "att": ""
     },
     {
@@ -2362,10 +2247,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Sami Abouzsaid 71, Ahmed Zahran 80pen",
-     "d": "Sami Abouzsaid 71, Ahmed Zahran 80pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Celcio Halelio Abdul \"Mano\" 90+5pen",
+     "scorers": "Celcio Halelio Abdul \"Mano\" 90+5pen",
      "att": ""
     },
     {
@@ -2375,8 +2260,8 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Celcio Halelio Abdul \"Mano\" 90+5pen",
-     "d": "Celcio Halelio Abdul \"Mano\" 90+5pen",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2387,10 +2272,7 @@
    "round": 21,
    "dates": [
     "Feb 11",
-    "Ahmed Eid Abdel Malek 42",
     "Feb 12",
-    "Ahmed Omran 25",
-    "Emad Moteab 90+2",
     "Feb 19"
    ],
    "matches": [
@@ -2442,8 +2324,8 @@
      "ag": 0,
      "date": "Feb 12",
      "d": "Feb 12",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahmed Omran 25",
+     "scorers": "Ahmed Omran 25",
      "att": ""
     },
     {
@@ -2453,8 +2335,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Ahmed Omran 25",
-     "d": "Ahmed Omran 25",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2466,10 +2348,10 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Ahmed Omran 25",
-     "d": "Ahmed Omran 25",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Emad Moteab 90+2",
+     "scorers": "Emad Moteab 90+2",
      "att": ""
     },
     {
@@ -2479,8 +2361,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Emad Moteab 90+2",
-     "d": "Emad Moteab 90+2",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2504,13 +2386,9 @@
    "round": 22,
    "dates": [
     "Feb 18",
-    "Mohamed Ateya 44",
-    "De Kone 46",
     "Feb 19",
-    "Zika Jorait 9, 89; Ghazali Mohamed 53, Ihab Fikry 79",
     "Feb 23",
-    "Apr 26",
-    "Abdel Halim Ali 18, 26; Omar Gamal 4, Hosni Abd Rabbou 71"
+    "Apr 26"
    ],
    "matches": [
     {
@@ -2548,8 +2426,8 @@
      "ag": 0,
      "date": "Feb 18",
      "d": "Feb 18",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Ateya 44",
+     "scorers": "Mohamed Ateya 44",
      "att": ""
     },
     {
@@ -2559,8 +2437,8 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Ateya 44",
-     "d": "Mohamed Ateya 44",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2623,16 +2501,9 @@
    "round": 23,
    "dates": [
     "Mar 1",
-    "Mahmoud Shiko 55pen",
-    "Ahmed El-Bakry 55",
     "Mar 2",
-    "Mohamed Farouk 81",
     "Mar 14",
-    "Mohamed Mohsen Abougreisha 70",
-    "Islam El-Shater 4, Flavio Amado 82",
-    "Amr El-Dali 72; Ibrahim El-Shayeb 40, Celcio Halelio Abdul \"Mano\" 80",
-    "Apr 8",
-    "Mahmoud Abdel Razek \"Shikabala\" 23, Gamal Hamza 90"
+    "Apr 8"
    ],
    "matches": [
     {
@@ -2644,8 +2515,8 @@
      "ag": 1,
      "date": "Mar 1",
      "d": "Mar 1",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mahmoud Shiko 55pen",
+     "scorers": "Mahmoud Shiko 55pen",
      "att": ""
     },
     {
@@ -2655,8 +2526,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Mahmoud Shiko 55pen",
-     "d": "Mahmoud Shiko 55pen",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2668,8 +2539,8 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mahmoud Shiko 55pen",
-     "d": "Mahmoud Shiko 55pen",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2696,8 +2567,8 @@
      "ag": 0,
      "date": "Mar 14",
      "d": "Mar 14",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Mohsen Abougreisha 70",
+     "scorers": "Mohamed Mohsen Abougreisha 70",
      "att": ""
     },
     {
@@ -2707,10 +2578,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Mohamed Mohsen Abougreisha 70",
-     "d": "Mohamed Mohsen Abougreisha 70",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Islam El-Shater 4, Flavio Amado 82",
+     "scorers": "Islam El-Shater 4, Flavio Amado 82",
      "att": ""
     },
     {
@@ -2720,8 +2591,8 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Islam El-Shater 4, Flavio Amado 82",
-     "d": "Islam El-Shater 4, Flavio Amado 82",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2745,11 +2616,7 @@
    "round": 24,
    "dates": [
     "Mar 28",
-    "Anwar Masoud 62; Ahmed Shohdi 41",
-    "Mar 29",
-    "Ahmed Said \"Bougie\" 25, Ibrahim Helali 65; Sami Abouzaid 14",
-    "Hossam Hassan 57, Karim Adel Abdel Fattah 90",
-    "Mohamed Younis 87"
+    "Mar 29"
    ],
    "matches": [
     {
@@ -2761,8 +2628,8 @@
      "ag": 1,
      "date": "Mar 28",
      "d": "Mar 28",
-     "sc": "",
-     "scorers": "",
+     "sc": "Anwar Masoud 62; Ahmed Shohdi 41",
+     "scorers": "Anwar Masoud 62; Ahmed Shohdi 41",
      "att": ""
     },
     {
@@ -2772,8 +2639,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Anwar Masoud 62; Ahmed Shohdi 41",
-     "d": "Anwar Masoud 62; Ahmed Shohdi 41",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2785,8 +2652,8 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Anwar Masoud 62; Ahmed Shohdi 41",
-     "d": "Anwar Masoud 62; Ahmed Shohdi 41",
+     "date": "",
+     "d": "",
      "sc": "Ramadan Ragab 16pen, Mohamed Abdel Fattah \"Eto\" 76;",
      "scorers": "",
      "att": ""
@@ -2798,8 +2665,8 @@
      "as_": 2,
      "hg": 4,
      "ag": 2,
-     "date": "Anwar Masoud 62; Ahmed Shohdi 41",
-     "d": "Anwar Masoud 62; Ahmed Shohdi 41",
+     "date": "",
+     "d": "",
      "sc": "Moustafa Gaafar 33, Gamal Hamza 74, 90+2, Alaa Abdel Ghani 78;",
      "scorers": "",
      "att": ""
@@ -2813,8 +2680,8 @@
      "ag": 1,
      "date": "Mar 29",
      "d": "Mar 29",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahmed Said \"Bougie\" 25, Ibrahim Helali 65; Sami Abouzaid 14",
+     "scorers": "Ahmed Said \"Bougie\" 25, Ibrahim Helali 65; Sami Abouzaid 14",
      "att": ""
     },
     {
@@ -2824,10 +2691,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Ahmed Said \"Bougie\" 25, Ibrahim Helali 65; Sami Abouzaid 14",
-     "d": "Ahmed Said \"Bougie\" 25, Ibrahim Helali 65; Sami Abouzaid 14",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Hossam Hassan 57, Karim Adel Abdel Fattah 90",
+     "scorers": "Hossam Hassan 57, Karim Adel Abdel Fattah 90",
      "att": ""
     },
     {
@@ -2837,10 +2704,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Hossam Hassan 57, Karim Adel Abdel Fattah 90",
-     "d": "Hossam Hassan 57, Karim Adel Abdel Fattah 90",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Younis 87",
+     "scorers": "Mohamed Younis 87",
      "att": ""
     },
     {
@@ -2850,8 +2717,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Mohamed Younis 87",
-     "d": "Mohamed Younis 87",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2862,13 +2729,8 @@
    "round": 25,
    "dates": [
     "Apr 11",
-    "Mohamed Mohsen Abougreisha 7",
     "Apr 12",
-    "Mohamed Sallam 45, Ikrami Abdel Aziz 90",
-    "Ahmed Abou Moustafa 53og",
-    "Apr 13",
-    "Karim Zikry 90+1",
-    "Shady Mohamed 2pen, Mohamed Barakat 57"
+    "Apr 13"
    ],
    "matches": [
     {
@@ -2906,8 +2768,8 @@
      "ag": 0,
      "date": "Apr 12",
      "d": "Apr 12",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Sallam 45, Ikrami Abdel Aziz 90",
+     "scorers": "Mohamed Sallam 45, Ikrami Abdel Aziz 90",
      "att": ""
     },
     {
@@ -2917,10 +2779,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Mohamed Sallam 45, Ikrami Abdel Aziz 90",
-     "d": "Mohamed Sallam 45, Ikrami Abdel Aziz 90",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Abou Moustafa 53og",
+     "scorers": "Ahmed Abou Moustafa 53og",
      "att": ""
     },
     {
@@ -2930,8 +2792,8 @@
      "as_": 4,
      "hg": 3,
      "ag": 4,
-     "date": "Ahmed Abou Moustafa 53og",
-     "d": "Ahmed Abou Moustafa 53og",
+     "date": "",
+     "d": "",
      "sc": "Mohamed Ibrahim 19, 87, Henry Akile 23; Abdel Halim Ali 17, 60,",
      "scorers": "",
      "att": ""
@@ -2958,8 +2820,8 @@
      "ag": 0,
      "date": "Apr 13",
      "d": "Apr 13",
-     "sc": "",
-     "scorers": "",
+     "sc": "Karim Zikry 90+1",
+     "scorers": "Karim Zikry 90+1",
      "att": ""
     },
     {
@@ -2969,8 +2831,8 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Karim Zikry 90+1",
-     "d": "Karim Zikry 90+1",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -2980,12 +2842,7 @@
   {
    "round": 26,
    "dates": [
-    "Apr 30",
-    "Mohamed Mohsen Abou",
-    "Khaled Qamar 32, Walid Faisal 75, Popa Mensoah 42",
-    "Hani Hassan 47, Mahmoud Samir 55, Moamen Abdel Ghafar 90; Omar Islam 28",
-    "Alaa Ibrahim 28, Mohamed Koufi 47; Mohamed Abouraika 2pen, Osama Hosni 90+5",
-    "Ahmed Abou Moustafa 71"
+    "Apr 30"
    ],
    "matches": [
     {
@@ -3010,8 +2867,8 @@
      "ag": 0,
      "date": "",
      "d": "",
-     "sc": "",
-     "scorers": "",
+     "sc": "Mohamed Mohsen Abou",
+     "scorers": "Mohamed Mohsen Abou",
      "att": ""
     },
     {
@@ -3021,10 +2878,10 @@
      "as_": 1,
      "hg": 2,
      "ag": 1,
-     "date": "Mohamed Mohsen Abou",
-     "d": "Mohamed Mohsen Abou",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Khaled Qamar 32, Walid Faisal 75, Popa Mensoah 42",
+     "scorers": "Khaled Qamar 32, Walid Faisal 75, Popa Mensoah 42",
      "att": ""
     },
     {
@@ -3034,10 +2891,10 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "Khaled Qamar 32, Walid Faisal 75, Popa Mensoah 42",
-     "d": "Khaled Qamar 32, Walid Faisal 75, Popa Mensoah 42",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Hani Hassan 47, Mahmoud Samir 55, Moamen Abdel Ghafar 90; Omar Islam 28",
+     "scorers": "Hani Hassan 47, Mahmoud Samir 55, Moamen Abdel Ghafar 90; Omar Islam 28",
      "att": ""
     },
     {
@@ -3047,10 +2904,10 @@
      "as_": 2,
      "hg": 2,
      "ag": 2,
-     "date": "Hani Hassan 47, Mahmoud Samir 55, Moamen Abdel Ghafar 90; Omar Islam 28",
-     "d": "Hani Hassan 47, Mahmoud Samir 55, Moamen Abdel Ghafar 90; Omar Islam 28",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Alaa Ibrahim 28, Mohamed Koufi 47; Mohamed Abouraika 2pen, Osama Hosni 90+5",
+     "scorers": "Alaa Ibrahim 28, Mohamed Koufi 47; Mohamed Abouraika 2pen, Osama Hosni 90+5",
      "att": ""
     },
     {
@@ -3060,10 +2917,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Alaa Ibrahim 28, Mohamed Koufi 47; Mohamed Abouraika 2pen, Osama Hosni 90+5",
-     "d": "Alaa Ibrahim 28, Mohamed Koufi 47; Mohamed Abouraika 2pen, Osama Hosni 90+5",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Abou Moustafa 71",
+     "scorers": "Ahmed Abou Moustafa 71",
      "att": ""
     },
     {
@@ -3073,8 +2930,8 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "Ahmed Abou Moustafa 71",
-     "d": "Ahmed Abou Moustafa 71",
+     "date": "",
+     "d": "",
      "sc": "Alaa Abdel Ghani 35, Mahmoud Mahmoud 90+1, Abdel Halim Ali 90+4;",
      "scorers": "",
      "att": ""
@@ -3086,8 +2943,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Ahmed Abou Moustafa 71",
-     "d": "Ahmed Abou Moustafa 71",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -3099,12 +2956,7 @@
    "dates": [
     "May 10",
     "May 12",
-    "Mahmoud Abdel Razek \"Shikabala\" 4, 62, Abdel Halim Ali 51",
-    "May 13",
-    "Popa Mensoah 70",
-    "Mohamed Nagui Geddo 45; Ahmed Said Bougie 90",
-    "Shadi Mohamed 23pen, Emad El-Nahhas 80",
-    "Mahmoud Sobhi 6"
+    "May 13"
    ],
    "matches": [
     {
@@ -3142,8 +2994,8 @@
      "ag": 0,
      "date": "May 13",
      "d": "May 13",
-     "sc": "",
-     "scorers": "",
+     "sc": "Popa Mensoah 70",
+     "scorers": "Popa Mensoah 70",
      "att": ""
     },
     {
@@ -3153,8 +3005,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Popa Mensoah 70",
-     "d": "Popa Mensoah 70",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -3166,10 +3018,10 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Popa Mensoah 70",
-     "d": "Popa Mensoah 70",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Nagui Geddo 45; Ahmed Said Bougie 90",
+     "scorers": "Mohamed Nagui Geddo 45; Ahmed Said Bougie 90",
      "att": ""
     },
     {
@@ -3179,10 +3031,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Mohamed Nagui Geddo 45; Ahmed Said Bougie 90",
-     "d": "Mohamed Nagui Geddo 45; Ahmed Said Bougie 90",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Shadi Mohamed 23pen, Emad El-Nahhas 80",
+     "scorers": "Shadi Mohamed 23pen, Emad El-Nahhas 80",
      "att": ""
     },
     {
@@ -3192,8 +3044,8 @@
      "as_": 1,
      "hg": 4,
      "ag": 1,
-     "date": "Shadi Mohamed 23pen, Emad El-Nahhas 80",
-     "d": "Shadi Mohamed 23pen, Emad El-Nahhas 80",
+     "date": "",
+     "d": "",
      "sc": "Mohamed Mahrous El-Etrawi 11pen, Osama El-Azab 40,",
      "scorers": "",
      "att": ""
@@ -3205,8 +3057,8 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Shadi Mohamed 23pen, Emad El-Nahhas 80",
-     "d": "Shadi Mohamed 23pen, Emad El-Nahhas 80",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -3217,11 +3069,7 @@
    "round": 28,
    "dates": [
     "Apr 2",
-    "May 17",
-    "Gomaa Mashhour 70pen",
-    "Ahmed Belal 9, Osama Hosni 52, Ahmed Seddeek 79",
-    "Hazem Emam 28",
-    "Ihab El-Masry 78; Mohamed Ibrahim 52"
+    "May 17"
    ],
    "matches": [
     {
@@ -3259,8 +3107,8 @@
      "ag": 0,
      "date": "May 17",
      "d": "May 17",
-     "sc": "",
-     "scorers": "",
+     "sc": "Gomaa Mashhour 70pen",
+     "scorers": "Gomaa Mashhour 70pen",
      "att": ""
     },
     {
@@ -3270,10 +3118,10 @@
      "as_": 3,
      "hg": 0,
      "ag": 3,
-     "date": "Gomaa Mashhour 70pen",
-     "d": "Gomaa Mashhour 70pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Belal 9, Osama Hosni 52, Ahmed Seddeek 79",
+     "scorers": "Ahmed Belal 9, Osama Hosni 52, Ahmed Seddeek 79",
      "att": ""
     },
     {
@@ -3283,10 +3131,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Ahmed Belal 9, Osama Hosni 52, Ahmed Seddeek 79",
-     "d": "Ahmed Belal 9, Osama Hosni 52, Ahmed Seddeek 79",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Hazem Emam 28",
+     "scorers": "Hazem Emam 28",
      "att": ""
     },
     {
@@ -3296,8 +3144,8 @@
      "as_": 1,
      "hg": 3,
      "ag": 1,
-     "date": "Hazem Emam 28",
-     "d": "Hazem Emam 28",
+     "date": "",
+     "d": "",
      "sc": "Ramadan Ragab 47, Mohamed Abdel Fattah \"Eto'o\" 53,",
      "scorers": "",
      "att": ""
@@ -3309,8 +3157,8 @@
      "as_": 0,
      "hg": 0,
      "ag": 0,
-     "date": "Hazem Emam 28",
-     "d": "Hazem Emam 28",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -3322,8 +3170,8 @@
      "as_": 1,
      "hg": 1,
      "ag": 1,
-     "date": "Hazem Emam 28",
-     "d": "Hazem Emam 28",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -3333,13 +3181,7 @@
   {
    "round": 29,
    "dates": [
-    "May 21",
-    "Ahmed Abdel Ghani 35, Amr El-Dali 52pen; Tamer Hamed 80pen",
-    "Said Abdel Aziz 83; Atanda 70, Mohamed Fadl 89",
-    "Mohamed Ashour El-Adham 43, Osama El-Sayed 67pen, Said Rabea 80",
-    "Mohamed Ateya 49; Sameh Eidarous 41, Anwar Masoud 63",
-    "Walid Soliman 17",
-    "Tamer Abdel Hamid 42, Gamal Hamza 62"
+    "May 21"
    ],
    "matches": [
     {
@@ -3377,8 +3219,8 @@
      "ag": 1,
      "date": "",
      "d": "",
-     "sc": "",
-     "scorers": "",
+     "sc": "Ahmed Abdel Ghani 35, Amr El-Dali 52pen; Tamer Hamed 80pen",
+     "scorers": "Ahmed Abdel Ghani 35, Amr El-Dali 52pen; Tamer Hamed 80pen",
      "att": ""
     },
     {
@@ -3388,10 +3230,10 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Ahmed Abdel Ghani 35, Amr El-Dali 52pen; Tamer Hamed 80pen",
-     "d": "Ahmed Abdel Ghani 35, Amr El-Dali 52pen; Tamer Hamed 80pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Said Abdel Aziz 83; Atanda 70, Mohamed Fadl 89",
+     "scorers": "Said Abdel Aziz 83; Atanda 70, Mohamed Fadl 89",
      "att": ""
     },
     {
@@ -3401,10 +3243,10 @@
      "as_": 0,
      "hg": 3,
      "ag": 0,
-     "date": "Said Abdel Aziz 83; Atanda 70, Mohamed Fadl 89",
-     "d": "Said Abdel Aziz 83; Atanda 70, Mohamed Fadl 89",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Ashour El-Adham 43, Osama El-Sayed 67pen, Said Rabea 80",
+     "scorers": "Mohamed Ashour El-Adham 43, Osama El-Sayed 67pen, Said Rabea 80",
      "att": ""
     },
     {
@@ -3414,10 +3256,10 @@
      "as_": 2,
      "hg": 1,
      "ag": 2,
-     "date": "Mohamed Ashour El-Adham 43, Osama El-Sayed 67pen, Said Rabea 80",
-     "d": "Mohamed Ashour El-Adham 43, Osama El-Sayed 67pen, Said Rabea 80",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Ateya 49; Sameh Eidarous 41, Anwar Masoud 63",
+     "scorers": "Mohamed Ateya 49; Sameh Eidarous 41, Anwar Masoud 63",
      "att": ""
     },
     {
@@ -3427,10 +3269,10 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Mohamed Ateya 49; Sameh Eidarous 41, Anwar Masoud 63",
-     "d": "Mohamed Ateya 49; Sameh Eidarous 41, Anwar Masoud 63",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Walid Soliman 17",
+     "scorers": "Walid Soliman 17",
      "att": ""
     },
     {
@@ -3440,8 +3282,8 @@
      "as_": 2,
      "hg": 0,
      "ag": 2,
-     "date": "Walid Soliman 17",
-     "d": "Walid Soliman 17",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""
@@ -3451,14 +3293,7 @@
   {
    "round": 30,
    "dates": [
-    "May 25",
-    "Amr Hassan 53",
-    "Sameh Eidarous 12, Hossam Abdel Al 90",
-    "Gamal Hamza 11, Mohamed Aboul Ela 42, Amr Zaki 62pen",
-    "Ramadan Ragab 68, 74; Hossam Abdel Moaem 13, Mohamed Sharaf 57",
-    "Mohamed Fadl 80",
-    "Ahmed Abdel Ghani 32, Ahmed Eid Abdel Malek 89",
-    "Reda Ragab 9"
+    "May 25"
    ],
    "matches": [
     {
@@ -3470,8 +3305,8 @@
      "ag": 0,
      "date": "",
      "d": "",
-     "sc": "",
-     "scorers": "",
+     "sc": "Amr Hassan 53",
+     "scorers": "Amr Hassan 53",
      "att": ""
     },
     {
@@ -3481,10 +3316,10 @@
      "as_": 0,
      "hg": 2,
      "ag": 0,
-     "date": "Amr Hassan 53",
-     "d": "Amr Hassan 53",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Sameh Eidarous 12, Hossam Abdel Al 90",
+     "scorers": "Sameh Eidarous 12, Hossam Abdel Al 90",
      "att": ""
     },
     {
@@ -3494,8 +3329,8 @@
      "as_": 3,
      "hg": 1,
      "ag": 3,
-     "date": "Sameh Eidarous 12, Hossam Abdel Al 90",
-     "d": "Sameh Eidarous 12, Hossam Abdel Al 90",
+     "date": "",
+     "d": "",
      "sc": "Ayman Shaaban 57; Mohamed Ateya 5, Ahmed Hassan Farag 21,",
      "scorers": "",
      "att": ""
@@ -3507,10 +3342,10 @@
      "as_": 0,
      "hg": 3,
      "ag": 0,
-     "date": "Sameh Eidarous 12, Hossam Abdel Al 90",
-     "d": "Sameh Eidarous 12, Hossam Abdel Al 90",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Gamal Hamza 11, Mohamed Aboul Ela 42, Amr Zaki 62pen",
+     "scorers": "Gamal Hamza 11, Mohamed Aboul Ela 42, Amr Zaki 62pen",
      "att": ""
     },
     {
@@ -3520,10 +3355,10 @@
      "as_": 2,
      "hg": 2,
      "ag": 2,
-     "date": "Gamal Hamza 11, Mohamed Aboul Ela 42, Amr Zaki 62pen",
-     "d": "Gamal Hamza 11, Mohamed Aboul Ela 42, Amr Zaki 62pen",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ramadan Ragab 68, 74; Hossam Abdel Moaem 13, Mohamed Sharaf 57",
+     "scorers": "Ramadan Ragab 68, 74; Hossam Abdel Moaem 13, Mohamed Sharaf 57",
      "att": ""
     },
     {
@@ -3533,10 +3368,10 @@
      "as_": 0,
      "hg": 1,
      "ag": 0,
-     "date": "Ramadan Ragab 68, 74; Hossam Abdel Moaem 13, Mohamed Sharaf 57",
-     "d": "Ramadan Ragab 68, 74; Hossam Abdel Moaem 13, Mohamed Sharaf 57",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Mohamed Fadl 80",
+     "scorers": "Mohamed Fadl 80",
      "att": ""
     },
     {
@@ -3546,10 +3381,10 @@
      "as_": 2,
      "hg": 0,
      "ag": 2,
-     "date": "Mohamed Fadl 80",
-     "d": "Mohamed Fadl 80",
-     "sc": "",
-     "scorers": "",
+     "date": "",
+     "d": "",
+     "sc": "Ahmed Abdel Ghani 32, Ahmed Eid Abdel Malek 89",
+     "scorers": "Ahmed Abdel Ghani 32, Ahmed Eid Abdel Malek 89",
      "att": ""
     },
     {
@@ -3559,8 +3394,8 @@
      "as_": 1,
      "hg": 0,
      "ag": 1,
-     "date": "Ahmed Abdel Ghani 32, Ahmed Eid Abdel Malek 89",
-     "d": "Ahmed Abdel Ghani 32, Ahmed Eid Abdel Malek 89",
+     "date": "",
+     "d": "",
      "sc": "",
      "scorers": "",
      "att": ""

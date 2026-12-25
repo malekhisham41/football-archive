@@ -3,20 +3,8 @@
   "round": 1,
   "dates": [
    "Aug 17",
-   "Konchesky 7, Rufus 33; Zola 43, Cole 84, Lampard 89",
-   "Red Card: Konchesky [Charlton] 26 mins",
-   "Pembridge 37, Radzinski 81; Etherington 63, Ferdinand 74",
-   "Saha 11pen, Legwinski 33, 79, Marlet 38pen, Ricketts 4pen",
-   "Barmby 15, Viduka 45, Keane 80",
-   "Solskjaer 78",
-   "Red Card: Mc Innes [WBA] 64 mins",
    "Aug 18",
-   "Henry 9, Wiltord 22",
-   "Red Card: Cisse [Birmingham] 74 mins",
-   "Riise 47",
-   "Owen [Liverpool] miss pen 79",
-   "Aug 19",
-   "Lua Lua 61, 72, Shearer 76, Solano 86"
+   "Aug 19"
   ],
   "matches": [
    {
@@ -37,7 +25,7 @@
     "hs": 2,
     "as": 3,
     "date": "Aug 17",
-    "scorers": "",
+    "scorers": "Red Card: Konchesky [Charlton] 26 mins",
     "ht": "",
     "ko": ""
    },
@@ -47,8 +35,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Red Card: Konchesky [Charlton] 26 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Pembridge 37, Radzinski 81; Etherington 63, Ferdinand 74",
     "ht": "",
     "ko": ""
    },
@@ -58,8 +46,8 @@
     "att": "",
     "hs": 4,
     "as": 1,
-    "date": "Pembridge 37, Radzinski 81; Etherington 63, Ferdinand 74",
-    "scorers": "",
+    "date": "",
+    "scorers": "Saha 11pen, Legwinski 33, 79, Marlet 38pen, Ricketts 4pen",
     "ht": "",
     "ko": ""
    },
@@ -69,8 +57,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Saha 11pen, Legwinski 33, 79, Marlet 38pen, Ricketts 4pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Barmby 15, Viduka 45, Keane 80",
     "ht": "",
     "ko": ""
    },
@@ -80,8 +68,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Barmby 15, Viduka 45, Keane 80",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Mc Innes [WBA] 64 mins",
     "ht": "",
     "ko": ""
    },
@@ -91,7 +79,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Red Card: Mc Innes [WBA] 64 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -103,7 +91,7 @@
     "hs": 2,
     "as": 0,
     "date": "Aug 18",
-    "scorers": "",
+    "scorers": "Red Card: Cisse [Birmingham] 74 mins",
     "ht": "",
     "ko": ""
    },
@@ -113,7 +101,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Red Card: Cisse [Birmingham] 74 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -135,19 +123,7 @@
   "round": 2,
   "dates": [
    "Aug 23",
-   "Gallas 3, Zenden 45; Beckham 26, Giggs 66",
-   "Aug 24",
-   "Yorke 13",
-   "Djorkaeff 2; Bart-Williams 26pen, Euell 71",
-   "Diouf 3, 51, Murphy 90pen",
-   "Huckerby 36",
-   "Maccarone 32, 51; Davis 90, Saha 90",
-   "Campbell 28",
-   "Phillips [Sunderland] miss pen 70",
-   "Redknapp 26",
-   "Marshall 90; Kewell 39, Bowyer 52, Viduka 70",
-   "Cole 44, Kanoute 53; Henry 65, Wiltord 88",
-   "Kanoute [West Ham] miss pen 72"
+   "Aug 24"
   ],
   "matches": [
    {
@@ -168,7 +144,7 @@
     "hs": 0,
     "as": 1,
     "date": "Aug 24",
-    "scorers": "",
+    "scorers": "Yorke 13",
     "ht": "",
     "ko": ""
    },
@@ -178,8 +154,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Yorke 13",
-    "scorers": "",
+    "date": "",
+    "scorers": "Djorkaeff 2; Bart-Williams 26pen, Euell 71",
     "ht": "",
     "ko": ""
    },
@@ -189,8 +165,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Djorkaeff 2; Bart-Williams 26pen, Euell 71",
-    "scorers": "",
+    "date": "",
+    "scorers": "Diouf 3, 51, Murphy 90pen",
     "ht": "",
     "ko": ""
    },
@@ -200,8 +176,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Diouf 3, 51, Murphy 90pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Huckerby 36",
     "ht": "",
     "ko": ""
    },
@@ -211,8 +187,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Huckerby 36",
-    "scorers": "",
+    "date": "",
+    "scorers": "Maccarone 32, 51; Davis 90, Saha 90",
     "ht": "",
     "ko": ""
    },
@@ -222,8 +198,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Maccarone 32, 51; Davis 90, Saha 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Phillips [Sunderland] miss pen 70",
     "ht": "",
     "ko": ""
    },
@@ -233,8 +209,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Phillips [Sunderland] miss pen 70",
-    "scorers": "",
+    "date": "",
+    "scorers": "Redknapp 26",
     "ht": "",
     "ko": ""
    },
@@ -244,8 +220,8 @@
     "att": "",
     "hs": 1,
     "as": 3,
-    "date": "Redknapp 26",
-    "scorers": "",
+    "date": "",
+    "scorers": "Marshall 90; Kewell 39, Bowyer 52, Viduka 70",
     "ht": "",
     "ko": ""
    },
@@ -255,7 +231,7 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Marshall 90; Kewell 39, Bowyer 52, Viduka 70",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -266,21 +242,10 @@
   "round": 3,
   "dates": [
    "Aug 27",
-   "Cole 3,Lauren 21, Wiltord 24, 77, Aliadiere 90; Dobie 51, Roberts 87",
-   "Davies 8",
    "Aug 28",
-   "Vassell 64",
-   "Dunn 16, Grabbi 83; Murphy 31, Riise 77",
-   "Unsworth 90; John 50pen",
-   "McAteer 46",
-   "Fernandes 51; Lampard 80",
    "Sep 3",
-   "Van Nistelrooy 28pen",
    "Oct 23",
-   "Di Canio 90pen",
-   "Red Card: Knight [Fulham] 89 mins",
-   "Jan 22",
-   "Jenas 19"
+   "Jan 22"
   ],
   "matches": [
    {
@@ -290,7 +255,7 @@
     "hs": 5,
     "as": 2,
     "date": "Aug 27",
-    "scorers": "",
+    "scorers": "Cole 3,Lauren 21, Wiltord 24, 77, Aliadiere 90; Dobie 51, Roberts 87",
     "ht": "",
     "ko": ""
    },
@@ -300,7 +265,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Cole 3,Lauren 21, Wiltord 24, 77, Aliadiere 90; Dobie 51, Roberts 87",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -312,7 +277,7 @@
     "hs": 1,
     "as": 0,
     "date": "Aug 28",
-    "scorers": "",
+    "scorers": "Vassell 64",
     "ht": "",
     "ko": ""
    },
@@ -322,8 +287,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Vassell 64",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dunn 16, Grabbi 83; Murphy 31, Riise 77",
     "ht": "",
     "ko": ""
    },
@@ -333,8 +298,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Dunn 16, Grabbi 83; Murphy 31, Riise 77",
-    "scorers": "",
+    "date": "",
+    "scorers": "Unsworth 90; John 50pen",
     "ht": "",
     "ko": ""
    },
@@ -344,8 +309,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Unsworth 90; John 50pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "McAteer 46",
     "ht": "",
     "ko": ""
    },
@@ -355,7 +320,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "McAteer 46",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -399,22 +364,8 @@
   "round": 4,
   "dates": [
    "Aug 31",
-   "Devlin 32, Damien Johnson 58; Bowyer 50",
-   "Radzinski 14og, Anelka 16, 85; Unsworth 29pen",
-   "Red Card: Wright-Phillips [Manchester City] 28 mins",
-   "Job 90",
-   "Flo 70; Giggs 7",
-   "Red Card: Keane [Manchester Utd] 90 mins",
-   "Ferdinand 10, Sheringham 90pen; Taricco 30og",
-   "Red Card: Michael Svensson [Southampton] 90 mins",
-   "Moore 48",
-   "Jensen 4, Fortune 44",
    "Sep 1",
-   "Ricketts 56pen",
-   "Zola 34; Toure 60",
-   "Red Card: Vieira [Arsenal] 50 mins",
-   "Sep 2",
-   "Hamann 53, Owen 73pen; Speed 80, Shearer 88"
+   "Sep 2"
   ],
   "matches": [
    {
@@ -424,7 +375,7 @@
     "hs": 2,
     "as": 1,
     "date": "Aug 31",
-    "scorers": "",
+    "scorers": "Devlin 32, Damien Johnson 58; Bowyer 50",
     "ht": "",
     "ko": ""
    },
@@ -434,8 +385,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Devlin 32, Damien Johnson 58; Bowyer 50",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Wright-Phillips [Manchester City] 28 mins",
     "ht": "",
     "ko": ""
    },
@@ -445,8 +396,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Wright-Phillips [Manchester City] 28 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Job 90",
     "ht": "",
     "ko": ""
    },
@@ -456,8 +407,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Job 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Keane [Manchester Utd] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -467,8 +418,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Red Card: Keane [Manchester Utd] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Michael Svensson [Southampton] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -478,8 +429,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Michael Svensson [Southampton] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Moore 48",
     "ht": "",
     "ko": ""
    },
@@ -489,7 +440,7 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Moore 48",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -501,7 +452,7 @@
     "hs": 1,
     "as": 0,
     "date": "Sep 1",
-    "scorers": "",
+    "scorers": "Ricketts 56pen",
     "ht": "",
     "ko": ""
    },
@@ -511,7 +462,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Ricketts 56pen",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -533,18 +484,7 @@
   "round": 5,
   "dates": [
    "Sep 10",
-   "Wiltord 26, Henry 42; Anelka 29",
-   "Red Card: Benarbia [Manchester City] 85 mins",
-   "Nemeth 17, 66, Maccarone 37",
-   "Sep 11",
-   "De Le Cruz 70, Moore 83",
-   "Dunn 18pen, Thompson 45; Gronkjaer 38, Zola 52, 80",
-   "Inamoto 68, Malbranque 84pen, Legwinski 90; Richards 35, Sheringham 44",
-   "Murphy 25, Gerrard 49; Morrison 61, 90",
-   "Nolan 76",
-   "Viduka 5, Smith 67",
-   "Pahars 73pen",
-   "Roberts 28"
+   "Sep 11"
   ],
   "matches": [
    {
@@ -554,7 +494,7 @@
     "hs": 2,
     "as": 1,
     "date": "Sep 10",
-    "scorers": "",
+    "scorers": "Red Card: Benarbia [Manchester City] 85 mins",
     "ht": "",
     "ko": ""
    },
@@ -564,7 +504,7 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Red Card: Benarbia [Manchester City] 85 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -576,7 +516,7 @@
     "hs": 2,
     "as": 0,
     "date": "Sep 11",
-    "scorers": "",
+    "scorers": "De Le Cruz 70, Moore 83",
     "ht": "",
     "ko": ""
    },
@@ -586,8 +526,8 @@
     "att": "",
     "hs": 2,
     "as": 3,
-    "date": "De Le Cruz 70, Moore 83",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dunn 18pen, Thompson 45; Gronkjaer 38, Zola 52, 80",
     "ht": "",
     "ko": ""
    },
@@ -597,8 +537,8 @@
     "att": "",
     "hs": 3,
     "as": 2,
-    "date": "Dunn 18pen, Thompson 45; Gronkjaer 38, Zola 52, 80",
-    "scorers": "",
+    "date": "",
+    "scorers": "Inamoto 68, Malbranque 84pen, Legwinski 90; Richards 35, Sheringham 44",
     "ht": "",
     "ko": ""
    },
@@ -608,8 +548,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Inamoto 68, Malbranque 84pen, Legwinski 90; Richards 35, Sheringham 44",
-    "scorers": "",
+    "date": "",
+    "scorers": "Murphy 25, Gerrard 49; Morrison 61, 90",
     "ht": "",
     "ko": ""
    },
@@ -619,8 +559,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Murphy 25, Gerrard 49; Morrison 61, 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Nolan 76",
     "ht": "",
     "ko": ""
    },
@@ -630,8 +570,8 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Nolan 76",
-    "scorers": "",
+    "date": "",
+    "scorers": "Viduka 5, Smith 67",
     "ht": "",
     "ko": ""
    },
@@ -641,8 +581,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Viduka 5, Smith 67",
-    "scorers": "",
+    "date": "",
+    "scorers": "Pahars 73pen",
     "ht": "",
     "ko": ""
    },
@@ -652,7 +592,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Pahars 73pen",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -663,21 +603,8 @@
   "round": 6,
   "dates": [
    "Sep 14",
-   "Gardner 54, Campo 87; Baros 45, 72, Heskey 88",
-   "Henry 44, Wiltord 67, Edu 88",
-   "Gudjohnsen 14, 58, Zola 26",
-   "Campbell 32, 77; Nemeth 11",
-   "Kewell 67",
-   "Inamoto 34, Hayles 54, Marlet 78",
-   "Gregan 79",
-   "Red Card: Williams [Southampton] 85 mins",
    "Sep 15",
-   "Anelka 80, Goater 90; Thompson 26, Cole 54",
-   "Red Card: Tiatto [Manchester City] 68 mins",
-   "Davies 62, Sheringham 71pen, Gardner 89; Kanoute 66, Sinclair 77",
-   "Red Card: Pearce [West Ham] 70 mins",
-   "Sep 16",
-   "Morrison 31, Enckelman 77og, Horsfield 83"
+   "Sep 16"
   ],
   "matches": [
    {
@@ -687,7 +614,7 @@
     "hs": 2,
     "as": 3,
     "date": "Sep 14",
-    "scorers": "",
+    "scorers": "Gardner 54, Campo 87; Baros 45, 72, Heskey 88",
     "ht": "",
     "ko": ""
    },
@@ -697,8 +624,8 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Gardner 54, Campo 87; Baros 45, 72, Heskey 88",
-    "scorers": "",
+    "date": "",
+    "scorers": "Henry 44, Wiltord 67, Edu 88",
     "ht": "",
     "ko": ""
    },
@@ -708,8 +635,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Henry 44, Wiltord 67, Edu 88",
-    "scorers": "",
+    "date": "",
+    "scorers": "Gudjohnsen 14, 58, Zola 26",
     "ht": "",
     "ko": ""
    },
@@ -719,8 +646,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Gudjohnsen 14, 58, Zola 26",
-    "scorers": "",
+    "date": "",
+    "scorers": "Campbell 32, 77; Nemeth 11",
     "ht": "",
     "ko": ""
    },
@@ -730,8 +657,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Campbell 32, 77; Nemeth 11",
-    "scorers": "",
+    "date": "",
+    "scorers": "Kewell 67",
     "ht": "",
     "ko": ""
    },
@@ -741,8 +668,8 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Kewell 67",
-    "scorers": "",
+    "date": "",
+    "scorers": "Inamoto 34, Hayles 54, Marlet 78",
     "ht": "",
     "ko": ""
    },
@@ -752,7 +679,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Inamoto 34, Hayles 54, Marlet 78",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -764,7 +691,7 @@
     "hs": 2,
     "as": 2,
     "date": "Sep 15",
-    "scorers": "",
+    "scorers": "Red Card: Tiatto [Manchester City] 68 mins",
     "ht": "",
     "ko": ""
    },
@@ -774,7 +701,7 @@
     "att": "",
     "hs": 3,
     "as": 2,
-    "date": "Red Card: Tiatto [Manchester City] 68 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -796,16 +723,7 @@
   "round": 7,
   "dates": [
    "Sep 21",
-   "Henry 26, Kanu 90; Farrelly 47",
-   "Red Card: Ivan Campo [Bolton] 80 mins",
-   "Baros 56, Riise 90",
-   "Red Card: Hoult [West Brom] 35 mins",
-   "Van Nistelrooy 63pen",
-   "Queudrue 29",
-   "Bellamy 2, Shearer 39",
    "Sep 22",
-   "Hendrie 7, 48, Dublin 85; Radzinski 51, Campbell 66",
-   "Flitcroft 24",
    "Sep 23"
   ],
   "matches": [
@@ -816,7 +734,7 @@
     "hs": 2,
     "as": 1,
     "date": "Sep 21",
-    "scorers": "",
+    "scorers": "Red Card: Ivan Campo [Bolton] 80 mins",
     "ht": "",
     "ko": ""
    },
@@ -826,8 +744,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Red Card: Ivan Campo [Bolton] 80 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Hoult [West Brom] 35 mins",
     "ht": "",
     "ko": ""
    },
@@ -837,8 +755,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Hoult [West Brom] 35 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Van Nistelrooy 63pen",
     "ht": "",
     "ko": ""
    },
@@ -848,8 +766,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Van Nistelrooy 63pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Queudrue 29",
     "ht": "",
     "ko": ""
    },
@@ -859,8 +777,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Queudrue 29",
-    "scorers": "",
+    "date": "",
+    "scorers": "Bellamy 2, Shearer 39",
     "ht": "",
     "ko": ""
    },
@@ -870,7 +788,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Bellamy 2, Shearer 39",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -881,7 +799,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Bellamy 2, Shearer 39",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -893,7 +811,7 @@
     "hs": 3,
     "as": 2,
     "date": "Sep 22",
-    "scorers": "",
+    "scorers": "Hendrie 7, 48, Dublin 85; Radzinski 51, Campbell 66",
     "ht": "",
     "ko": ""
    },
@@ -903,7 +821,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Hendrie 7, 48, Dublin 85; Radzinski 51, Campbell 66",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -925,17 +843,7 @@
   "round": 8,
   "dates": [
    "Sep 28",
-   "Solano 34, Ameobi 90",
-   "Djorkaeff 90; Bridge 82",
-   "Jensen 43; Scholes 54, Giggs 83, Van Nistelrooy 90",
-   "Hasselbaink 21pen, Zola 74; Defoe 40, Di Canio 48, 84",
-   "Gravesen 44, Campbell 45",
-   "Kewell 84; Kanu 9, 86, Toure 20, Henry 47",
-   "Owen 4, 64, 89",
-   "Bellion 70",
-   "Maccarone 33, Geremi 58, Job 58",
-   "Sep 30",
-   "Yorke 72pen, Duff 76"
+   "Sep 30"
   ],
   "matches": [
    {
@@ -945,7 +853,7 @@
     "hs": 0,
     "as": 2,
     "date": "Sep 28",
-    "scorers": "",
+    "scorers": "Solano 34, Ameobi 90",
     "ht": "",
     "ko": ""
    },
@@ -955,8 +863,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Solano 34, Ameobi 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Djorkaeff 90; Bridge 82",
     "ht": "",
     "ko": ""
    },
@@ -966,8 +874,8 @@
     "att": "",
     "hs": 1,
     "as": 3,
-    "date": "Djorkaeff 90; Bridge 82",
-    "scorers": "",
+    "date": "",
+    "scorers": "Jensen 43; Scholes 54, Giggs 83, Van Nistelrooy 90",
     "ht": "",
     "ko": ""
    },
@@ -977,8 +885,8 @@
     "att": "",
     "hs": 2,
     "as": 3,
-    "date": "Jensen 43; Scholes 54, Giggs 83, Van Nistelrooy 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Hasselbaink 21pen, Zola 74; Defoe 40, Di Canio 48, 84",
     "ht": "",
     "ko": ""
    },
@@ -988,8 +896,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Hasselbaink 21pen, Zola 74; Defoe 40, Di Canio 48, 84",
-    "scorers": "",
+    "date": "",
+    "scorers": "Gravesen 44, Campbell 45",
     "ht": "",
     "ko": ""
    },
@@ -999,8 +907,8 @@
     "att": "",
     "hs": 1,
     "as": 4,
-    "date": "Gravesen 44, Campbell 45",
-    "scorers": "",
+    "date": "",
+    "scorers": "Kewell 84; Kanu 9, 86, Toure 20, Henry 47",
     "ht": "",
     "ko": ""
    },
@@ -1010,8 +918,8 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Kewell 84; Kanu 9, 86, Toure 20, Henry 47",
-    "scorers": "",
+    "date": "",
+    "scorers": "Owen 4, 64, 89",
     "ht": "",
     "ko": ""
    },
@@ -1021,8 +929,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Owen 4, 64, 89",
-    "scorers": "",
+    "date": "",
+    "scorers": "Bellion 70",
     "ht": "",
     "ko": ""
    },
@@ -1032,7 +940,7 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Bellion 70",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1054,19 +962,8 @@
   "round": 9,
   "dates": [
    "Oct 5",
-   "Ehiogu 23, Geremi 68",
-   "Shearer 45, 69; Ballis 27",
-   "Ormerod 2,43",
-   "Red Card: Pahars [Southampton] 85 mins",
-   "Cole 17; John 4, 43",
    "Oct 6",
-   "Kanu 3, 9, Vieira 45; Craddock 82",
-   "Ostenstad 59; Keane 6, Redknapp 89",
-   "Sava 36",
-   "Owen 90",
-   "Oct 7",
-   "Scholes 86, 90, Van Nistelrooy 90pen",
-   "Red Card: Weir [Everton] 90 mins"
+   "Oct 7"
   ],
   "matches": [
    {
@@ -1076,7 +973,7 @@
     "hs": 2,
     "as": 0,
     "date": "Oct 5",
-    "scorers": "",
+    "scorers": "Ehiogu 23, Geremi 68",
     "ht": "",
     "ko": ""
    },
@@ -1086,8 +983,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Ehiogu 23, Geremi 68",
-    "scorers": "",
+    "date": "",
+    "scorers": "Shearer 45, 69; Ballis 27",
     "ht": "",
     "ko": ""
    },
@@ -1097,8 +994,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Shearer 45, 69; Ballis 27",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Pahars [Southampton] 85 mins",
     "ht": "",
     "ko": ""
    },
@@ -1108,7 +1005,7 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Red Card: Pahars [Southampton] 85 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1120,7 +1017,7 @@
     "hs": 3,
     "as": 1,
     "date": "Oct 6",
-    "scorers": "",
+    "scorers": "Kanu 3, 9, Vieira 45; Craddock 82",
     "ht": "",
     "ko": ""
    },
@@ -1130,7 +1027,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Kanu 3, 9, Vieira 45; Craddock 82",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1141,8 +1038,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Kanu 3, 9, Vieira 45; Craddock 82",
-    "scorers": "",
+    "date": "",
+    "scorers": "Ostenstad 59; Keane 6, Redknapp 89",
     "ht": "",
     "ko": ""
    },
@@ -1152,8 +1049,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Ostenstad 59; Keane 6, Redknapp 89",
-    "scorers": "",
+    "date": "",
+    "scorers": "Sava 36",
     "ht": "",
     "ko": ""
    },
@@ -1163,7 +1060,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Sava 36",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1185,22 +1082,8 @@
   "round": 10,
   "dates": [
    "Oct 19",
-   "Dunn 5pen, 8, Taylor 55, 74, Griffin 65og; Shearer 36pen, 48",
-   "Red Card: Dabizas [Newcastle Utd] 4 mins",
-   "Radzinski 22, Rooney 90; Ljungberg 8",
-   "Marlet 35; Solskjaer 62",
-   "Malbranque [Fulham] miss pen 71",
-   "Diao 66",
-   "Zola 69, 84, Hasselbaink 85",
-   "Sinclair 23",
-   "Roberts 87; Moore 86og",
-   "Red Card: Tebily [Birmingham] 82 mins",
    "Oct 20",
-   "Euell 5",
-   "Keane 58, 74, Davies 90; Djorkaeff 63",
-   "Oct 21",
-   "Beattie 48pen",
-   "Red Card: Enckelman [Aston V] 46 mins"
+   "Oct 21"
   ],
   "matches": [
    {
@@ -1210,7 +1093,7 @@
     "hs": 5,
     "as": 2,
     "date": "Oct 19",
-    "scorers": "",
+    "scorers": "Red Card: Dabizas [Newcastle Utd] 4 mins",
     "ht": "",
     "ko": ""
    },
@@ -1220,8 +1103,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Red Card: Dabizas [Newcastle Utd] 4 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Radzinski 22, Rooney 90; Ljungberg 8",
     "ht": "",
     "ko": ""
    },
@@ -1231,8 +1114,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Radzinski 22, Rooney 90; Ljungberg 8",
-    "scorers": "",
+    "date": "",
+    "scorers": "Malbranque [Fulham] miss pen 71",
     "ht": "",
     "ko": ""
    },
@@ -1242,8 +1125,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Malbranque [Fulham] miss pen 71",
-    "scorers": "",
+    "date": "",
+    "scorers": "Diao 66",
     "ht": "",
     "ko": ""
    },
@@ -1253,8 +1136,8 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Diao 66",
-    "scorers": "",
+    "date": "",
+    "scorers": "Zola 69, 84, Hasselbaink 85",
     "ht": "",
     "ko": ""
    },
@@ -1264,8 +1147,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Zola 69, 84, Hasselbaink 85",
-    "scorers": "",
+    "date": "",
+    "scorers": "Sinclair 23",
     "ht": "",
     "ko": ""
    },
@@ -1275,7 +1158,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Sinclair 23",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1287,7 +1170,7 @@
     "hs": 1,
     "as": 0,
     "date": "Oct 20",
-    "scorers": "",
+    "scorers": "Euell 5",
     "ht": "",
     "ko": ""
    },
@@ -1297,7 +1180,7 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Euell 5",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1319,20 +1202,8 @@
   "round": 11,
   "dates": [
    "Oct 26",
-   "Edu 45; Edu 6og, Yorke 51",
-   "Red Card: Flitcroft [Blackburn] 79 mins",
-   "Jihal 24, Anelka 87",
-   "Hasselbaink 30, Le Saux 55",
-   "Murphy 72, Owen 86pen; Richards 82",
-   "Forlan 77; Mellberg 35",
-   "Job 25, Southgate 83; Viduka 11pen, Bowyer 56",
-   "Red Card: Queudrue [Middlesbrough] 90 mins, Smith [Leeds Utd] 76 mins",
-   "Griffin 37, Robert 59; Bartlett 30",
    "Oct 27",
-   "Beattie 27pen, 42, 53, Ormerod 72; Clark 15, Malbranque 25",
-   "Carsley 70",
-   "Oct 28",
-   "Babb 80og; Gray 45"
+   "Oct 28"
   ],
   "matches": [
    {
@@ -1342,7 +1213,7 @@
     "hs": 1,
     "as": 2,
     "date": "Oct 26",
-    "scorers": "",
+    "scorers": "Red Card: Flitcroft [Blackburn] 79 mins",
     "ht": "",
     "ko": ""
    },
@@ -1352,8 +1223,8 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Red Card: Flitcroft [Blackburn] 79 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Jihal 24, Anelka 87",
     "ht": "",
     "ko": ""
    },
@@ -1363,8 +1234,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Jihal 24, Anelka 87",
-    "scorers": "",
+    "date": "",
+    "scorers": "Hasselbaink 30, Le Saux 55",
     "ht": "",
     "ko": ""
    },
@@ -1374,8 +1245,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Hasselbaink 30, Le Saux 55",
-    "scorers": "",
+    "date": "",
+    "scorers": "Murphy 72, Owen 86pen; Richards 82",
     "ht": "",
     "ko": ""
    },
@@ -1385,8 +1256,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Murphy 72, Owen 86pen; Richards 82",
-    "scorers": "",
+    "date": "",
+    "scorers": "Forlan 77; Mellberg 35",
     "ht": "",
     "ko": ""
    },
@@ -1396,8 +1267,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Forlan 77; Mellberg 35",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Queudrue [Middlesbrough] 90 mins, Smith [Leeds Utd] 76 mins",
     "ht": "",
     "ko": ""
    },
@@ -1407,7 +1278,7 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Red Card: Queudrue [Middlesbrough] 90 mins, Smith [Leeds Utd] 76 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1419,7 +1290,7 @@
     "hs": 4,
     "as": 2,
     "date": "Oct 27",
-    "scorers": "",
+    "scorers": "Beattie 27pen, 42, 53, Ormerod 72; Clark 15, Malbranque 25",
     "ht": "",
     "ko": ""
    },
@@ -1429,7 +1300,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Beattie 27pen, 42, 53, Ormerod 72; Clark 15, Malbranque 25",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1451,18 +1322,8 @@
   "round": 12,
   "dates": [
    "Nov 2",
-   "Purse 61, Savage 72, Horsfield 83; Okocha 72",
-   "Red Card: Gardner [Bolton] 67 mins",
-   "Owen 28, 55",
-   "P Neville 15, Forlan 85; Fernandes 18",
-   "Clement 62; Anelka 51, Goater 71",
    "Nov 3",
-   "Rowett 77; Flo 15",
-   "Marlet 31og",
-   "Rooney 80",
-   "Nov 4",
-   "Ameobi 20, Caldwell 87",
-   "Red Card: Queudrue [Middlesbrough] 90 mins"
+   "Nov 4"
   ],
   "matches": [
    {
@@ -1472,7 +1333,7 @@
     "hs": 3,
     "as": 1,
     "date": "Nov 2",
-    "scorers": "",
+    "scorers": "Red Card: Gardner [Bolton] 67 mins",
     "ht": "",
     "ko": ""
    },
@@ -1482,8 +1343,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Red Card: Gardner [Bolton] 67 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Owen 28, 55",
     "ht": "",
     "ko": ""
    },
@@ -1493,8 +1354,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Owen 28, 55",
-    "scorers": "",
+    "date": "",
+    "scorers": "P Neville 15, Forlan 85; Fernandes 18",
     "ht": "",
     "ko": ""
    },
@@ -1504,7 +1365,7 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "P Neville 15, Forlan 85; Fernandes 18",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1527,7 +1388,7 @@
     "hs": 1,
     "as": 1,
     "date": "Nov 3",
-    "scorers": "",
+    "scorers": "Rowett 77; Flo 15",
     "ht": "",
     "ko": ""
    },
@@ -1537,8 +1398,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Rowett 77; Flo 15",
-    "scorers": "",
+    "date": "",
+    "scorers": "Marlet 31og",
     "ht": "",
     "ko": ""
    },
@@ -1548,8 +1409,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Marlet 31og",
-    "scorers": "",
+    "date": "",
+    "scorers": "Rooney 80",
     "ht": "",
     "ko": ""
    },
@@ -1559,7 +1420,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Rooney 80",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1581,19 +1442,7 @@
   "round": 13,
   "dates": [
    "Nov 9",
-   "Wiltord 24",
-   "Angel 20, Allback 66, Leonhardsen 83; Boa Morte 51",
-   "Frandsen 89; Dobie 17",
-   "Red Card: N'Gotty [Bolton] 20 mins",
-   "Gudjohnsen 3, 31, Zola 42",
-   "Radzinski 31",
-   "Anelka 5, Goater 26, 50; Solskjaer 8",
-   "Southgate 82",
-   "Beattie 38pen; Cole 90",
-   "Red Card: Tugay [Blackburn] 76 mins",
-   "Nov 10",
-   "Phillips 60, Flo 62",
-   "Di Canio 21, 50pen, Sinclair 74; Barmby 11, Kewell 28, 41, Viduka 45"
+   "Nov 10"
   ],
   "matches": [
    {
@@ -1603,7 +1452,7 @@
     "hs": 1,
     "as": 0,
     "date": "Nov 9",
-    "scorers": "",
+    "scorers": "Wiltord 24",
     "ht": "",
     "ko": ""
    },
@@ -1613,8 +1462,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Wiltord 24",
-    "scorers": "",
+    "date": "",
+    "scorers": "Angel 20, Allback 66, Leonhardsen 83; Boa Morte 51",
     "ht": "",
     "ko": ""
    },
@@ -1624,8 +1473,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Angel 20, Allback 66, Leonhardsen 83; Boa Morte 51",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: N'Gotty [Bolton] 20 mins",
     "ht": "",
     "ko": ""
    },
@@ -1635,8 +1484,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Red Card: N'Gotty [Bolton] 20 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Gudjohnsen 3, 31, Zola 42",
     "ht": "",
     "ko": ""
    },
@@ -1646,8 +1495,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Gudjohnsen 3, 31, Zola 42",
-    "scorers": "",
+    "date": "",
+    "scorers": "Radzinski 31",
     "ht": "",
     "ko": ""
    },
@@ -1657,8 +1506,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Radzinski 31",
-    "scorers": "",
+    "date": "",
+    "scorers": "Anelka 5, Goater 26, 50; Solskjaer 8",
     "ht": "",
     "ko": ""
    },
@@ -1668,8 +1517,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Anelka 5, Goater 26, 50; Solskjaer 8",
-    "scorers": "",
+    "date": "",
+    "scorers": "Southgate 82",
     "ht": "",
     "ko": ""
    },
@@ -1679,7 +1528,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Southgate 82",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1691,7 +1540,7 @@
     "hs": 2,
     "as": 0,
     "date": "Nov 10",
-    "scorers": "",
+    "scorers": "Phillips 60, Flo 62",
     "ht": "",
     "ko": ""
    },
@@ -1701,7 +1550,7 @@
     "att": "",
     "hs": 3,
     "as": 4,
-    "date": "Phillips 60, Flo 62",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1712,17 +1561,7 @@
   "round": 14,
   "dates": [
    "Nov 16",
-   "Henry 13, Ljungberg 55, Wiltord 71",
-   "Red Card: Davies [Tottenham] 27 mins",
-   "Babayaro 47",
-   "Bartlett 79",
-   "Ameobi 41, Hughes 54; Beattie 2",
-   "Dublin [Aston Villa] miss pen 73",
-   "Nov 17",
-   "Red Card: Brevett 37 mins, Marlet [both Fulham] 79 mins",
-   "Campbell 19",
-   "Smith 4, Kewell 84; Pedersen 3, 90, Djorkaeff 80, Ricketts 89pen",
-   "Defoe 86; Van Nistelrooy 38"
+   "Nov 17"
   ],
   "matches": [
    {
@@ -1732,7 +1571,7 @@
     "hs": 3,
     "as": 0,
     "date": "Nov 16",
-    "scorers": "",
+    "scorers": "Red Card: Davies [Tottenham] 27 mins",
     "ht": "",
     "ko": ""
    },
@@ -1742,8 +1581,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Davies [Tottenham] 27 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Babayaro 47",
     "ht": "",
     "ko": ""
    },
@@ -1753,8 +1592,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Babayaro 47",
-    "scorers": "",
+    "date": "",
+    "scorers": "Bartlett 79",
     "ht": "",
     "ko": ""
    },
@@ -1764,8 +1603,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Bartlett 79",
-    "scorers": "",
+    "date": "",
+    "scorers": "Ameobi 41, Hughes 54; Beattie 2",
     "ht": "",
     "ko": ""
    },
@@ -1775,7 +1614,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Ameobi 41, Hughes 54; Beattie 2",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1787,7 +1626,7 @@
     "hs": 0,
     "as": 0,
     "date": "Nov 17",
-    "scorers": "",
+    "scorers": "Red Card: Brevett 37 mins, Marlet [both Fulham] 79 mins",
     "ht": "",
     "ko": ""
    },
@@ -1797,8 +1636,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Red Card: Brevett 37 mins, Marlet [both Fulham] 79 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Campbell 19",
     "ht": "",
     "ko": ""
    },
@@ -1808,8 +1647,8 @@
     "att": "",
     "hs": 2,
     "as": 4,
-    "date": "Campbell 19",
-    "scorers": "",
+    "date": "",
+    "scorers": "Smith 4, Kewell 84; Pedersen 3, 90, Djorkaeff 80, Ricketts 89pen",
     "ht": "",
     "ko": ""
    },
@@ -1819,7 +1658,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Smith 4, Kewell 84; Pedersen 3, 90, Djorkaeff 80, Ricketts 89pen",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1830,7 +1669,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Smith 4, Kewell 84; Pedersen 3, 90, Djorkaeff 80, Ricketts 89pen",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1841,20 +1680,7 @@
   "round": 15,
   "dates": [
    "Nov 23",
-   "Hendrie 29, Leonhardsen 59, Dublin 72, Vassell 80; Di Canio 70",
-   "Pedersen 63; Hasselbaink 90",
-   "Red Card: Babayaro [Chelsea] 77 mins",
-   "Radzinski 35",
-   "Sava 5, 68, Davis 38; Hamann 62, Baros 86",
-   "Red Card: Goma [Fulham] 70 mins",
-   "Ehiogu 53, Boksic 62, Geremi 84; Anelka 68",
-   "Red Card: Wright-Phillips [Manchester City] 72 mins",
-   "Beattie 45, 59pen, Delgado 67; Bergkamp 36, Pires 80",
-   "Red Card: Campbell [Arsenal] 57 mins",
-   "Morrison 89",
-   "Nov 24",
-   "Konchesky 59, Rufus 74, Euell 90; Thompson 60",
-   "Sheringham 12, Keane 41"
+   "Nov 24"
   ],
   "matches": [
    {
@@ -1864,7 +1690,7 @@
     "hs": 4,
     "as": 1,
     "date": "Nov 23",
-    "scorers": "",
+    "scorers": "Hendrie 29, Leonhardsen 59, Dublin 72, Vassell 80; Di Canio 70",
     "ht": "",
     "ko": ""
    },
@@ -1874,8 +1700,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Hendrie 29, Leonhardsen 59, Dublin 72, Vassell 80; Di Canio 70",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Babayaro [Chelsea] 77 mins",
     "ht": "",
     "ko": ""
    },
@@ -1885,8 +1711,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Babayaro [Chelsea] 77 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Radzinski 35",
     "ht": "",
     "ko": ""
    },
@@ -1896,8 +1722,8 @@
     "att": "",
     "hs": 3,
     "as": 2,
-    "date": "Radzinski 35",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Goma [Fulham] 70 mins",
     "ht": "",
     "ko": ""
    },
@@ -1907,7 +1733,7 @@
     "att": "",
     "hs": 5,
     "as": 3,
-    "date": "Red Card: Goma [Fulham] 70 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1918,8 +1744,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Red Card: Goma [Fulham] 70 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Wright-Phillips [Manchester City] 72 mins",
     "ht": "",
     "ko": ""
    },
@@ -1929,8 +1755,8 @@
     "att": "",
     "hs": 3,
     "as": 2,
-    "date": "Red Card: Wright-Phillips [Manchester City] 72 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Campbell [Arsenal] 57 mins",
     "ht": "",
     "ko": ""
    },
@@ -1940,7 +1766,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Red Card: Campbell [Arsenal] 57 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1952,7 +1778,7 @@
     "hs": 3,
     "as": 1,
     "date": "Nov 24",
-    "scorers": "",
+    "scorers": "Konchesky 59, Rufus 74, Euell 90; Thompson 60",
     "ht": "",
     "ko": ""
    },
@@ -1962,7 +1788,7 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Konchesky 59, Rufus 74, Euell 90; Thompson 60",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -1973,19 +1799,8 @@
   "round": 16,
   "dates": [
    "Nov 30",
-   "Pires 17, Henry 49, 82pen; Hitzlsperger 64",
-   "Kenna 68; Sheringham 55",
-   "Yorke 35, Brevett 77og; Marlet 60",
-   "Gallas 58, Desailly 84, Hasselbaink 89",
-   "Howey 25, Berkovic 56",
-   "Dichio 72",
    "Dec 1",
-   "Kewell 42; Lisbie 80, Parker 90",
-   "Hyypia 82; Forlan 64, 67",
-   "Shearer 86, Bellamy 89; Campbell 17",
-   "Red Card: Yobo [Everton] 22 mins",
-   "Dec 2",
-   "Beattie 90"
+   "Dec 2"
   ],
   "matches": [
    {
@@ -1995,7 +1810,7 @@
     "hs": 3,
     "as": 1,
     "date": "Nov 30",
-    "scorers": "",
+    "scorers": "Pires 17, Henry 49, 82pen; Hitzlsperger 64",
     "ht": "",
     "ko": ""
    },
@@ -2005,8 +1820,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Pires 17, Henry 49, 82pen; Hitzlsperger 64",
-    "scorers": "",
+    "date": "",
+    "scorers": "Kenna 68; Sheringham 55",
     "ht": "",
     "ko": ""
    },
@@ -2016,8 +1831,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Kenna 68; Sheringham 55",
-    "scorers": "",
+    "date": "",
+    "scorers": "Yorke 35, Brevett 77og; Marlet 60",
     "ht": "",
     "ko": ""
    },
@@ -2027,8 +1842,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Yorke 35, Brevett 77og; Marlet 60",
-    "scorers": "",
+    "date": "",
+    "scorers": "Gallas 58, Desailly 84, Hasselbaink 89",
     "ht": "",
     "ko": ""
    },
@@ -2038,8 +1853,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Gallas 58, Desailly 84, Hasselbaink 89",
-    "scorers": "",
+    "date": "",
+    "scorers": "Howey 25, Berkovic 56",
     "ht": "",
     "ko": ""
    },
@@ -2049,7 +1864,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Howey 25, Berkovic 56",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2061,7 +1876,7 @@
     "hs": 1,
     "as": 2,
     "date": "Dec 1",
-    "scorers": "",
+    "scorers": "Kewell 42; Lisbie 80, Parker 90",
     "ht": "",
     "ko": ""
    },
@@ -2071,8 +1886,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Kewell 42; Lisbie 80, Parker 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Hyypia 82; Forlan 64, 67",
     "ht": "",
     "ko": ""
    },
@@ -2082,7 +1897,7 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Hyypia 82; Forlan 64, 67",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2104,19 +1919,8 @@
   "round": 17,
   "dates": [
    "Dec 7",
-   "Shearer 82",
-   "Okocha 8; Short 90",
-   "Euell 36, Konchesky 78",
-   "Naysmith 43; Stanic 5, Hasselbaink 28, Gronkjaer 90",
-   "Red Card: Unsworth [Everton] 90 mins",
-   "Djetoo 10",
-   "Veron 22, Scholes 73",
-   "Nemeth 58, Ehiogu 88; Cole 46, Pearce 76",
-   "Beattie 60pen, 83",
    "Dec 8",
-   "Ziege 3, Keane 30, Poyet 80; Dobie 73",
-   "Dec 9",
-   "Foe 44, Jihai 62, Goater 87"
+   "Dec 9"
   ],
   "matches": [
    {
@@ -2126,7 +1930,7 @@
     "hs": 0,
     "as": 1,
     "date": "Dec 7",
-    "scorers": "",
+    "scorers": "Shearer 82",
     "ht": "",
     "ko": ""
    },
@@ -2136,8 +1940,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Shearer 82",
-    "scorers": "",
+    "date": "",
+    "scorers": "Okocha 8; Short 90",
     "ht": "",
     "ko": ""
    },
@@ -2147,8 +1951,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Okocha 8; Short 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Euell 36, Konchesky 78",
     "ht": "",
     "ko": ""
    },
@@ -2158,8 +1962,8 @@
     "att": "",
     "hs": 1,
     "as": 3,
-    "date": "Euell 36, Konchesky 78",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Unsworth [Everton] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -2169,8 +1973,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Unsworth [Everton] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Djetoo 10",
     "ht": "",
     "ko": ""
    },
@@ -2180,8 +1984,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Djetoo 10",
-    "scorers": "",
+    "date": "",
+    "scorers": "Veron 22, Scholes 73",
     "ht": "",
     "ko": ""
    },
@@ -2191,8 +1995,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Veron 22, Scholes 73",
-    "scorers": "",
+    "date": "",
+    "scorers": "Nemeth 58, Ehiogu 88; Cole 46, Pearce 76",
     "ht": "",
     "ko": ""
    },
@@ -2202,7 +2006,7 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Nemeth 58, Ehiogu 88; Cole 46, Pearce 76",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2235,23 +2039,8 @@
   "round": 18,
   "dates": [
    "Dec 14",
-   "Vassell 16, Hitzlsperger 90; Koumas 29",
-   "Red Card: Staunton [Aston Villa] 68 mins",
-   "Euell 51pen, Jensen 63; Foe 73, 87",
-   "Carsley 12, Rooney 25; Cole 6",
-   "Red Card: Neill [Blackburn] 74 mins",
-   "Solskjaer 15, Veron 17, Schemmel 61og",
-   "Geremi 32; Terry 42",
-   "Marsden 52; Bellamy 50",
    "Dec 15",
-   "Kirovski 7",
-   "Red Card: Purse [Birmingham] 70 mins",
-   "McCann 36, Proctor 85; Baros 68",
-   "McCann [Sunderland] miss pen 60",
-   "Ziege 11; Pires 45pen",
-   "Dec 16",
-   "Mills 12, Fowler 16, Wilcox 75",
-   "Djorkaeff [Bolton] miss pen 25"
+   "Dec 16"
   ],
   "matches": [
    {
@@ -2261,7 +2050,7 @@
     "hs": 2,
     "as": 1,
     "date": "Dec 14",
-    "scorers": "",
+    "scorers": "Red Card: Staunton [Aston Villa] 68 mins",
     "ht": "",
     "ko": ""
    },
@@ -2271,8 +2060,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Red Card: Staunton [Aston Villa] 68 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Euell 51pen, Jensen 63; Foe 73, 87",
     "ht": "",
     "ko": ""
    },
@@ -2282,8 +2071,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Euell 51pen, Jensen 63; Foe 73, 87",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Neill [Blackburn] 74 mins",
     "ht": "",
     "ko": ""
    },
@@ -2293,8 +2082,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Red Card: Neill [Blackburn] 74 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Solskjaer 15, Veron 17, Schemmel 61og",
     "ht": "",
     "ko": ""
    },
@@ -2304,8 +2093,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Solskjaer 15, Veron 17, Schemmel 61og",
-    "scorers": "",
+    "date": "",
+    "scorers": "Geremi 32; Terry 42",
     "ht": "",
     "ko": ""
    },
@@ -2315,7 +2104,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Geremi 32; Terry 42",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2327,7 +2116,7 @@
     "hs": 0,
     "as": 1,
     "date": "Dec 15",
-    "scorers": "",
+    "scorers": "Red Card: Purse [Birmingham] 70 mins",
     "ht": "",
     "ko": ""
    },
@@ -2337,8 +2126,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Red Card: Purse [Birmingham] 70 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "McCann [Sunderland] miss pen 60",
     "ht": "",
     "ko": ""
    },
@@ -2348,7 +2137,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "McCann [Sunderland] miss pen 60",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2370,33 +2159,8 @@
   "round": 19,
   "dates": [
    "Dec 21",
-   "Campbell 45, Pires 90",
-   "Red Card: Wilkshire [Middlesbrough] 73 mins",
-   "Devlin 67pen; Jensen 37",
-   "Red Card: Horsfield [Birmingham] 54 mins",
-   "Gudjohnson 42, Lampard 57",
-   "Kewell 74; Fernandes 89",
-   "Solano 8, Bellamy 70",
-   "Red Card: Wome [Fulham] 66 mins",
-   "Dichio 27, Koumas 33; Phillips 56, 64",
-   "Pearce 17; Ricketts 65",
    "Dec 22",
-   "Flitcroft 40",
-   "Dec 23",
-   "Howey 29, Benarbia 90; Perry 38, Davies 48, Poyet 83",
-   "Red Card: Ziege [Tottenham] 86 mins",
-   "Kirovski 45; Radzinski 45",
-   "Red Card: Rooney [Everton] 81 mins",
-   "Okocha 5, Gardner 9, Ricketts 45, 63; Shearer 8, 79, Ameobi 71",
-   "Riise 17; Cole 77",
-   "Foe 15, 80, Benarbia 78; Dublin 41",
-   "Boksic 44, Nemeth 48, Job 85; Giggs 60",
-   "Proctor 34; Milner 51, Fowler 80pen",
-   "Keane 68, Iversen 87; Euell 14, 49",
-   "Red Card: Ziege [Tottenham] 90 mins",
-   "Dichio 3; Jeffers 48, Henry 85",
-   "Sinclair 65pen; Sava 49",
-   "Red Card: Repka [West Ham] 90 mins"
+   "Dec 23"
   ],
   "matches": [
    {
@@ -2406,7 +2170,7 @@
     "hs": 2,
     "as": 0,
     "date": "Dec 21",
-    "scorers": "",
+    "scorers": "Red Card: Wilkshire [Middlesbrough] 73 mins",
     "ht": "",
     "ko": ""
    },
@@ -2416,8 +2180,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Red Card: Wilkshire [Middlesbrough] 73 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Horsfield [Birmingham] 54 mins",
     "ht": "",
     "ko": ""
    },
@@ -2427,8 +2191,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Red Card: Horsfield [Birmingham] 54 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Gudjohnson 42, Lampard 57",
     "ht": "",
     "ko": ""
    },
@@ -2438,8 +2202,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Gudjohnson 42, Lampard 57",
-    "scorers": "",
+    "date": "",
+    "scorers": "Kewell 74; Fernandes 89",
     "ht": "",
     "ko": ""
    },
@@ -2449,8 +2213,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Kewell 74; Fernandes 89",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Wome [Fulham] 66 mins",
     "ht": "",
     "ko": ""
    },
@@ -2460,8 +2224,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Red Card: Wome [Fulham] 66 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dichio 27, Koumas 33; Phillips 56, 64",
     "ht": "",
     "ko": ""
    },
@@ -2471,7 +2235,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Dichio 27, Koumas 33; Phillips 56, 64",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2483,7 +2247,7 @@
     "hs": 1,
     "as": 0,
     "date": "Dec 22",
-    "scorers": "",
+    "scorers": "Flitcroft 40",
     "ht": "",
     "ko": ""
    },
@@ -2493,7 +2257,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Flitcroft 40",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2505,7 +2269,7 @@
     "hs": 2,
     "as": 3,
     "date": "Dec 23",
-    "scorers": "",
+    "scorers": "Red Card: Ziege [Tottenham] 86 mins",
     "ht": "",
     "ko": ""
    }
@@ -2515,33 +2279,8 @@
   "round": 20,
   "dates": [
    "Dec 21",
-   "Campbell 45, Pires 90",
-   "Red Card: Wilkshire [Middlesbrough] 73 mins",
-   "Devlin 67pen; Jensen 37",
-   "Red Card: Horsfield [Birmingham] 54 mins",
-   "Gudjohnson 42, Lampard 57",
-   "Kewell 74; Fernandes 89",
-   "Solano 8, Bellamy 70",
-   "Red Card: Wome [Fulham] 66 mins",
-   "Dichio 27, Koumas 33; Phillips 56, 64",
-   "Pearce 17; Ricketts 65",
    "Dec 22",
-   "Flitcroft 40",
-   "Dec 23",
-   "Howey 29, Benarbia 90; Perry 38, Davies 48, Poyet 83",
-   "Red Card: Ziege [Tottenham] 86 mins",
-   "Kirovski 45; Radzinski 45",
-   "Red Card: Rooney [Everton] 81 mins",
-   "Okocha 5, Gardner 9, Ricketts 45, 63; Shearer 8, 79, Ameobi 71",
-   "Riise 17; Cole 77",
-   "Foe 15, 80, Benarbia 78; Dublin 41",
-   "Boksic 44, Nemeth 48, Job 85; Giggs 60",
-   "Proctor 34; Milner 51, Fowler 80pen",
-   "Keane 68, Iversen 87; Euell 14, 49",
-   "Red Card: Ziege [Tottenham] 90 mins",
-   "Dichio 3; Jeffers 48, Henry 85",
-   "Sinclair 65pen; Sava 49",
-   "Red Card: Repka [West Ham] 90 mins"
+   "Dec 23"
   ],
   "matches": [
    {
@@ -2550,8 +2289,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Red Card: Ziege [Tottenham] 86 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Rooney [Everton] 81 mins",
     "ht": "",
     "ko": ""
    },
@@ -2561,8 +2300,8 @@
     "att": "",
     "hs": 4,
     "as": 3,
-    "date": "Red Card: Rooney [Everton] 81 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Okocha 5, Gardner 9, Ricketts 45, 63; Shearer 8, 79, Ameobi 71",
     "ht": "",
     "ko": ""
    },
@@ -2572,7 +2311,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Okocha 5, Gardner 9, Ricketts 45, 63; Shearer 8, 79, Ameobi 71",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2583,8 +2322,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Okocha 5, Gardner 9, Ricketts 45, 63; Shearer 8, 79, Ameobi 71",
-    "scorers": "",
+    "date": "",
+    "scorers": "Riise 17; Cole 77",
     "ht": "",
     "ko": ""
    },
@@ -2594,8 +2333,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Riise 17; Cole 77",
-    "scorers": "",
+    "date": "",
+    "scorers": "Foe 15, 80, Benarbia 78; Dublin 41",
     "ht": "",
     "ko": ""
    },
@@ -2605,8 +2344,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Foe 15, 80, Benarbia 78; Dublin 41",
-    "scorers": "",
+    "date": "",
+    "scorers": "Boksic 44, Nemeth 48, Job 85; Giggs 60",
     "ht": "",
     "ko": ""
    },
@@ -2616,8 +2355,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Boksic 44, Nemeth 48, Job 85; Giggs 60",
-    "scorers": "",
+    "date": "",
+    "scorers": "Proctor 34; Milner 51, Fowler 80pen",
     "ht": "",
     "ko": ""
    },
@@ -2627,8 +2366,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Proctor 34; Milner 51, Fowler 80pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Ziege [Tottenham] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -2638,8 +2377,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Red Card: Ziege [Tottenham] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dichio 3; Jeffers 48, Henry 85",
     "ht": "",
     "ko": ""
    },
@@ -2649,7 +2388,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Dichio 3; Jeffers 48, Henry 85",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2660,17 +2399,7 @@
   "round": 21,
   "dates": [
    "Dec 28",
-   "Dublin 11",
-   "Red Card: Wilson [Middlesbrough] 27 mins",
-   "Duff 4, Cole 78; Taylor 24og, Defoe 86",
-   "Lisbie 6",
-   "Anelka 84",
-   "Woodgate 30, Milner 45",
-   "Forlan 37, Beckham 73",
-   "Beattie 73, Tessem 90; Flo 77",
-   "Dec 29",
-   "Henry 79pen; Murphy 70pen",
-   "Speed 17, Shearer 58; Dabizas 73og"
+   "Dec 29"
   ],
   "matches": [
    {
@@ -2680,7 +2409,7 @@
     "hs": 1,
     "as": 0,
     "date": "Dec 28",
-    "scorers": "",
+    "scorers": "Red Card: Wilson [Middlesbrough] 27 mins",
     "ht": "",
     "ko": ""
    },
@@ -2690,8 +2419,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Red Card: Wilson [Middlesbrough] 27 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Duff 4, Cole 78; Taylor 24og, Defoe 86",
     "ht": "",
     "ko": ""
    },
@@ -2701,8 +2430,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Duff 4, Cole 78; Taylor 24og, Defoe 86",
-    "scorers": "",
+    "date": "",
+    "scorers": "Lisbie 6",
     "ht": "",
     "ko": ""
    },
@@ -2712,7 +2441,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Lisbie 6",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2723,8 +2452,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Lisbie 6",
-    "scorers": "",
+    "date": "",
+    "scorers": "Anelka 84",
     "ht": "",
     "ko": ""
    },
@@ -2734,8 +2463,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Anelka 84",
-    "scorers": "",
+    "date": "",
+    "scorers": "Woodgate 30, Milner 45",
     "ht": "",
     "ko": ""
    },
@@ -2745,8 +2474,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Woodgate 30, Milner 45",
-    "scorers": "",
+    "date": "",
+    "scorers": "Forlan 37, Beckham 73",
     "ht": "",
     "ko": ""
    },
@@ -2756,7 +2485,7 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Forlan 37, Beckham 73",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2768,7 +2497,7 @@
     "hs": 1,
     "as": 1,
     "date": "Dec 29",
-    "scorers": "",
+    "scorers": "Henry 79pen; Murphy 70pen",
     "ht": "",
     "ko": ""
    },
@@ -2778,7 +2507,7 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Henry 79pen; Murphy 70pen",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2789,19 +2518,8 @@
   "round": 22,
   "dates": [
    "Jan 1",
-   "Desailly 9og, Van Bronckhorst 81, Henry 82; Stanic 85, Petit 86",
-   "Dublin 8, Vassell 80",
-   "Yorke 57",
-   "Watson 6, Radzinski 90; Anelka 33, Foe 82",
-   "Bakke 6, Viduka 67",
-   "Beckham 81, Scholes 90; Veron 5og",
-   "Robert 13",
-   "Red Card: Diao [Liverpool] 66 mins",
-   "Beattie 82",
    "Jan 22",
-   "Jensen 42, Parker 45, 52, Kishishev 90; Rufus 19og, Fish 62og",
-   "Feb 19",
-   "Saha 72, Wome 74, Malbranque 77pen"
+   "Feb 19"
   ],
   "matches": [
    {
@@ -2811,7 +2529,7 @@
     "hs": 3,
     "as": 2,
     "date": "Jan 1",
-    "scorers": "",
+    "scorers": "Desailly 9og, Van Bronckhorst 81, Henry 82; Stanic 85, Petit 86",
     "ht": "",
     "ko": ""
    },
@@ -2821,8 +2539,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Desailly 9og, Van Bronckhorst 81, Henry 82; Stanic 85, Petit 86",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dublin 8, Vassell 80",
     "ht": "",
     "ko": ""
    },
@@ -2832,8 +2550,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Dublin 8, Vassell 80",
-    "scorers": "",
+    "date": "",
+    "scorers": "Yorke 57",
     "ht": "",
     "ko": ""
    },
@@ -2843,8 +2561,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Yorke 57",
-    "scorers": "",
+    "date": "",
+    "scorers": "Watson 6, Radzinski 90; Anelka 33, Foe 82",
     "ht": "",
     "ko": ""
    },
@@ -2854,8 +2572,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Watson 6, Radzinski 90; Anelka 33, Foe 82",
-    "scorers": "",
+    "date": "",
+    "scorers": "Bakke 6, Viduka 67",
     "ht": "",
     "ko": ""
    },
@@ -2865,8 +2583,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Bakke 6, Viduka 67",
-    "scorers": "",
+    "date": "",
+    "scorers": "Beckham 81, Scholes 90; Veron 5og",
     "ht": "",
     "ko": ""
    },
@@ -2876,8 +2594,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Beckham 81, Scholes 90; Veron 5og",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Diao [Liverpool] 66 mins",
     "ht": "",
     "ko": ""
    },
@@ -2887,7 +2605,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Diao [Liverpool] 66 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -2920,15 +2638,7 @@
   "round": 23,
   "dates": [
    "Jan 11",
-   "Hasselbaink 3pen, Gallas 11, Gudjohnsen 34, Le Saux 54; Euell 42pen",
-   "Owen 38; Dublin 49pen",
-   "Goater 29, Jensen 50; Kewell 90",
-   "Whelan 73, Maccarone 82pen; Beattie 40, 60",
-   "Koumas 6; Van Nistelrooy 8, Scholes 23, Solskjaer 55",
-   "Cole 14, Defoe 45; Bellamy 9, Jenas 81",
-   "Jan 12",
-   "Henry 6, 70, Pires 29, Lauren 67",
-   "Poyet 14, Keane 50, 68, 83; McBride 10, Watson 58, Radzinski 74"
+   "Jan 12"
   ],
   "matches": [
    {
@@ -2949,7 +2659,7 @@
     "hs": 4,
     "as": 1,
     "date": "Jan 11",
-    "scorers": "",
+    "scorers": "Hasselbaink 3pen, Gallas 11, Gudjohnsen 34, Le Saux 54; Euell 42pen",
     "ht": "",
     "ko": ""
    },
@@ -2959,8 +2669,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Hasselbaink 3pen, Gallas 11, Gudjohnsen 34, Le Saux 54; Euell 42pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Owen 38; Dublin 49pen",
     "ht": "",
     "ko": ""
    },
@@ -2970,8 +2680,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Owen 38; Dublin 49pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Goater 29, Jensen 50; Kewell 90",
     "ht": "",
     "ko": ""
    },
@@ -2981,8 +2691,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Goater 29, Jensen 50; Kewell 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Whelan 73, Maccarone 82pen; Beattie 40, 60",
     "ht": "",
     "ko": ""
    },
@@ -2992,7 +2702,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Whelan 73, Maccarone 82pen; Beattie 40, 60",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3003,8 +2713,8 @@
     "att": "",
     "hs": 1,
     "as": 3,
-    "date": "Whelan 73, Maccarone 82pen; Beattie 40, 60",
-    "scorers": "",
+    "date": "",
+    "scorers": "Koumas 6; Van Nistelrooy 8, Scholes 23, Solskjaer 55",
     "ht": "",
     "ko": ""
    },
@@ -3014,7 +2724,7 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Koumas 6; Van Nistelrooy 8, Scholes 23, Solskjaer 55",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3026,7 +2736,7 @@
     "hs": 0,
     "as": 4,
     "date": "Jan 12",
-    "scorers": "",
+    "scorers": "Henry 6, 70, Pires 29, Lauren 67",
     "ht": "",
     "ko": ""
    },
@@ -3036,7 +2746,7 @@
     "att": "",
     "hs": 4,
     "as": 3,
-    "date": "Henry 6, 70, Pires 29, Lauren 67",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3047,18 +2757,7 @@
   "round": 24,
   "dates": [
    "Jan 18",
-   "Sheringham 69",
-   "Duff 19; John 83",
-   "Red Card: Todd [Blackburn] 28 mins",
-   "Fish 47; Djorkaeff 85",
-   "McBride 51, 57; Kilbane 34",
-   "Scholes 39, Forlan 90; Gudjohnsen 30",
-   "Shearer 1, Bellamy 64",
-   "Heskey 14",
-   "Jan 19",
-   "Henry 14pen, 71, 86; Defoe 40",
-   "Red Card: Lomas [West Ham] 13 mins",
-   "Davis 39"
+   "Jan 19"
   ],
   "matches": [
    {
@@ -3068,7 +2767,7 @@
     "hs": 0,
     "as": 1,
     "date": "Jan 18",
-    "scorers": "",
+    "scorers": "Sheringham 69",
     "ht": "",
     "ko": ""
    },
@@ -3078,8 +2777,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Sheringham 69",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Todd [Blackburn] 28 mins",
     "ht": "",
     "ko": ""
    },
@@ -3089,8 +2788,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Red Card: Todd [Blackburn] 28 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Fish 47; Djorkaeff 85",
     "ht": "",
     "ko": ""
    },
@@ -3100,8 +2799,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Fish 47; Djorkaeff 85",
-    "scorers": "",
+    "date": "",
+    "scorers": "McBride 51, 57; Kilbane 34",
     "ht": "",
     "ko": ""
    },
@@ -3111,7 +2810,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "McBride 51, 57; Kilbane 34",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3122,8 +2821,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "McBride 51, 57; Kilbane 34",
-    "scorers": "",
+    "date": "",
+    "scorers": "Scholes 39, Forlan 90; Gudjohnsen 30",
     "ht": "",
     "ko": ""
    },
@@ -3133,8 +2832,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Scholes 39, Forlan 90; Gudjohnsen 30",
-    "scorers": "",
+    "date": "",
+    "scorers": "Shearer 1, Bellamy 64",
     "ht": "",
     "ko": ""
    },
@@ -3144,7 +2843,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Shearer 1, Bellamy 64",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3156,7 +2855,7 @@
     "hs": 3,
     "as": 1,
     "date": "Jan 19",
-    "scorers": "",
+    "scorers": "Red Card: Lomas [West Ham] 13 mins",
     "ht": "",
     "ko": ""
    },
@@ -3166,7 +2865,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Lomas [West Ham] 13 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3177,17 +2876,8 @@
   "round": 25,
   "dates": [
    "Jan 28",
-   "Facey 90; Watson 33, 39",
-   "Gudjohnsen 57, Lampard 80, Matteo 83og; Kewell 18, Lucic 66",
-   "Beattie 50",
    "Jan 29",
-   "Riise 52, Heskey 90; Pires 9, Bergkamp 63",
-   "Anelka 21, Benarbia 47, Foe 61, Wright-Phillips 70; Malbranque 2",
-   "Jenas 90",
-   "Bartlett 60",
-   "Di Canio 58pen, Defoe 89; Yorke 38",
-   "Feb 4",
-   "Van Nistelrooij 56"
+   "Feb 4"
   ],
   "matches": [
    {
@@ -3197,7 +2887,7 @@
     "hs": 1,
     "as": 2,
     "date": "Jan 28",
-    "scorers": "",
+    "scorers": "Facey 90; Watson 33, 39",
     "ht": "",
     "ko": ""
    },
@@ -3207,8 +2897,8 @@
     "att": "",
     "hs": 3,
     "as": 2,
-    "date": "Facey 90; Watson 33, 39",
-    "scorers": "",
+    "date": "",
+    "scorers": "Gudjohnsen 57, Lampard 80, Matteo 83og; Kewell 18, Lucic 66",
     "ht": "",
     "ko": ""
    },
@@ -3218,7 +2908,7 @@
     "att": "",
     "hs": 2,
     "as": 5,
-    "date": "Gudjohnsen 57, Lampard 80, Matteo 83og; Kewell 18, Lucic 66",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3229,7 +2919,7 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Gudjohnsen 57, Lampard 80, Matteo 83og; Kewell 18, Lucic 66",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3241,7 +2931,7 @@
     "hs": 2,
     "as": 2,
     "date": "Jan 29",
-    "scorers": "",
+    "scorers": "Riise 52, Heskey 90; Pires 9, Bergkamp 63",
     "ht": "",
     "ko": ""
    },
@@ -3251,8 +2941,8 @@
     "att": "",
     "hs": 4,
     "as": 1,
-    "date": "Riise 52, Heskey 90; Pires 9, Bergkamp 63",
-    "scorers": "",
+    "date": "",
+    "scorers": "Anelka 21, Benarbia 47, Foe 61, Wright-Phillips 70; Malbranque 2",
     "ht": "",
     "ko": ""
    },
@@ -3262,8 +2952,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Anelka 21, Benarbia 47, Foe 61, Wright-Phillips 70; Malbranque 2",
-    "scorers": "",
+    "date": "",
+    "scorers": "Jenas 90",
     "ht": "",
     "ko": ""
    },
@@ -3273,8 +2963,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Jenas 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Bartlett 60",
     "ht": "",
     "ko": ""
    },
@@ -3284,7 +2974,7 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Bartlett 60",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3306,18 +2996,8 @@
   "round": 26,
   "dates": [
    "Feb 1",
-   "Pires 17, 90; Marlbranque 29",
-   "Zola 40; Sheringham 18",
-   "Unsworth 56pen, Radzinski 68",
-   "Gilchrist 22og; Clement 18, Moore 71",
-   "Red Card: Roberts [West Brom] 81 mins",
-   "Van Nistelrooij 15, Giggs 22",
-   "Phillips 81pen; Wright 24og, Proctor 29og, 32og",
    "Feb 2",
-   "Dublin 2, 40, Barry 81",
-   "Baros 7, Gerrard 9, Heskey 67",
-   "Mar 5",
-   "Geremi 62"
+   "Mar 5"
   ],
   "matches": [
    {
@@ -3327,7 +3007,7 @@
     "hs": 2,
     "as": 1,
     "date": "Feb 1",
-    "scorers": "",
+    "scorers": "Pires 17, 90; Marlbranque 29",
     "ht": "",
     "ko": ""
    },
@@ -3337,7 +3017,7 @@
     "att": "",
     "hs": 4,
     "as": 2,
-    "date": "Pires 17, 90; Marlbranque 29",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3348,8 +3028,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Pires 17, 90; Marlbranque 29",
-    "scorers": "",
+    "date": "",
+    "scorers": "Zola 40; Sheringham 18",
     "ht": "",
     "ko": ""
    },
@@ -3359,8 +3039,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Zola 40; Sheringham 18",
-    "scorers": "",
+    "date": "",
+    "scorers": "Unsworth 56pen, Radzinski 68",
     "ht": "",
     "ko": ""
    },
@@ -3370,8 +3050,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Unsworth 56pen, Radzinski 68",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Roberts [West Brom] 81 mins",
     "ht": "",
     "ko": ""
    },
@@ -3381,8 +3061,8 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Red Card: Roberts [West Brom] 81 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Van Nistelrooij 15, Giggs 22",
     "ht": "",
     "ko": ""
    },
@@ -3392,7 +3072,7 @@
     "att": "",
     "hs": 1,
     "as": 3,
-    "date": "Van Nistelrooij 15, Giggs 22",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3404,7 +3084,7 @@
     "hs": 3,
     "as": 0,
     "date": "Feb 2",
-    "scorers": "",
+    "scorers": "Dublin 2, 40, Barry 81",
     "ht": "",
     "ko": ""
    },
@@ -3414,7 +3094,7 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Dublin 2, 40, Barry 81",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3436,19 +3116,7 @@
   "round": 27,
   "dates": [
    "Feb 8",
-   "Savage 87pen; Zola 44, Gudjohnsen 49, Hasselbaink 69pen",
-   "Thompson 26",
-   "Kishishev 19, Lisbie 83; McBride 69",
-   "Malbranque 14pen, Harley 36; Barry 3",
-   "Johnson 20",
-   "Red Card: Kanoute [West Ham] 70 mins",
-   "Riise 74; Geremi 38",
-   "Poyet 14, Doherty 45, Davies 67, Sheringham 84; Phillips 26",
-   "Johnson 90; Pedersen 18",
-   "Feb 9",
-   "Van Nistelrooij 18; Goater 86",
-   "Robert 53; Henry 35",
-   "Red Card: Robert [Newcastle] 58 mins"
+   "Feb 9"
   ],
   "matches": [
    {
@@ -3458,7 +3126,7 @@
     "hs": 1,
     "as": 3,
     "date": "Feb 8",
-    "scorers": "",
+    "scorers": "Savage 87pen; Zola 44, Gudjohnsen 49, Hasselbaink 69pen",
     "ht": "",
     "ko": ""
    },
@@ -3468,8 +3136,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Savage 87pen; Zola 44, Gudjohnsen 49, Hasselbaink 69pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Thompson 26",
     "ht": "",
     "ko": ""
    },
@@ -3479,8 +3147,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Thompson 26",
-    "scorers": "",
+    "date": "",
+    "scorers": "Kishishev 19, Lisbie 83; McBride 69",
     "ht": "",
     "ko": ""
    },
@@ -3490,8 +3158,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Kishishev 19, Lisbie 83; McBride 69",
-    "scorers": "",
+    "date": "",
+    "scorers": "Malbranque 14pen, Harley 36; Barry 3",
     "ht": "",
     "ko": ""
    },
@@ -3501,8 +3169,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Malbranque 14pen, Harley 36; Barry 3",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Kanoute [West Ham] 70 mins",
     "ht": "",
     "ko": ""
    },
@@ -3512,8 +3180,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Red Card: Kanoute [West Ham] 70 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Riise 74; Geremi 38",
     "ht": "",
     "ko": ""
    },
@@ -3523,8 +3191,8 @@
     "att": "",
     "hs": 4,
     "as": 1,
-    "date": "Riise 74; Geremi 38",
-    "scorers": "",
+    "date": "",
+    "scorers": "Poyet 14, Doherty 45, Davies 67, Sheringham 84; Phillips 26",
     "ht": "",
     "ko": ""
    },
@@ -3534,7 +3202,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Poyet 14, Doherty 45, Davies 67, Sheringham 84; Phillips 26",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3546,7 +3214,7 @@
     "hs": 1,
     "as": 1,
     "date": "Feb 9",
-    "scorers": "",
+    "scorers": "Van Nistelrooij 18; Goater 86",
     "ht": "",
     "ko": ""
    },
@@ -3556,7 +3224,7 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Van Nistelrooij 18; Goater 86",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3567,19 +3235,8 @@
   "round": 28,
   "dates": [
    "Feb 22",
-   "N'Gotty 61; Solskjaer 90",
-   "Euell 51, Johansson 87, 90",
-   "Hasselbaink 90 (1-2); Yorke 86, Dunn 90 (0-2)",
-   "Radzinski 83, 90; Beattie 33",
-   "Dyer 17, 48, Shearer 54",
-   "Anelka 87; Bergkamp 4, Pires 12, Henry 15, Campbell 19, Vieira 53",
-   "Phillips 56; Riggott 21, 28, Christie 59",
    "Feb 23",
-   "Clemence 34, Morrison 68; Owen 77",
-   "Dichio 50; Sinclair 45, 67",
-   "Feb 24",
-   "Sheringham 40pen; King 15og",
-   "Red Card: Anderton [Tottenham] 73 mins, Taylor [Fulham] 38 mins"
+   "Feb 24"
   ],
   "matches": [
    {
@@ -3589,7 +3246,7 @@
     "hs": 1,
     "as": 1,
     "date": "Feb 22",
-    "scorers": "",
+    "scorers": "N'Gotty 61; Solskjaer 90",
     "ht": "",
     "ko": ""
    },
@@ -3599,8 +3256,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "N'Gotty 61; Solskjaer 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Euell 51, Johansson 87, 90",
     "ht": "",
     "ko": ""
    },
@@ -3610,8 +3267,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Euell 51, Johansson 87, 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Hasselbaink 90 (1-2); Yorke 86, Dunn 90 (0-2)",
     "ht": "",
     "ko": ""
    },
@@ -3621,8 +3278,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Hasselbaink 90 (1-2); Yorke 86, Dunn 90 (0-2)",
-    "scorers": "",
+    "date": "",
+    "scorers": "Radzinski 83, 90; Beattie 33",
     "ht": "",
     "ko": ""
    },
@@ -3632,8 +3289,8 @@
     "att": "",
     "hs": 0,
     "as": 3,
-    "date": "Radzinski 83, 90; Beattie 33",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dyer 17, 48, Shearer 54",
     "ht": "",
     "ko": ""
    },
@@ -3643,8 +3300,8 @@
     "att": "",
     "hs": 1,
     "as": 5,
-    "date": "Dyer 17, 48, Shearer 54",
-    "scorers": "",
+    "date": "",
+    "scorers": "Anelka 87; Bergkamp 4, Pires 12, Henry 15, Campbell 19, Vieira 53",
     "ht": "",
     "ko": ""
    },
@@ -3654,7 +3311,7 @@
     "att": "",
     "hs": 1,
     "as": 3,
-    "date": "Anelka 87; Bergkamp 4, Pires 12, Henry 15, Campbell 19, Vieira 53",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3666,7 +3323,7 @@
     "hs": 2,
     "as": 1,
     "date": "Feb 23",
-    "scorers": "",
+    "scorers": "Clemence 34, Morrison 68; Owen 77",
     "ht": "",
     "ko": ""
    },
@@ -3676,7 +3333,7 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Clemence 34, Morrison 68; Owen 77",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3698,21 +3355,10 @@
   "round": 29,
   "dates": [
    "Mar 1",
-   "Dunn 13",
-   "Saha 85",
-   "Juninho 74; Watson 23",
-   "Hasselbaink 31og, Bernard 53; Lampard 37",
-   "Beattie 8",
-   "Ferdinand 31, Carrick 47",
    "Mar 2",
-   "Jeffers 26, Pires 45",
    "Mar 3",
-   "Lazaridis 74, Horsfield 77",
-   "Red Card: Dublin 51 mins, Gudjonsson 81 mins [both Aston Villa]",
    "Mar 5",
-   "Radebe 20og, Silvestre 79; Viduka 64",
-   "Mar 8",
-   "Diouf 44, Owen 67"
+   "Mar 8"
   ],
   "matches": [
    {
@@ -3722,7 +3368,7 @@
     "hs": 1,
     "as": 0,
     "date": "Mar 1",
-    "scorers": "",
+    "scorers": "Dunn 13",
     "ht": "",
     "ko": ""
    },
@@ -3732,8 +3378,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Dunn 13",
-    "scorers": "",
+    "date": "",
+    "scorers": "Saha 85",
     "ht": "",
     "ko": ""
    },
@@ -3743,8 +3389,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Saha 85",
-    "scorers": "",
+    "date": "",
+    "scorers": "Juninho 74; Watson 23",
     "ht": "",
     "ko": ""
    },
@@ -3754,8 +3400,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Juninho 74; Watson 23",
-    "scorers": "",
+    "date": "",
+    "scorers": "Hasselbaink 31og, Bernard 53; Lampard 37",
     "ht": "",
     "ko": ""
    },
@@ -3765,8 +3411,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Hasselbaink 31og, Bernard 53; Lampard 37",
-    "scorers": "",
+    "date": "",
+    "scorers": "Beattie 8",
     "ht": "",
     "ko": ""
    },
@@ -3776,7 +3422,7 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Beattie 8",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3831,17 +3477,7 @@
   "round": 30,
   "dates": [
    "Mar 15",
-   "Beckham 12",
-   "Duff 22, Tugay 52",
-   "Shearer 33pen, Solano 49",
-   "Saha 44, Michael Svensson 52og; Beattie 81, Michael Svensson 90",
-   "Viduka 24, 76; Maccarone 36pen, Juninho 45, Geremi 64",
-   "Okocha 50, Pedersen 55",
-   "Mar 16",
-   "Fowler 72",
-   "Red Card: Jensen [Manchester City] 79 mins",
-   "Taricco 49, Sheringham 87; Owen 51, Heskey 72, Gerrard 82",
-   "Stanic 38, Zola 56"
+   "Mar 16"
   ],
   "matches": [
    {
@@ -3851,7 +3487,7 @@
     "hs": 0,
     "as": 1,
     "date": "Mar 15",
-    "scorers": "",
+    "scorers": "Beckham 12",
     "ht": "",
     "ko": ""
    },
@@ -3861,8 +3497,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Beckham 12",
-    "scorers": "",
+    "date": "",
+    "scorers": "Duff 22, Tugay 52",
     "ht": "",
     "ko": ""
    },
@@ -3872,8 +3508,8 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Duff 22, Tugay 52",
-    "scorers": "",
+    "date": "",
+    "scorers": "Shearer 33pen, Solano 49",
     "ht": "",
     "ko": ""
    },
@@ -3883,7 +3519,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Shearer 33pen, Solano 49",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3894,8 +3530,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Shearer 33pen, Solano 49",
-    "scorers": "",
+    "date": "",
+    "scorers": "Saha 44, Michael Svensson 52og; Beattie 81, Michael Svensson 90",
     "ht": "",
     "ko": ""
    },
@@ -3905,8 +3541,8 @@
     "att": "",
     "hs": 2,
     "as": 3,
-    "date": "Saha 44, Michael Svensson 52og; Beattie 81, Michael Svensson 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Viduka 24, 76; Maccarone 36pen, Juninho 45, Geremi 64",
     "ht": "",
     "ko": ""
    },
@@ -3916,7 +3552,7 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Viduka 24, 76; Maccarone 36pen, Juninho 45, Geremi 64",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3928,7 +3564,7 @@
     "hs": 1,
     "as": 0,
     "date": "Mar 16",
-    "scorers": "",
+    "scorers": "Red Card: Jensen [Manchester City] 79 mins",
     "ht": "",
     "ko": ""
    },
@@ -3938,8 +3574,8 @@
     "att": "",
     "hs": 2,
     "as": 3,
-    "date": "Red Card: Jensen [Manchester City] 79 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Taricco 49, Sheringham 87; Owen 51, Heskey 72, Gerrard 82",
     "ht": "",
     "ko": ""
    },
@@ -3949,7 +3585,7 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Taricco 49, Sheringham 87; Owen 51, Heskey 72, Gerrard 82",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -3960,19 +3596,8 @@
   "round": 31,
   "dates": [
    "Mar 22",
-   "Horsfield 90",
-   "Hasselbaink 37, Terry 43, Stanic 58, Lampard 69, Gallas 79",
-   "Red Card: Sun Jihal [Manchester City] 90 mins",
-   "Van Nistelrooy 45pen, 68, 90",
-   "Christie 57; Johansson 26",
-   "Solano 24, Robert 61, Jenas 85, Gresko 89og, Bellamy 90; Duff 54",
-   "Beattie 40, Davies 90; Hendrie 30, Vassell 36",
-   "Defoe 24, Kanoute 65",
    "Mar 23",
-   "Cygan 8, Vieira 64; Rooney 56",
-   "Owen 12, Murphy 20, Gerrard 73; Viduka 44",
-   "Mar 24",
-   "Okocha 90pen"
+   "Mar 24"
   ],
   "matches": [
    {
@@ -3982,7 +3607,7 @@
     "hs": 1,
     "as": 0,
     "date": "Mar 22",
-    "scorers": "",
+    "scorers": "Horsfield 90",
     "ht": "",
     "ko": ""
    },
@@ -3992,8 +3617,8 @@
     "att": "",
     "hs": 5,
     "as": 0,
-    "date": "Horsfield 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Sun Jihal [Manchester City] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -4003,8 +3628,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Red Card: Sun Jihal [Manchester City] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Van Nistelrooy 45pen, 68, 90",
     "ht": "",
     "ko": ""
    },
@@ -4014,8 +3639,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Van Nistelrooy 45pen, 68, 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Christie 57; Johansson 26",
     "ht": "",
     "ko": ""
    },
@@ -4025,8 +3650,8 @@
     "att": "",
     "hs": 5,
     "as": 1,
-    "date": "Christie 57; Johansson 26",
-    "scorers": "",
+    "date": "",
+    "scorers": "Solano 24, Robert 61, Jenas 85, Gresko 89og, Bellamy 90; Duff 54",
     "ht": "",
     "ko": ""
    },
@@ -4036,8 +3661,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Solano 24, Robert 61, Jenas 85, Gresko 89og, Bellamy 90; Duff 54",
-    "scorers": "",
+    "date": "",
+    "scorers": "Beattie 40, Davies 90; Hendrie 30, Vassell 36",
     "ht": "",
     "ko": ""
    },
@@ -4047,7 +3672,7 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Beattie 40, Davies 90; Hendrie 30, Vassell 36",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4059,7 +3684,7 @@
     "hs": 2,
     "as": 1,
     "date": "Mar 23",
-    "scorers": "",
+    "scorers": "Cygan 8, Vieira 64; Rooney 56",
     "ht": "",
     "ko": ""
    },
@@ -4069,7 +3694,7 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Cygan 8, Vieira 64; Rooney 56",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4091,19 +3716,8 @@
   "round": 32,
   "dates": [
    "Apr 5",
-   "Touré 71og; Ljungberg 56",
-   "Pedersen 32, Campo 52",
-   "Euell 45pen; Kewell 12, 76, Harte 34pen, Viduka 42, 53, 56pen",
-   "Van Nistelrooij 5pen, 65pen, Giggs 78, Solskjaer 90",
-   "Red Card: Hyypiä [Liverpool] 4 mins",
-   "Christie 36, Greening 76, Nemeth 87",
-   "Beattie 44; Defoe 83",
-   "Thornton 12; Zola 52, Cole 85",
-   "Keane 7, Poyet 88; Devlin 77pen",
    "Apr 6",
-   "Rooney 18, Unsworth 65pen; Robert 40",
-   "Apr 7",
-   "Dunn 37pen, Sükür 42, 54, Duff 52"
+   "Apr 7"
   ],
   "matches": [
    {
@@ -4113,7 +3727,7 @@
     "hs": 1,
     "as": 1,
     "date": "Apr 5",
-    "scorers": "",
+    "scorers": "Tour\u00e9 71og; Ljungberg 56",
     "ht": "",
     "ko": ""
    },
@@ -4123,8 +3737,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Touré 71og; Ljungberg 56",
-    "scorers": "",
+    "date": "",
+    "scorers": "Pedersen 32, Campo 52",
     "ht": "",
     "ko": ""
    },
@@ -4134,8 +3748,8 @@
     "att": "",
     "hs": 1,
     "as": 6,
-    "date": "Pedersen 32, Campo 52",
-    "scorers": "",
+    "date": "",
+    "scorers": "Euell 45pen; Kewell 12, 76, Harte 34pen, Viduka 42, 53, 56pen",
     "ht": "",
     "ko": ""
    },
@@ -4145,8 +3759,8 @@
     "att": "",
     "hs": 4,
     "as": 0,
-    "date": "Euell 45pen; Kewell 12, 76, Harte 34pen, Viduka 42, 53, 56pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Hyypi\u00e4 [Liverpool] 4 mins",
     "ht": "",
     "ko": ""
    },
@@ -4156,8 +3770,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Red Card: Hyypiä [Liverpool] 4 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Christie 36, Greening 76, Nemeth 87",
     "ht": "",
     "ko": ""
    },
@@ -4167,8 +3781,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Christie 36, Greening 76, Nemeth 87",
-    "scorers": "",
+    "date": "",
+    "scorers": "Beattie 44; Defoe 83",
     "ht": "",
     "ko": ""
    },
@@ -4178,8 +3792,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Beattie 44; Defoe 83",
-    "scorers": "",
+    "date": "",
+    "scorers": "Thornton 12; Zola 52, Cole 85",
     "ht": "",
     "ko": ""
    },
@@ -4189,7 +3803,7 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Thornton 12; Zola 52, Cole 85",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4222,16 +3836,7 @@
   "round": 33,
   "dates": [
    "Apr 12",
-   "Hughes 43, Dugarry 60",
-   "Red Card: Stewart [Sunderland] 86 mins",
-   "Duff 34",
-   "Cole 58",
-   "Viduka 31, 76pen; Sheringham 37, Keane 39",
-   "Heskey 36, Owen 59",
-   "Balis 18pen; Weir 23, Campbell 45",
-   "Sinclair 15, Kanoute 65; Vassell 36pen, Leonhardsen 53",
-   "May 7",
-   "Pires 8, 22, 46, Pennant 15, 18, 25; Tessem 34"
+   "May 7"
   ],
   "matches": [
    {
@@ -4241,7 +3846,7 @@
     "hs": 2,
     "as": 0,
     "date": "Apr 12",
-    "scorers": "",
+    "scorers": "Red Card: Stewart [Sunderland] 86 mins",
     "ht": "",
     "ko": ""
    },
@@ -4251,8 +3856,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Stewart [Sunderland] 86 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Duff 34",
     "ht": "",
     "ko": ""
    },
@@ -4262,8 +3867,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Duff 34",
-    "scorers": "",
+    "date": "",
+    "scorers": "Cole 58",
     "ht": "",
     "ko": ""
    },
@@ -4273,8 +3878,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Cole 58",
-    "scorers": "",
+    "date": "",
+    "scorers": "Viduka 31, 76pen; Sheringham 37, Keane 39",
     "ht": "",
     "ko": ""
    },
@@ -4284,8 +3889,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Viduka 31, 76pen; Sheringham 37, Keane 39",
-    "scorers": "",
+    "date": "",
+    "scorers": "Heskey 36, Owen 59",
     "ht": "",
     "ko": ""
    },
@@ -4295,7 +3900,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Heskey 36, Owen 59",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4306,7 +3911,7 @@
     "att": "",
     "hs": 2,
     "as": 6,
-    "date": "Heskey 36, Owen 59",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4317,8 +3922,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Heskey 36, Owen 59",
-    "scorers": "",
+    "date": "",
+    "scorers": "Balis 18pen; Weir 23, Campbell 45",
     "ht": "",
     "ko": ""
    },
@@ -4328,7 +3933,7 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Balis 18pen; Weir 23, Campbell 45",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4350,22 +3955,7 @@
   "round": 34,
   "dates": [
    "Apr 18",
-   "Sommeil 3, Barton 21",
-   "Apr 19",
-   "Allback 11, 76; Terry 89",
-   "Okocha 38",
-   "Red Card: Pearce [West Ham] 90 mins",
-   "Dugarry 20, Savage 55pen",
-   "Unsworth 58pen; Owen 31, Murphy 54",
-   "Red Card: Weir 82 mins, Naysmith [both Everton] 90 mins",
-   "Legwinski 69, Clark 86; Shearer 39",
-   "Red Card: Griffin [Newcastle] 63 mins",
-   "Van Nistelrooij 20, Scholes 42, 61; Berg 24",
-   "Dunn [Blackburn] 47 miss pen",
-   "Wiltord 48, Henry 82",
-   "Ormerod 31, Beattie 45, A Svensson 53; Kewell 80, Barmby 90",
-   "Red Card: Smith [Leeds] 61 mins",
-   "Stewart 70; McInnes 39, 43"
+   "Apr 19"
   ],
   "matches": [
    {
@@ -4386,7 +3976,7 @@
     "hs": 2,
     "as": 1,
     "date": "Apr 19",
-    "scorers": "",
+    "scorers": "Allback 11, 76; Terry 89",
     "ht": "",
     "ko": ""
    },
@@ -4396,8 +3986,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Allback 11, 76; Terry 89",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Pearce [West Ham] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -4407,8 +3997,8 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Red Card: Pearce [West Ham] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dugarry 20, Savage 55pen",
     "ht": "",
     "ko": ""
    },
@@ -4418,8 +4008,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Dugarry 20, Savage 55pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Weir 82 mins, Naysmith [both Everton] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -4429,8 +4019,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Red Card: Weir 82 mins, Naysmith [both Everton] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Griffin [Newcastle] 63 mins",
     "ht": "",
     "ko": ""
    },
@@ -4440,8 +4030,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Red Card: Griffin [Newcastle] 63 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dunn [Blackburn] 47 miss pen",
     "ht": "",
     "ko": ""
    },
@@ -4451,8 +4041,8 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Dunn [Blackburn] 47 miss pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Wiltord 48, Henry 82",
     "ht": "",
     "ko": ""
    },
@@ -4462,8 +4052,8 @@
     "att": "",
     "hs": 3,
     "as": 2,
-    "date": "Wiltord 48, Henry 82",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Smith [Leeds] 61 mins",
     "ht": "",
     "ko": ""
    },
@@ -4473,7 +4063,7 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Red Card: Smith [Leeds] 61 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4484,17 +4074,8 @@
   "round": 35,
   "dates": [
    "Apr 16",
-   "Henry 51, 62; Van Nistelrooij 24, Scholes 63",
-   "Red Card: Campbell [Arsenal] 83 mins",
    "Apr 21",
-   "Dugarry 75, 82, Hughes 79; A Svensson 26, Ormerod 77",
-   "Hyypiä 86, Gerrard 90; Bartlett 47",
-   "Foe 36, 80, Fowler 38",
-   "Solano 37; Dublin 69",
-   "Dichio 24, Clement 61; Keane 45, 85, Sheringham 63",
-   "Sinclair 77",
-   "Apr 22",
-   "Viduka 4, 49"
+   "Apr 22"
   ],
   "matches": [
    {
@@ -4515,7 +4096,7 @@
     "hs": 3,
     "as": 2,
     "date": "Apr 21",
-    "scorers": "",
+    "scorers": "Dugarry 75, 82, Hughes 79; A Svensson 26, Ormerod 77",
     "ht": "",
     "ko": ""
    },
@@ -4525,7 +4106,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Dugarry 75, 82, Hughes 79; A Svensson 26, Ormerod 77",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4536,7 +4117,7 @@
     "att": "",
     "hs": 4,
     "as": 1,
-    "date": "Dugarry 75, 82, Hughes 79; A Svensson 26, Ormerod 77",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4547,8 +4128,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Dugarry 75, 82, Hughes 79; A Svensson 26, Ormerod 77",
-    "scorers": "",
+    "date": "",
+    "scorers": "Hyypi\u00e4 86, Gerrard 90; Bartlett 47",
     "ht": "",
     "ko": ""
    },
@@ -4558,8 +4139,8 @@
     "att": "",
     "hs": 3,
     "as": 0,
-    "date": "Hyypiä 86, Gerrard 90; Bartlett 47",
-    "scorers": "",
+    "date": "",
+    "scorers": "Foe 36, 80, Fowler 38",
     "ht": "",
     "ko": ""
    },
@@ -4569,8 +4150,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Foe 36, 80, Fowler 38",
-    "scorers": "",
+    "date": "",
+    "scorers": "Solano 37; Dublin 69",
     "ht": "",
     "ko": ""
    },
@@ -4580,8 +4161,8 @@
     "att": "",
     "hs": 2,
     "as": 3,
-    "date": "Solano 37; Dublin 69",
-    "scorers": "",
+    "date": "",
+    "scorers": "Dichio 24, Clement 61; Keane 45, 85, Sheringham 63",
     "ht": "",
     "ko": ""
    },
@@ -4591,7 +4172,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Dichio 24, Clement 61; Keane 45, 85, Sheringham 63",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4613,18 +4194,7 @@
   "round": 36,
   "dates": [
    "Apr 26",
-   "Dugarry 18, Clemence 40, Lazaridis 80",
-   "Djorkaeff 74, Keown 84og; Wiltord 47, Pires 56",
-   "Red Card: Laville [Bolton] 90 mins",
-   "Parker 32, Lisbie 50; Beattie 90",
-   "Goma 39og; Boa Morte 66",
-   "Campbell 59, Rooney 90; Allbäck 49",
-   "Viduka 21, Smith 90; Dunn 38pen, Cole 69, Todd 78",
-   "Solano 43pen",
-   "Owen 15, 49, 61, 67, Baros 47, 84",
-   "Apr 27",
-   "Kanoute 81",
-   "Scholes 69, Van Nistelrooij 90"
+   "Apr 27"
   ],
   "matches": [
    {
@@ -4634,7 +4204,7 @@
     "hs": 3,
     "as": 0,
     "date": "Apr 26",
-    "scorers": "",
+    "scorers": "Dugarry 18, Clemence 40, Lazaridis 80",
     "ht": "",
     "ko": ""
    },
@@ -4644,8 +4214,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Dugarry 18, Clemence 40, Lazaridis 80",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Laville [Bolton] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -4655,8 +4225,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Red Card: Laville [Bolton] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Parker 32, Lisbie 50; Beattie 90",
     "ht": "",
     "ko": ""
    },
@@ -4666,8 +4236,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Parker 32, Lisbie 50; Beattie 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Goma 39og; Boa Morte 66",
     "ht": "",
     "ko": ""
    },
@@ -4677,8 +4247,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Goma 39og; Boa Morte 66",
-    "scorers": "",
+    "date": "",
+    "scorers": "Campbell 59, Rooney 90; Allb\u00e4ck 49",
     "ht": "",
     "ko": ""
    },
@@ -4688,8 +4258,8 @@
     "att": "",
     "hs": 2,
     "as": 3,
-    "date": "Campbell 59, Rooney 90; Allbäck 49",
-    "scorers": "",
+    "date": "",
+    "scorers": "Viduka 21, Smith 90; Dunn 38pen, Cole 69, Todd 78",
     "ht": "",
     "ko": ""
    },
@@ -4699,8 +4269,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Viduka 21, Smith 90; Dunn 38pen, Cole 69, Todd 78",
-    "scorers": "",
+    "date": "",
+    "scorers": "Solano 43pen",
     "ht": "",
     "ko": ""
    },
@@ -4710,7 +4280,7 @@
     "att": "",
     "hs": 0,
     "as": 6,
-    "date": "Solano 43pen",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4722,7 +4292,7 @@
     "hs": 0,
     "as": 1,
     "date": "Apr 27",
-    "scorers": "",
+    "scorers": "Kanoute 81",
     "ht": "",
     "ko": ""
    },
@@ -4732,7 +4302,7 @@
     "att": "",
     "hs": 0,
     "as": 2,
-    "date": "Kanoute 81",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4743,32 +4313,7 @@
   "round": 37,
   "dates": [
    "May 3",
-   "Allbäck 80",
-   "Duff 11; Koumas 54",
-   "Stubbs 34og, Wright 43og",
-   "Baros 59; Anelka 74pen, 90",
-   "Beckham 11, Van Nistelrooij 32, 37, 53; Jensen 13",
-   "Christie 23, Juninho 26, Nemeth 28, Maccarone 51, 75; Redknapp 60",
-   "Red Card: Perry [Tottenham] 24 mins]",
-   "Viana 42",
-   "Red Card: Upson [Birmingham] 41 mins]",
-   "Di Canio 71",
-   "May 4",
-   "Henry 31, Bergkamp 63; Kewell 5, Harte 48, Viduka 88",
-   "Horsfield 79, John 87; Ferdinand 86, Di Canio 89",
-   "Frandsen 10, Okocha 21; Ricketts 61",
-   "Red Card: Queudrue [Middlesbrough] 78 mins",
-   "Saha 33pen",
-   "Red Card: Kiely [Charlton] 31 mins",
-   "Euell [Charlton] miss pen 60",
-   "Desailly 14, Gronkjaer 27; Hyypiä 11",
-   "Red Card: Gerrard [Liverpool] 90 mins",
-   "Campbell 8; Beckham 43, Van Nistelrooij 79pen",
-   "Harte 8, Barmby 81, Viduka 90; Gudjonsson 40",
-   "Svensson 34",
-   "Henry 7, Ljungberg 39, 78, 88",
-   "Yorke 5, Hignett 45, Duff 48, Cole 60",
-   "Red Card: Poyet [Tottenham] 31 mins"
+   "May 4"
   ],
   "matches": [
    {
@@ -4778,7 +4323,7 @@
     "hs": 1,
     "as": 0,
     "date": "May 3",
-    "scorers": "",
+    "scorers": "Allb\u00e4ck 80",
     "ht": "",
     "ko": ""
    },
@@ -4788,8 +4333,8 @@
     "att": "",
     "hs": 1,
     "as": 1,
-    "date": "Allbäck 80",
-    "scorers": "",
+    "date": "",
+    "scorers": "Duff 11; Koumas 54",
     "ht": "",
     "ko": ""
    },
@@ -4799,8 +4344,8 @@
     "att": "",
     "hs": 2,
     "as": 0,
-    "date": "Duff 11; Koumas 54",
-    "scorers": "",
+    "date": "",
+    "scorers": "Stubbs 34og, Wright 43og",
     "ht": "",
     "ko": ""
    },
@@ -4810,8 +4355,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Stubbs 34og, Wright 43og",
-    "scorers": "",
+    "date": "",
+    "scorers": "Baros 59; Anelka 74pen, 90",
     "ht": "",
     "ko": ""
    },
@@ -4821,8 +4366,8 @@
     "att": "",
     "hs": 4,
     "as": 1,
-    "date": "Baros 59; Anelka 74pen, 90",
-    "scorers": "",
+    "date": "",
+    "scorers": "Beckham 11, Van Nistelrooij 32, 37, 53; Jensen 13",
     "ht": "",
     "ko": ""
    },
@@ -4832,8 +4377,8 @@
     "att": "",
     "hs": 5,
     "as": 1,
-    "date": "Beckham 11, Van Nistelrooij 32, 37, 53; Jensen 13",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Perry [Tottenham] 24 mins]",
     "ht": "",
     "ko": ""
    },
@@ -4843,8 +4388,8 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Perry [Tottenham] 24 mins]",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Upson [Birmingham] 41 mins]",
     "ht": "",
     "ko": ""
    },
@@ -4854,7 +4399,7 @@
     "att": "",
     "hs": 0,
     "as": 0,
-    "date": "Red Card: Upson [Birmingham] 41 mins]",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4865,7 +4410,7 @@
     "att": "",
     "hs": 1,
     "as": 0,
-    "date": "Red Card: Upson [Birmingham] 41 mins]",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""
@@ -4877,7 +4422,7 @@
     "hs": 2,
     "as": 3,
     "date": "May 4",
-    "scorers": "",
+    "scorers": "Henry 31, Bergkamp 63; Kewell 5, Harte 48, Viduka 88",
     "ht": "",
     "ko": ""
    }
@@ -4887,32 +4432,7 @@
   "round": 38,
   "dates": [
    "May 3",
-   "Allbäck 80",
-   "Duff 11; Koumas 54",
-   "Stubbs 34og, Wright 43og",
-   "Baros 59; Anelka 74pen, 90",
-   "Beckham 11, Van Nistelrooij 32, 37, 53; Jensen 13",
-   "Christie 23, Juninho 26, Nemeth 28, Maccarone 51, 75; Redknapp 60",
-   "Red Card: Perry [Tottenham] 24 mins]",
-   "Viana 42",
-   "Red Card: Upson [Birmingham] 41 mins]",
-   "Di Canio 71",
-   "May 4",
-   "Henry 31, Bergkamp 63; Kewell 5, Harte 48, Viduka 88",
-   "Horsfield 79, John 87; Ferdinand 86, Di Canio 89",
-   "Frandsen 10, Okocha 21; Ricketts 61",
-   "Red Card: Queudrue [Middlesbrough] 78 mins",
-   "Saha 33pen",
-   "Red Card: Kiely [Charlton] 31 mins",
-   "Euell [Charlton] miss pen 60",
-   "Desailly 14, Gronkjaer 27; Hyypiä 11",
-   "Red Card: Gerrard [Liverpool] 90 mins",
-   "Campbell 8; Beckham 43, Van Nistelrooij 79pen",
-   "Harte 8, Barmby 81, Viduka 90; Gudjonsson 40",
-   "Svensson 34",
-   "Henry 7, Ljungberg 39, 78, 88",
-   "Yorke 5, Hignett 45, Duff 48, Cole 60",
-   "Red Card: Poyet [Tottenham] 31 mins"
+   "May 4"
   ],
   "matches": [
    {
@@ -4921,8 +4441,8 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Henry 31, Bergkamp 63; Kewell 5, Harte 48, Viduka 88",
-    "scorers": "",
+    "date": "",
+    "scorers": "Horsfield 79, John 87; Ferdinand 86, Di Canio 89",
     "ht": "",
     "ko": ""
    },
@@ -4932,8 +4452,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Horsfield 79, John 87; Ferdinand 86, Di Canio 89",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Queudrue [Middlesbrough] 78 mins",
     "ht": "",
     "ko": ""
    },
@@ -4943,8 +4463,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Red Card: Queudrue [Middlesbrough] 78 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Euell [Charlton] miss pen 60",
     "ht": "",
     "ko": ""
    },
@@ -4954,8 +4474,8 @@
     "att": "",
     "hs": 2,
     "as": 1,
-    "date": "Euell [Charlton] miss pen 60",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Gerrard [Liverpool] 90 mins",
     "ht": "",
     "ko": ""
    },
@@ -4965,8 +4485,8 @@
     "att": "",
     "hs": 1,
     "as": 2,
-    "date": "Red Card: Gerrard [Liverpool] 90 mins",
-    "scorers": "",
+    "date": "",
+    "scorers": "Campbell 8; Beckham 43, Van Nistelrooij 79pen",
     "ht": "",
     "ko": ""
    },
@@ -4976,8 +4496,8 @@
     "att": "",
     "hs": 3,
     "as": 1,
-    "date": "Campbell 8; Beckham 43, Van Nistelrooij 79pen",
-    "scorers": "",
+    "date": "",
+    "scorers": "Harte 8, Barmby 81, Viduka 90; Gudjonsson 40",
     "ht": "",
     "ko": ""
    },
@@ -4987,8 +4507,8 @@
     "att": "",
     "hs": 0,
     "as": 1,
-    "date": "Harte 8, Barmby 81, Viduka 90; Gudjonsson 40",
-    "scorers": "",
+    "date": "",
+    "scorers": "Svensson 34",
     "ht": "",
     "ko": ""
    },
@@ -4998,8 +4518,8 @@
     "att": "",
     "hs": 0,
     "as": 4,
-    "date": "Svensson 34",
-    "scorers": "",
+    "date": "",
+    "scorers": "Henry 7, Ljungberg 39, 78, 88",
     "ht": "",
     "ko": ""
    },
@@ -5009,8 +4529,8 @@
     "att": "",
     "hs": 0,
     "as": 4,
-    "date": "Henry 7, Ljungberg 39, 78, 88",
-    "scorers": "",
+    "date": "",
+    "scorers": "Red Card: Poyet [Tottenham] 31 mins",
     "ht": "",
     "ko": ""
    },
@@ -5020,7 +4540,7 @@
     "att": "",
     "hs": 2,
     "as": 2,
-    "date": "Red Card: Poyet [Tottenham] 31 mins",
+    "date": "",
     "scorers": "",
     "ht": "",
     "ko": ""

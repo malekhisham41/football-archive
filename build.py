@@ -9951,10 +9951,12 @@ def build_pl_season(season_label, rounds_file, table_file, out_name, season_page
             segs = (m["scorers"] or "").split(";")
             hg = parse_goals(segs[0]) if segs[0].strip() else []
             ag = parse_goals(segs[1]) if len(segs) > 1 and segs[1].strip() else []
+            hmiss = '<span class="g">No goals</span>' if str(m['hs']) == '0' else '<span class="g">Scorers not in the source</span>'
+            amiss = '<span class="g">No goals</span>' if str(m['as']) == '0' else '<span class="g">Scorers not in the source</span>'
             detail = f"""<div class="pm-more">
-            <div class="pm-gh">{goal_lines(hg, 'h') or '<span class="g">Scorers not in the source</span>'}</div>
+            <div class="pm-gh">{goal_lines(hg, 'h') or hmiss}</div>
             <div class="pm-ht"></div>
-            <div class="pm-ga">{goal_lines(ag, 'a') or '<span class="g">Scorers not in the source</span>'}</div>
+            <div class="pm-ga">{goal_lines(ag, 'a') or amiss}</div>
           </div>"""
             slots = wbtn(None, "No full match") + wbtn(None, "No highlights")
             ms += f"""<details class="pm">
